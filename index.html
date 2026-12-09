@@ -125,6 +125,22 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 .pp-links a{color:#d96386;font-weight:800}
 .pp-note{font-size:11.5px;color:var(--muted);margin-top:10px}
 @media(max-width:580px){.pp-table th:nth-child(2),.pp-table td:nth-child(2){display:none}}
+
+.pf{background:#fbf9ff;border:1px dashed #cdbdf3;border-radius:16px;padding:16px 18px;margin:6px 0 18px}
+.pf h4{margin:0 0 4px;font-size:16px;color:#303c60}
+.pf .pp-sub{margin-bottom:10px}
+.pf-row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.pf label{display:flex;flex-direction:column;font-size:11px;font-weight:800;color:#6b55b5;gap:4px}
+.pf select{font:inherit;font-size:14px;padding:8px 10px;border:2px solid #e9e1fa;border-radius:11px;background:#fff;color:#303c60;min-width:110px}
+.pf-out{margin-top:14px;background:#fff;border-radius:13px;padding:12px 14px;border:1px solid #ece4fb}
+.pf-code{font-size:18px;font-weight:900;color:#303c60}
+.pf-desc{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.pf-file{font-family:ui-monospace,Menlo,Consolas,monospace;background:#f6f2ff;border-radius:6px;padding:1px 6px;font-size:12px;color:#4b3c77}
+.pf-btns{display:flex;flex-wrap:wrap;gap:8px}
+.pf-btns a{display:inline-block;border-radius:10px;padding:8px 12px;font-size:12.5px;font-weight:850;color:#fff;background:#6b55b5}
+.pf-btns a.sme{background:#ed7898}.pf-btns a.pmt{background:#3b82c4}
+.pf-btns a:hover{filter:brightness(.93)}
+.pf-warn{font-size:12px;color:#b4501a;margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -565,13 +581,52 @@ const pastPapers = {
         5:["595788-2023-specimen-paper-5.pdf","595775-2023-specimen-paper-5-mark-scheme.pdf"],
         6:["595789-2023-specimen-paper-6.pdf","595776-2023-specimen-paper-6-mark-scheme.pdf"] } } ] }
 };
+/* ---- Year-wise past paper finder (2016 onwards). Links go to the
+   official Cambridge page and to revision sites' year-by-year lists. ---- */
+const pfSlug = {Biology:"biology", Chemistry:"chemistry", Physics:"physics"};
+let pf = {year:"2019", series:"June", paper:"4", variant:"2"};
+function pfHtml(subject, code){
+  const years = []; for(let y=2025; y>=2016; y--) years.push(y);
+  const opt = (vals, cur, lab) => vals.map(v => '<option value="'+v+'"'+(String(v)===String(cur)?' selected':'')+'>'+(lab?lab(v):v)+'</option>').join("");
+  return '<div class="pf"><h4>🔎 Find any ' + escapeHtml(subject) + ' past paper by year (2016 – 2025)</h4>' +
+    '<p class="pp-sub">Choose the year, exam series, paper and variant to get the exact paper code, then open it on one of the sites below.</p>' +
+    '<div class="pf-row">' +
+    '<label>Year<select data-pf="year">' + opt(years, pf.year) + '</select></label>' +
+    '<label>Series<select data-pf="series">' + opt(["March","June","November"], pf.series, v => v==="March"?"February/March":v==="June"?"May/June":"October/November") + '</select></label>' +
+    '<label>Paper<select data-pf="paper">' + opt([1,2,3,4,5,6], pf.paper, v => "Paper "+v+" – "+ciePaperNames[v]) + '</select></label>' +
+    '<label>Variant<select data-pf="variant">' + opt([1,2,3], pf.variant, v => "Variant "+v) + '</select></label>' +
+    '</div><div class="pf-out" id="pfOut"></div></div>';
+}
+function pfUpdate(subject, code){
+  const out = document.getElementById("pfOut"); if(!out) return;
+  let v = pf.variant, warn = "";
+  if(pf.series === "March"){ if(v !== "2") warn = "February/March papers are only set as Variant 2, so Variant 2 is shown."; v = "2"; }
+  const letter = pf.series === "March" ? "m" : pf.series === "June" ? "s" : "w";
+  const yy = String(pf.year).slice(2);
+  const comp = pf.paper + v;
+  const seriesName = pf.series === "March" ? "February/March" : pf.series === "June" ? "May/June" : "October/November";
+  const slug = pfSlug[subject];
+  const sme = "https://www.savemyexams.com/igcse/" + slug + "/cie/past-papers/paper-" + pf.paper + "/";
+  const pmt = "https://www.physicsandmathstutor.com/past-papers/gcse-" + slug + "/cie-igcse-paper-" + pf.paper + "/";
+  const ext = ' target="_blank" rel="noopener"';
+  out.innerHTML = (warn ? '<p class="pf-warn">' + warn + '</p>' : '') +
+    '<div class="pf-code">' + code + '/' + comp + '</div>' +
+    '<div class="pf-desc">IGCSE ' + escapeHtml(subject) + ' · ' + seriesName + ' ' + pf.year + ' · Paper ' + pf.paper + ' ' + ciePaperNames[pf.paper] + ' · Variant ' + v +
+    '<br>Cambridge file names: <span class="pf-file">' + code + '_' + letter + yy + '_qp_' + comp + '.pdf</span> (question paper) and <span class="pf-file">' + code + '_' + letter + yy + '_ms_' + comp + '.pdf</span> (mark scheme)</div>' +
+    '<div class="pf-btns">' +
+    '<a href="' + pastPapers[subject].page + '"' + ext + '>Cambridge (official)</a>' +
+    '<a class="pmt" href="' + pmt + '"' + ext + '>Physics &amp; Maths Tutor – Paper ' + pf.paper + ', all years</a>' +
+    '<a class="sme" href="' + sme + '"' + ext + '>Save My Exams – Paper ' + pf.paper + ', all years</a></div>' +
+    '<p class="pp-note">On the revision sites, look for "' + seriesName.split("/")[1] + ' ' + pf.year + ' (v' + v + ')" or code ' + code + '/' + comp + '. Not every variant was published for every series. Those sites are not run by Cambridge or Little by Little.</p>';
+}
 function renderPastPapers(){
   const box = document.getElementById("pastPapers");
   const pp = pastPapers[examSubject];
   if(!pp){ box.innerHTML = ""; return; }
   const ext = ' target="_blank" rel="noopener"';
-  let h = '<div class="pp-box"><h3>📚 Official Cambridge Past Papers – IGCSE ' + escapeHtml(examSubject) + ' (' + pp.code + ')</h3>' +
-          '<p class="pp-sub">Question papers and mark schemes published free by Cambridge International. Links open on the Cambridge website.</p>';
+  let h = '<div class="pp-box"><h3>📚 IGCSE ' + escapeHtml(examSubject) + ' (' + pp.code + ') Past Papers</h3>' +
+          '<p class="pp-sub">Find any paper from 2016 onwards, or open the latest papers published free by Cambridge International.</p>' + pfHtml(examSubject, pp.code) +
+          '<h3 style="font-size:16px;margin-top:6px">Latest official papers on the Cambridge website</h3>';
   pp.sets.forEach(set => {
     h += '<div class="pp-set">' + escapeHtml(set.label) + (set.variant !== "–" ? ' · Variant ' + set.variant : '') + '</div>' +
          '<table class="pp-table"><tr><th>Paper</th><th>Name</th><th>Code</th><th>Question paper</th><th>Mark scheme</th></tr>';
@@ -587,6 +642,8 @@ function renderPastPapers(){
   h += '<div class="pp-links"><a href="' + pp.page + '"' + ext + '>See all ' + escapeHtml(examSubject) + ' past papers on the Cambridge website →</a></div>' +
        '<p class="pp-note">Past papers © Cambridge University Press &amp; Assessment. Little by Little links to them and does not host them. Teachers can find more years and variants in the Cambridge School Support Hub.</p></div>';
   box.innerHTML = h;
+  box.querySelectorAll("[data-pf]").forEach(el => el.addEventListener("change", () => { pf[el.dataset.pf] = el.value; if(el.dataset.pf==="series" && el.value==="March"){ pf.variant="2"; box.querySelector('[data-pf="variant"]').value="2"; } pfUpdate(examSubject, pp.code); }));
+  pfUpdate(examSubject, pp.code);
 }
 renderExamPrep();
 </script>
