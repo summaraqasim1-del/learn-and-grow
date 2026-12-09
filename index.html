@@ -259,6 +259,56 @@ keywords: "writing setting adjectives weather place time describing sentences gr
     icon: "🔢",
     color: "blue",
     keywords: ["maths", "early years", "more", "less", "fewer", "same"]
+},
+{
+  title: "Maths Part A: Place Value and Rounding",
+  subject: "Mathematics",
+  grade: "Grade 3–5",
+  desc: "Find digit values, write numbers in expanded form, order numbers and round to the nearest 10, 100 and 1,000. Answer key included.",
+  file: "Grade_3_5_Maths_Part_A_Place_Value_and_Rounding.pdf",
+  icon: "🔢",
+  color: "blue",
+  keywords: "maths math grade 3 grade 4 grade 5 place value rounding expanded form ordering numbers answer key"
+},
+{
+  title: "Maths Part B: Addition and Subtraction",
+  subject: "Mathematics",
+  grade: "Grade 3–5",
+  desc: "Add and subtract 3- and 4-digit numbers with regrouping and find missing numbers. Answer key included.",
+  file: "Grade_3_5_Maths_Part_B_Addition_and_Subtraction.pdf",
+  icon: "🔢",
+  color: "blue",
+  keywords: "maths math grade 3 grade 4 grade 5 addition subtraction regrouping borrowing carrying missing number answer key"
+},
+{
+  title: "Maths Part C: Multiplication and Division",
+  subject: "Mathematics",
+  grade: "Grade 3–5",
+  desc: "Practise times tables, multiply 2- and 3-digit numbers and divide with remainders. Answer key included.",
+  file: "Grade_3_5_Maths_Part_C_Multiplication_and_Division.pdf",
+  icon: "🔢",
+  color: "blue",
+  keywords: "maths math grade 3 grade 4 grade 5 multiplication division times tables remainders answer key"
+},
+{
+  title: "Maths Part D: Fractions",
+  subject: "Mathematics",
+  grade: "Grade 3–5",
+  desc: "Name, compare, order, add and subtract simple fractions, and find a fraction of a number. Answer key included.",
+  file: "Grade_3_5_Maths_Part_D_Fractions.pdf",
+  icon: "🔢",
+  color: "blue",
+  keywords: "maths math grade 3 grade 4 grade 5 fractions equivalent compare order add subtract answer key"
+},
+{
+  title: "Maths Part E: Word Problems",
+  subject: "Mathematics",
+  grade: "Grade 3–5",
+  desc: "Solve real-life problems on money, time, perimeter and area, plus a challenge question. Answer key included.",
+  file: "Grade_3_5_Maths_Part_E_Word_Problems.pdf",
+  icon: "🔢",
+  color: "blue",
+  keywords: "maths math grade 3 grade 4 grade 5 word problems money rupees time perimeter area problem solving answer key"
 }
 
 ];
@@ -274,7 +324,12 @@ function actionFor(r){
 "grade1_urdu_worksheet.pdf": "grade1-urdu-worksheet-preview.jpg",
 
 
-"More_or_Less_Early_Years_Worksheet.pdf": "More_or_Less_Early_Years_Preview.jpg"
+"More_or_Less_Early_Years_Worksheet.pdf": "More_or_Less_Early_Years_Preview.jpg",
+"Grade_3_5_Maths_Part_A_Place_Value_and_Rounding.pdf": "grade-3-5-maths-part-a-place-value-and-rounding.jpg",
+"Grade_3_5_Maths_Part_B_Addition_and_Subtraction.pdf": "grade-3-5-maths-part-b-addition-and-subtraction.jpg",
+"Grade_3_5_Maths_Part_C_Multiplication_and_Division.pdf": "grade-3-5-maths-part-c-multiplication-and-division.jpg",
+"Grade_3_5_Maths_Part_D_Fractions.pdf": "grade-3-5-maths-part-d-fractions.jpg",
+"Grade_3_5_Maths_Part_E_Word_Problems.pdf": "grade-3-5-maths-part-e-word-problems.jpg"
 };
   function render(){
   const filtered=resources.filter(r=>(!selectedSubject||r.subject===selectedSubject)&&(!selectedGrade||(selectedGrade==="Grade 1–2"?["Grade 1–2","Grade 1","Nursery / KG"].includes(r.grade):selectedGrade==="Early Years"?r.grade==="Early Years":r.grade===selectedGrade))&&(!searchTerm||(r.title+" "+r.subject+" "+r.grade+" "+r.desc+" "+r.keywords).toLowerCase().includes(searchTerm)));
