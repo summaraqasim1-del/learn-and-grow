@@ -141,6 +141,11 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 .pf-btns a.sme{background:#ed7898}.pf-btns a.pmt{background:#3b82c4}
 .pf-btns a:hover{filter:brightness(.93)}
 .pf-warn{font-size:12px;color:#b4501a;margin:0 0 8px}
+
+.board-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.board-tab{border:0;border-radius:14px;padding:11px 18px;font-weight:900;font-size:15px;cursor:pointer;background:#fff;color:#29365e;box-shadow:0 5px 14px #6d6b8214;border:2px solid #e9e1fa;transition:.2s}
+.board-tab:hover{transform:translateY(-2px)}
+.board-tab.on{background:#29365e;color:#fff;border-color:#29365e}
 </style>
 </head>
 <body>
@@ -186,7 +191,8 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 <section id="exam-prep"><div class="wrap">
 <span class="exam-badge">🎓 Grade 9–12</span>
 <div class="section-head"><h2>Exam Preparation – Sample Papers</h2><span class="text-link" id="examCount"></span></div>
-<p class="exam-intro">Chapter-wise practice papers in exam style, each with a mark scheme. Choose a subject to see its papers.</p>
+<p class="exam-intro">Chapter-wise practice papers in exam style, each with a mark scheme, plus past papers by year. Choose your exam board, then a subject.</p>
+<div class="board-tabs" id="examBoards"></div>
 <div class="exam-tabs" id="examTabs"></div>
 <div class="exam-grid" id="examGrid"></div>
 <div id="pastPapers"></div>
@@ -466,14 +472,17 @@ document.getElementById("searchForm").addEventListener("submit",e=>{e.preventDef
 document.getElementById("clearFilters").addEventListener("click",()=>{selectedSubject="";selectedGrade="";searchTerm="";document.getElementById("searchInput").value="";document.querySelectorAll(".active").forEach(x=>x.classList.remove("active"));render();});
 document.getElementById("year").textContent=new Date().getFullYear();render();
 /* =========================================================
-   GRADE 9–12 EXAM PREPARATION
+   GRADE 9–12 EXAM PREPARATION  (exam board → subject)
    To add a new sample paper: upload the PDF (and a preview .jpg)
-   to the repository, then copy one { ... } block below, change
-   the details, and keep a comma between blocks.
+   to the repository, then copy one { ... } block in examPapers,
+   change the details (board must match a name in examBoards),
+   and keep a comma between blocks.
    ========================================================= */
+const examBoards = ["Cambridge IGCSE", "Cambridge O Level"];
 const examSubjects = ["Biology", "Chemistry", "Physics", "Mathematics", "English", "Urdu", "Computer Science"];
 const examPapers = [
 {
+  board: "Cambridge IGCSE",
   subject: "Biology",
   course: "Cambridge IGCSE Biology 0610",
   chapter: "Chapter 1",
@@ -484,6 +493,7 @@ const examPapers = [
   preview: "igcse-biology-0610-chapter-1-characteristics-and-classification.jpg"
 },
 {
+  board: "Cambridge IGCSE",
   subject: "Chemistry",
   course: "Cambridge IGCSE Chemistry 0620",
   chapter: "Chapter 1",
@@ -494,6 +504,7 @@ const examPapers = [
   preview: "igcse-chemistry-0620-chapter-1-states-of-matter.jpg"
 },
 {
+  board: "Cambridge IGCSE",
   subject: "Physics",
   course: "Cambridge IGCSE Physics 0625",
   chapter: "Chapter 1 (Part 1)",
@@ -502,18 +513,66 @@ const examPapers = [
   details: "15 multiple-choice + 4 structured questions · 46 marks · 1 hour · Mark scheme included",
   file: "IGCSE_Physics_0625_Chapter_1_Part_1_Motion_Forces_and_Energy.pdf",
   preview: "igcse-physics-0625-chapter-1-part-1-motion-forces-and-energy.jpg"
+},
+{
+  board: "Cambridge O Level",
+  subject: "Biology",
+  course: "Cambridge O Level Biology 5090",
+  chapter: "Chapter 1",
+  title: "Cells",
+  topics: ["1.1 Cell structure and function", "1.2 Specialised cells, tissues and organs"],
+  details: "15 multiple-choice + 4 structured questions · 46 marks · 1 hour · Mark scheme included",
+  file: "OLevel_Biology_5090_Chapter_1_Cells.pdf",
+  preview: "olevel-biology-5090-chapter-1-cells.jpg"
+},
+{
+  board: "Cambridge O Level",
+  subject: "Chemistry",
+  course: "Cambridge O Level Chemistry 5070",
+  chapter: "Chapter 1",
+  title: "States of Matter",
+  topics: ["1.1 Solids, liquids and gases", "1.2 Diffusion"],
+  details: "15 multiple-choice + 4 structured questions · 46 marks · 1 hour · Mark scheme included",
+  file: "OLevel_Chemistry_5070_Chapter_1_States_of_Matter.pdf",
+  preview: "olevel-chemistry-5070-chapter-1-states-of-matter.jpg"
+},
+{
+  board: "Cambridge O Level",
+  subject: "Physics",
+  course: "Cambridge O Level Physics 5054",
+  chapter: "Chapter 1 (Part 1)",
+  title: "Motion, Forces and Energy",
+  topics: ["1.1 Physical quantities and measurement techniques", "1.2 Motion", "1.3 Mass and weight", "1.4 Density"],
+  details: "15 multiple-choice + 4 structured questions · 46 marks · 1 hour · Mark scheme included",
+  file: "OLevel_Physics_5054_Chapter_1_Part_1_Motion_Forces_and_Energy.pdf",
+  preview: "olevel-physics-5054-chapter-1-part-1-motion-forces-and-energy.jpg"
+},
+{
+  board: "Cambridge O Level",
+  subject: "Mathematics",
+  course: "Cambridge O Level Mathematics D 4024",
+  chapter: "Chapter 1 (Part 1)",
+  title: "Number",
+  topics: ["1.1 Types of number", "1.2 Sets", "1.3 Powers and roots", "1.4 Fractions, decimals and percentages", "1.5 Ordering", "1.6 The four operations", "1.7 Indices I", "1.8 Standard form", "1.9 Estimation"],
+  details: "14 structured questions (non-calculator) · 50 marks · 1 hour · Mark scheme included",
+  file: "OLevel_Maths_4024_Chapter_1_Part_1_Number.pdf",
+  preview: "olevel-maths-4024-chapter-1-part-1-number.jpg"
 }
 ];
-let examSubject = examSubjects.find(sub => examPapers.some(p => p.subject === sub)) || examSubjects[0];
+let examBoard = examBoards[0];
+let examSubject = examSubjects.find(sub => examPapers.some(p => p.board === examBoard && p.subject === sub)) || examSubjects[0];
 function renderExamPrep(){
+  const bt = document.getElementById("examBoards");
+  bt.innerHTML = examBoards.map(b => '<button class="board-tab' + (b === examBoard ? ' on' : '') + '" data-exam-board="' + escapeHtml(b) + '">' + escapeHtml(b) + '</button>').join("");
+  bt.querySelectorAll("[data-exam-board]").forEach(b => b.addEventListener("click", () => { examBoard = b.dataset.examBoard; renderExamPrep(); }));
   const tabs = document.getElementById("examTabs");
   tabs.innerHTML = examSubjects.map(sub => {
-    const n = examPapers.filter(p => p.subject === sub).length;
+    const n = examPapers.filter(p => p.board === examBoard && p.subject === sub).length;
     return '<button class="exam-tab' + (sub === examSubject ? ' on' : '') + '" data-exam-subject="' + escapeHtml(sub) + '">' + escapeHtml(sub) + ' <span class="count">' + n + '</span></button>';
   }).join("");
   tabs.querySelectorAll("[data-exam-subject]").forEach(b => b.addEventListener("click", () => { examSubject = b.dataset.examSubject; renderExamPrep(); }));
-  const list = examPapers.filter(p => p.subject === examSubject);
-  document.getElementById("examCount").textContent = list.length + " paper" + (list.length === 1 ? "" : "s") + " in " + examSubject;
+  const list = examPapers.filter(p => p.board === examBoard && p.subject === examSubject);
+  document.getElementById("examCount").textContent = list.length + " paper" + (list.length === 1 ? "" : "s") + " · " + examBoard + " " + examSubject;
   document.getElementById("examGrid").innerHTML = list.length ? list.map(p =>
     '<article class="card exam-card"><div class="cover">' + (p.preview ? '<img src="' + encodeURI(p.preview) + '" alt="First page of ' + escapeHtml(p.title) + '">' : '<span class="cover-label">EXAM PREP</span>') + '</div>' +
     '<div class="card-body"><div class="tags"><span class="tag green">' + escapeHtml(p.subject) + '</span><span class="tag">' + escapeHtml(p.course) + '</span></div>' +
@@ -521,17 +580,35 @@ function renderExamPrep(){
     (p.topics && p.topics.length ? '<ul>' + p.topics.map(t => '<li>' + escapeHtml(t) + '</li>').join("") + '</ul>' : '') +
     '<p class="exam-meta">' + escapeHtml(p.details || "") + '</p>' +
     '<a class="download" href="' + encodeURI(p.file) + '" target="_blank" rel="noopener">📄 Open paper</a></div></article>'
-  ).join("") : '<div class="empty">' + escapeHtml(examSubject) + ' sample papers are coming soon.</div>';
+  ).join("") : '<div class="empty">' + escapeHtml(examBoard + " " + examSubject) + ' sample papers are coming soon.</div>';
   renderPastPapers();
 }
+
 /* =========================================================
    OFFICIAL CAMBRIDGE PAST PAPERS (links only — files stay on
    cambridgeinternational.org). To add a series, copy a { label ... }
    block and paste the code numbers from Cambridge's PDF links.
    ========================================================= */
-const ciePaperNames = {1:"Multiple Choice (Core)",2:"Multiple Choice (Extended)",3:"Theory (Core)",4:"Theory (Extended)",5:"Practical Test",6:"Alternative to Practical"};
 const CIE = "https://www.cambridgeinternational.org/Images/";
+const boardInfo = {
+  "Cambridge IGCSE": {
+    short: "IGCSE", series: ["March", "June", "November"], variants: [1, 2, 3],
+    paperNames: {1:"Multiple Choice (Core)",2:"Multiple Choice (Extended)",3:"Theory (Core)",4:"Theory (Extended)",5:"Practical Test",6:"Alternative to Practical"},
+    sme: (slug, n) => "https://www.savemyexams.com/igcse/" + slug + "/cie/past-papers/paper-" + n + "/",
+    extra: (slug, code, year, series, n) => ({ name: "Physics & Maths Tutor – Paper " + n + ", all years", url: "https://www.physicsandmathstutor.com/past-papers/gcse-" + slug + "/cie-igcse-paper-" + n + "/" })
+  },
+  "Cambridge O Level": {
+    short: "O Level", series: ["June", "November"], variants: [1, 2],
+    paperNames: {1:"Multiple Choice",2:"Theory",3:"Practical Test",4:"Alternative to Practical"},
+    sme: (slug, n) => "https://www.savemyexams.com/o-level/" + slug + "/cie/past-papers/paper-" + n + "/",
+    extra: (slug, code, year, series, n) => ({ name: "PastPapers.co – " + (series === "June" ? "May/June" : "Oct/Nov") + " " + year + " (all papers)",
+      url: "https://pastpapers.co/caie/o-level/" + ({biology:"biology-5090", chemistry:"chemistry-5070", physics:"physics-5054", maths:"mathematics-d-4024"})[slug] + "/" + year + "-" + (series === "June" ? "may-june" : "oct-nov") })
+  }
+};
+const mathsOL = { paperNames: {1:"Non-calculator", 2:"Calculator"}, variants: [1, 2, 3] };
+const subjectSlug = {Biology:"biology", Chemistry:"chemistry", Physics:"physics", Mathematics:"maths"};
 const pastPapers = {
+  "Cambridge IGCSE": {
   Biology: { code: "0610", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/past-papers/",
     sets: [
       { label: "June 2024", variant: "1", report: "520425-june-2024-examiner-report.pdf", papers: {
@@ -580,66 +657,119 @@ const pastPapers = {
         4:["595786-2023-specimen-paper-4.pdf","595774-2023-specimen-paper-4-mark-scheme.pdf"],
         5:["595788-2023-specimen-paper-5.pdf","595775-2023-specimen-paper-5-mark-scheme.pdf"],
         6:["595789-2023-specimen-paper-6.pdf","595776-2023-specimen-paper-6-mark-scheme.pdf"] } } ] }
+},
+  "Cambridge O Level": {
+    Biology: { code: "5090", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-o-level-biology-5090/past-papers/",
+      sets: [
+        { label: "June 2024", variant: "1", report: "570341-june-2024-examiner-report.pdf", papers: {
+          1:["570347-june-2024-question-paper-11.pdf","570343-june-2024-mark-scheme-paper-11.pdf"],
+          2:["671731-june-2024-question-paper-21.pdf","671727-june-2024-mark-scheme-paper-21.pdf"],
+          3:["570346-june-2024-question-paper-31.pdf","570342-june-2024-mark-scheme-paper-31.pdf"],
+          4:["671732-june-2024-question-paper-41.pdf","671728-june-2024-mark-scheme-paper-41.pdf"] } },
+        { label: "2023 Specimen Papers", variant: "–", papers: {
+          1:["751486-2023-specimen-paper-1.pdf","751477-2023-specimen-mark-scheme-paper-1.pdf"],
+          2:["751487-2023-specimen-paper-2.pdf","751478-2023-specimen-mark-scheme-paper-2.pdf"],
+          3:["751488-2023-specimen-paper-3.pdf","751479-2023-specimen-mark-scheme-paper-3.pdf"],
+          4:["751489-2023-specimen-paper-4.pdf","751480-2023-specimen-mark-scheme-paper-4.pdf"] } } ] },
+    Chemistry: { code: "5070", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-o-level-chemistry-5070/past-papers/",
+      sets: [
+        { label: "June 2024", variant: "1", report: "570375-june-2024-examiner-report.pdf", papers: {
+          1:["570379-june-2024-question-paper-11.pdf","570376-june-2024-mark-scheme-paper-11.pdf"],
+          2:["570380-june-2024-question-paper-21.pdf","570377-june-2024-mark-scheme-paper-21.pdf"],
+          3:["671724-june-2024-question-paper-31.pdf","671720-june-2024-mark-scheme-paper-31.pdf"],
+          4:["671725-june-2024-question-paper-41.pdf","671721-june-2024-mark-scheme-paper-41.pdf"] } },
+        { label: "2023 Specimen Papers", variant: "–", papers: {
+          1:["751466-2023-specimen-paper-1.pdf","596051-2023-specimen-paper-1-mark-scheme.pdf"],
+          2:["751467-2023-specimen-paper-2.pdf","751455-2023-specimen-mark-scheme-paper-2.pdf"],
+          3:["751468-2023-specimen-paper-3.pdf","751456-2023-specimen-mark-scheme-paper-3.pdf"],
+          4:["751469-2023-specimen-paper-4.pdf","751457-2023-specimen-mark-scheme-paper-4.pdf"] } } ] },
+    Physics: { code: "5054", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-o-level-physics-5054/past-papers/",
+      sets: [
+        { label: "June 2024", variant: "1", report: "570600-june-2024-examiner-report.pdf", papers: {
+          1:["671702-june-2024-question-paper-11.pdf","570601-june-2024-mark-scheme-paper-11.pdf"],
+          2:["570606-june-2024-question-paper-21.pdf","570602-june-2024-mark-scheme-paper-21.pdf"],
+          3:["570605-june-2024-question-paper-31.pdf","729115-june-2024-mark-scheme-paper-31.pdf"],
+          4:["671703-june-2024-question-paper-41.pdf","671700-june-2024-mark-scheme-paper-41.pdf"] } },
+        { label: "2023 Specimen Papers", variant: "–", papers: {
+          1:["751502-2023-specimen-paper-1.pdf",null],
+          2:["751503-2023-specimen-paper-2.pdf","751495-2023-specimen-mark-scheme-paper-2.pdf"],
+          3:["751504-2023-specimen-paper-3.pdf","751496-2023-specimen-mark-scheme-paper-3.pdf"],
+          4:["751505-2023-specimen-paper-4.pdf","751497-2023-specimen-mark-scheme-paper-4.pdf"] } } ] },
+    Mathematics: { code: "4024", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-o-level-mathematics-d-4024/past-papers/",
+      sets: [] }
+  }
 };
+function boardCfg(){
+  const b = boardInfo[examBoard];
+  if(examBoard === "Cambridge O Level" && examSubject === "Mathematics") return Object.assign({}, b, mathsOL);
+  return b;
+}
+
 /* ---- Year-wise past paper finder (2016 onwards). Links go to the
    official Cambridge page and to revision sites' year-by-year lists. ---- */
-const pfSlug = {Biology:"biology", Chemistry:"chemistry", Physics:"physics"};
-let pf = {year:"2019", series:"June", paper:"4", variant:"2"};
+let pf = {year:"2019", series:"June", paper:"2", variant:"2"};
 function pfHtml(subject, code){
+  const cfg = boardCfg();
+  const papers = Object.keys(cfg.paperNames);
+  if(!papers.includes(String(pf.paper))) pf.paper = papers[papers.length > 1 ? 1 : 0];
+  if(!cfg.series.includes(pf.series)) pf.series = "June";
+  if(!cfg.variants.map(String).includes(String(pf.variant))) pf.variant = "1";
   const years = []; for(let y=2025; y>=2016; y--) years.push(y);
+  const seriesLabel = v => v==="March"?"February/March":v==="June"?"May/June":"October/November";
   const opt = (vals, cur, lab) => vals.map(v => '<option value="'+v+'"'+(String(v)===String(cur)?' selected':'')+'>'+(lab?lab(v):v)+'</option>').join("");
-  return '<div class="pf"><h4>🔎 Find any ' + escapeHtml(subject) + ' past paper by year (2016 – 2025)</h4>' +
+  return '<div class="pf"><h4>🔎 Find any ' + escapeHtml(cfg.short + ' ' + subject) + ' past paper by year (2016 – 2025)</h4>' +
     '<p class="pp-sub">Choose the year, exam series, paper and variant to get the exact paper code, then open it on one of the sites below.</p>' +
     '<div class="pf-row">' +
     '<label>Year<select data-pf="year">' + opt(years, pf.year) + '</select></label>' +
-    '<label>Series<select data-pf="series">' + opt(["March","June","November"], pf.series, v => v==="March"?"February/March":v==="June"?"May/June":"October/November") + '</select></label>' +
-    '<label>Paper<select data-pf="paper">' + opt([1,2,3,4,5,6], pf.paper, v => "Paper "+v+" – "+ciePaperNames[v]) + '</select></label>' +
-    '<label>Variant<select data-pf="variant">' + opt([1,2,3], pf.variant, v => "Variant "+v) + '</select></label>' +
+    '<label>Series<select data-pf="series">' + opt(cfg.series, pf.series, seriesLabel) + '</select></label>' +
+    '<label>Paper<select data-pf="paper">' + opt(papers, pf.paper, v => "Paper "+v+" – "+cfg.paperNames[v]) + '</select></label>' +
+    '<label>Variant<select data-pf="variant">' + opt(cfg.variants, pf.variant, v => "Variant "+v) + '</select></label>' +
     '</div><div class="pf-out" id="pfOut"></div></div>';
 }
 function pfUpdate(subject, code){
   const out = document.getElementById("pfOut"); if(!out) return;
+  const cfg = boardCfg();
   let v = pf.variant, warn = "";
   if(pf.series === "March"){ if(v !== "2") warn = "February/March papers are only set as Variant 2, so Variant 2 is shown."; v = "2"; }
   const letter = pf.series === "March" ? "m" : pf.series === "June" ? "s" : "w";
   const yy = String(pf.year).slice(2);
   const comp = pf.paper + v;
   const seriesName = pf.series === "March" ? "February/March" : pf.series === "June" ? "May/June" : "October/November";
-  const slug = pfSlug[subject];
-  const sme = "https://www.savemyexams.com/igcse/" + slug + "/cie/past-papers/paper-" + pf.paper + "/";
-  const pmt = "https://www.physicsandmathstutor.com/past-papers/gcse-" + slug + "/cie-igcse-paper-" + pf.paper + "/";
+  const slug = subjectSlug[subject];
   const ext = ' target="_blank" rel="noopener"';
+  const x = cfg.extra(slug, code, pf.year, pf.series, pf.paper);
   out.innerHTML = (warn ? '<p class="pf-warn">' + warn + '</p>' : '') +
     '<div class="pf-code">' + code + '/' + comp + '</div>' +
-    '<div class="pf-desc">IGCSE ' + escapeHtml(subject) + ' · ' + seriesName + ' ' + pf.year + ' · Paper ' + pf.paper + ' ' + ciePaperNames[pf.paper] + ' · Variant ' + v +
+    '<div class="pf-desc">' + escapeHtml(examBoard + ' ' + subject) + ' · ' + seriesName + ' ' + pf.year + ' · Paper ' + pf.paper + ' ' + cfg.paperNames[pf.paper] + ' · Variant ' + v +
     '<br>Cambridge file names: <span class="pf-file">' + code + '_' + letter + yy + '_qp_' + comp + '.pdf</span> (question paper) and <span class="pf-file">' + code + '_' + letter + yy + '_ms_' + comp + '.pdf</span> (mark scheme)</div>' +
     '<div class="pf-btns">' +
-    '<a href="' + pastPapers[subject].page + '"' + ext + '>Cambridge (official)</a>' +
-    '<a class="pmt" href="' + pmt + '"' + ext + '>Physics &amp; Maths Tutor – Paper ' + pf.paper + ', all years</a>' +
-    '<a class="sme" href="' + sme + '"' + ext + '>Save My Exams – Paper ' + pf.paper + ', all years</a></div>' +
-    '<p class="pp-note">On the revision sites, look for "' + seriesName.split("/")[1] + ' ' + pf.year + ' (v' + v + ')" or code ' + code + '/' + comp + '. Not every variant was published for every series. Those sites are not run by Cambridge or Little by Little.</p>';
+    '<a href="' + pastPapers[examBoard][subject].page + '"' + ext + '>Cambridge (official)</a>' +
+    '<a class="pmt" href="' + x.url + '"' + ext + '>' + escapeHtml(x.name) + '</a>' +
+    '<a class="sme" href="' + cfg.sme(slug, pf.paper) + '"' + ext + '>Save My Exams – Paper ' + pf.paper + ', all years</a></div>' +
+    '<p class="pp-note">On the revision sites, look for "' + seriesName.split("/")[1] + ' ' + pf.year + '" and code ' + code + '/' + comp + '. Not every variant was set in every series, and paper numbers before the current syllabus may differ slightly. These sites are not run by Cambridge or Little by Little.</p>';
 }
 function renderPastPapers(){
   const box = document.getElementById("pastPapers");
-  const pp = pastPapers[examSubject];
+  const pp = (pastPapers[examBoard] || {})[examSubject];
   if(!pp){ box.innerHTML = ""; return; }
+  const cfg = boardCfg();
   const ext = ' target="_blank" rel="noopener"';
-  let h = '<div class="pp-box"><h3>📚 IGCSE ' + escapeHtml(examSubject) + ' (' + pp.code + ') Past Papers</h3>' +
-          '<p class="pp-sub">Find any paper from 2016 onwards, or open the latest papers published free by Cambridge International.</p>' + pfHtml(examSubject, pp.code) +
-          '<h3 style="font-size:16px;margin-top:6px">Latest official papers on the Cambridge website</h3>';
+  let h = '<div class="pp-box"><h3>📚 ' + escapeHtml(examBoard + ' ' + examSubject) + ' (' + pp.code + ') Past Papers</h3>' +
+          '<p class="pp-sub">Find any paper from 2016 onwards, or open the latest papers published free by Cambridge International.</p>' + pfHtml(examSubject, pp.code);
+  if(pp.sets.length) h += '<h3 style="font-size:16px;margin-top:6px">Latest official papers on the Cambridge website</h3>';
   pp.sets.forEach(set => {
     h += '<div class="pp-set">' + escapeHtml(set.label) + (set.variant !== "–" ? ' · Variant ' + set.variant : '') + '</div>' +
          '<table class="pp-table"><tr><th>Paper</th><th>Name</th><th>Code</th><th>Question paper</th><th>Mark scheme</th></tr>';
     Object.keys(set.papers).forEach(n => {
       const [qp, ms] = set.papers[n];
       const code = set.variant !== "–" ? pp.code + "/" + n + set.variant : "Specimen " + n;
-      h += '<tr><td><b>Paper ' + n + '</b></td><td>' + ciePaperNames[n] + '</td><td>' + code + '</td>' +
-           '<td><a href="' + CIE + qp + '"' + ext + '>📄 QP</a></td><td><a href="' + CIE + ms + '"' + ext + '>✅ MS</a></td></tr>';
+      h += '<tr><td><b>Paper ' + n + '</b></td><td>' + (cfg.paperNames[n] || "") + '</td><td>' + code + '</td>' +
+           '<td><a href="' + CIE + qp + '"' + ext + '>📄 QP</a></td><td>' + (ms ? '<a href="' + CIE + ms + '"' + ext + '>✅ MS</a>' : '–') + '</td></tr>';
     });
     h += '</table>';
     if(set.report) h += '<div class="pp-links"><a href="' + CIE + set.report + '"' + ext + '>📝 ' + escapeHtml(set.label) + ' Examiner Report</a></div>';
   });
-  h += '<div class="pp-links"><a href="' + pp.page + '"' + ext + '>See all ' + escapeHtml(examSubject) + ' past papers on the Cambridge website →</a></div>' +
+  h += '<div class="pp-links"><a href="' + pp.page + '"' + ext + '>See all ' + escapeHtml(examBoard + ' ' + examSubject) + ' past papers on the Cambridge website →</a></div>' +
        '<p class="pp-note">Past papers © Cambridge University Press &amp; Assessment. Little by Little links to them and does not host them. Teachers can find more years and variants in the Cambridge School Support Hub.</p></div>';
   box.innerHTML = h;
   box.querySelectorAll("[data-pf]").forEach(el => el.addEventListener("change", () => { pf[el.dataset.pf] = el.value; if(el.dataset.pf==="series" && el.value==="March"){ pf.variant="2"; box.querySelector('[data-pf="variant"]').value="2"; } pfUpdate(examSubject, pp.code); }));
