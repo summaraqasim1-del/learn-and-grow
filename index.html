@@ -359,6 +359,16 @@ keywords: "writing setting adjectives weather place time describing sentences gr
   icon: "📖",
   color: "orange",
   keywords: "urdu grade 3 grade 4 grade 5 reading comprehension story kahani honesty answer key"
+},
+{
+  title: "IGCSE Biology Topic 1: Characteristics and Classification – Practice Paper",
+  subject: "Biology",
+  grade: "Grade 9–12",
+  desc: "Exam-style practice paper for Cambridge IGCSE Biology 0610: 15 multiple-choice and 4 structured questions (53 marks, 1 hour). Mark scheme included.",
+  file: "IGCSE_Biology_0610_Topic_1_Characteristics_and_Classification_Practice_Paper.pdf",
+  icon: "🧬",
+  color: "green",
+  keywords: "igcse biology 0610 cambridge past paper style exam practice topic 1 characteristics classification living organisms dichotomous key kingdoms vertebrates arthropods binomial mark scheme"
 }
 
 ];
@@ -384,7 +394,8 @@ function actionFor(r){
 "Grade_3_5_Urdu_Part_B_Masculine_and_Feminine.pdf": "grade-3-5-urdu-part-b-masculine-and-feminine.jpg",
 "Grade_3_5_Urdu_Part_C_Opposites.pdf": "grade-3-5-urdu-part-c-opposites.jpg",
 "Grade_3_5_Urdu_Part_D_Fill_in_the_Blanks.pdf": "grade-3-5-urdu-part-d-fill-in-the-blanks.jpg",
-"Grade_3_5_Urdu_Part_E_Reading_Comprehension.pdf": "grade-3-5-urdu-part-e-reading-comprehension.jpg"
+"Grade_3_5_Urdu_Part_E_Reading_Comprehension.pdf": "grade-3-5-urdu-part-e-reading-comprehension.jpg",
+"IGCSE_Biology_0610_Topic_1_Characteristics_and_Classification_Practice_Paper.pdf": "igcse-biology-0610-topic-1-practice-paper.jpg"
 };
   function render(){
   const filtered=resources.filter(r=>(!selectedSubject||r.subject===selectedSubject)&&(!selectedGrade||(selectedGrade==="Grade 1–2"?["Grade 1–2","Grade 1","Nursery / KG"].includes(r.grade):selectedGrade==="Early Years"?r.grade==="Early Years":r.grade===selectedGrade))&&(!searchTerm||(r.title+" "+r.subject+" "+r.grade+" "+r.desc+" "+r.keywords).toLowerCase().includes(searchTerm)));
