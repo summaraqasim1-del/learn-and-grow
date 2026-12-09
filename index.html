@@ -309,6 +309,56 @@ keywords: "writing setting adjectives weather place time describing sentences gr
   icon: "🔢",
   color: "blue",
   keywords: "maths math grade 3 grade 4 grade 5 word problems money rupees time perimeter area problem solving answer key"
+},
+{
+  title: "Urdu Part A: Singular and Plural (واحد اور جمع)",
+  subject: "Urdu",
+  grade: "Grade 3–5",
+  desc: "Write the plural (جمع) of common Urdu words. Answer key included.",
+  file: "Grade_3_5_Urdu_Part_A_Singular_and_Plural.pdf",
+  icon: "📖",
+  color: "orange",
+  keywords: "urdu grade 3 grade 4 grade 5 singular plural wahid jama answer key"
+},
+{
+  title: "Urdu Part B: Masculine and Feminine (مذکر اور مؤنث)",
+  subject: "Urdu",
+  grade: "Grade 3–5",
+  desc: "Write the feminine (مؤنث) of masculine Urdu words. Answer key included.",
+  file: "Grade_3_5_Urdu_Part_B_Masculine_and_Feminine.pdf",
+  icon: "📖",
+  color: "orange",
+  keywords: "urdu grade 3 grade 4 grade 5 masculine feminine muzakkar muannas gender answer key"
+},
+{
+  title: "Urdu Part C: Opposite Words (متضاد الفاظ)",
+  subject: "Urdu",
+  grade: "Grade 3–5",
+  desc: "Write the opposites (متضاد) of everyday Urdu words. Answer key included.",
+  file: "Grade_3_5_Urdu_Part_C_Opposites.pdf",
+  icon: "📖",
+  color: "orange",
+  keywords: "urdu grade 3 grade 4 grade 5 opposites antonyms mutazad answer key"
+},
+{
+  title: "Urdu Part D: Fill in the Blanks (خالی جگہ پُر کریں)",
+  subject: "Urdu",
+  grade: "Grade 3–5",
+  desc: "Fill in the blanks from a word bank and put words in order to make sentences. Answer key included.",
+  file: "Grade_3_5_Urdu_Part_D_Fill_in_the_Blanks.pdf",
+  icon: "📖",
+  color: "orange",
+  keywords: "urdu grade 3 grade 4 grade 5 fill in the blanks word bank sentence order jumlay answer key"
+},
+{
+  title: "Urdu Part E: Reading Comprehension (کہانی اور سوالات)",
+  subject: "Urdu",
+  grade: "Grade 3–5",
+  desc: "Read a short story about honesty and answer questions. Answer key included.",
+  file: "Grade_3_5_Urdu_Part_E_Reading_Comprehension.pdf",
+  icon: "📖",
+  color: "orange",
+  keywords: "urdu grade 3 grade 4 grade 5 reading comprehension story kahani honesty answer key"
 }
 
 ];
@@ -329,7 +379,12 @@ function actionFor(r){
 "Grade_3_5_Maths_Part_B_Addition_and_Subtraction.pdf": "grade-3-5-maths-part-b-addition-and-subtraction.jpg",
 "Grade_3_5_Maths_Part_C_Multiplication_and_Division.pdf": "grade-3-5-maths-part-c-multiplication-and-division.jpg",
 "Grade_3_5_Maths_Part_D_Fractions.pdf": "grade-3-5-maths-part-d-fractions.jpg",
-"Grade_3_5_Maths_Part_E_Word_Problems.pdf": "grade-3-5-maths-part-e-word-problems.jpg"
+"Grade_3_5_Maths_Part_E_Word_Problems.pdf": "grade-3-5-maths-part-e-word-problems.jpg",
+"Grade_3_5_Urdu_Part_A_Singular_and_Plural.pdf": "grade-3-5-urdu-part-a-singular-and-plural.jpg",
+"Grade_3_5_Urdu_Part_B_Masculine_and_Feminine.pdf": "grade-3-5-urdu-part-b-masculine-and-feminine.jpg",
+"Grade_3_5_Urdu_Part_C_Opposites.pdf": "grade-3-5-urdu-part-c-opposites.jpg",
+"Grade_3_5_Urdu_Part_D_Fill_in_the_Blanks.pdf": "grade-3-5-urdu-part-d-fill-in-the-blanks.jpg",
+"Grade_3_5_Urdu_Part_E_Reading_Comprehension.pdf": "grade-3-5-urdu-part-e-reading-comprehension.jpg"
 };
   function render(){
   const filtered=resources.filter(r=>(!selectedSubject||r.subject===selectedSubject)&&(!selectedGrade||(selectedGrade==="Grade 1–2"?["Grade 1–2","Grade 1","Nursery / KG"].includes(r.grade):selectedGrade==="Early Years"?r.grade==="Early Years":r.grade===selectedGrade))&&(!searchTerm||(r.title+" "+r.subject+" "+r.grade+" "+r.desc+" "+r.keywords).toLowerCase().includes(searchTerm)));
