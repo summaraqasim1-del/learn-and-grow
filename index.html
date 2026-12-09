@@ -13,6 +13,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Learn &amp; Grow Academy: free worksheets, practice papers and exam preparation for students of all ages, from Early Years to Grade 12, including IGCSE and O Level.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
 <title>Learn &amp; Grow Academy | Worksheets to Exam Prep</title>
 <style>
 
@@ -146,24 +147,128 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 .board-tab{border:0;border-radius:14px;padding:11px 18px;font-weight:900;font-size:15px;cursor:pointer;background:#fff;color:#29365e;box-shadow:0 5px 14px #6d6b8214;border:2px solid #e9e1fa;transition:.2s}
 .board-tab:hover{transform:translateY(-2px)}
 .board-tab.on{background:#29365e;color:#fff;border-color:#29365e}
+
+/* =================== Learn & Grow Academy theme (v2) =================== */
+:root{--navy:#14213d;--navy2:#1f3260;--teal:#0f766e;--teal-soft:#e6f4f2;--gold:#c99a2e;--gold-soft:#fbf4e3;--ink:#1c2541;--muted:#5b6577;--line:#e3e7ee;--bg:#f6f7fa;--shadow:0 1px 2px rgba(20,33,61,.06),0 4px 14px rgba(20,33,61,.05)}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,.card h3,.pp-box h3,.pf h4,.cta h2{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;letter-spacing:-.01em;color:var(--navy)}
+h2{font-size:30px}
+header{background:#fff;border-bottom:1px solid var(--line);backdrop-filter:none}
+.nav{min-height:72px}
+.logo{width:44px;height:44px;border-radius:10px;background:var(--navy);color:#fff;font-size:16px;font-weight:800;letter-spacing:-.02em;box-shadow:none;font-family:"Source Serif 4",Georgia,serif}
+.logo{display:flex;align-items:center;justify-content:center;font-size:15px}.logo i{font-style:normal;color:var(--gold);margin:0 1px}
+.brand{color:var(--navy);font-size:20px;letter-spacing:-.02em}
+.brand small{color:var(--muted);font-weight:600}
+nav{gap:26px;color:#3b4660;font-weight:600}
+nav a{border-bottom:2px solid transparent}nav a:hover{color:var(--navy);border-bottom-color:var(--gold)}
+.text-link{color:var(--teal);font-weight:700}.text-link:hover{color:var(--navy)}
+
+.hero{background:linear-gradient(135deg,#14213d 0%,#1f3260 60%,#16405a 100%);padding:64px 0 60px;color:#fff}
+.hero:before,.hero:after{display:none}
+.hero h1{color:#fff;font-size:clamp(38px,4.6vw,58px);line-height:1.08;letter-spacing:-.02em}
+.hero h1 em{color:var(--gold);font-style:italic}
+.eyebrow{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#e9d7a6;box-shadow:none;letter-spacing:.08em;border-radius:6px}
+.lead{color:#cdd5e4}
+.search{border:0;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn{background:var(--gold);color:var(--navy);border-radius:8px;box-shadow:none;font-weight:800}
+.btn:hover{background:#b78a22;transform:none}
+.features span{background:transparent;border:1px solid rgba(255,255,255,.22);color:#dfe5ef;border-radius:6px}
+.features span:before{content:"✓";color:var(--gold);font-weight:900}
+.pathway{background:#fff;border-radius:14px;padding:18px;box-shadow:0 20px 40px rgba(0,0,0,.25);color:var(--ink);display:flex;flex-direction:column;gap:8px}
+.pathway-title{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:19px;color:var(--navy);margin:2px 4px 6px}
+.pathway a{display:flex;flex-direction:column;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;transition:.15s;background:#fff}
+.pathway a b{color:var(--navy);font-size:15px}.pathway a span{color:var(--muted);font-size:13px}
+.pathway a:hover{border-color:var(--teal);background:var(--teal-soft)}
+.pathway a.exam{border-left-color:var(--gold);background:var(--gold-soft)}
+.pathway a.exam:hover{border-color:var(--gold)}
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stats-row div{padding:18px 16px;border-left:1px solid var(--line)}.stats-row div:first-child{border-left:0}
+.stats-row b{display:block;color:var(--navy);font-size:15px}.stats-row span{color:var(--muted);font-size:13px}
+
+section{padding:52px 0}
+#subjects,#resources{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.subjects{gap:12px}
+.subject,.subject.s1,.subject.s2,.subject.s3,.subject.s4,.subject.s5,.subject.s6,.subject.s7,.subject.s8{background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:none;display:flex;align-items:center;gap:12px;text-align:left;padding:14px 14px;font-weight:700;color:var(--navy)}
+.subject span,.subject .ic{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;margin:0;border-radius:8px;background:var(--teal-soft);color:var(--teal);font-size:14px;font-weight:800}
+.subject:hover,.subject.active{transform:none;border-color:var(--teal);box-shadow:var(--shadow)}
+.subject.active{background:var(--teal-soft)}
+#biologyMenu{background:#fff!important;border:1px solid var(--line)!important;border-radius:10px!important}
+#biologyMenu h2{font-size:22px}
+#biologyMenu button{background:var(--bg);border:1px solid var(--line);border-radius:8px;color:var(--navy)}
+#syllabusMenu a{color:var(--teal)}
+
+.grades{gap:10px}
+.grade,.grade:nth-child(2),.grade:nth-child(3),.grade:nth-child(4),.grade:nth-child(5){background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--navy);box-shadow:none;font-weight:700;padding:16px 10px}
+.grade:hover{transform:none;border-color:var(--navy)}
+.grade.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+.card{border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.card:hover{transform:none;box-shadow:var(--shadow);border-color:#cfd6e2}
+.cover,.cover.blue,.cover.orange,.cover.pink{background:#f1f3f7;border-bottom:1px solid var(--line)}
+.cover-label{color:#8a93a6}
+.tag{background:#eef1f6;color:#3b4660;border-radius:5px}.tag.green{background:var(--teal-soft);color:var(--teal)}
+.card h3{font-size:18px}
+.card .download{background:var(--navy);border-radius:7px;font-weight:700}
+.download:hover{background:var(--navy2)}
+.empty{border:1px dashed #cfd6e2;background:#fff;border-radius:10px}
+
+#exam-prep{background:var(--bg);border:0}
+.exam-badge{background:var(--gold-soft);color:#8a6612;border-radius:5px;letter-spacing:.06em}
+.board-tab{border-radius:8px;border:1px solid var(--line);box-shadow:none;color:var(--navy)}
+.board-tab:hover{transform:none;border-color:var(--navy)}
+.board-tab.on{background:var(--navy);border-color:var(--navy)}
+.exam-tab{border-radius:20px;border:1px solid var(--line);color:var(--navy);font-weight:700}
+.exam-tab:hover{transform:none;border-color:var(--teal)}
+.exam-tab.on{background:var(--teal);border-color:var(--teal)}
+.exam-tab .count{background:#eef1f6;color:#3b4660}
+.exam-card .chapter{color:var(--gold)}
+.pp-box{border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.pp-set{color:var(--teal)}
+.pp-table th{background:#f1f3f7;color:#3b4660}
+.pp-table td{border-top:1px solid var(--line)}
+.pp-table a{background:#fff;border:1px solid var(--line);color:var(--navy);border-radius:6px}
+.pp-table a:hover{border-color:var(--navy);background:#fff}
+.pp-links a{color:var(--teal)}
+.pf{background:#fbfcfd;border:1px solid var(--line);border-radius:10px}
+.pf label{color:var(--teal)}
+.pf select{border:1px solid #cfd6e2;border-radius:7px}
+.pf-out{border-radius:8px}
+.pf-file{background:#eef1f6;color:var(--navy)}
+.pf-btns a{background:var(--navy);border-radius:7px}.pf-btns a.pmt{background:var(--teal)}.pf-btns a.sme{background:var(--gold);color:var(--navy)}
+
+.cta{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:none}
+#about .cta{border-left:5px solid var(--gold)}
+#contact .cta{border-left:5px solid var(--teal)}
+footer{background:var(--navy);color:#cdd5e4}
+@media(max-width:900px){.stats-row{grid-template-columns:repeat(2,1fr)}.stats-row div:nth-child(3){border-left:0}}
+@media(max-width:580px){.stats-row{grid-template-columns:1fr}.stats-row div{border-left:0;border-top:1px solid var(--line)}.hero{padding:40px 0}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#home"><span class="logo">🌈</span><span>Learn &amp; Grow Academy<small>Worksheets to Exam Prep · Early Years to Grade 12</small></span></a>
+<a class="brand" href="#home"><span class="logo">L<i>&amp;</i>G</span><span>Learn &amp; Grow Academy<small>Worksheets to Exam Prep · Early Years to Grade 12</small></span></a>
 <nav><a href="#home">Home</a><a href="#resources">Resources</a><a href="#subjects">Subjects</a><a href="#grades">Grade Levels</a><a href="#exam-prep">Exam Prep</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
-<div><div class="eyebrow">🌟 From first steps to final exams</div><h1>Learn, practise & <em>grow!</em></h1><p class="lead">Free worksheets for young learners, chapter-wise practice papers and past-paper finders for exam students — and helpful support for the parents and teachers cheering them on.</p>
+<div><div class="eyebrow">Early Years to Grade 12 · IGCSE · O Level</div><h1>Learn, practise <em>and grow.</em></h1><p class="lead">Free worksheets for young learners, chapter-wise practice papers with mark schemes, and a year-wise past-paper finder for exam students — with support for the parents and teachers behind them.</p>
 <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search by topic, subject or keyword…" aria-label="Search resources"><button class="btn">Search</button></form>
-<div class="features"><span>🌱 Aligned with learning outcomes</span><span>🧠 Higher-order thinking</span><span>📄 Teacher-friendly resources</span></div></div>
-<div class="hero-art" aria-label="Learn & Grow Academy learning illustration"><span class="bubble one">✨</span><span class="bubble two">⭐</span><img src="learn-and-grow-academy-hero.svg" alt="Learn &amp; Grow Academy — Worksheets to Exam Prep, Early Years to Grade 12"><span class="bubble three">🌱</span></div>
+<div class="features"><span>Aligned with learning outcomes</span><span>Higher-order thinking</span><span>Teacher-friendly resources</span></div></div>
+<div class="pathway" aria-label="Choose your stage">
+<div class="pathway-title">Where are you in your learning?</div>
+<a href="#grades" data-goto-grade="Early Years"><b>Early Years</b><span>Play-based worksheets</span></a>
+<a href="#grades" data-goto-grade="Grade 1–2"><b>Grades 1–2</b><span>Reading, numbers and the world around us</span></a>
+<a href="#grades" data-goto-grade="Grade 3–5"><b>Grades 3–5</b><span>Maths, Urdu, English and Science practice</span></a>
+<a href="#grades" data-goto-grade="Grade 6–8"><b>Grades 6–8</b><span>Building skills for secondary school</span></a>
+<a href="#exam-prep" class="exam"><b>Grades 9–12 · Exam Prep</b><span>IGCSE and O Level papers, mark schemes and past papers</span></a>
+</div>
 </div></section>
+<div class="stats"><div class="wrap stats-row"><div><b>Free</b><span>for every student</span></div><div><b>Early Years → Grade 12</b><span>one place for every stage</span></div><div><b>Chapter-wise papers</b><span>with full mark schemes</span></div><div><b>Past papers 2016–2025</b><span>IGCSE and O Level finder</span></div></div></div>
 <section id="subjects"><div class="wrap"><div class="section-head"><h2>Browse by Subject</h2><a class="text-link" href="#resources" id="clearFilters">View all resources →</a></div><div class="subjects" id="subjectGrid">
-<button class="subject s1" data-subject="Science"><span>🧪</span>Science</button><button class="subject s2" data-subject="Mathematics"><span>🔢</span>Mathematics</button><button class="subject s3" data-subject="English"><span>📖</span>English</button><button class="subject s4" data-subject="Social Studies"><span>🌍</span>Social Studies</button><button class="subject s5" data-subject="Arts"><span>🎨</span>Arts</button><button class="subject s6" data-subject="Health & Wellbeing"><span>💚</span>Health & Wellbeing</button><button class="subject s7" data-subject="Environmental Education"><span>🌿</span>Environmental Education</button>
+<button class="subject s1" data-subject="Science"><span class="ic">Sc</span>Science</button><button class="subject s2" data-subject="Mathematics"><span class="ic">Ma</span>Mathematics</button><button class="subject s3" data-subject="English"><span class="ic">En</span>English</button><button class="subject s4" data-subject="Social Studies"><span class="ic">SS</span>Social Studies</button><button class="subject s5" data-subject="Arts"><span class="ic">Ar</span>Arts</button><button class="subject s6" data-subject="Health & Wellbeing"><span class="ic">HW</span>Health & Wellbeing</button><button class="subject s7" data-subject="Environmental Education"><span class="ic">EE</span>Environmental Education</button>
  <button class="subject" data-subject="Biology" onclick="document.getElementById('biologyMenu').style.display = document.getElementById('biologyMenu').style.display === 'none' ? 'block' : 'none'">
-  <span>🧬</span>Biology</button><button class="subject s8" data-subject="Urdu"><span>ا</span>Urdu</button>
+  <span class="ic">Bi</span>Biology</button><button class="subject s8" data-subject="Urdu"><span class="ic">Ur</span>Urdu</button>
 
 
 <div id="biologyMenu" style="display:none; padding:20px; background:#eef8ff; border-radius:12px; margin:15px 0;">
@@ -184,12 +289,12 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 </div>
 </div>
 </div></div></section>
-<section class="wrap" style="padding:25px 0; line-height:1.7;">
+<section class="wrap intro-text" style="padding:30px 24px 6px; line-height:1.7; color:#3b4660;">
   <p>Learn & Grow Academy offers free educational worksheets, printable activities and creative learning resources for students of all ages, from Early Years to Grade 12, plus chapter-wise practice papers and past-paper finders for IGCSE and O Level exams. Explore Science, Biology, Mathematics, English, Social Studies, Arts, Health & Wellbeing and Environmental Education. Our resources support parents and teachers in making learning engaging, meaningful and accessible.</p>
 </section>
-  <section id="grades"><div class="wrap"><div class="section-head"><h2>Free Worksheets and Learning Activities by Grade Level</h2></div><div class="grades"><button class="grade" data-grade="Early Years">Early Years</button><button class="grade" data-grade="Grade 1–2">Grade 1–2</button><button class="grade" data-grade="Grade 3–5">Grade 3–5</button><button class="grade" data-grade="Grade 6–8">Grade 6–8</button><button class="grade" data-grade="Grade 9–12">Grade 9–12</button></div></div></section>
+  <section id="grades"><div class="wrap"><div class="section-head"><h2>Browse by Grade Level</h2></div><div class="grades"><button class="grade" data-grade="Early Years">Early Years</button><button class="grade" data-grade="Grade 1–2">Grade 1–2</button><button class="grade" data-grade="Grade 3–5">Grade 3–5</button><button class="grade" data-grade="Grade 6–8">Grade 6–8</button><button class="grade" data-grade="Grade 9–12">Grade 9–12</button></div></div></section>
 <section id="exam-prep"><div class="wrap">
-<span class="exam-badge">🎓 Grade 9–12</span>
+<span class="exam-badge">Grades 9–12</span>
 <div class="section-head"><h2>Exam Preparation – Sample Papers</h2><span class="text-link" id="examCount"></span></div>
 <p class="exam-intro">Chapter-wise practice papers in exam style, each with a mark scheme, plus past papers by year. Choose your exam board, then a subject.</p>
 <div class="board-tabs" id="examBoards"></div>
@@ -197,7 +302,7 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 <div class="exam-grid" id="examGrid"></div>
 <div id="pastPapers"></div>
 </div></section>
-<section id="resources"><div class="wrap"><div class="section-head"><h2>Free Printable Worksheets and Educational Activities</h2><span class="text-link" id="resultCount">11 resources</span></div><div class="resources" id="resourceGrid"></div></div></section>
+<section id="resources"><div class="wrap"><div class="section-head"><h2>Worksheets and Activities</h2><span class="text-link" id="resultCount">11 resources</span></div><div class="resources" id="resourceGrid"></div></div></section>
 <section id="about">
 <div class="wrap">
 <div class="cta">
@@ -224,7 +329,7 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
   </div>
 </section>
 </main>
-<footer><div class="wrap footer-row"><span>© <span id="year"></span> Learn &amp; Grow Academy · Worksheets to Exam Prep</span><span>Made for curious minds, teachers and learners.</span></div></footer>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Learn &amp; Grow Academy · Worksheets to Exam Prep</span><span>Made for students, parents and teachers.</span></div></footer>
 <script>
 const resources = [{title:"Sort the Animals",subject:"Science",grade:"Early Years",desc:"Sort animals into groups by what they have in common.",icon:"🐾",color:"green",keywords:"animals sorting classify worksheet",file:"Sort the Animals.pdf"},{title:"All About Me",subject:"Social Studies",grade:"Grade 1–2",desc:"Describe yourself by sharing your name, age, likes, dislikes, favourite food, colour and hobbies.",icon:"📘",color:"pink",keywords:"all about me personal details likes dislikes interests grade 1 worksheet",file:"grade1-all-about-me.pdf"},
 {title:"The Little Seed Booklet",subject:"Science",grade:"Grade 1–2",desc:"A Grade 1 booklet that follows a little seed as it grows into a plant.",icon:"🌱",color:"green",keywords:"seed plant growth life cycle booklet grade 1 science",file:"The_Little_Seed_Booklet.pdf"},
@@ -438,8 +543,8 @@ keywords: "writing setting adjectives weather place time describing sentences gr
 const grid=document.getElementById("resourceGrid");
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function actionFor(r){
-  if(r.file){return '<a class="download" href="'+encodeURI(r.file)+'" target="_blank" rel="noopener">📄 Open worksheet</a>';}
-  return '<button class="download" data-index="'+resources.indexOf(r)+'">＋ View activity</button>';
+  if(r.file){return '<a class="download" href="'+encodeURI(r.file)+'" target="_blank" rel="noopener">Open worksheet →</a>';}
+  return '<button class="download" data-index="'+resources.indexOf(r)+'">View activity →</button>';
 }
  const worksheetPreviews = {   "Grade 1 Worksheet 1 Clean Body Healthy Me.pdf": "grade-1-worksheet-1-clean-body-healthy-me.jpg",   "Grade_1_English_Sound_Picture_Match_Worksheet.pdf": "grade-1-english-sound-picture-match-worksheet.jpg",   "Grade_1_Maths_Number_Recognition_1_to_10.pdf": "grade-1-maths-number-recognition-1-to-10.jpg",   "Grade_1_Worksheet_2_Clean_Places_Happy_Faces.pdf": "grade-1-worksheet-2-clean-places-happy-faces.jpg",   "Sort the Animals.pdf": "sort-the-animals.jpg",   "The_Little_Seed_Booklet.pdf": "the-little-seed-booklet.jpg",   "Urdu_Worksheet_1_Meet_the_Letters.pdf": "urdu-worksheet-1-meet-the-letters.jpg",   "Urdu_Worksheet_2_Matching_Letters_to_Pictures.pdf": "urdu-worksheet-2-matching-letters-to-pictures.jpg",   "friends-circle-worksheet.pdf": "friends-circle-worksheet.jpg",   "grade1-all-about-me.pdf": "grade1-all-about-me.jpg",   "Grade_3_English_Writing_a_Setting_Worksheet.pdf": "grade-3-english-writing-a-setting.jpg",   "Little_by_Little_EY1_Maths_Week_1_Fixed.pdf": "ey1-maths-week-1.jpg",   "Little_by_Little_Science_EY2_Where_Do_Animals_Live.pdf": "science-ey2-where-do-animals-live.jpg",   "Little_by_Little_English_EY2_EY3_Rhyming_Words_Illustrated.pdf": "english-ey2-ey3-rhyming-words-preview.jpg",   
 "flower_parts.pdf": "flower-parts-preview.jpg",
@@ -656,7 +761,7 @@ function renderExamPrep(){
     '<div class="chapter">' + escapeHtml(p.chapter) + '</div><h3>' + escapeHtml(p.title) + '</h3>' +
     (p.topics && p.topics.length ? '<ul>' + p.topics.map(t => '<li>' + escapeHtml(t) + '</li>').join("") + '</ul>' : '') +
     '<p class="exam-meta">' + escapeHtml(p.details || "") + '</p>' +
-    '<a class="download" href="' + encodeURI(p.file) + '" target="_blank" rel="noopener">📄 Open paper</a></div></article>'
+    '<a class="download" href="' + encodeURI(p.file) + '" target="_blank" rel="noopener">Open paper →</a></div></article>'
   ).join("") : '<div class="empty">' + escapeHtml(examBoard + " " + examSubject) + ' sample papers are coming soon.</div>';
   renderPastPapers();
 }
@@ -794,7 +899,7 @@ function pfHtml(subject, code){
   const years = []; for(let y=2025; y>=2016; y--) years.push(y);
   const seriesLabel = v => v==="March"?"February/March":v==="June"?"May/June":"October/November";
   const opt = (vals, cur, lab) => vals.map(v => '<option value="'+v+'"'+(String(v)===String(cur)?' selected':'')+'>'+(lab?lab(v):v)+'</option>').join("");
-  return '<div class="pf"><h4>🔎 Find any ' + escapeHtml(cfg.short + ' ' + subject) + ' past paper by year (2016 – 2025)</h4>' +
+  return '<div class="pf"><h4>Find any ' + escapeHtml(cfg.short + ' ' + subject) + ' past paper by year (2016 – 2025)</h4>' +
     '<p class="pp-sub">Choose the year, exam series, paper and variant to get the exact paper code, then open it on one of the sites below.</p>' +
     '<div class="pf-row">' +
     '<label>Year<select data-pf="year">' + opt(years, pf.year) + '</select></label>' +
@@ -831,7 +936,7 @@ function renderPastPapers(){
   if(!pp){ box.innerHTML = ""; return; }
   const cfg = boardCfg();
   const ext = ' target="_blank" rel="noopener"';
-  let h = '<div class="pp-box"><h3>📚 ' + escapeHtml(examBoard + ' ' + examSubject) + ' (' + pp.code + ') Past Papers</h3>' +
+  let h = '<div class="pp-box"><h3>' + escapeHtml(examBoard + ' ' + examSubject) + ' (' + pp.code + ') Past Papers</h3>' +
           '<p class="pp-sub">Find any paper from 2016 onwards, or open the latest papers published free by Cambridge International.</p>' + pfHtml(examSubject, pp.code);
   if(pp.sets.length) h += '<h3 style="font-size:16px;margin-top:6px">Latest official papers on the Cambridge website</h3>';
   pp.sets.forEach(set => {
@@ -841,10 +946,10 @@ function renderPastPapers(){
       const [qp, ms] = set.papers[n];
       const code = set.variant !== "–" ? pp.code + "/" + n + set.variant : "Specimen " + n;
       h += '<tr><td><b>Paper ' + n + '</b></td><td>' + (cfg.paperNames[n] || "") + '</td><td>' + code + '</td>' +
-           '<td><a href="' + CIE + qp + '"' + ext + '>📄 QP</a></td><td>' + (ms ? '<a href="' + CIE + ms + '"' + ext + '>✅ MS</a>' : '–') + '</td></tr>';
+           '<td><a href="' + CIE + qp + '"' + ext + '>QP</a></td><td>' + (ms ? '<a href="' + CIE + ms + '"' + ext + '>MS</a>' : '–') + '</td></tr>';
     });
     h += '</table>';
-    if(set.report) h += '<div class="pp-links"><a href="' + CIE + set.report + '"' + ext + '>📝 ' + escapeHtml(set.label) + ' Examiner Report</a></div>';
+    if(set.report) h += '<div class="pp-links"><a href="' + CIE + set.report + '"' + ext + '>' + escapeHtml(set.label) + ' Examiner Report</a></div>';
   });
   h += '<div class="pp-links"><a href="' + pp.page + '"' + ext + '>See all ' + escapeHtml(examBoard + ' ' + examSubject) + ' past papers on the Cambridge website →</a></div>' +
        '<p class="pp-note">Past papers © Cambridge University Press &amp; Assessment. Learn & Grow Academy links to them and does not host them. Teachers can find more years and variants in the Cambridge School Support Hub.</p></div>';
@@ -853,6 +958,7 @@ function renderPastPapers(){
   pfUpdate(examSubject, pp.code);
 }
 renderExamPrep();
+document.querySelectorAll("[data-goto-grade]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); const b = document.querySelector('.grade[data-grade="' + a.dataset.gotoGrade + '"]'); if(b && !b.classList.contains("active")) b.click(); else document.getElementById("resources").scrollIntoView({behavior:"smooth"}); }));
 </script>
 </body>
 </html>
