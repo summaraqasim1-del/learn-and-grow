@@ -93,12 +93,30 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 @media(max-width:900px){nav{gap:12px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:260px}.hero-art img{height:260px}.subjects{grid-template-columns:repeat(3,1fr)}.resources{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:580px){.wrap{padding:0 16px}.nav{padding:10px 0;align-items:center}.brand{font-size:17px}.logo{width:41px;height:41px;font-size:24px}nav{display:none}.hero{padding:35px 0 30px}.hero-art{min-height:210px}.hero-art img{height:205px}.features{gap:8px}.subjects{grid-template-columns:repeat(2,1fr)}.grades{grid-template-columns:repeat(2,1fr)}.resources{grid-template-columns:1fr}.section-head{align-items:flex-start}.cta{align-items:flex-start;flex-direction:column}}
 
+
+/* ---- Grade 9–12 Exam Preparation ---- */
+#exam-prep{background:linear-gradient(180deg,#f6f2ff 0%,#fffdfb 100%);border-top:1px solid #efe7fb;border-bottom:1px solid #efe7fb}
+.exam-intro{color:var(--muted);margin:-10px 0 18px;max-width:760px;font-size:15px}
+.exam-badge{display:inline-block;background:#eee8ff;color:#6b55b5;border-radius:30px;padding:5px 11px;font-size:11px;font-weight:850;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.exam-tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.exam-tab{background:#fff;border:2px solid #e9e1fa;border-radius:30px;padding:9px 15px;font-weight:800;font-size:14px;color:#4b3c77;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:7px}
+.exam-tab .count{background:#f1ecff;color:#6b55b5;border-radius:20px;padding:1px 8px;font-size:11px}
+.exam-tab:hover{transform:translateY(-2px);border-color:#c9b7f5}
+.exam-tab.on{background:#6b55b5;border-color:#6b55b5;color:#fff}
+.exam-tab.on .count{background:#ffffff33;color:#fff}
+.exam-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.exam-card .chapter{font-size:11px;font-weight:850;color:#6b55b5;letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}
+.exam-card ul{margin:0 0 12px;padding-left:18px;font-size:13px;color:#4d5b79}
+.exam-card ul li{margin:2px 0}
+.exam-meta{font-size:12px;color:var(--muted);margin:0 0 14px;font-weight:700}
+@media(max-width:900px){.exam-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.exam-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="logo">🌈</span><span>Little by Little<small>Learning Resources · Small Steps, Big Discoveries</small></span></a>
-<nav><a href="#home">Home</a><a href="#resources">Resources</a><a href="#subjects">Subjects</a><a href="#grades">Grade Levels</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav><a href="#home">Home</a><a href="#resources">Resources</a><a href="#subjects">Subjects</a><a href="#grades">Grade Levels</a><a href="#exam-prep">Exam Prep</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
@@ -135,6 +153,13 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
   <p>Little by Little offers free educational worksheets, printable activities and creative learning resources for children across different grade levels. Explore Science, Biology, Mathematics, English, Social Studies, Arts, Health & Wellbeing and Environmental Education. Our resources support parents and teachers in making learning engaging, meaningful and accessible.</p>
 </section>
   <section id="grades"><div class="wrap"><div class="section-head"><h2>Free Worksheets and Learning Activities by Grade Level</h2></div><div class="grades"><button class="grade" data-grade="Early Years">Early Years</button><button class="grade" data-grade="Grade 1–2">Grade 1–2</button><button class="grade" data-grade="Grade 3–5">Grade 3–5</button><button class="grade" data-grade="Grade 6–8">Grade 6–8</button><button class="grade" data-grade="Grade 9–12">Grade 9–12</button></div></div></section>
+<section id="exam-prep"><div class="wrap">
+<span class="exam-badge">🎓 Grade 9–12</span>
+<div class="section-head"><h2>Exam Preparation – Sample Papers</h2><span class="text-link" id="examCount"></span></div>
+<p class="exam-intro">Chapter-wise practice papers in exam style, each with a mark scheme. Choose a subject to see its papers.</p>
+<div class="exam-tabs" id="examTabs"></div>
+<div class="exam-grid" id="examGrid"></div>
+</div></section>
 <section id="resources"><div class="wrap"><div class="section-head"><h2>Free Printable Worksheets and Educational Activities</h2><span class="text-link" id="resultCount">11 resources</span></div><div class="resources" id="resourceGrid"></div></div></section>
 <section id="about">
 <div class="wrap">
@@ -405,10 +430,49 @@ function actionFor(r){
 }
 function showActivity(r){const body=`${r.title}\nSubject: ${r.subject}\nGrade: ${r.grade}\n\n${r.desc}\n\nTHINK, INVESTIGATE AND CREATE\n${r.tasks.map((t,i)=>(i+1)+". "+t).join("\n")}\n\nReflection: What did you learn, and what would you improve next time?\n\nLittle by Little — Learning Resources`;const blob=new Blob([body],{type:"text/plain;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=r.title.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".txt";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);}
   document.querySelectorAll("[data-subject]").forEach(b=>b.addEventListener("click",()=>{selectedSubject=selectedSubject===b.dataset.subject?"":b.dataset.subject;document.querySelectorAll("[data-subject]").forEach(x=>x.classList.toggle("active",x.dataset.subject===selectedSubject));render();document.getElementById("resources").scrollIntoView({behavior:"smooth"});}));
-document.querySelectorAll("[data-grade]").forEach(b=>b.addEventListener("click",()=>{selectedGrade=selectedGrade===b.dataset.grade?"":b.dataset.grade;document.querySelectorAll("[data-grade]").forEach(x=>x.classList.toggle("active",x.dataset.grade===selectedGrade));render();document.getElementById("resources").scrollIntoView({behavior:"smooth"});}));
+document.querySelectorAll("[data-grade]").forEach(b=>b.addEventListener("click",()=>{selectedGrade=selectedGrade===b.dataset.grade?"":b.dataset.grade;document.querySelectorAll("[data-grade]").forEach(x=>x.classList.toggle("active",x.dataset.grade===selectedGrade));render();document.getElementById(selectedGrade==="Grade 9–12"?"exam-prep":"resources").scrollIntoView({behavior:"smooth"});}));
 document.getElementById("searchForm").addEventListener("submit",e=>{e.preventDefault();searchTerm=document.getElementById("searchInput").value.trim().toLowerCase();render();document.getElementById("resources").scrollIntoView({behavior:"smooth"});});
 document.getElementById("clearFilters").addEventListener("click",()=>{selectedSubject="";selectedGrade="";searchTerm="";document.getElementById("searchInput").value="";document.querySelectorAll(".active").forEach(x=>x.classList.remove("active"));render();});
 document.getElementById("year").textContent=new Date().getFullYear();render();
+/* =========================================================
+   GRADE 9–12 EXAM PREPARATION
+   To add a new sample paper: upload the PDF (and a preview .jpg)
+   to the repository, then copy one { ... } block below, change
+   the details, and keep a comma between blocks.
+   ========================================================= */
+const examSubjects = ["Biology", "Chemistry", "Physics", "Mathematics", "English", "Urdu", "Computer Science"];
+const examPapers = [
+{
+  subject: "Biology",
+  course: "Cambridge IGCSE Biology 0610",
+  chapter: "Chapter 1",
+  title: "Characteristics and Classification of Living Organisms",
+  topics: ["1.1 Characteristics of living organisms", "1.2 Concept and uses of classification systems", "1.3 Features of organisms"],
+  details: "15 multiple-choice + 4 structured questions · 53 marks · 1 hour · Mark scheme included",
+  file: "IGCSE_Biology_0610_Chapter_1_Characteristics_and_Classification_of_Living_Organisms.pdf",
+  preview: "igcse-biology-0610-chapter-1-characteristics-and-classification.jpg"
+}
+];
+let examSubject = examSubjects.find(sub => examPapers.some(p => p.subject === sub)) || examSubjects[0];
+function renderExamPrep(){
+  const tabs = document.getElementById("examTabs");
+  tabs.innerHTML = examSubjects.map(sub => {
+    const n = examPapers.filter(p => p.subject === sub).length;
+    return '<button class="exam-tab' + (sub === examSubject ? ' on' : '') + '" data-exam-subject="' + escapeHtml(sub) + '">' + escapeHtml(sub) + ' <span class="count">' + n + '</span></button>';
+  }).join("");
+  tabs.querySelectorAll("[data-exam-subject]").forEach(b => b.addEventListener("click", () => { examSubject = b.dataset.examSubject; renderExamPrep(); }));
+  const list = examPapers.filter(p => p.subject === examSubject);
+  document.getElementById("examCount").textContent = list.length + " paper" + (list.length === 1 ? "" : "s") + " in " + examSubject;
+  document.getElementById("examGrid").innerHTML = list.length ? list.map(p =>
+    '<article class="card exam-card"><div class="cover">' + (p.preview ? '<img src="' + encodeURI(p.preview) + '" alt="First page of ' + escapeHtml(p.title) + '">' : '<span class="cover-label">EXAM PREP</span>') + '</div>' +
+    '<div class="card-body"><div class="tags"><span class="tag green">' + escapeHtml(p.subject) + '</span><span class="tag">' + escapeHtml(p.course) + '</span></div>' +
+    '<div class="chapter">' + escapeHtml(p.chapter) + '</div><h3>' + escapeHtml(p.title) + '</h3>' +
+    (p.topics && p.topics.length ? '<ul>' + p.topics.map(t => '<li>' + escapeHtml(t) + '</li>').join("") + '</ul>' : '') +
+    '<p class="exam-meta">' + escapeHtml(p.details || "") + '</p>' +
+    '<a class="download" href="' + encodeURI(p.file) + '" target="_blank" rel="noopener">📄 Open paper</a></div></article>'
+  ).join("") : '<div class="empty">' + escapeHtml(examSubject) + ' sample papers are coming soon.</div>';
+}
+renderExamPrep();
 </script>
 </body>
 </html>
