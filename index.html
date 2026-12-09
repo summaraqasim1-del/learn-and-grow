@@ -111,6 +111,20 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 .exam-meta{font-size:12px;color:var(--muted);margin:0 0 14px;font-weight:700}
 @media(max-width:900px){.exam-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:580px){.exam-grid{grid-template-columns:1fr}}
+
+.pp-box{margin-top:26px;background:#fff;border:1px solid #ece4fb;border-radius:21px;padding:20px 22px;box-shadow:0 7px 22px #38405e0d}
+.pp-box h3{margin:0 0 4px;font-size:19px;color:#303c60}
+.pp-box .pp-sub{margin:0 0 14px;color:var(--muted);font-size:13px}
+.pp-set{margin:14px 0 4px;font-weight:850;color:#6b55b5;font-size:14px}
+.pp-table{width:100%;border-collapse:collapse;font-size:13px}
+.pp-table th{background:#f6f2ff;color:#4b3c77;text-align:left;padding:8px 10px;font-size:12px}
+.pp-table td{border-top:1px solid #f0eaf8;padding:8px 10px;vertical-align:middle}
+.pp-table a{display:inline-block;background:#f1ecff;color:#5a45a6;border-radius:9px;padding:4px 10px;font-weight:800;font-size:12px}
+.pp-table a:hover{background:#e2d8ff}
+.pp-links{margin-top:14px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap}
+.pp-links a{color:#d96386;font-weight:800}
+.pp-note{font-size:11.5px;color:var(--muted);margin-top:10px}
+@media(max-width:580px){.pp-table th:nth-child(2),.pp-table td:nth-child(2){display:none}}
 </style>
 </head>
 <body>
@@ -159,6 +173,7 @@ footer{margin-top:25px;background:#29365e;color:#f8f3ff;padding:32px 0;font-size
 <p class="exam-intro">Chapter-wise practice papers in exam style, each with a mark scheme. Choose a subject to see its papers.</p>
 <div class="exam-tabs" id="examTabs"></div>
 <div class="exam-grid" id="examGrid"></div>
+<div id="pastPapers"></div>
 </div></section>
 <section id="resources"><div class="wrap"><div class="section-head"><h2>Free Printable Worksheets and Educational Activities</h2><span class="text-link" id="resultCount">11 resources</span></div><div class="resources" id="resourceGrid"></div></div></section>
 <section id="about">
@@ -491,6 +506,87 @@ function renderExamPrep(){
     '<p class="exam-meta">' + escapeHtml(p.details || "") + '</p>' +
     '<a class="download" href="' + encodeURI(p.file) + '" target="_blank" rel="noopener">📄 Open paper</a></div></article>'
   ).join("") : '<div class="empty">' + escapeHtml(examSubject) + ' sample papers are coming soon.</div>';
+  renderPastPapers();
+}
+/* =========================================================
+   OFFICIAL CAMBRIDGE PAST PAPERS (links only — files stay on
+   cambridgeinternational.org). To add a series, copy a { label ... }
+   block and paste the code numbers from Cambridge's PDF links.
+   ========================================================= */
+const ciePaperNames = {1:"Multiple Choice (Core)",2:"Multiple Choice (Extended)",3:"Theory (Core)",4:"Theory (Extended)",5:"Practical Test",6:"Alternative to Practical"};
+const CIE = "https://www.cambridgeinternational.org/Images/";
+const pastPapers = {
+  Biology: { code: "0610", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/past-papers/",
+    sets: [
+      { label: "June 2024", variant: "1", report: "520425-june-2024-examiner-report.pdf", papers: {
+        1:["520441-june-2024-question-paper-11.pdf","520429-june-2024-mark-scheme-paper-11.pdf"],
+        2:["520442-june-2024-question-paper-21.pdf","520430-june-2024-mark-scheme-paper-21.pdf"],
+        3:["520443-june-2024-question-paper-31.pdf","520431-june-2024-mark-scheme-paper-31.pdf"],
+        4:["649822-june-2024-question-paper-41.pdf","649816-june-2024-mark-scheme-paper-41.pdf"],
+        5:["649823-june-2024-question-paper-51.pdf","649817-june-2024-mark-scheme-paper-51.pdf"],
+        6:["649824-june-2024-question-paper-61.pdf","649818-june-2024-mark-scheme-paper-61.pdf"] } },
+      { label: "2023 Specimen Papers", variant: "–", papers: {
+        1:["595631-2023-specimen-paper-1.pdf","595619-2023-specimen-paper-1-mark-scheme.pdf"],
+        2:["595632-2023-specimen-paper-2.pdf","595620-2023-specimen-paper-2-mark-scheme.pdf"],
+        3:["595633-2023-specimen-paper-3.pdf","595621-2023-specimen-paper-3-mark-scheme.pdf"],
+        4:["595634-2023-specimen-paper-4.pdf","595622-2023-specimen-paper-4-mark-scheme.pdf"],
+        5:["595639-2023-specimen-paper-5.pdf","595623-2023-specimen-paper-5-mark-scheme.pdf"],
+        6:["595640-2023-specimen-paper-6.pdf","595624-2023-specimen-paper-6-mark-scheme.pdf"] } } ] },
+  Chemistry: { code: "0620", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-chemistry-0620/past-papers/",
+    sets: [
+      { label: "June 2024", variant: "1", report: "520537-june-2024-examiner-report.pdf", papers: {
+        1:["520511-june-2024-question-paper-11.pdf","520492-june-2024-mark-scheme-paper-11.pdf"],
+        2:["520512-june-2024-question-paper-21.pdf","520494-june-2024-mark-scheme-paper-21.pdf"],
+        3:["520513-june-2024-question-paper-31.pdf","520495-june-2024-mark-scheme-paper-31.pdf"],
+        4:["671419-june-2024-question-paper-41.pdf","671413-june-2024-mark-scheme-paper-41.pdf"],
+        5:["671420-june-2024-question-paper-51.pdf","671414-june-2024-mark-scheme-paper-51.pdf"],
+        6:["671421-june-2024-question-paper-61.pdf","671415-june-2024-mark-scheme-paper-61.pdf"] } },
+      { label: "2023 Specimen Papers", variant: "–", papers: {
+        1:["595750-2023-specimen-paper-1.pdf","595728-2023-specimen-paper-1-mark-scheme.pdf"],
+        2:["595751-2023-specimen-paper-2.pdf","595729-2023-specimen-paper-2-mark-scheme.pdf"],
+        3:["595752-2023-specimen-paper-3.pdf","595730-2023-specimen-paper-3-mark-scheme.pdf"],
+        4:["595758-2023-specimen-paper-4.pdf","595731-2023-specimen-paper-4-mark-scheme.pdf"],
+        5:["595753-2023-specimen-paper-5.pdf","595732-2023-specimen-paper-5-mark-scheme.pdf"],
+        6:["595759-2023-specimen-paper-6.pdf","595735-2023-specimen-paper-6-mark-scheme.pdf"] } } ] },
+  Physics: { code: "0625", page: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-physics-0625/past-papers/",
+    sets: [
+      { label: "June 2024", variant: "1", report: "570003-june-2024-examiner-report.pdf", papers: {
+        1:["570010-june-2024-question-paper-11.pdf","570004-june-2024-mark-scheme-paper-11.pdf"],
+        2:["570011-june-2024-question-paper-21.pdf","570005-june-2024-mark-scheme-paper-21.pdf"],
+        3:["570012-june-2024-question-paper-31.pdf","570006-june-2024-mark-scheme-paper-31.pdf"],
+        4:["671385-june-2024-question-paper-41.pdf","671373-june-2024-mark-scheme-paper-41.pdf"],
+        5:["671386-june-2024-question-paper-51.pdf","671374-june-2024-mark-scheme-paper-51.pdf"],
+        6:["671387-june-2024-question-paper-61.pdf","671375-june-2024-mark-scheme-paper-61.pdf"] } },
+      { label: "2023 Specimen Papers", variant: "–", papers: {
+        1:["595783-2023-specimen-paper-1.pdf","595771-2023-specimen-paper-1-mark-scheme.pdf"],
+        2:["595784-2023-specimen-paper-2.pdf","595772-2023-specimen-paper-2-mark-scheme.pdf"],
+        3:["595785-2023-specimen-paper-3.pdf","595773-2023-specimen-paper-3-mark-scheme.pdf"],
+        4:["595786-2023-specimen-paper-4.pdf","595774-2023-specimen-paper-4-mark-scheme.pdf"],
+        5:["595788-2023-specimen-paper-5.pdf","595775-2023-specimen-paper-5-mark-scheme.pdf"],
+        6:["595789-2023-specimen-paper-6.pdf","595776-2023-specimen-paper-6-mark-scheme.pdf"] } } ] }
+};
+function renderPastPapers(){
+  const box = document.getElementById("pastPapers");
+  const pp = pastPapers[examSubject];
+  if(!pp){ box.innerHTML = ""; return; }
+  const ext = ' target="_blank" rel="noopener"';
+  let h = '<div class="pp-box"><h3>📚 Official Cambridge Past Papers – IGCSE ' + escapeHtml(examSubject) + ' (' + pp.code + ')</h3>' +
+          '<p class="pp-sub">Question papers and mark schemes published free by Cambridge International. Links open on the Cambridge website.</p>';
+  pp.sets.forEach(set => {
+    h += '<div class="pp-set">' + escapeHtml(set.label) + (set.variant !== "–" ? ' · Variant ' + set.variant : '') + '</div>' +
+         '<table class="pp-table"><tr><th>Paper</th><th>Name</th><th>Code</th><th>Question paper</th><th>Mark scheme</th></tr>';
+    Object.keys(set.papers).forEach(n => {
+      const [qp, ms] = set.papers[n];
+      const code = set.variant !== "–" ? pp.code + "/" + n + set.variant : "Specimen " + n;
+      h += '<tr><td><b>Paper ' + n + '</b></td><td>' + ciePaperNames[n] + '</td><td>' + code + '</td>' +
+           '<td><a href="' + CIE + qp + '"' + ext + '>📄 QP</a></td><td><a href="' + CIE + ms + '"' + ext + '>✅ MS</a></td></tr>';
+    });
+    h += '</table>';
+    if(set.report) h += '<div class="pp-links"><a href="' + CIE + set.report + '"' + ext + '>📝 ' + escapeHtml(set.label) + ' Examiner Report</a></div>';
+  });
+  h += '<div class="pp-links"><a href="' + pp.page + '"' + ext + '>See all ' + escapeHtml(examSubject) + ' past papers on the Cambridge website →</a></div>' +
+       '<p class="pp-note">Past papers © Cambridge University Press &amp; Assessment. Little by Little links to them and does not host them. Teachers can find more years and variants in the Cambridge School Support Hub.</p></div>';
+  box.innerHTML = h;
 }
 renderExamPrep();
 </script>
