@@ -249,6 +249,12 @@ footer{background:var(--navy);color:#cdd5e4}
 .explore-group{margin:0 0 16px}.explore-group h3{font-family:Inter,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
 .explore-links{display:flex;flex-wrap:wrap;gap:8px}.explore-links a{border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:13.5px;font-weight:600;color:var(--navy);background:#fff}
 .explore-links a:hover{border-color:var(--teal);color:var(--teal)}
+.bio-link{display:inline-block;margin:4px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--navy);font-weight:700;font-size:14px}
+.bio-link:hover{border-color:var(--teal);color:var(--teal)}
+.pathway .soon{display:flex;flex-direction:column;border:1px dashed #cfd6e2;border-left:4px solid #cfd6e2;border-radius:8px;padding:10px 14px;background:#fafbfc}
+.pathway .soon b{color:#7a8496;font-size:15px}.pathway .soon span{color:#98a1b2;font-size:13px}
+.pathway .soon em,.soon-tag{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:var(--gold-soft);color:#8a6612;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+.grade.active .soon-tag{background:#ffffff26;color:#fff}
 </style>
 </head>
 <body>
@@ -266,7 +272,7 @@ footer{background:var(--navy);color:#cdd5e4}
 <a href="#grades" data-goto-grade="Early Years"><b>Early Years</b><span>Play-based worksheets</span></a>
 <a href="#grades" data-goto-grade="Grade 1–2"><b>Grades 1–2</b><span>Reading, numbers and the world around us</span></a>
 <a href="#grades" data-goto-grade="Grade 3–5"><b>Grades 3–5</b><span>Maths, Urdu, English and Science practice</span></a>
-<a href="#grades" data-goto-grade="Grade 6–8"><b>Grades 6–8</b><span>Building skills for secondary school</span></a>
+<div class="soon"><b>Grades 6–8 <em>Coming soon</em></b><span>Building skills for secondary school</span></div>
 <a href="#exam-prep" class="exam"><b>Grades 9–12 · Exam Prep</b><span>IGCSE and O Level papers, mark schemes and past papers</span></a>
 </div>
 </div></section>
@@ -281,11 +287,10 @@ footer{background:var(--navy);color:#cdd5e4}
   <h2>Explore Biology</h2>
   <p>Choose the Biology resource you need:</p>
   <button onclick="document.getElementById('syllabusMenu').style.display='block'">Official Biology Syllabuses</button>
-  <button>Exam-Ready Biology Notes</button>
-  <button>Past Papers &amp; Worked Solutions</button>
-  <button>Exam Practice by Topic</button>
-  <button>Topic-Wise Past Papers</button>
-  <button>Year-Wise Past Papers</button>
+  <a class="bio-link" href="pages/igcse-biology-practice-papers.html">IGCSE Biology Practice Papers</a>
+  <a class="bio-link" href="pages/o-level-biology-practice-papers.html">O Level Biology Practice Papers</a>
+  <a class="bio-link" href="quiz/igcse-biology-0610-chapter-1.html">Online Biology Quizzes</a>
+  <a class="bio-link" href="#exam-prep" onclick="examSubject='Biology';renderExamPrep();">Year-Wise Past Papers</a>
 <div id="syllabusMenu" style="display:none; margin:10px 0; padding:15px; background:white; border-radius:8px;">
   <h3>Choose Your Biology Syllabus</h3>
   <p><a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/" target="_blank">Cambridge IGCSE Biology</a></p>
@@ -298,7 +303,7 @@ footer{background:var(--navy);color:#cdd5e4}
 <section class="wrap intro-text" style="padding:30px 24px 6px; line-height:1.7; color:#3b4660;">
   <p>Learn & Grow Academy offers free educational worksheets, printable activities and creative learning resources for students of all ages, from Early Years to Grade 12, plus chapter-wise practice papers and past-paper finders for IGCSE and O Level exams. Explore Science, Biology, Mathematics, English, Social Studies, Arts, Health & Wellbeing and Environmental Education. Our resources support parents and teachers in making learning engaging, meaningful and accessible.</p>
 </section>
-  <section id="grades"><div class="wrap"><div class="section-head"><h2>Browse by Grade Level</h2></div><div class="grades"><button class="grade" data-grade="Early Years">Early Years</button><button class="grade" data-grade="Grade 1–2">Grade 1–2</button><button class="grade" data-grade="Grade 3–5">Grade 3–5</button><button class="grade" data-grade="Grade 6–8">Grade 6–8</button><button class="grade" data-grade="Grade 9–12">Grade 9–12</button></div></div></section>
+  <section id="grades"><div class="wrap"><div class="section-head"><h2>Browse by Grade Level</h2></div><div class="grades"><button class="grade" data-grade="Early Years">Early Years</button><button class="grade" data-grade="Grade 1–2">Grade 1–2</button><button class="grade" data-grade="Grade 3–5">Grade 3–5</button><button class="grade" data-grade="Grade 6–8">Grade 6–8 <small class="soon-tag">Soon</small></button><button class="grade" data-grade="Grade 9–12">Grade 9–12</button></div></div></section>
 <section id="exam-prep"><div class="wrap">
 <span class="exam-badge">Grades 9–12</span>
 <div class="section-head"><h2>Exam Preparation – Sample Papers</h2><span class="text-link" id="examCount"></span></div>
@@ -767,7 +772,9 @@ function renderExamPrep(){
   bt.innerHTML = examBoards.map(b => '<button class="board-tab' + (b === examBoard ? ' on' : '') + '" data-exam-board="' + escapeHtml(b) + '">' + escapeHtml(b) + '</button>').join("");
   bt.querySelectorAll("[data-exam-board]").forEach(b => b.addEventListener("click", () => { examBoard = b.dataset.examBoard; renderExamPrep(); }));
   const tabs = document.getElementById("examTabs");
-  tabs.innerHTML = examSubjects.map(sub => {
+  const subs = examSubjects.filter(sub => examPapers.some(p => p.board === examBoard && p.subject === sub) || (pastPapers[examBoard] || {})[sub]);
+  if(!subs.includes(examSubject)) examSubject = subs[0] || examSubjects[0];
+  tabs.innerHTML = subs.map(sub => {
     const n = examPapers.filter(p => p.board === examBoard && p.subject === sub).length;
     return '<button class="exam-tab' + (sub === examSubject ? ' on' : '') + '" data-exam-subject="' + escapeHtml(sub) + '">' + escapeHtml(sub) + ' <span class="count">' + n + '</span></button>';
   }).join("");
