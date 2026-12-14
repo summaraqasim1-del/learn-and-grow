@@ -92,6 +92,7 @@ def paper_card(p):
 
 
 MATRIC_LINKS = {"FBISE (Federal Board)": "https://www.fbise.edu.pk/curriculum_model_paper.php",
+                "Sindh Boards (BSEK)": "https://www.bsek.edu.pk/uploads/p1.pdf",
                 "Punjab Boards (BISE)": "https://www.biserawalpindi.edu.pk/Content/Uploads/Documents/28da7550-89b4-4617-9f5a-6cbcad3ea670_Smart%20Syllabus%20(ALP)%20and%20Model%20Papers%20for%20Grade-9.pdf"}
 OFFICIAL = {"0610": "cambridge-igcse-biology-0610", "0620": "cambridge-igcse-chemistry-0620", "0625": "cambridge-igcse-physics-0625",
             "5090": "cambridge-o-level-biology-5090", "5070": "cambridge-o-level-chemistry-5070", "5054": "cambridge-o-level-physics-5054",
