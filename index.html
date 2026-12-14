@@ -268,7 +268,9 @@ footer{background:var(--navy);color:#cdd5e4}
 .books b{display:block;color:var(--navy);font-size:14px}.books span{font-size:12.5px;color:var(--muted)}
 @media(max-width:900px){.ach-grid{grid-template-columns:1fr 1fr}.books{grid-template-columns:1fr}}
 .books li.has-cover{display:flex;gap:12px;align-items:center}.books li.has-cover img{width:64px;height:auto;border-radius:3px;box-shadow:0 2px 6px rgba(20,33,61,.18);flex:0 0 64px}
-.books a.book-link{display:inline-block;margin-top:4px;font-size:12.5px;font-weight:700;color:var(--teal)}
+.books a.book-link{display:block;margin-top:4px;font-size:12.5px;font-weight:700;color:var(--teal)}
+.teacher-photo{flex:0 0 96px;width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:var(--shadow)}
+@media(max-width:580px){.teacher{flex-direction:column}}
 </style>
 </head>
 <body>
@@ -337,7 +339,7 @@ footer{background:var(--navy);color:#cdd5e4}
 <p>Learn & Grow Academy is a free educational platform created to make learning engaging, meaningful and accessible to everyone.</p>
 <p>We provide worksheets, creative activities and learning resources, practice papers and exam preparation to support students of every age, their parents and their teachers.</p>
 <p>Our goal is to encourage curiosity, creativity, independent thinking and a lifelong love of learning.</p>
-<div class="teacher"><div class="teacher-badge">SQ</div><div>
+<div class="teacher"><img class="teacher-photo" src="summara-qasim.jpg" alt="Summara Qasim" width="96" height="96"><div>
 <h3>Meet the teacher</h3>
 <p class="teacher-role">Summara Qasim · Founder · Biology &amp; Chemistry teacher · Editor and curriculum designer</p>
 <p><b>Summara Qasim</b> has more than 10 years' experience in schools and educational publishing, specialising in Cambridge IGCSE, O Level and Pearson Edexcel Biology and Chemistry. She holds an <b>M.Sc. in Zoology from the University of Karachi</b> and works as an editor, proofreader and curriculum designer at <b><a href="https://peakpublishing.co.uk/" target="_blank" rel="noopener">Peak Publishing</a></b>. She writes and checks every worksheet, practice paper and mark scheme on this site.</p>
