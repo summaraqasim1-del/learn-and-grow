@@ -84,6 +84,8 @@ def paper_card(p):
             f'<p>{E(p.get("details", ""))}</p><div class="btns"><a class="btn" href="../{E(p["file"])}" target="_blank" rel="noopener">Open paper →</a>{quiz}</div></div></article>')
 
 
+MATRIC_LINKS = {"FBISE (Federal Board)": "https://www.fbise.edu.pk/curriculum_model_paper.php",
+                "Punjab Boards (BISE)": "https://www.biserawalpindi.edu.pk/Content/Uploads/Documents/28da7550-89b4-4617-9f5a-6cbcad3ea670_Smart%20Syllabus%20(ALP)%20and%20Model%20Papers%20for%20Grade-9.pdf"}
 OFFICIAL = {"0610": "cambridge-igcse-biology-0610", "0620": "cambridge-igcse-chemistry-0620", "0625": "cambridge-igcse-physics-0625",
             "5090": "cambridge-o-level-biology-5090", "5070": "cambridge-o-level-chemistry-5070", "5054": "cambridge-o-level-physics-5054",
             "4024": "cambridge-o-level-mathematics-d-4024"}
@@ -135,18 +137,24 @@ def main():
     # exam board + subject pages
     for b, s in sorted({(p["board"], p["subject"]) for p in papers}):
         items = [p for p in papers if p["board"] == b and p["subject"] == s]
-        code = re.search(r"(\d{4})$", items[0]["course"]).group(1)
-        short = "IGCSE" if "IGCSE" in b else "O Level"
+        m = re.search(r"(\d{4})$", items[0]["course"])
+        code = m.group(1) if m else "Class 9"
+        short = "IGCSE" if "IGCSE" in b else ("O Level" if "O Level" in b else b.split(" (")[0])
         chapters = ", ".join(f'{p["chapter"]}: {p["title"]}' for p in items)
         intro = (f"Free {b} {s} ({code}) chapter-wise practice papers with full mark schemes and self-marking online quizzes. "
                  f"Chapters: {chapters}.")
         body = f'<section><div class="wrap"><h2>{E(short)} {E(s)} {code} Practice Papers by Chapter</h2><div class="grid">' + "".join(paper_card(p) for p in items) + "</div>"
-        body += (f'<h2>{E(short)} {E(s)} Past Papers</h2><div class="panel"><p>Use the year-wise past paper finder (2016–2025) to get the exact paper code for any series, paper and variant, '
+        if not m:
+            body += (f'<h2>{E(short)} {E(s)} Model Papers</h2><div class="panel"><p>See the official model papers and exam pattern for this board.</p><div class="btns">'
+                     f'<a class="btn gold" href="../index.html#exam-prep">Open Exam Prep</a>'
+                     f'<a class="btn alt" href="{MATRIC_LINKS.get(b, "../index.html#exam-prep")}" target="_blank" rel="noopener">Official model papers</a></div></div></div></section>')
+        else:
+          body += (f'<h2>{E(short)} {E(s)} Past Papers</h2><div class="panel"><p>Use the year-wise past paper finder (2016–2025) to get the exact paper code for any series, paper and variant, '
                  f'with links to Cambridge and revision sites.</p><div class="btns"><a class="btn gold" href="../index.html#exam-prep">Open the past paper finder</a>'
                  f'<a class="btn alt" href="https://www.cambridgeinternational.org/programmes-and-qualifications/{OFFICIAL.get(code, "")}/past-papers/" target="_blank" rel="noopener">Official Cambridge past papers</a></div></div></div></section>')
         made.append((write(f"pages/{slug(b.replace('Cambridge ', ''))}-{slug(s)}-practice-papers.html",
-                           f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy", intro,
-                           f"{b} {s}", f"{b} {s} ({code}) Practice Papers", intro, body), f"{short} {s} practice papers", "Exam preparation"))
+                           (f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy" if m else f"{short} Class 9 {s} Chapter Tests with Answer Keys | Learn & Grow Academy"), intro,
+                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"{b} Class 9 {s} Practice Papers"), intro, body), f"{short} {s} practice papers", "Exam preparation"))
 
     # directory page
     groups = {}
