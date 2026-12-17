@@ -273,12 +273,13 @@ footer{background:var(--navy);color:#cdd5e4}
 @media(max-width:580px){.teacher{flex-direction:column}}
 .subject,.subject.s1,.subject.s2,.subject.s3,.subject.s4,.subject.s5,.subject.s6,.subject.s7,.subject.s8{justify-content:center;text-align:center;min-height:64px;font-size:15.5px;border-top:3px solid var(--teal)}
 .pp-badge{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:#eef1f6;color:#5b6577;border-radius:4px;padding:2px 6px;margin-left:6px}.pp-badge.off{background:var(--teal-soft);color:var(--teal)}
+.guide-banner{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:var(--navy);color:#fff;border-radius:12px;padding:14px 18px;margin:0 0 18px;text-decoration:none;border-left:6px solid var(--gold)}.guide-banner b{color:#f1d58a;font-size:16px}.guide-banner span{color:#d6deec;font-size:14px}.guide-banner:hover{filter:brightness(1.08)}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="logo">L<i>&amp;</i>G</span><span>Learn &amp; Grow Academy<small>Worksheets to Exam Prep · Early Years to Grade 12</small></span></a>
-<nav><a href="#home">Home</a><a href="#resources">Resources</a><a href="#subjects">Subjects</a><a href="#grades">Grade Levels</a><a href="#exam-prep">Exam Prep</a><a href="pages/index.html">All Pages</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav><a href="#home">Home</a><a href="#resources">Resources</a><a href="#subjects">Subjects</a><a href="#grades">Grade Levels</a><a href="#exam-prep">Exam Prep</a><a href="pages/class-9-study-guide.html">Study Guide</a><a href="pages/index.html">All Pages</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
@@ -290,7 +291,7 @@ footer{background:var(--navy);color:#cdd5e4}
 <a href="#grades" data-goto-grade="Early Years"><b>Early Years</b><span>Play-based worksheets</span></a>
 <a href="#grades" data-goto-grade="Grade 1–2"><b>Grades 1–2</b><span>Reading, numbers and the world around us</span></a>
 <a href="#grades" data-goto-grade="Grade 3–5"><b>Grades 3–5</b><span>Maths, Urdu, English and Science practice</span></a>
-<a href="#grades" data-goto-grade="Grade 6–8"><b>Grades 6–8</b><span>Science worksheets: cells, matter, digestion, acids, atoms and circuits</span></a>
+<a href="#grades" data-goto-grade="Grade 6–8"><b>Grades 6–8</b><span>Science worksheets: cells, matter, light, plants, digestion, acids, atoms, forces and circuits</span></a>
 <a href="#exam-prep" class="exam"><b>Grades 9–12 · Exam Prep</b><span>IGCSE, O Level, FBISE, Punjab and Sindh Board papers with answers</span></a>
 </div>
 </div></section>
@@ -326,6 +327,7 @@ footer{background:var(--navy);color:#cdd5e4}
 <span class="exam-badge">Grades 9–12</span>
 <div class="section-head"><h2>Exam Preparation – Sample Papers</h2><span class="text-link" id="examCount"></span></div>
 <p class="exam-intro">Chapter-wise practice papers in exam style, each with a mark scheme, plus past papers by year. Choose your exam board, then a subject.</p>
+<a class="guide-banner" href="pages/class-9-study-guide.html"><b>Class 9 student? Start here →</b><span>A step-by-step study guide with a 6-week revision plan for FBISE, Punjab and Sindh boards</span></a>
 <div class="board-tabs" id="examBoards"></div>
 <div class="exam-tabs" id="examTabs"></div>
 <div class="exam-grid" id="examGrid"></div>
@@ -644,6 +646,36 @@ keywords: "writing setting adjectives weather place time describing sentences gr
   icon: "💡",
   color: "green",
   keywords: "grade 8 science electricity circuit symbols series parallel current voltage resistance ohm's law ammeter voltmeter"
+},
+{
+  title: "Light and Shadows",
+  subject: "Science",
+  grade: "Grade 6–8",
+  desc: "Grade 6: Sort luminous objects and materials, explain how shadows form, and use the law of reflection on a mirror diagram. Answer key included.",
+  file: "Grade_6_Science_Light_and_Shadows.pdf",
+  icon: "🔦",
+  color: "green",
+  keywords: "grade 6 science light shadows luminous transparent translucent opaque reflection mirror"
+},
+{
+  title: "Plants: Photosynthesis and Transport",
+  subject: "Science",
+  grade: "Grade 6–8",
+  desc: "Grade 7: Write the photosynthesis equation, label a plant, match parts to jobs, put the starch-test steps in order and explain transpiration. Answer key included.",
+  file: "Grade_7_Science_Plants_Photosynthesis_and_Transport.pdf",
+  icon: "🌱",
+  color: "green",
+  keywords: "grade 7 science plants photosynthesis chlorophyll starch test xylem phloem stomata transpiration"
+},
+{
+  title: "Forces and Motion",
+  subject: "Science",
+  grade: "Grade 6–8",
+  desc: "Grade 8: Name forces, tell balanced from unbalanced forces, calculate speed and weight, and read a distance–time graph. Answer key included.",
+  file: "Grade_8_Science_Forces_and_Motion.pdf",
+  icon: "🚲",
+  color: "green",
+  keywords: "grade 8 science forces motion friction gravity balanced unbalanced speed distance time graph mass weight"
 }
 ];
   let selectedSubject="",selectedGrade="",searchTerm="";
@@ -654,6 +686,10 @@ function actionFor(r){
   return '<button class="download" data-index="'+resources.indexOf(r)+'">View activity →</button>';
 }
  const worksheetPreviews = {
+"Grade_6_Science_Light_and_Shadows.pdf": "grade-6-science-light-and-shadows.jpg",
+"Grade_7_Science_Plants_Photosynthesis_and_Transport.pdf": "grade-7-science-plants-photosynthesis-and-transport.jpg",
+"Grade_8_Science_Forces_and_Motion.pdf": "grade-8-science-forces-and-motion.jpg",
+
 "Grade_6_Science_Cells_Building_Blocks_of_Life.pdf": "grade-6-science-cells-building-blocks-of-life.jpg",
 "Grade_6_Science_States_of_Matter_Particle_Model.pdf": "grade-6-science-states-of-matter-particle-model.jpg",
 "Grade_7_Science_Human_Digestive_System.pdf": "grade-7-science-human-digestive-system.jpg",

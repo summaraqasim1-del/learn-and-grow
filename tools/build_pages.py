@@ -105,6 +105,65 @@ def write(path, title, desc, crumb, h1, intro, body):
     return path
 
 
+BOARD_SLUG = {"FBISE (Federal Board)": "fbise-federal-board", "Punjab Boards (BISE)": "punjab-boards-bise", "Sindh Boards (BSEK)": "sindh-boards-bsek"}
+
+
+def build_guide(papers):
+    """Class 9 'Start here' study guide, generated from the examPapers data so it stays current."""
+    css = ("<style>.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}"
+           ".step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;margin-bottom:8px}"
+           ".step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;font-size:14px;color:var(--muted)}"
+           ".boards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.board h3{margin:0 0 10px}.board h4{margin:12px 0 4px;font-size:14px;color:var(--teal)}"
+           ".board ul{margin:0;padding-left:18px;font-size:13.5px}.board li{margin:3px 0}.board a.qz{font-size:12px;font-weight:700;color:var(--teal);margin-left:4px}"
+           "table.plan{width:100%;border-collapse:collapse;background:#fff;font-size:14px}table.plan th,table.plan td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}"
+           "table.plan th{background:#f1f3f8}.tips{columns:2;font-size:14.5px}.tips li{margin:0 0 8px;break-inside:avoid}"
+           "@media(max-width:900px){.steps,.boards{grid-template-columns:1fr}.tips{columns:1}}</style>")
+    steps = [("Learn the chapter", "Read the chapter in your textbook and make short notes of definitions, formulas, diagrams and key points."),
+             ("Do the chapter test", "Print the chapter test, do it in the given time without the book, then mark it yourself with the answer key at the end."),
+             ("Take the online quiz", "Do the quiz for that chapter. It marks itself instantly. Note every wrong answer and read that topic again."),
+             ("Revise with important questions", "Sindh students: work through the Important Questions 2027 guess paper for your subject, chapter by chapter."),
+             ("Sit a full model paper", "When the syllabus is finished, do a full model paper in one sitting (3 hours), like the real exam. Then mark it with the answer key."),
+             ("Practise past papers", "Finally, do real past papers from your board. The links are in each board's Past Papers box on the Exam Prep page.")]
+    body = css + '<section><div class="wrap"><h2>How to use this website: 6 simple steps</h2><div class="steps">' + "".join(
+        f'<div class="step"><b>{n}</b><h3>{E(t)}</h3><p>{E(d)}</p></div>' for n, (t, d) in enumerate(steps, 1)) + '</div></div></section>'
+    body += '<section><div class="wrap"><h2>Choose your board</h2><div class="boards">'
+    for board, slug in BOARD_SLUG.items():
+        body += f'<div class="panel board"><h3>{E(board)}</h3>'
+        for sub in ["Biology", "Chemistry", "Physics", "Mathematics"]:
+            ps = sorted([p for p in papers if p["board"] == board and p["subject"] == sub],
+                        key=lambda p: (0 if p["chapter"].startswith("Chapter") else 1 if p["chapter"].startswith("Guess") else 2, p["chapter"], p["title"]))
+            if not ps:
+                continue
+            body += f'<h4><a href="{slug}-{sub.lower()}-practice-papers.html">{sub} →</a></h4><ul>'
+            for p in ps:
+                q = f' <a class="qz" href="../{p["quiz"]}">quiz</a>' if p.get("quiz") else ""
+                body += f'<li><a href="../{p["file"]}" target="_blank" rel="noopener">{E(p["chapter"])}: {E(p["title"])}</a>{q}</li>'
+            body += "</ul>"
+        body += "</div>"
+    body += "</div></div></section>"
+    plan = [("Week 1–2", "Finish any chapters you have not studied. Do the chapter test and quiz for each chapter as you go."),
+            ("Week 3", "Revise the first half of the syllabus with notes and the Important Questions guess paper (Sindh) or chapter tests (FBISE and Punjab)."),
+            ("Week 4", "Revise the second half of the syllabus in the same way. Redo every quiz until you score at least 80%."),
+            ("Week 5", "Sit Model Paper Set 1 under exam conditions. Mark it, list your weak topics and revise them."),
+            ("Week 6", "Sit Model Paper Set 2 and one or two real past papers. Final revision of definitions, formulas and diagrams.")]
+    body += '<section><div class="wrap"><h2>A 6-week revision plan before the exam</h2><table class="plan"><tr><th style="width:120px">When</th><th>What to do</th></tr>' + "".join(
+        f"<tr><td><b>{E(w)}</b></td><td>{E(t)}</td></tr>" for w, t in plan) + "</table></div></section>"
+    tips = ["Read the whole paper first and tick the questions you will attempt in Sections B and C.",
+            "Suggested timing for a 60-mark Sindh science paper (3 hours): MCQs about 15 minutes, Section B about 75 minutes (around 9 minutes per question), Section C about 75 minutes (around 18 minutes per question) and 15 minutes to check.",
+            "Answer exactly the number of questions asked. Extra answers do not earn extra marks.",
+            "Look at the marks in brackets: a 3-mark question usually needs three clear points.",
+            "Draw neat, labelled diagrams with a pencil wherever they help your answer.",
+            "In numericals, write the formula, put in the values with units, and give the final answer with its unit.",
+            "Never leave an MCQ blank.",
+            "Sleep well before the exam. A rested mind remembers more than a tired one."]
+    body += '<section><div class="wrap"><h2>Exam-day tips</h2><div class="panel"><ul class="tips">' + "".join(f"<li>{E(t)}</li>" for t in tips) + "</ul></div>"
+    body += '<p style="margin-top:18px">Studying Cambridge IGCSE or O Level instead? Go to the <a href="../index.html#exam-prep"><b>Exam Prep</b></a> section and choose your board.</p></div></section>'
+    return write("pages/class-9-study-guide.html", "Class 9 Study Guide: How to Prepare for FBISE, Punjab and Sindh Board Exams | Learn & Grow Academy",
+                 "A step-by-step Class 9 study guide: chapter tests, online quizzes, guess papers and full model papers for FBISE, Punjab and Sindh boards, with a 6-week revision plan and exam tips.",
+                 "Class 9 Study Guide", "Class 9 Study Guide: Start Here",
+                 "New here? Follow these steps to prepare for your Class 9 board exams with free chapter tests, quizzes, guess papers and full model papers.", body)
+
+
 def main():
     resources, papers, prev = load()
     os.makedirs(os.path.join(ROOT, "pages"), exist_ok=True)
@@ -197,7 +256,8 @@ def main():
 
     # sitemap
     today = datetime.date.today().isoformat()
-    urls = [("", "1.0")] + [("pages/index.html", "0.8")] + [(p, "0.8") for p, _, _ in made] + \
+    guide = build_guide(papers)
+    urls = [("", "1.0")] + [("pages/index.html", "0.8"), (guide, "0.9")] + [(p, "0.8") for p, _, _ in made] + \
            [("quiz/" + os.path.basename(q), "0.6") for q in quizzes]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
