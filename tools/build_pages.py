@@ -56,7 +56,7 @@ HEAD = """<!DOCTYPE html><html lang="en"><head>
   gtag('config', 'G-N8PBNEYY7B');
 </script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{site}{path}">
-<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{site}{path}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:url" content="{site}{path}"><meta property="og:image" content="{site}og-image.png"><meta property="og:site_name" content="Learn &amp; Grow Academy"><meta name="twitter:card" content="summary_large_image">{jsonld}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css"></head><body>
@@ -99,10 +99,71 @@ OFFICIAL = {"0610": "cambridge-igcse-biology-0610", "0620": "cambridge-igcse-che
             "4024": "cambridge-o-level-mathematics-d-4024"}
 
 
-def write(path, title, desc, crumb, h1, intro, body):
-    out = HEAD.format(title=E(title), desc=E(desc), site=SITE, path=path, crumb=E(crumb), h1=E(h1), intro=E(intro)) + body + FOOT
+def ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def write(path, title, desc, crumb, h1, intro, body, extra_ld=None):
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
+        {"@type": "ListItem", "position": 2, "name": "All pages", "item": SITE + "pages/index.html"},
+        {"@type": "ListItem", "position": 3, "name": crumb, "item": SITE + path}]}
+    j = ld(crumbs) + "".join(ld(x) for x in (extra_ld or []))
+    out = HEAD.format(title=E(title), desc=E(desc), site=SITE, path=path, crumb=E(crumb), h1=E(h1), intro=E(intro), jsonld=j) + body + FOOT
     open(os.path.join(ROOT, path), "w", encoding="utf-8").write(out)
     return path
+
+
+def matric_title(b, s, items):
+    if "Sindh" in b:
+        return f"Sindh Board Class 9 {s} Model Papers 2027, Guess Paper & Chapter Tests (BSEK) | Learn & Grow Academy"
+    short = "FBISE" if "FBISE" in b else "Punjab Board"
+    return f"{short} Class 9 {s} Chapter Tests, MCQs & Answer Keys (Free) | Learn & Grow Academy"
+
+
+def item_list(name, items):
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": name, "itemListElement": [
+        {"@type": "ListItem", "position": n, "item": {"@type": "LearningResource", "name": f'{p["course"]} – {p["chapter"]}: {p["title"]}',
+         "url": SITE + p["file"], "learningResourceType": "Practice paper", "isAccessibleForFree": True,
+         "educationalLevel": "Class 9" if "Class 9" in p["course"] else p["board"], "about": p["subject"],
+         "provider": {"@type": "EducationalOrganization", "name": "Learn & Grow Academy", "url": SITE}}}
+        for n, p in enumerate(items, 1)]}
+
+
+def build_landing(papers):
+    """Pages aimed at popular searches: Sindh model papers 2027, and all Class 9 online MCQ tests."""
+    out = []
+    sd = [p for p in papers if p["board"] == "Sindh Boards (BSEK)" and not p["chapter"].startswith("Chapter")]
+    sd.sort(key=lambda p: (["Biology", "Chemistry", "Physics", "Mathematics"].index(p["subject"]), p["chapter"].startswith("Full"), p["title"]))
+    body = '<section><div class="wrap">'
+    for sub in ["Biology", "Chemistry", "Physics", "Mathematics"]:
+        its = [p for p in sd if p["subject"] == sub]
+        if its:
+            body += f'<h2>Sindh Board Class 9 {sub}: Model Papers and Guess Paper 2027</h2><div class="grid">' + "".join(paper_card(p) for p in its) + "</div>"
+    body += ('<h2>About these papers</h2><div class="panel"><p>Each full model paper follows the BSEK SSC Part I (Class IX) pattern: 60 marks and 3 hours for Biology, Chemistry and Physics '
+             '(12 MCQs, any 8 of 13 short questions, any 4 of 6 descriptive questions), and 75 marks for Mathematics (15 MCQs, any 6 of 10 short questions, any 3 of 5 long questions). '
+             'Every paper has a full answer key and a free online MCQ quiz. These are practice papers written by Learn &amp; Grow Academy, not official board papers.</p>'
+             '<div class="btns"><a class="btn gold" href="class-9-study-guide.html">Class 9 study guide</a><a class="btn alt" href="https://www.bsek.edu.pk/uploads/p1.pdf" target="_blank" rel="noopener">Official BSEK model papers</a></div></div></div></section>')
+    out.append(write("pages/sindh-board-class-9-model-papers-2027.html",
+                     "Sindh Board Class 9 Model Papers 2027 with Answers (BSEK) – Biology, Chemistry, Physics, Maths | Learn & Grow Academy",
+                     "Free Sindh Board (BSEK Karachi) Class 9 model papers 2027 in the full exam pattern, plus important-question guess papers, with answer keys and online MCQ quizzes for Biology, Chemistry, Physics and Maths.",
+                     "Sindh Board Class 9 Model Papers 2027", "Sindh Board Class 9 Model Papers 2027",
+                     "Free full-syllabus model papers (Sets 1 and 2) and Important Questions 2027 guess papers for Sindh Board (BSEK) Class 9, with answer keys and online quizzes.",
+                     body, [item_list("Sindh Board Class 9 model papers 2027", sd)]))
+    mq = [p for p in papers if p.get("quiz") and p["board"] in ("FBISE (Federal Board)", "Punjab Boards (BISE)", "Sindh Boards (BSEK)")]
+    body = '<section><div class="wrap">'
+    for b in ["Sindh Boards (BSEK)", "FBISE (Federal Board)", "Punjab Boards (BISE)"]:
+        body += f'<h2>{E(b)} Class 9 MCQ Tests</h2><div class="links">'
+        for p in sorted([p for p in mq if p["board"] == b], key=lambda p: (["Biology", "Chemistry", "Physics", "Mathematics"].index(p["subject"]), p["chapter"])):
+            body += f'<a href="../{p["quiz"]}">{E(p["subject"])} – {E(p["chapter"])}: {E(p["title"])}</a>'
+        body += "</div>"
+    body += '<div class="panel" style="margin-top:22px"><p>Each test marks itself as you answer and explains the result at the end. Free, with no sign-up. For full written papers, see the <a href="class-9-study-guide.html"><b>Class 9 study guide</b></a>.</p></div></div></section>'
+    out.append(write("pages/class-9-online-mcq-tests.html",
+                     "Class 9 Online MCQ Tests – Biology, Chemistry, Physics, Maths (Sindh, FBISE, Punjab) | Learn & Grow Academy",
+                     "Free Class 9 online MCQ tests that mark themselves: chapter-wise and full-syllabus quizzes for Sindh Board, FBISE and Punjab Board Biology, Chemistry, Physics and Mathematics.",
+                     "Class 9 Online MCQ Tests", "Class 9 Online MCQ Tests",
+                     "Self-marking MCQ quizzes for every Class 9 chapter test, guess paper and model paper on this site, for Sindh, FBISE and Punjab boards.", body))
+    return out
 
 
 BOARD_SLUG = {"FBISE (Federal Board)": "fbise-federal-board", "Punjab Boards (BISE)": "punjab-boards-bise", "Sindh Boards (BSEK)": "sindh-boards-bsek"}
@@ -157,11 +218,18 @@ def build_guide(papers):
             "Never leave an MCQ blank.",
             "Sleep well before the exam. A rested mind remembers more than a tired one."]
     body += '<section><div class="wrap"><h2>Exam-day tips</h2><div class="panel"><ul class="tips">' + "".join(f"<li>{E(t)}</li>" for t in tips) + "</ul></div>"
+    faqs = [("Are these papers and quizzes free?", "Yes. Every worksheet, practice paper, model paper and online quiz on Learn & Grow Academy is free to download, print and use, with no sign-up."),
+            ("Are these official board papers?", "No. They are practice papers written by Learn & Grow Academy in the pattern of each board's official model papers. Links to official model papers and syllabuses are given on the Exam Prep page."),
+            ("What is the BSEK Class 9 paper pattern?", "For Biology, Chemistry and Physics: 60 marks in 3 hours, with 12 MCQs, any 8 of 13 short questions (3 marks each) and any 4 of 6 descriptive questions (6 marks each). Mathematics has 75 marks: 15 MCQs, any 6 of 10 short questions and any 3 of 5 long questions."),
+            ("Do the papers have answers?", "Yes. Every chapter test, guess paper and model paper has an answer key or marking points at the end, and every MCQ section also has a self-marking online quiz."),
+            ("Which boards are covered?", "Class 9 papers are available for Sindh Boards (BSEK), FBISE (Federal Board) and Punjab Boards, along with Cambridge IGCSE and O Level practice papers.")]
+    body += '<h2 style="margin-top:28px">Frequently asked questions</h2><div class="panel">' + "".join(f"<h3 style='font-size:16px;margin:12px 0 4px'>{E(q)}</h3><p style='margin:0 0 6px'>{E(a)}</p>" for q, a in faqs) + "</div>"
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
     body += '<p style="margin-top:18px">Studying Cambridge IGCSE or O Level instead? Go to the <a href="../index.html#exam-prep"><b>Exam Prep</b></a> section and choose your board.</p></div></section>'
     return write("pages/class-9-study-guide.html", "Class 9 Study Guide: How to Prepare for FBISE, Punjab and Sindh Board Exams | Learn & Grow Academy",
                  "A step-by-step Class 9 study guide: chapter tests, online quizzes, guess papers and full model papers for FBISE, Punjab and Sindh boards, with a 6-week revision plan and exam tips.",
                  "Class 9 Study Guide", "Class 9 Study Guide: Start Here",
-                 "New here? Follow these steps to prepare for your Class 9 board exams with free chapter tests, quizzes, guess papers and full model papers.", body)
+                 "New here? Follow these steps to prepare for your Class 9 board exams with free chapter tests, quizzes, guess papers and full model papers.", body, [faq_ld])
 
 
 def main():
@@ -220,8 +288,12 @@ def main():
                  f'with links to Cambridge and revision sites.</p><div class="btns"><a class="btn gold" href="../index.html#exam-prep">Open the past paper finder</a>'
                  f'<a class="btn alt" href="https://www.cambridgeinternational.org/programmes-and-qualifications/{OFFICIAL.get(code, "")}/past-papers/" target="_blank" rel="noopener">Official Cambridge past papers</a></div></div></div></section>')
         made.append((write(f"pages/{slug(b.replace('Cambridge ', ''))}-{slug(s)}-practice-papers.html",
-                           (f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy" if m else f"{short} Class 9 {s} Chapter Tests with Answer Keys | Learn & Grow Academy"), intro,
-                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"{b} Class 9 {s} Practice Papers"), intro, body), f"{short} {s} practice papers", "Exam preparation"))
+                           (f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy" if m else matric_title(b, s, items)), intro,
+                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"{b} Class 9 {s} Practice Papers"), intro, body,
+                           [item_list(f"{b} {s} practice papers", items)]), f"{short} {s} practice papers", "Exam preparation"))
+
+    for lp, lab in zip(build_landing(papers), ["Sindh Board Class 9 model papers 2027", "Class 9 online MCQ tests"]):
+        made.append((lp, lab, "Exam preparation"))
 
     # directory page
     groups = {}
