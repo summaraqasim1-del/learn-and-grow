@@ -43,6 +43,9 @@ def load():
     return data["resources"], data["examPapers"], prev
 
 
+SUBJ = ["Biology", "Chemistry", "Physics", "Mathematics", "Computer Science"]
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("–", "-").replace("&", "and")).strip("-")
 
@@ -134,9 +137,9 @@ def build_landing(papers):
     """Pages aimed at popular searches: Sindh model papers 2027, and all Class 9 online MCQ tests."""
     out = []
     sd = [p for p in papers if p["board"] == "Sindh Boards (BSEK)" and not p["chapter"].startswith("Chapter")]
-    sd.sort(key=lambda p: (["Biology", "Chemistry", "Physics", "Mathematics"].index(p["subject"]), p["chapter"].startswith("Full"), p["title"]))
+    sd.sort(key=lambda p: (SUBJ.index(p["subject"]), p["chapter"].startswith("Full"), p["title"]))
     body = '<section><div class="wrap">'
-    for sub in ["Biology", "Chemistry", "Physics", "Mathematics"]:
+    for sub in SUBJ:
         its = [p for p in sd if p["subject"] == sub]
         if its:
             body += f'<h2>Sindh Board Class 9 {sub}: Model Papers and Guess Paper 2027</h2><div class="grid">' + "".join(paper_card(p) for p in its) + "</div>"
@@ -145,7 +148,7 @@ def build_landing(papers):
              'Every paper has a full answer key and a free online MCQ quiz. These are practice papers written by Learn &amp; Grow Academy, not official board papers.</p>'
              '<div class="btns"><a class="btn gold" href="class-9-study-guide.html">Class 9 study guide</a><a class="btn alt" href="https://www.bsek.edu.pk/uploads/p1.pdf" target="_blank" rel="noopener">Official BSEK model papers</a></div></div></div></section>')
     out.append(write("pages/sindh-board-class-9-model-papers-2027.html",
-                     "Sindh Board Class 9 Model Papers 2027 with Answers (BSEK) – Biology, Chemistry, Physics, Maths | Learn & Grow Academy",
+                     "Sindh Board Class 9 Model Papers 2027 with Answers (BSEK) – Biology, Chemistry, Physics, Maths, Computer | Learn & Grow Academy",
                      "Free Sindh Board (BSEK Karachi) Class 9 model papers 2027 in the full exam pattern, plus important-question guess papers, with answer keys and online MCQ quizzes for Biology, Chemistry, Physics and Maths.",
                      "Sindh Board Class 9 Model Papers 2027", "Sindh Board Class 9 Model Papers 2027",
                      "Free full-syllabus model papers (Sets 1 and 2) and Important Questions 2027 guess papers for Sindh Board (BSEK) Class 9, with answer keys and online quizzes.",
@@ -154,7 +157,7 @@ def build_landing(papers):
     body = '<section><div class="wrap">'
     for b in ["Sindh Boards (BSEK)", "FBISE (Federal Board)", "Punjab Boards (BISE)"]:
         body += f'<h2>{E(b)} Class 9 MCQ Tests</h2><div class="links">'
-        for p in sorted([p for p in mq if p["board"] == b], key=lambda p: (["Biology", "Chemistry", "Physics", "Mathematics"].index(p["subject"]), p["chapter"])):
+        for p in sorted([p for p in mq if p["board"] == b], key=lambda p: (SUBJ.index(p["subject"]), p["chapter"])):
             body += f'<a href="../{p["quiz"]}">{E(p["subject"])} – {E(p["chapter"])}: {E(p["title"])}</a>'
         body += "</div>"
     body += '<div class="panel" style="margin-top:22px"><p>Each test marks itself as you answer and explains the result at the end. Free, with no sign-up. For full written papers, see the <a href="class-9-study-guide.html"><b>Class 9 study guide</b></a>.</p></div></div></section>'
@@ -190,12 +193,12 @@ def build_guide(papers):
     body += '<section><div class="wrap"><h2>Choose your board</h2><div class="boards">'
     for board, slug in BOARD_SLUG.items():
         body += f'<div class="panel board"><h3>{E(board)}</h3>'
-        for sub in ["Biology", "Chemistry", "Physics", "Mathematics"]:
+        for sub in SUBJ:
             ps = sorted([p for p in papers if p["board"] == board and p["subject"] == sub],
                         key=lambda p: (0 if p["chapter"].startswith("Chapter") else 1 if p["chapter"].startswith("Guess") else 2, p["chapter"], p["title"]))
             if not ps:
                 continue
-            body += f'<h4><a href="{slug}-{sub.lower()}-practice-papers.html">{sub} →</a></h4><ul>'
+            body += f'<h4><a href="{slug}-{sub.lower().replace(' ', '-')}-practice-papers.html">{sub} →</a></h4><ul>'
             for p in ps:
                 q = f' <a class="qz" href="../{p["quiz"]}">quiz</a>' if p.get("quiz") else ""
                 body += f'<li><a href="../{p["file"]}" target="_blank" rel="noopener">{E(p["chapter"])}: {E(p["title"])}</a>{q}</li>'
