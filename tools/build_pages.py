@@ -117,11 +117,20 @@ def write(path, title, desc, crumb, h1, intro, body, extra_ld=None):
     return path
 
 
+BOARD_SHORT = {"Sindh Boards (BSEK)": "Sindh Board", "FBISE (Federal Board)": "FBISE", "Punjab Boards (BISE)": "Punjab Board"}
+
+
 def matric_title(b, s, items):
-    if "Sindh" in b:
-        return f"Sindh Board Class 9 {s} Model Papers 2027, Guess Paper & Chapter Tests (BSEK) | Learn & Grow Academy"
-    short = "FBISE" if "FBISE" in b else "Punjab Board"
-    return f"{short} Class 9 {s} Chapter Tests, MCQs & Answer Keys (Free) | Learn & Grow Academy"
+    kinds = "Model Papers, Important Questions & MCQs" if any(p["chapter"].startswith("Guess") for p in items) else "Model Paper, Chapter Wise MCQs & Tests"
+    return f"9th Class {s} {BOARD_SHORT[b]} 2027: {kinds} | Learn & Grow Academy"
+
+
+def matric_desc(b, s, items):
+    n_ch = sum(p["chapter"].startswith("Chapter") for p in items)
+    n_mp = sum(p["chapter"].startswith("Full") for p in items)
+    guess = ", important questions (guess paper)" if any(p["chapter"].startswith("Guess") for p in items) else ""
+    return (f"Free 9th class {s} (Matric Part 1) for {BOARD_SHORT[b]} 2027: {n_ch} chapter wise tests, MCQs online tests{guess} "
+            f"and {n_mp} full model paper{'s' if n_mp != 1 else ''}, all with answers.")
 
 
 def item_list(name, items):
@@ -131,6 +140,47 @@ def item_list(name, items):
          "educationalLevel": "Class 9" if "Class 9" in p["course"] else p["board"], "about": p["subject"],
          "provider": {"@type": "EducationalOrganization", "name": "Learn & Grow Academy", "url": SITE}}}
         for n, p in enumerate(items, 1)]}
+
+
+def seo_quizzes(papers):
+    """Give every Class 9 quiz page a title and description in the words students search with."""
+    n = 0
+    boards, chaps = {}, {}
+    for p in papers:
+        if p.get("quiz") and p["board"] in BOARD_SHORT:
+            boards.setdefault(p["quiz"], []).append(BOARD_SHORT[p["board"]])
+            chaps.setdefault(p["quiz"], set()).add(p["chapter"])
+    for p in papers:
+        b = BOARD_SHORT.get(p["board"])
+        if b and p.get("quiz"):
+            bs = sorted(set(boards[p["quiz"]]), key=["Sindh Board", "FBISE", "Punjab Board"].index)
+            b = bs[0] if len(bs) == 1 else (" and ".join(bs) if len(bs) == 2 else "Sindh, FBISE and Punjab Board")
+        q = p.get("quiz")
+        if not b or not q or not os.path.exists(os.path.join(ROOT, q)):
+            continue
+        path = os.path.join(ROOT, q)
+        h = open(path, encoding="utf-8").read()
+        m = re.search(r"Free self-marking (\d+)-question", h) or re.search(r"Free 9th class .*? (\d+) MCQs", h)
+        k = m.group(1) if m else "12"
+        s, ch, t = p["subject"], p["chapter"], p["title"]
+        if ch.startswith("Chapter"):
+            ch = ch if len(chaps[q]) == 1 else "Chapter Wise"
+            title = f"9th Class {s} {ch} MCQs Online Test – {t} ({b} 2027)"
+            desc = f"Free 9th class {s} {ch if ch != 'Chapter Wise' else 'chapter wise'} ({t}) MCQs online test with answers for {b}, Matric Part 1. {k} MCQs, instant score, plus a printable chapter test."
+        elif ch.startswith("Guess"):
+            title = f"9th Class {s} Important MCQs 2027 – {b} Guess Paper Online Test"
+            desc = f"Free 9th class {s} important MCQs 2027 for {b} (Matric Part 1): {k} MCQs from the guess paper, with answers and instant score."
+        else:
+            sm = re.search(r"Set (\d+)", t)
+            title = f"9th Class {s} MCQs Online Test – {b} Model Paper 2027 Set {sm.group(1) if sm else 1}"
+            desc = f"Free 9th class {s} full syllabus MCQs online test for {b} 2027 (Matric Part 1): {k} MCQs from model paper set {sm.group(1) if sm else 1}, with answers and instant score."
+        title = E(title + " | Learn & Grow Academy"); desc = E(desc)
+        h = re.sub(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", h, count=1, flags=re.S)
+        h = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{desc}">', h, count=1)
+        h = re.sub(r'<meta property="og:title" content="[^"]*">', lambda _: f'<meta property="og:title" content="{title}">', h, count=1)
+        h = re.sub(r'<meta property="og:description" content="[^"]*">', lambda _: f'<meta property="og:description" content="{desc}">', h, count=1)
+        open(path, "w", encoding="utf-8").write(h); n += 1
+    return n
 
 
 def build_landing(papers):
@@ -148,8 +198,8 @@ def build_landing(papers):
              'Every paper has a full answer key and a free online MCQ quiz. These are practice papers written by Learn &amp; Grow Academy, not official board papers.</p>'
              '<div class="btns"><a class="btn gold" href="class-9-study-guide.html">Class 9 study guide</a><a class="btn alt" href="https://www.bsek.edu.pk/uploads/p1.pdf" target="_blank" rel="noopener">Official BSEK model papers</a></div></div></div></section>')
     out.append(write("pages/sindh-board-class-9-model-papers-2027.html",
-                     "Sindh Board Class 9 Model Papers 2027 with Answers (BSEK) – Biology, Chemistry, Physics, Maths, Computer | Learn & Grow Academy",
-                     "Free Sindh Board (BSEK Karachi) Class 9 model papers 2027 in the full exam pattern, plus important-question guess papers, with answer keys and online MCQ quizzes for Biology, Chemistry, Physics and Maths.",
+                     "Sindh Board 9th Class Model Papers 2027 with Answers (BSEK Matric Part 1) – All Subjects | Learn & Grow Academy",
+                     "Free Sindh Board 9th class model papers 2027 (BSEK Karachi, Matric Part 1) in the full exam pattern, plus guess papers, with answers and MCQ tests for Biology, Chemistry, Physics, Maths and Computer.",
                      "Sindh Board Class 9 Model Papers 2027", "Sindh Board Class 9 Model Papers 2027",
                      "Free full-syllabus model papers (Sets 1 and 2) and Important Questions 2027 guess papers for Sindh Board (BSEK) Class 9, with answer keys and online quizzes.",
                      body, [item_list("Sindh Board Class 9 model papers 2027", sd)]))
@@ -162,10 +212,27 @@ def build_landing(papers):
         body += "</div>"
     body += '<div class="panel" style="margin-top:22px"><p>Each test marks itself as you answer and explains the result at the end. Free, with no sign-up. For full written papers, see the <a href="class-9-study-guide.html"><b>Class 9 study guide</b></a>.</p></div></div></section>'
     out.append(write("pages/class-9-online-mcq-tests.html",
-                     "Class 9 Online MCQ Tests – Biology, Chemistry, Physics, Maths (Sindh, FBISE, Punjab) | Learn & Grow Academy",
-                     "Free Class 9 online MCQ tests that mark themselves: chapter-wise and full-syllabus quizzes for Sindh Board, FBISE and Punjab Board Biology, Chemistry, Physics and Mathematics.",
-                     "Class 9 Online MCQ Tests", "Class 9 Online MCQ Tests",
+                     "9th Class MCQs Online Test Chapter Wise 2027 – Sindh, FBISE, Punjab Board | Learn & Grow Academy",
+                     "Free 9th class chapter wise MCQs online tests with answers for Sindh Board, FBISE and Punjab Board: Biology, Chemistry, Physics, Maths and Computer. Instant score, no sign-up.",
+                     "9th Class MCQs Online Test", "9th Class MCQs Online Tests (Chapter Wise)",
                      "Self-marking MCQ quizzes for every Class 9 chapter test, guess paper and model paper on this site, for Sindh, FBISE and Punjab boards.", body))
+    sg = [p for p in papers if p["board"] == "Sindh Boards (BSEK)"]
+    body = '<section><div class="wrap"><div class="panel"><p>Important questions for the 2027 Sindh Board (BSEK) 9th class exams: a guess paper for each science subject and Maths, '
+    body += 'chapter wise tests with answers, and MCQs online tests. Written by Learn &amp; Grow Academy from the syllabus and past exam patterns, not leaked or official questions.</p></div>'
+    for sub in SUBJ:
+        g = [p for p in sg if p["subject"] == sub and p["chapter"].startswith("Guess")]
+        c = sorted([p for p in sg if p["subject"] == sub and p["chapter"].startswith("Chapter")], key=lambda p: p["chapter"])
+        if not (g or c):
+            continue
+        body += f'<h2>9th Class {sub} Important Questions 2027 (Sindh Board)</h2><div class="grid">' + "".join(paper_card(p) for p in g + c) + "</div>"
+    body += ('<div class="panel" style="margin-top:22px"><p>Finished the important questions? Try a <a href="sindh-board-class-9-model-papers-2027.html"><b>full model paper</b></a> '
+             'or the <a href="class-9-online-mcq-tests.html"><b>MCQs online tests</b></a>.</p></div></div></section>')
+    out.append(write("pages/sindh-board-9th-class-important-questions-2027.html",
+                     "9th Class Important Questions 2027 Sindh Board – Guess Papers with Answers | Learn & Grow Academy",
+                     "Free 9th class important questions 2027 for Sindh Board (BSEK, Matric Part 1): guess papers and chapter wise tests with answers for Biology, Chemistry, Physics, Maths and Computer.",
+                     "9th Class Important Questions 2027 (Sindh Board)", "9th Class Important Questions 2027 – Sindh Board",
+                     "Guess papers and chapter wise important questions with full answers for Sindh Board 9th class (Matric Part 1) students.",
+                     body, [item_list("Sindh Board 9th class important questions 2027", [p for p in sg if not p["chapter"].startswith("Full")])]))
     return out
 
 
@@ -291,11 +358,12 @@ def main():
                  f'with links to Cambridge and revision sites.</p><div class="btns"><a class="btn gold" href="../index.html#exam-prep">Open the past paper finder</a>'
                  f'<a class="btn alt" href="https://www.cambridgeinternational.org/programmes-and-qualifications/{OFFICIAL.get(code, "")}/past-papers/" target="_blank" rel="noopener">Official Cambridge past papers</a></div></div></div></section>')
         made.append((write(f"pages/{slug(b.replace('Cambridge ', ''))}-{slug(s)}-practice-papers.html",
-                           (f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy" if m else matric_title(b, s, items)), intro,
-                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"{b} Class 9 {s} Practice Papers"), intro, body,
+                           (f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy" if m else matric_title(b, s, items)), (intro if m else matric_desc(b, s, items)),
+                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"9th Class {s} – {BOARD_SHORT[b]} Papers, MCQs and Answers"),
+                           (intro if m else matric_desc(b, s, items) + f" Chapters: {chapters}."), body,
                            [item_list(f"{b} {s} practice papers", items)]), f"{short} {s} practice papers", "Exam preparation"))
 
-    for lp, lab in zip(build_landing(papers), ["Sindh Board Class 9 model papers 2027", "Class 9 online MCQ tests"]):
+    for lp, lab in zip(build_landing(papers), ["Sindh Board 9th class model papers 2027", "9th class MCQs online tests", "Sindh Board 9th class important questions 2027"]):
         made.append((lp, lab, "Exam preparation"))
 
     # directory page
@@ -331,6 +399,7 @@ def main():
 
     # sitemap
     today = datetime.date.today().isoformat()
+    print('quiz pages updated:', seo_quizzes(papers))
     guide = build_guide(papers)
     urls = [("", "1.0")] + [("pages/index.html", "0.8"), (guide, "0.9")] + [(p, "0.8") for p, _, _ in made] + \
            [("quiz/" + os.path.basename(q), "0.6") for q in quizzes]
