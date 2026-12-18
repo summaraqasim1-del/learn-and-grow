@@ -1,0 +1,7032 @@
+[
+{
+"subject": "Biology",
+"title": "The Science of Biology",
+"boards": [
+[
+"FBISE (Federal Board)",
+1
+],
+[
+"Punjab Boards (BISE)",
+1
+]
+],
+"topics": [
+"1.1 Biology and its branches",
+"1.2 Relation of biology with other sciences",
+"1.3 Careers in biology",
+"1.4 Quranic instructions about the study of life",
+"1.5 Science as a collaborative field",
+"1.6 Scientific method",
+"1.7 Theory, law and principle",
+"1.8 Malaria – an example of the scientific method"
+],
+"mcq": [
+{
+"stem": "The scientific study of living organisms is called:",
+"opts": [
+"biology",
+"chemistry",
+"ecology",
+"physics"
+],
+"ans": "A"
+},
+{
+"stem": "The study of the internal structure of organisms is called:",
+"opts": [
+"morphology",
+"anatomy",
+"physiology",
+"taxonomy"
+],
+"ans": "B"
+},
+{
+"stem": "The branch of biology that deals with the classification and naming of organisms is:",
+"opts": [
+"genetics",
+"histology",
+"taxonomy",
+"embryology"
+],
+"ans": "C"
+},
+{
+"stem": "The study of tissues is called:",
+"opts": [
+"cytology",
+"ecology",
+"physiology",
+"histology"
+],
+"ans": "D"
+},
+{
+"stem": "The study of the structure and function of cells is called:",
+"opts": [
+"cytology",
+"anatomy",
+"palaeontology",
+"immunology"
+],
+"ans": "A"
+},
+{
+"stem": "The study of how the parts of living organisms work is called:",
+"opts": [
+"anatomy",
+"physiology",
+"morphology",
+"palaeontology"
+],
+"ans": "B"
+},
+{
+"stem": "The study of the relationships between organisms and their environment is:",
+"opts": [
+"genetics",
+"anatomy",
+"ecology",
+"zoology"
+],
+"ans": "C"
+},
+{
+"stem": "Microbiology is the study of:",
+"opts": [
+"plants",
+"animals",
+"fossils",
+"microorganisms"
+],
+"ans": "D"
+},
+{
+"stem": "Biochemistry links biology with:",
+"opts": [
+"chemistry",
+"physics",
+"mathematics",
+"geography"
+],
+"ans": "A"
+},
+{
+"stem": "Using living organisms or their processes to make useful products is called:",
+"opts": [
+"biophysics",
+"biotechnology",
+"bioinformatics",
+"biogeography"
+],
+"ans": "B"
+},
+{
+"stem": "The study of fossils is called:",
+"opts": [
+"ecology",
+"histology",
+"palaeontology",
+"taxonomy"
+],
+"ans": "C"
+},
+{
+"stem": "The study of inheritance (how characteristics are passed from parents to offspring) is:",
+"opts": [
+"ecology",
+"anatomy",
+"immunology",
+"genetics"
+],
+"ans": "D"
+},
+{
+"stem": "What is the first step of the scientific method?",
+"opts": [
+"recognising a biological problem",
+"formulating a hypothesis",
+"drawing deductions",
+"performing experiments"
+],
+"ans": "A"
+},
+{
+"stem": "A hypothesis is:",
+"opts": [
+"a proven law of nature",
+"a tentative explanation of observations that can be tested",
+"the final result of an experiment",
+"a list of observations"
+],
+"ans": "B"
+},
+{
+"stem": "A deduction in the scientific method is:",
+"opts": [
+"a law that has been proved",
+"an observation made with the senses",
+"a logical consequence of the hypothesis, often an 'if … then' statement",
+"the final conclusion"
+],
+"ans": "C"
+},
+{
+"stem": "In an experiment, the group that is NOT given the treatment being tested is the:",
+"opts": [
+"experimental group",
+"variable",
+"hypothesis",
+"control group"
+],
+"ans": "D"
+},
+{
+"stem": "A hypothesis that is supported by many experiments over a long time becomes a:",
+"opts": [
+"theory",
+"deduction",
+"observation",
+"problem"
+],
+"ans": "A"
+},
+{
+"stem": "A theory that is tested again and again and accepted as universally true becomes a:",
+"opts": [
+"hypothesis",
+"law or principle",
+"deduction",
+"question"
+],
+"ans": "B"
+},
+{
+"stem": "Which is a quantitative observation?",
+"opts": [
+"The leaves are green.",
+"The plant is 25 cm tall.",
+"The flower smells sweet.",
+"The fruit tastes sour."
+],
+"ans": "B"
+},
+{
+"stem": "Malaria is caused by:",
+"opts": [
+"a bacterium",
+"a virus",
+"<i>Plasmodium</i>, a protozoan parasite",
+"a fungus"
+],
+"ans": "C"
+},
+{
+"stem": "Malaria is spread from person to person by the:",
+"opts": [
+"housefly",
+"male <i>Culex</i> mosquito",
+"cockroach",
+"female <i>Anopheles</i> mosquito"
+],
+"ans": "D"
+},
+{
+"stem": "Which scientist showed that <i>Plasmodium</i> is carried by the <i>Anopheles</i> mosquito?",
+"opts": [
+"Ronald Ross",
+"Louis Pasteur",
+"Robert Hooke",
+"Charles Darwin"
+],
+"ans": "A"
+},
+{
+"stem": "The Holy Quran tells us that every living thing was made from:",
+"opts": [
+"clay",
+"water",
+"fire",
+"light"
+],
+"ans": "B"
+},
+{
+"stem": "A biologist who diagnoses and treats diseases of animals works in:",
+"opts": [
+"pharmacy",
+"forestry",
+"veterinary medicine",
+"horticulture"
+],
+"ans": "C"
+}
+],
+"short": [
+[
+"Define biology and name its three major fields.",
+"Biology is the scientific study of living organisms (life); botany (plants), zoology (animals), microbiology (microorganisms)."
+],
+[
+"Differentiate between anatomy and physiology.",
+"Anatomy: study of the internal structure of organisms; physiology: study of the functions of the body parts / how organisms work."
+],
+[
+"What is biotechnology? Give one example.",
+"Use of living organisms or biological processes to make useful products; e.g. insulin made by bacteria, yoghurt/cheese, genetically modified crops."
+],
+[
+"How is biology related to physics?",
+"Biophysics applies the laws and methods of physics to living things; e.g. movement of bones and muscles as levers, nerve impulses, use of microscopes, X-rays or ultrasound."
+],
+[
+"Name two careers in biology and state what each professional does.",
+"Any two, e.g. doctor (diagnoses and treats patients); agriculturist (improves crops and livestock); forester (manages forests); fisheries officer; biotechnologist; veterinarian."
+],
+[
+"What is meant by 'science is a collaborative field'?",
+"Scientists from different fields and countries share knowledge and work together to solve problems; e.g. developing vaccines, the Human Genome Project."
+],
+[
+"Differentiate between a hypothesis and a theory.",
+"Hypothesis: a tentative, testable explanation of observations; theory: a hypothesis supported by repeated experiments and evidence over time."
+],
+[
+"What are the control group and the experimental group in an experiment?",
+"Experimental group receives the factor being tested; control group does not; results are compared to test the hypothesis."
+]
+],
+"long": [
+[
+[
+"Describe the steps of the scientific method.",
+"Recognition of a biological problem; observations (qualitative and quantitative); formulating a hypothesis; making deductions ('if … then'); experiments with control and experimental groups; results / conclusion — hypothesis accepted or rejected (any five, 1 each)."
+],
+[
+"Differentiate between a theory and a law (principle). Give one example.",
+"Theory: well-tested hypothesis explaining observations, may be modified; law/principle: a theory confirmed repeatedly and accepted as universally true; example e.g. cell theory (theory), Mendel's law of segregation / law of conservation of mass (law)."
+]
+],
+[
+[
+"Explain how the scientific method was used to find the cause and spread of malaria.",
+"Observation: malaria common in marshy/swampy areas, bad air thought to cause it; Laveran observed Plasmodium in blood of patients → hypothesis Plasmodium causes malaria; mosquitoes common in such areas → hypothesis mosquitoes spread it; Ronald Ross experiments with birds/mosquitoes found Plasmodium in Anopheles mosquito; conclusion: Plasmodium causes malaria and female Anopheles transmits it."
+],
+[
+"Explain how biology is related to chemistry and to mathematics.",
+"Chemistry: biochemistry — chemical reactions in cells, biomolecules, enzymes; mathematics: biostatistics / biomathematics — analysing data, graphs, averages, population studies."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Introduction to Biology",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+1
+]
+],
+"topics": [
+"Biology and its branches",
+"Relationship of biology with other sciences",
+"Quranic instructions and Muslim scientists",
+"Careers in biology",
+"Levels of organisation",
+"Cellular organisation"
+],
+"mcq": [
+{
+"stem": "The word 'biology' comes from the Greek words <i>bios</i> and <i>logos</i>, meaning:",
+"opts": [
+"study of life",
+"study of plants",
+"study of cells",
+"study of animals"
+],
+"ans": "A"
+},
+{
+"stem": "The study of the form and structure of organisms is called:",
+"opts": [
+"physiology",
+"morphology",
+"genetics",
+"ecology"
+],
+"ans": "B"
+},
+{
+"stem": "The study of the development of an embryo is called:",
+"opts": [
+"taxonomy",
+"histology",
+"embryology",
+"cytology"
+],
+"ans": "C"
+},
+{
+"stem": "Abdul Malik Asmai is known as the first Muslim scientist who studied:",
+"opts": [
+"plants",
+"chemicals",
+"stars",
+"animals"
+],
+"ans": "D"
+},
+{
+"stem": "Bu Ali Sina (Avicenna) wrote the famous medical book:",
+"opts": [
+"Al-Qanun fi al-Tibb",
+"Kitab-ul-Hayawan",
+"Al-Ibil",
+"Al-Khail"
+],
+"ans": "A"
+},
+{
+"stem": "The basic unit of life is the:",
+"opts": [
+"atom",
+"cell",
+"tissue",
+"organ"
+],
+"ans": "B"
+},
+{
+"stem": "Which level of organisation comes immediately after 'tissue'?",
+"opts": [
+"cell",
+"organism",
+"organ",
+"population"
+],
+"ans": "C"
+},
+{
+"stem": "A group of organisms of the same species living in the same area is a:",
+"opts": [
+"community",
+"ecosystem",
+"biosphere",
+"population"
+],
+"ans": "D"
+},
+{
+"stem": "All the populations of different species living together in an area form a:",
+"opts": [
+"community",
+"species",
+"organ system",
+"biome"
+],
+"ans": "A"
+},
+{
+"stem": "The part of the Earth where life exists is called the:",
+"opts": [
+"atmosphere",
+"biosphere",
+"lithosphere",
+"hydrosphere"
+],
+"ans": "B"
+},
+{
+"stem": "Which is a unicellular organism?",
+"opts": [
+"frog",
+"mustard plant",
+"<i>Amoeba</i>",
+"mushroom"
+],
+"ans": "C"
+},
+{
+"stem": "<i>Volvox</i> is an example of:",
+"opts": [
+"unicellular organisation",
+"multicellular organisation",
+"tissue organisation",
+"colonial organisation"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define biology. Name its three major divisions.",
+"Scientific study of life / living organisms; botany (plants), zoology (animals), microbiology (microorganisms)."
+],
+[
+"Differentiate between morphology and anatomy.",
+"Morphology: study of the form and structure of organisms; anatomy: study of internal structure, usually by dissection."
+],
+[
+"How is biology related to physics, chemistry and economics?",
+"Biophysics: physics applied to living things (e.g. movement, nerve impulses); biochemistry: chemistry of living things; bioeconomics: economic aspects of living things, e.g. cost and profit of crops."
+],
+[
+"Name three Muslim scientists and state one contribution of each to biology.",
+"Jabir bin Hayyan: wrote books on plants and animals, introduced the experimental method; Abdul Malik Asmai: first Muslim zoologist, wrote books on horses, camels, sheep and wild animals; Bu Ali Sina: father of medicine, wrote Al-Qanun fi al-Tibb."
+],
+[
+"What is a population? How is it different from a community?",
+"Population: organisms of one species living in the same area; community: all the populations of different species living together in an area."
+],
+[
+"Differentiate between unicellular, colonial and multicellular organisation. Give one example of each.",
+"Unicellular: one cell does all functions, e.g. Amoeba; colonial: many similar cells living together without division of labour, e.g. Volvox; multicellular: many cells with division of labour, e.g. frog / mustard plant."
+]
+],
+"long": [
+[
+[
+"Describe the levels of organisation of life from subatomic particles to the biosphere.",
+"Subatomic and atomic level; molecular level (micro- and macromolecules); organelle and cell level; tissue level; organ and organ system level; individual (organism) level; population level; community level; biosphere — 1 mark for each correctly described pair of levels in the right order (max 6)."
+]
+],
+[
+[
+"Describe any four careers related to biology.",
+"Any four, 1 each: medicine, dentistry, veterinary medicine, pharmacy, agriculture, horticulture, forestry, fisheries, farming, biotechnology, environmental science."
+],
+[
+"Write two instructions of the Holy Quran about the creation and study of living things.",
+"Any two, e.g. every living thing was made from water (Al-Anbiya 21:30); human beings were created from clay; reflect on how animals such as the camel were created (Al-Ghashiyah 88:17)."
+]
+],
+[
+[
+"Describe the relationship of biology with chemistry, physics, geography and mathematics.",
+"Biochemistry: chemical processes in living things; biophysics: physical laws in living systems; biogeography: distribution of organisms on Earth; biometry / biostatistics: mathematics and statistics used to analyse biological data — 1 each."
+],
+[
+"Define palaeontology and biotechnology.",
+"Palaeontology: study of fossils; biotechnology: use of living organisms or their processes to make useful products."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Solving a Biological Problem",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+2
+]
+],
+"topics": [
+"The biological method",
+"Observations: qualitative and quantitative",
+"Hypothesis, deductions and experiments",
+"Control and experimental groups",
+"Theory, law and principle",
+"Malaria: an example of the biological method",
+"Data organisation and the use of mathematics in biology"
+],
+"mcq": [
+{
+"stem": "The first step in solving a biological problem is:",
+"opts": [
+"observation",
+"hypothesis",
+"deduction",
+"experiment"
+],
+"ans": "A"
+},
+{
+"stem": "A tentative explanation of observations is called a:",
+"opts": [
+"theory",
+"hypothesis",
+"law",
+"result"
+],
+"ans": "B"
+},
+{
+"stem": "The logical consequences drawn from a hypothesis are called:",
+"opts": [
+"observations",
+"results",
+"deductions",
+"theories"
+],
+"ans": "C"
+},
+{
+"stem": "A deduction is usually written as an:",
+"opts": [
+"observation",
+"law",
+"experiment",
+"'if–then' statement"
+],
+"ans": "D"
+},
+{
+"stem": "Malaria is caused by:",
+"opts": [
+"<i>Plasmodium</i>",
+"a virus",
+"a bacterium",
+"the <i>Anopheles</i> mosquito"
+],
+"ans": "A"
+},
+{
+"stem": "Malaria is spread from person to person by the:",
+"opts": [
+"male <i>Anopheles</i> mosquito",
+"female <i>Anopheles</i> mosquito",
+"<i>Culex</i> mosquito",
+"housefly"
+],
+"ans": "B"
+},
+{
+"stem": "<i>Plasmodium</i> was first seen in the blood of malaria patients by:",
+"opts": [
+"Ronald Ross",
+"A. F. A. King",
+"Laveran",
+"Louis Pasteur"
+],
+"ans": "C"
+},
+{
+"stem": "Ronald Ross found stages of <i>Plasmodium</i> in the:",
+"opts": [
+"human liver",
+"air of marshes",
+"swamp water",
+"stomach of the female <i>Anopheles</i> mosquito"
+],
+"ans": "D"
+},
+{
+"stem": "In an experiment, the group that does NOT receive the treatment is the:",
+"opts": [
+"control group",
+"experimental group",
+"variable group",
+"sample group"
+],
+"ans": "A"
+},
+{
+"stem": "A hypothesis that is tested many times and always supported becomes a:",
+"opts": [
+"deduction",
+"theory",
+"observation",
+"problem"
+],
+"ans": "B"
+},
+{
+"stem": "Quantitative observations are recorded as:",
+"opts": [
+"colours",
+"smells",
+"numbers or measurements",
+"shapes only"
+],
+"ans": "C"
+},
+{
+"stem": "A theory that is repeatedly proved and accepted universally becomes a:",
+"opts": [
+"hypothesis",
+"deduction",
+"observation",
+"law or principle"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between qualitative and quantitative observations, with one example of each.",
+"Qualitative: described in words, not measured, e.g. colour of a flower; quantitative: measured and recorded as numbers, e.g. height of a plant is 15 cm."
+],
+[
+"What is a hypothesis? Give two characteristics of a good hypothesis.",
+"A tentative explanation of observations / a possible answer to a question; it must be testable; it should agree with available observations / be simple and general (any two)."
+],
+[
+"What are the control group and the experimental group in an experiment?",
+"Experimental group receives the factor (treatment) being tested; control group is kept in the same conditions but without the treatment, for comparison."
+],
+[
+"Why are biological data organised in tables and graphs?",
+"To present data clearly and briefly; to compare results and see patterns / trends easily; to help in analysis and drawing conclusions."
+],
+[
+"Define theory and law (principle) in biology.",
+"Theory: a hypothesis supported by repeated experiments and many observations; law / principle: a theory that has been tested repeatedly and is accepted as true universally, without exception."
+],
+[
+"Write one hypothesis about the cause of malaria and one deduction from it.",
+"Hypothesis: <i>Plasmodium</i> is the cause of malaria; deduction: if <i>Plasmodium</i> causes malaria, then all people ill with malaria should have <i>Plasmodium</i> in their blood."
+]
+],
+"long": [
+[
+[
+"Describe the steps of the biological method used to solve a biological problem.",
+"Recognise the biological problem; observation (qualitative and quantitative); formulate a hypothesis; make deductions ('if–then'); test by experiments with control and experimental groups; summarise and analyse results (tables, graphs, statistics); accept or reject the hypothesis → theory / law; report results."
+]
+],
+[
+[
+"Explain how the biological method was used to find the cause and the carrier of malaria.",
+"Observation: malaria linked with marshy areas; Laveran (1880) saw <i>Plasmodium</i> in patients' blood → hypothesis: <i>Plasmodium</i> causes malaria; King's hypothesis that mosquitoes transmit malaria; Ross (1897) found <i>Plasmodium</i> in the female <i>Anopheles</i> mosquito and showed transmission (in birds) by experiment."
+],
+[
+"Write two ways to prevent malaria.",
+"Any two: use mosquito nets / repellents; remove stagnant water; spray insecticides; take preventive medicine when travelling."
+]
+],
+[
+[
+"Explain the importance of mathematics (ratios, proportions and statistics) in biology.",
+"Used to record and compare quantitative data; ratios / proportions for analysing results, e.g. genetics ratios; statistics (mean, percentages) and graphs to find trends and test hypotheses; bioinformatics / modelling."
+],
+[
+"Differentiate between a theory and a law, with one example of each.",
+"Theory: well-supported explanation that may be changed by new evidence, e.g. cell theory / theory of evolution; law: universally accepted statement with no known exception, e.g. law of segregation (Mendel) / law of conservation of mass; theory has more scope for change than law."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Biodiversity",
+"boards": [
+[
+"FBISE (Federal Board)",
+2
+],
+[
+"Punjab Boards (BISE)",
+2
+],
+[
+"Sindh Boards (BSEK)",
+3
+]
+],
+"topics": [
+"Biodiversity and its importance",
+"Classification: aims and basis",
+"Taxonomic hierarchy",
+"Binomial nomenclature",
+"Five-kingdom and three-domain systems",
+"Status of viruses",
+"Loss of biodiversity and conservation"
+],
+"mcq": [
+{
+"stem": "The variety of living organisms on Earth is called:",
+"opts": [
+"biodiversity",
+"ecology",
+"taxonomy",
+"evolution"
+],
+"ans": "A"
+},
+{
+"stem": "Binomial nomenclature was introduced by:",
+"opts": [
+"Aristotle",
+"Carolus Linnaeus",
+"Charles Darwin",
+"Robert Whittaker"
+],
+"ans": "B"
+},
+{
+"stem": "The five-kingdom system of classification was proposed by:",
+"opts": [
+"Linnaeus",
+"Aristotle",
+"Robert Whittaker",
+"Gregor Mendel"
+],
+"ans": "C"
+},
+{
+"stem": "The basic unit of classification is the:",
+"opts": [
+"kingdom",
+"genus",
+"family",
+"species"
+],
+"ans": "D"
+},
+{
+"stem": "Which is the correct order of taxonomic ranks, from largest to smallest?",
+"opts": [
+"kingdom, phylum, class, order, family, genus, species",
+"kingdom, class, phylum, order, genus, family, species",
+"species, genus, family, order, class, phylum, kingdom",
+"kingdom, order, phylum, class, family, species, genus"
+],
+"ans": "A"
+},
+{
+"stem": "Which is the correctly written scientific name of human beings?",
+"opts": [
+"Homo Sapiens",
+"<i>Homo sapiens</i>",
+"<i>homo sapiens</i>",
+"<i>Homo Sapien</i>"
+],
+"ans": "B"
+},
+{
+"stem": "Bacteria belong to the kingdom:",
+"opts": [
+"Protista",
+"Fungi",
+"Prokaryotae (Monera)",
+"Plantae"
+],
+"ans": "C"
+},
+{
+"stem": "Mushrooms belong to the kingdom:",
+"opts": [
+"Plantae",
+"Animalia",
+"Protista",
+"Fungi"
+],
+"ans": "D"
+},
+{
+"stem": "<i>Amoeba</i> belongs to the kingdom:",
+"opts": [
+"Protista",
+"Prokaryotae",
+"Fungi",
+"Animalia"
+],
+"ans": "A"
+},
+{
+"stem": "Which organisms have prokaryotic cells?",
+"opts": [
+"fungi",
+"bacteria",
+"algae",
+"protozoa"
+],
+"ans": "B"
+},
+{
+"stem": "Multicellular eukaryotes that make their food by photosynthesis belong to:",
+"opts": [
+"Fungi",
+"Animalia",
+"Plantae",
+"Prokaryotae"
+],
+"ans": "C"
+},
+{
+"stem": "In the scientific name <i>Allium cepa</i> (onion), the genus is:",
+"opts": [
+"<i>cepa</i>",
+"Liliaceae",
+"Liliales",
+"<i>Allium</i>"
+],
+"ans": "D"
+},
+{
+"stem": "Viruses are not placed in any of the five kingdoms because they:",
+"opts": [
+"are not made of cells",
+"are very large",
+"make their own food",
+"have a true nucleus"
+],
+"ans": "A"
+},
+{
+"stem": "The cell walls of fungi are made of:",
+"opts": [
+"cellulose",
+"chitin",
+"peptidoglycan",
+"lignin"
+],
+"ans": "B"
+},
+{
+"stem": "A group of related families forms an:",
+"opts": [
+"genus",
+"class",
+"order",
+"phylum"
+],
+"ans": "C"
+},
+{
+"stem": "The three domains of life are:",
+"opts": [
+"Plantae, Animalia and Fungi",
+"Monera, Protista and Fungi",
+"Protista, Plantae and Animalia",
+"Bacteria, Archaea and Eukarya"
+],
+"ans": "D"
+},
+{
+"stem": "A major cause of the loss of biodiversity is:",
+"opts": [
+"deforestation",
+"planting trees",
+"national parks",
+"seed banks"
+],
+"ans": "A"
+},
+{
+"stem": "Which animal of Pakistan is endangered?",
+"opts": [
+"house sparrow",
+"Indus river dolphin",
+"crow",
+"goat"
+],
+"ans": "B"
+},
+{
+"stem": "A species is said to be extinct when:",
+"opts": [
+"only a few members are left",
+"it is protected by law",
+"no member of it is alive anywhere",
+"it lives only in zoos"
+],
+"ans": "C"
+},
+{
+"stem": "In a binomial name, the first word is the name of the:",
+"opts": [
+"species",
+"family",
+"kingdom",
+"genus"
+],
+"ans": "D"
+},
+{
+"stem": "The branch of biology that deals with identifying, naming and classifying organisms is:",
+"opts": [
+"taxonomy",
+"ecology",
+"anatomy",
+"cytology"
+],
+"ans": "A"
+},
+{
+"stem": "Members of the same species can:",
+"opts": [
+"never breed with each other",
+"interbreed to produce fertile offspring",
+"only reproduce asexually",
+"belong to different genera"
+],
+"ans": "B"
+},
+{
+"stem": "Which is an example of <i>in-situ</i> conservation?",
+"opts": [
+"a zoo",
+"a seed bank",
+"a national park",
+"a botanical garden"
+],
+"ans": "C"
+},
+{
+"stem": "Members of kingdom Animalia are:",
+"opts": [
+"autotrophs",
+"prokaryotes",
+"always unicellular",
+"multicellular, heterotrophic eukaryotes"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define biodiversity. Give two reasons why it is important.",
+"Variety of all living organisms (genes, species, ecosystems) in an area / on Earth; any two: food, medicines, raw materials (wood, fibres), balance of ecosystems, recreation and tourism."
+],
+[
+"What are the aims of classification? Give two.",
+"Any two: to identify organisms easily; to group organisms with similar characters; to show relationships / evolutionary links among organisms; to make the study of many organisms easy."
+],
+[
+"Write any three rules of binomial nomenclature.",
+"Name has two parts: genus then species; genus starts with a capital letter, species with a small letter; the name is printed in italics or underlined separately when handwritten; names are in Latin / Latinised form."
+],
+[
+"Name the five kingdoms and give one example of each.",
+"Prokaryotae (Monera) – bacteria; Protista – <i>Amoeba</i>; Fungi – mushroom; Plantae – mustard plant / mango; Animalia – frog / human."
+],
+[
+"Why are viruses not placed in any of the five kingdoms?",
+"They are acellular (not made of cells); they can reproduce only inside living host cells and show no life activities outside a host; so they are on the borderline of living and non-living."
+],
+[
+"Give two differences between kingdom Plantae and kingdom Fungi.",
+"Plantae: autotrophic (photosynthesis, chlorophyll), cell wall of cellulose; Fungi: heterotrophic (absorptive), no chlorophyll, cell wall of chitin."
+],
+[
+"Write the taxonomic ranks in order from kingdom to species.",
+"Kingdom → phylum (division in plants) → class → order → family → genus → species."
+],
+[
+"Give two causes of loss of biodiversity and two ways to conserve it.",
+"Causes (any two): deforestation / habitat loss, over-hunting, pollution, climate change; conservation (any two): national parks and wildlife sanctuaries, laws against hunting, seed banks, afforestation, public awareness."
+]
+],
+"long": [
+[
+[
+"Describe the five-kingdom system of classification, giving the main features of each kingdom.",
+"Prokaryotae: prokaryotic, mostly unicellular, e.g. bacteria; Protista: eukaryotic, mostly unicellular or simple multicellular, e.g. <i>Amoeba</i>, algae; Fungi: eukaryotic, heterotrophic by absorption, chitin wall, e.g. mushrooms; Plantae: multicellular, photosynthetic, cellulose wall; Animalia: multicellular, heterotrophic, no cell wall."
+],
+[
+"Write the classification of human beings from kingdom to species.",
+"Kingdom Animalia; phylum Chordata; class Mammalia; order Primates; family Hominidae; genus <i>Homo</i>; species <i>sapiens</i>."
+]
+],
+[
+[
+"What is binomial nomenclature? Explain its rules and importance.",
+"Two-word scientific naming system introduced by Linnaeus; first word genus (capital letter), second word species (small letter); italics / underlined; Latin form; importance: one universal name for each organism, avoids confusion of local names, shows relationship (same genus)."
+],
+[
+"Name two threatened animals of Pakistan and suggest two ways to protect them.",
+"E.g. Indus river dolphin, snow leopard (also markhor, houbara bustard); ban hunting / enforce laws, protect habitats in national parks and sanctuaries, reduce river pollution, awareness campaigns."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "The Cell",
+"boards": [
+[
+"FBISE (Federal Board)",
+3
+],
+[
+"Punjab Boards (BISE)",
+3
+]
+],
+"topics": [
+"Cell theory",
+"Microscopy and magnification",
+"Structure and function of cell organelles",
+"Plant and animal cells; prokaryotic and eukaryotic cells",
+"Cell membrane: fluid mosaic model",
+"Diffusion, osmosis, active transport, endocytosis and exocytosis"
+],
+"mcq": [
+{
+"stem": "The cell theory was proposed by:",
+"opts": [
+"Schleiden and Schwann",
+"Darwin and Wallace",
+"Watson and Crick",
+"Gregor Mendel"
+],
+"ans": "A"
+},
+{
+"stem": "The organelle called the powerhouse of the cell is the:",
+"opts": [
+"ribosome",
+"mitochondrion",
+"lysosome",
+"vacuole"
+],
+"ans": "B"
+},
+{
+"stem": "Ribosomes are the site of:",
+"opts": [
+"respiration",
+"photosynthesis",
+"protein synthesis",
+"digestion"
+],
+"ans": "C"
+},
+{
+"stem": "The cell wall of plants is made of:",
+"opts": [
+"chitin",
+"peptidoglycan",
+"protein",
+"cellulose"
+],
+"ans": "D"
+},
+{
+"stem": "Which organelle contains chlorophyll?",
+"opts": [
+"chloroplast",
+"mitochondrion",
+"nucleus",
+"Golgi apparatus"
+],
+"ans": "A"
+},
+{
+"stem": "The organelle that modifies and packages proteins is the:",
+"opts": [
+"lysosome",
+"Golgi apparatus",
+"centriole",
+"ribosome"
+],
+"ans": "B"
+},
+{
+"stem": "Lysosomes contain:",
+"opts": [
+"chlorophyll",
+"DNA",
+"digestive enzymes",
+"starch"
+],
+"ans": "C"
+},
+{
+"stem": "Rough endoplasmic reticulum has ____ attached to its surface.",
+"opts": [
+"chloroplasts",
+"lysosomes",
+"mitochondria",
+"ribosomes"
+],
+"ans": "D"
+},
+{
+"stem": "Centrioles are found in:",
+"opts": [
+"animal cells",
+"plant cells only",
+"bacteria",
+"viruses"
+],
+"ans": "A"
+},
+{
+"stem": "The fluid mosaic model describes the structure of the:",
+"opts": [
+"cell wall",
+"cell membrane",
+"nucleus",
+"chromosome"
+],
+"ans": "B"
+},
+{
+"stem": "Prokaryotic cells do not have:",
+"opts": [
+"ribosomes",
+"a cell membrane",
+"a nucleus with a nuclear membrane",
+"cytoplasm"
+],
+"ans": "C"
+},
+{
+"stem": "Which of these is a prokaryote?",
+"opts": [
+"<i>Amoeba</i>",
+"yeast",
+"an onion cell",
+"a bacterium"
+],
+"ans": "D"
+},
+{
+"stem": "The movement of molecules from a higher to a lower concentration is:",
+"opts": [
+"diffusion",
+"active transport",
+"endocytosis",
+"exocytosis"
+],
+"ans": "A"
+},
+{
+"stem": "Osmosis is the movement of:",
+"opts": [
+"solute particles",
+"water molecules",
+"gases only",
+"proteins"
+],
+"ans": "B"
+},
+{
+"stem": "A plant cell placed in pure water becomes:",
+"opts": [
+"plasmolysed",
+"flaccid",
+"turgid",
+"burst"
+],
+"ans": "C"
+},
+{
+"stem": "A red blood cell placed in a concentrated salt solution will:",
+"opts": [
+"burst",
+"swell",
+"stay the same",
+"shrink"
+],
+"ans": "D"
+},
+{
+"stem": "Active transport moves substances:",
+"opts": [
+"against the concentration gradient, using energy",
+"along the gradient without energy",
+"only water",
+"only gases"
+],
+"ans": "A"
+},
+{
+"stem": "A cell engulfing a solid particle is called:",
+"opts": [
+"pinocytosis",
+"phagocytosis",
+"exocytosis",
+"osmosis"
+],
+"ans": "B"
+},
+{
+"stem": "The control centre of the cell is the:",
+"opts": [
+"vacuole",
+"ribosome",
+"nucleus",
+"cell membrane"
+],
+"ans": "C"
+},
+{
+"stem": "The nucleolus makes:",
+"opts": [
+"lysosomes",
+"mitochondria",
+"chloroplasts",
+"ribosomes"
+],
+"ans": "D"
+},
+{
+"stem": "Magnification is equal to:",
+"opts": [
+"image size ÷ actual size",
+"actual size ÷ image size",
+"image size × actual size",
+"image size − actual size"
+],
+"ans": "A"
+},
+{
+"stem": "An electron microscope has a much higher ____ than a light microscope.",
+"opts": [
+"number of colours",
+"resolution",
+"specimen size",
+"cost of slides"
+],
+"ans": "B"
+},
+{
+"stem": "A large central vacuole is found in:",
+"opts": [
+"animal cells",
+"bacteria",
+"mature plant cells",
+"red blood cells"
+],
+"ans": "C"
+},
+{
+"stem": "The most suitable unit for measuring cells is the:",
+"opts": [
+"kilometre",
+"metre",
+"centimetre",
+"micrometre"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the three main points of the cell theory.",
+"All living things are made of one or more cells; the cell is the basic unit of structure and function; new cells arise from pre-existing cells."
+],
+[
+"Give three differences between plant and animal cells.",
+"Plant: cell wall, chloroplasts, large central vacuole; animal: no cell wall, no chloroplasts, small temporary vacuoles, centrioles present."
+],
+[
+"State one function each of mitochondria and chloroplasts.",
+"Mitochondria: aerobic respiration, release energy as ATP; chloroplasts: photosynthesis, make food (glucose) using light."
+],
+[
+"Give three differences between prokaryotic and eukaryotic cells.",
+"Prokaryotic: no nuclear membrane, no membrane-bound organelles, smaller (70S) ribosomes; eukaryotic: true nucleus, membrane-bound organelles, larger (80S) ribosomes."
+],
+[
+"What is the fluid mosaic model of the cell membrane?",
+"Membrane is a phospholipid bilayer (fluid) with proteins scattered in it like a mosaic; the molecules can move sideways; proteins act as channels, carriers and receptors."
+],
+[
+"Differentiate between diffusion and osmosis.",
+"Diffusion: movement of any particles from high to low concentration, no membrane needed; osmosis: movement of water molecules through a partially permeable membrane from dilute to concentrated solution."
+],
+[
+"What is plasmolysis? Why is turgor important for plants?",
+"Shrinking of the cytoplasm away from the cell wall when a plant cell loses water in a concentrated solution; turgor keeps cells firm and supports non-woody plants, opens stomata."
+],
+[
+"A cell's image is 20 mm long under a magnification of ×400. Find its actual length in µm.",
+"Actual size = image ÷ magnification = 20 ÷ 400 = 0.05 mm; = 50 µm."
+]
+],
+"long": [
+[
+[
+"Describe the structure and functions of the nucleus, the endoplasmic reticulum and the Golgi apparatus.",
+"Nucleus: double nuclear envelope with pores, chromatin, nucleolus; controls cell activities and contains DNA; ER: network of membranes — rough ER (with ribosomes) makes and transports proteins, smooth ER makes lipids; Golgi apparatus: stacks of flattened sacs, modifies, packs and secretes proteins in vesicles."
+],
+[
+"Give two differences between a light microscope and an electron microscope.",
+"Light: uses light, magnification up to about ×1500, lower resolution, can view living cells; electron: uses electron beam, magnification over ×100 000, much higher resolution, specimens are dead."
+]
+],
+[
+[
+"Explain active transport, endocytosis and exocytosis, with an example of each.",
+"Active transport: movement against the concentration gradient using carrier proteins and ATP, e.g. uptake of mineral ions by root hairs; endocytosis: cell membrane engulfs material to form a vesicle — phagocytosis (solids, e.g. white blood cell taking in bacteria) and pinocytosis (liquids); exocytosis: vesicles fuse with the membrane to release substances, e.g. secretion of enzymes or hormones."
+],
+[
+"Why does an animal cell burst in pure water but a plant cell does not?",
+"Both take in water by osmosis; the animal cell has only a thin membrane, so it swells and bursts; the plant cell has a strong cellulose wall that resists expansion, so it becomes turgid instead."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Cells and Tissues",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+4
+]
+],
+"topics": [
+"Cell theory and microscopy",
+"Structure and function of cell organelles",
+"Prokaryotic and eukaryotic cells",
+"Movement across the cell membrane",
+"Plant tissues: meristematic and permanent",
+"Animal tissues: epithelial, connective, muscle and nervous"
+],
+"mcq": [
+{
+"stem": "The cell theory was proposed by:",
+"opts": [
+"Schleiden and Schwann",
+"Darwin and Wallace",
+"Watson and Crick",
+"Gregor Mendel"
+],
+"ans": "A"
+},
+{
+"stem": "The organelle called the powerhouse of the cell is the:",
+"opts": [
+"ribosome",
+"mitochondrion",
+"lysosome",
+"vacuole"
+],
+"ans": "B"
+},
+{
+"stem": "Ribosomes are the site of:",
+"opts": [
+"respiration",
+"photosynthesis",
+"protein synthesis",
+"digestion"
+],
+"ans": "C"
+},
+{
+"stem": "The cell wall of plants is made of:",
+"opts": [
+"chitin",
+"peptidoglycan",
+"protein",
+"cellulose"
+],
+"ans": "D"
+},
+{
+"stem": "Lysosomes contain:",
+"opts": [
+"chlorophyll",
+"DNA",
+"digestive enzymes",
+"starch"
+],
+"ans": "C"
+},
+{
+"stem": "Prokaryotic cells do not have:",
+"opts": [
+"ribosomes",
+"a cell membrane",
+"a nucleus with a nuclear membrane",
+"cytoplasm"
+],
+"ans": "C"
+},
+{
+"stem": "Osmosis is the movement of:",
+"opts": [
+"solute particles",
+"water molecules",
+"gases only",
+"proteins"
+],
+"ans": "B"
+},
+{
+"stem": "Active transport moves substances:",
+"opts": [
+"against the concentration gradient, using energy",
+"along the gradient without energy",
+"only water",
+"only gases"
+],
+"ans": "A"
+},
+{
+"stem": "Meristematic tissue is found mainly at the:",
+"opts": [
+"leaf surface",
+"xylem",
+"phloem",
+"root and shoot tips"
+],
+"ans": "D"
+},
+{
+"stem": "Tendons, which join muscles to bones, are made of:",
+"opts": [
+"epithelial tissue",
+"nervous tissue",
+"muscle tissue",
+"connective tissue"
+],
+"ans": "D"
+},
+{
+"stem": "The involuntary muscle found in the walls of the gut is:",
+"opts": [
+"skeletal muscle",
+"smooth muscle",
+"cardiac muscle",
+"striated muscle"
+],
+"ans": "B"
+},
+{
+"stem": "Parenchyma cells in plants mainly:",
+"opts": [
+"store food",
+"conduct water",
+"carry food over long distances",
+"form hard, lignified fibres"
+],
+"ans": "A"
+}
+],
+"short": [
+[
+"State the three main points of the cell theory.",
+"All living things are made of one or more cells; the cell is the basic unit of structure and function; new cells arise from pre-existing cells."
+],
+[
+"Give three differences between plant and animal cells.",
+"Plant: cell wall, chloroplasts, large central vacuole; animal: no cell wall, no chloroplasts, small temporary vacuoles, centrioles present."
+],
+[
+"Give three differences between prokaryotic and eukaryotic cells.",
+"Prokaryotic: no nuclear membrane, no membrane-bound organelles, smaller (70S) ribosomes; eukaryotic: true nucleus, membrane-bound organelles, larger (80S) ribosomes."
+],
+[
+"Differentiate between diffusion and osmosis.",
+"Diffusion: movement of any particles from high to low concentration, no membrane needed; osmosis: movement of water molecules through a partially permeable membrane from dilute to concentrated solution."
+],
+[
+"Differentiate between meristematic and permanent tissues.",
+"Meristematic: small, thin-walled cells with dense cytoplasm that divide actively, found at growing points; permanent: cells that have stopped dividing and become specialised (e.g. parenchyma, xylem)."
+],
+[
+"Name the four main types of animal tissue and give one function of each.",
+"Epithelial – covers and protects; connective – supports and binds (bone, blood, tendons); muscle – contracts to cause movement; nervous – carries impulses."
+]
+],
+"long": [
+[
+[
+"Describe the structure and functions of the nucleus, the endoplasmic reticulum and the Golgi apparatus.",
+"Nucleus: double nuclear envelope with pores, chromatin, nucleolus; controls cell activities and contains DNA; ER: network of membranes — rough ER (with ribosomes) makes and transports proteins, smooth ER makes lipids; Golgi apparatus: stacks of flattened sacs, modifies, packs and secretes proteins in vesicles."
+],
+[
+"Give two differences between a light microscope and an electron microscope.",
+"Light: uses light, magnification up to about ×1500, lower resolution, can view living cells; electron: uses electron beam, magnification over ×100 000, much higher resolution, specimens are dead."
+]
+],
+[
+[
+"Explain active transport, endocytosis and exocytosis, with an example of each.",
+"Active transport: movement against the concentration gradient using carrier proteins and ATP, e.g. uptake of mineral ions by root hairs; endocytosis: cell membrane engulfs material to form a vesicle — phagocytosis (solids, e.g. white blood cell taking in bacteria) and pinocytosis (liquids); exocytosis: vesicles fuse with the membrane to release substances, e.g. secretion of enzymes or hormones."
+],
+[
+"Why does an animal cell burst in pure water but a plant cell does not?",
+"Both take in water by osmosis; the animal cell has only a thin membrane, so it swells and bursts; the plant cell has a strong cellulose wall that resists expansion, so it becomes turgid instead."
+]
+],
+[
+[
+"Describe the three simple permanent tissues of plants: parenchyma, collenchyma and sclerenchyma.",
+"Parenchyma: thin-walled living cells, store food, photosynthesis (chlorenchyma); collenchyma: living cells thickened at the corners, give flexible support to young stems; sclerenchyma: dead cells with thick lignified walls (fibres, sclereids), give strength and support."
+],
+[
+"Name the two complex permanent tissues of plants and give the function of each.",
+"Xylem – carries water and minerals from roots upwards and gives support; phloem – carries food (sugars) from leaves to other parts."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Cell Cycle",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+5
+]
+],
+"topics": [
+"The cell cycle: interphase and M phase",
+"Mitosis and cytokinesis",
+"Significance of mitosis",
+"Meiosis and crossing over",
+"Significance of meiosis",
+"Apoptosis, necrosis and cancer"
+],
+"mcq": [
+{
+"stem": "The longest phase of the cell cycle is:",
+"opts": [
+"interphase",
+"prophase",
+"metaphase",
+"telophase"
+],
+"ans": "A"
+},
+{
+"stem": "Cytokinesis is the division of the:",
+"opts": [
+"nucleus",
+"cytoplasm",
+"chromosomes",
+"DNA"
+],
+"ans": "B"
+},
+{
+"stem": "Spindle fibres attach to chromosomes at the:",
+"opts": [
+"chromatid tips",
+"nucleolus",
+"centromere",
+"centriole"
+],
+"ans": "C"
+},
+{
+"stem": "In plant cells, cytokinesis takes place by:",
+"opts": [
+"furrowing",
+"budding",
+"binary fission",
+"cell plate formation"
+],
+"ans": "D"
+},
+{
+"stem": "Sister chromatids separate and move to opposite poles during:",
+"opts": [
+"anaphase",
+"prophase",
+"telophase",
+"interphase"
+],
+"ans": "A"
+},
+{
+"stem": "Homologous chromosomes pair up during:",
+"opts": [
+"metaphase of mitosis",
+"prophase I of meiosis",
+"anaphase II",
+"telophase of mitosis"
+],
+"ans": "B"
+},
+{
+"stem": "Meiosis takes place in:",
+"opts": [
+"skin cells",
+"root tips",
+"reproductive organs",
+"muscle cells"
+],
+"ans": "C"
+},
+{
+"stem": "Uncontrolled cell division can lead to:",
+"opts": [
+"apoptosis",
+"photosynthesis",
+"normal growth only",
+"cancer"
+],
+"ans": "D"
+},
+{
+"stem": "Programmed cell death is called:",
+"opts": [
+"apoptosis",
+"necrosis",
+"mitosis",
+"meiosis"
+],
+"ans": "A"
+},
+{
+"stem": "The number of chromosomes in a human gamete is:",
+"opts": [
+"46",
+"23",
+"92",
+"12"
+],
+"ans": "B"
+},
+{
+"stem": "Chromosomes reach the poles and the nuclear membrane re-forms during:",
+"opts": [
+"prophase",
+"metaphase",
+"telophase",
+"anaphase"
+],
+"ans": "C"
+},
+{
+"stem": "Variation in meiosis is produced mainly by:",
+"opts": [
+"DNA replication",
+"cytokinesis",
+"spindle formation",
+"crossing over"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define the cell cycle and name the phases of interphase.",
+"The series of events in which a cell grows and divides into two; G<sub>1</sub> (growth), S (DNA replication) and G<sub>2</sub> (preparation for division)."
+],
+[
+"Give three differences between mitosis and meiosis.",
+"Mitosis: one division, two daughter cells, diploid and identical, in body cells; meiosis: two divisions, four daughter cells, haploid and genetically different, in reproductive organs."
+],
+[
+"What is cytokinesis? How is it different in plant and animal cells?",
+"Division of the cytoplasm after nuclear division; animal cells: cell membrane pinches in (furrowing); plant cells: a cell plate forms in the middle."
+],
+[
+"What is apoptosis? Give one of its uses to the body.",
+"Programmed, controlled cell death; removes unwanted or damaged cells, e.g. shapes fingers in the embryo, removes cells with damaged DNA."
+],
+[
+"What is necrosis?",
+"Accidental death of cells due to injury, infection or lack of blood supply; cells swell and burst, causing inflammation."
+],
+[
+"Why is meiosis called reduction division?",
+"The chromosome number is halved: one diploid (2n) cell produces four haploid (n) cells."
+]
+],
+"long": [
+[
+[
+"Describe the phases of mitosis, with labelled diagrams.",
+"Prophase: chromosomes condense, nuclear membrane disappears, spindle forms; metaphase: chromosomes line up at the equator attached to spindle fibres by centromeres; anaphase: centromeres split, chromatids pulled to opposite poles; telophase: chromatids reach poles, nuclear membranes re-form; cytokinesis divides the cell into two identical daughter cells."
+]
+],
+[
+[
+"Describe the events of meiosis I.",
+"Prophase I: homologous chromosomes pair (synapsis) and cross over at chiasmata; metaphase I: pairs line up at the equator; anaphase I: homologous chromosomes separate to opposite poles; telophase I: two haploid nuclei form."
+],
+[
+"Write two points about the significance of meiosis.",
+"Produces haploid gametes so that the chromosome number stays constant after fertilisation; creates genetic variation (crossing over, independent assortment)."
+]
+],
+[
+[
+"Give four differences between mitosis and meiosis.",
+"Number of divisions (1 vs 2); daughter cells (2 vs 4); chromosome number (diploid vs haploid); identical vs genetically different; crossing over absent vs present; body cells vs reproductive cells (any four)."
+],
+[
+"What is cancer? How is it related to the cell cycle?",
+"A disease in which cells divide uncontrollably and form tumours; it results when the checkpoints that control the cell cycle fail."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Fundamentals of Chemistry",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+1
+]
+],
+"topics": [
+"Branches of chemistry",
+"Elements, compounds and mixtures",
+"Atomic number, mass number and relative atomic mass",
+"Empirical and molecular formulae",
+"Molecular mass and formula mass",
+"The mole and Avogadro's number",
+"Chemical species: ions, molecular ions and free radicals"
+],
+"mcq": [
+{
+"stem": "The branch of chemistry that deals with compounds of carbon is:",
+"opts": [
+"organic chemistry",
+"inorganic chemistry",
+"physical chemistry",
+"biochemistry"
+],
+"ans": "A"
+},
+{
+"stem": "The branch of chemistry that deals with elements and their compounds other than organic compounds is:",
+"opts": [
+"organic chemistry",
+"inorganic chemistry",
+"nuclear chemistry",
+"environmental chemistry"
+],
+"ans": "B"
+},
+{
+"stem": "The branch of chemistry that deals with chemical reactions in living organisms is:",
+"opts": [
+"physical chemistry",
+"analytical chemistry",
+"biochemistry",
+"nuclear chemistry"
+],
+"ans": "C"
+},
+{
+"stem": "The branch of chemistry that deals with identifying substances and finding their quantities is:",
+"opts": [
+"environmental chemistry",
+"industrial chemistry",
+"organic chemistry",
+"analytical chemistry"
+],
+"ans": "D"
+},
+{
+"stem": "A substance made of only one kind of atom is:",
+"opts": [
+"an element",
+"a compound",
+"a mixture",
+"a solution"
+],
+"ans": "A"
+},
+{
+"stem": "The atomic number of an element is the number of:",
+"opts": [
+"neutrons",
+"protons",
+"nucleons",
+"electrons and neutrons"
+],
+"ans": "B"
+},
+{
+"stem": "The relative atomic mass of carbon-12 is taken as exactly:",
+"opts": [
+"1 amu",
+"6 amu",
+"12 amu",
+"14 amu"
+],
+"ans": "C"
+},
+{
+"stem": "The molecular mass of water, H<sub>2</sub>O, is (H = 1, O = 16):",
+"opts": [
+"17 amu",
+"16 amu",
+"34 amu",
+"18 amu"
+],
+"ans": "D"
+},
+{
+"stem": "Avogadro's number is:",
+"opts": [
+"6.02 × 10<sup>23</sup>",
+"6.02 × 10<sup>−23</sup>",
+"3.01 × 10<sup>23</sup>",
+"1.66 × 10<sup>−24</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "How many moles are there in 36 g of water (H<sub>2</sub>O = 18)?",
+"opts": [
+"1",
+"2",
+"18",
+"0.5"
+],
+"ans": "B"
+},
+{
+"stem": "The empirical formula of glucose, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, is:",
+"opts": [
+"C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+"C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>",
+"CH<sub>2</sub>O",
+"CHO"
+],
+"ans": "C"
+},
+{
+"stem": "A free radical is:",
+"opts": [
+"a positive ion",
+"a negative ion",
+"a molecule with no charge and no unpaired electron",
+"an atom or group of atoms with an unpaired electron"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define organic chemistry and inorganic chemistry. Give one example of a substance studied in each.",
+"Organic: study of carbon compounds (except CO, CO<sub>2</sub>, carbonates), e.g. methane; inorganic: study of elements and compounds other than organic compounds, e.g. sodium chloride."
+],
+[
+"Differentiate between atomic number and mass number. State the number of protons, neutrons and electrons in <sup>23</sup>Na (Z = 11).",
+"Atomic number Z = number of protons; mass number A = protons + neutrons; Na: 11 protons, 12 neutrons, 11 electrons."
+],
+[
+"Define empirical formula and molecular formula. Write the empirical formula of benzene, C<sub>6</sub>H<sub>6</sub>.",
+"Empirical: simplest whole-number ratio of atoms; molecular: actual number of atoms of each element in a molecule; benzene: CH."
+],
+[
+"Define the mole. How many molecules are there in 2 moles of CO<sub>2</sub>?",
+"Amount of substance containing 6.02 × 10<sup>23</sup> particles (gram atomic / molecular mass); 2 × 6.02 × 10<sup>23</sup> = 1.204 × 10<sup>24</sup> molecules."
+],
+[
+"Calculate the molecular mass of H<sub>2</sub>SO<sub>4</sub> (H = 1, S = 32, O = 16).",
+"2(1) + 32 + 4(16); = 98 amu."
+],
+[
+"Differentiate between an ion and a free radical. Give one example of each.",
+"Ion: atom or group of atoms with a charge, formed by losing or gaining electrons, e.g. Na<sup>+</sup>, Cl<sup>−</sup>; free radical: atom or group of atoms with an unpaired electron, very reactive, e.g. Cl•, H•."
+]
+],
+"long": [
+[
+[
+"Describe any four branches of chemistry.",
+"Any four, 1 each: physical, organic, inorganic, biochemistry, analytical, industrial, nuclear, environmental chemistry — name with a correct description."
+],
+[
+"Give two differences between a compound and a mixture.",
+"Compound: fixed composition, components chemically combined, cannot be separated by physical means, new properties; mixture: variable composition, physically mixed, separable by physical means, keeps properties of components (any two)."
+]
+],
+[
+[
+"Calculate the number of moles and the number of molecules in 4.4 g of CO<sub>2</sub> (C = 12, O = 16).",
+"M<sub>r</sub> = 44; moles = 4.4 ÷ 44 = 0.1 mol; molecules = 0.1 × 6.02 × 10<sup>23</sup> = 6.02 × 10<sup>22</sup>."
+],
+[
+"Calculate the mass of 0.5 mole of NaCl (Na = 23, Cl = 35.5).",
+"Formula mass = 58.5; mass = 0.5 × 58.5; = 29.25 g."
+]
+],
+[
+[
+"A compound contains 40% carbon, 6.7% hydrogen and 53.3% oxygen. Find its empirical formula (C = 12, H = 1, O = 16).",
+"C: 40 ÷ 12 = 3.33; H: 6.7 ÷ 1 = 6.7; O: 53.3 ÷ 16 = 3.33; divide by smallest → 1 : 2 : 1; empirical formula CH<sub>2</sub>O."
+],
+[
+"The molecular mass of the compound is 180. Find its molecular formula.",
+"Empirical formula mass = 30; n = 180 ÷ 30 = 6; molecular formula C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "States of Matter",
+"boards": [
+[
+"Punjab Boards (BISE)",
+1
+],
+[
+"FBISE (Federal Board)",
+2
+]
+],
+"topics": [
+"Kinetic molecular theory",
+"Solids, liquids, gases and plasma",
+"Phase changes, evaporation and sublimation",
+"Allotropic forms of substances",
+"Solutions, solubility and types of mixtures"
+],
+"mcq": [
+{
+"stem": "According to the kinetic molecular theory, the particles of matter are:",
+"opts": [
+"always in motion",
+"always at rest",
+"able to grow in size",
+"the same in every substance"
+],
+"ans": "A"
+},
+{
+"stem": "Which state of matter has a definite volume but no definite shape?",
+"opts": [
+"solid",
+"liquid",
+"gas",
+"plasma"
+],
+"ans": "B"
+},
+{
+"stem": "The fourth state of matter is:",
+"opts": [
+"vapour",
+"a colloid",
+"plasma",
+"a crystal"
+],
+"ans": "C"
+},
+{
+"stem": "Plasma is found in:",
+"opts": [
+"ice",
+"water",
+"air at room temperature",
+"the Sun and lightning"
+],
+"ans": "D"
+},
+{
+"stem": "The direct change of a solid into a gas is called:",
+"opts": [
+"sublimation",
+"evaporation",
+"condensation",
+"melting"
+],
+"ans": "A"
+},
+{
+"stem": "Which substance sublimes when heated?",
+"opts": [
+"common salt",
+"iodine",
+"sugar",
+"sand"
+],
+"ans": "B"
+},
+{
+"stem": "The change of a gas into a liquid is called:",
+"opts": [
+"evaporation",
+"freezing",
+"condensation",
+"sublimation"
+],
+"ans": "C"
+},
+{
+"stem": "The change of a liquid into a gas throughout the liquid at a fixed temperature is called:",
+"opts": [
+"melting",
+"condensation",
+"freezing",
+"boiling"
+],
+"ans": "D"
+},
+{
+"stem": "Evaporation causes:",
+"opts": [
+"cooling",
+"heating",
+"no change in temperature",
+"the liquid to freeze"
+],
+"ans": "A"
+},
+{
+"stem": "The rate of evaporation increases when:",
+"opts": [
+"the temperature decreases",
+"the surface area increases",
+"the humidity increases",
+"air movement decreases"
+],
+"ans": "B"
+},
+{
+"stem": "Diffusion is fastest in:",
+"opts": [
+"solids",
+"liquids",
+"gases",
+"all states equally"
+],
+"ans": "C"
+},
+{
+"stem": "Allotropes are:",
+"opts": [
+"atoms of the same element with different numbers of neutrons",
+"two different compounds",
+"mixtures of elements",
+"different structural forms of the same element in the same physical state"
+],
+"ans": "D"
+},
+{
+"stem": "Which pair are allotropes of carbon?",
+"opts": [
+"diamond and graphite",
+"ice and water",
+"oxygen and nitrogen",
+"sulphur and phosphorus"
+],
+"ans": "A"
+},
+{
+"stem": "Ozone (O<sub>3</sub>) is an allotrope of:",
+"opts": [
+"nitrogen",
+"oxygen",
+"carbon",
+"hydrogen"
+],
+"ans": "B"
+},
+{
+"stem": "Rhombic and monoclinic forms are allotropes of:",
+"opts": [
+"carbon",
+"oxygen",
+"sulphur",
+"phosphorus"
+],
+"ans": "C"
+},
+{
+"stem": "A solution in which no more solute can dissolve at a given temperature is:",
+"opts": [
+"dilute",
+"concentrated",
+"unsaturated",
+"saturated"
+],
+"ans": "D"
+},
+{
+"stem": "As temperature increases, the solubility of most solids in water:",
+"opts": [
+"increases",
+"decreases",
+"stays the same",
+"becomes zero"
+],
+"ans": "A"
+},
+{
+"stem": "As temperature increases, the solubility of gases in water:",
+"opts": [
+"increases",
+"decreases",
+"stays the same",
+"first increases then decreases"
+],
+"ans": "B"
+},
+{
+"stem": "In salt water, the solvent is:",
+"opts": [
+"salt",
+"salt water",
+"water",
+"air"
+],
+"ans": "C"
+},
+{
+"stem": "A mixture with the same composition throughout is called:",
+"opts": [
+"a suspension",
+"a heterogeneous mixture",
+"a precipitate",
+"a homogeneous mixture"
+],
+"ans": "D"
+},
+{
+"stem": "Which is an example of a colloid?",
+"opts": [
+"milk",
+"salt solution",
+"sand in water",
+"sugar solution"
+],
+"ans": "A"
+},
+{
+"stem": "In a suspension, the particles:",
+"opts": [
+"pass through filter paper",
+"settle down on standing",
+"cannot be seen",
+"are evenly mixed forever"
+],
+"ans": "B"
+},
+{
+"stem": "The temperature at which a solid changes into a liquid is its:",
+"opts": [
+"boiling point",
+"condensation point",
+"melting point",
+"dew point"
+],
+"ans": "C"
+},
+{
+"stem": "While ice is melting, its temperature stays constant because the heat energy:",
+"opts": [
+"is lost to the air",
+"makes the molecules smaller",
+"increases the speed of molecules",
+"is used to overcome the forces between molecules"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State two postulates of the kinetic molecular theory.",
+"Any two: matter is made of tiny particles; particles are in constant random motion; there are spaces between particles; collisions are elastic; average kinetic energy increases with temperature."
+],
+[
+"What is plasma? Give two examples.",
+"An ionised gas made of positive ions and free electrons (fourth state of matter); e.g. the Sun and stars, lightning, neon signs / fluorescent tubes."
+],
+[
+"Define sublimation and give two examples.",
+"Direct change of a solid into a gas without becoming a liquid; e.g. iodine, naphthalene (moth balls), dry ice (solid CO<sub>2</sub>), ammonium chloride."
+],
+[
+"Differentiate between evaporation and boiling.",
+"Evaporation: at the surface only, at any temperature below the boiling point, slow, causes cooling; boiling: throughout the liquid, only at the boiling point, fast, bubbles form."
+],
+[
+"Why does evaporation cause cooling?",
+"Molecules with the highest kinetic energy escape from the surface; the average kinetic energy of the remaining molecules falls, so the temperature falls."
+],
+[
+"What are allotropes? Name two allotropes of carbon.",
+"Different structural forms of the same element in the same physical state; diamond and graphite (also fullerenes / buckminsterfullerene)."
+],
+[
+"Differentiate between saturated and unsaturated solutions.",
+"Saturated: contains the maximum amount of solute that can dissolve at that temperature; unsaturated: can dissolve more solute at that temperature."
+],
+[
+"How does temperature affect the solubility of a solid and of a gas in water?",
+"Solubility of most solids increases with temperature (e.g. sugar, KNO<sub>3</sub>); solubility of gases decreases (warm water holds less oxygen)."
+]
+],
+"long": [
+[
+[
+"Use the kinetic molecular theory to explain the properties of solids, liquids and gases.",
+"Solids: particles closely packed in fixed positions, vibrate only, strong forces → fixed shape and volume; liquids: particles close but can slide past each other, weaker forces → fixed volume, no fixed shape, flow; gases: particles far apart, move freely and fast, very weak forces → no fixed shape or volume, compressible."
+],
+[
+"Explain why the temperature of ice stays constant while it melts, even though it is being heated.",
+"Heat energy (latent heat of fusion) is used to overcome the forces of attraction between molecules; not used to increase kinetic energy, so temperature stays at 0 °C until all ice melts."
+]
+],
+[
+[
+"What are allotropes? Describe the structure and two properties of diamond and of graphite.",
+"Allotropes = different structural forms of the same element; diamond: each C bonded to 4 others in a 3-D tetrahedral network → very hard, does not conduct electricity, high melting point; graphite: layers of hexagonal rings, each C bonded to 3 others, free electrons → soft/slippery, conducts electricity, used in pencils/lubricants."
+],
+[
+"Describe the factors that affect the rate of evaporation.",
+"Temperature (higher → faster); surface area (larger → faster); humidity (lower → faster); air movement/wind (more → faster); nature of liquid / intermolecular forces (weaker → faster)."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Atomic Structure",
+"boards": [
+[
+"Punjab Boards (BISE)",
+2
+],
+[
+"Sindh Boards (BSEK)",
+2
+],
+[
+"FBISE (Federal Board)",
+3
+]
+],
+"topics": [
+"Discovery of electron, proton and neutron",
+"Atomic number and mass number",
+"Rutherford's atomic model",
+"Bohr's atomic model",
+"Shells and subshells; electronic configuration",
+"Isotopes and their uses"
+],
+"mcq": [
+{
+"stem": "The electron was discovered by:",
+"opts": [
+"J. J. Thomson",
+"Rutherford",
+"Chadwick",
+"Goldstein"
+],
+"ans": "A"
+},
+{
+"stem": "The neutron was discovered by:",
+"opts": [
+"J. J. Thomson",
+"Chadwick",
+"Bohr",
+"Dalton"
+],
+"ans": "B"
+},
+{
+"stem": "Canal rays (positive rays) were discovered by:",
+"opts": [
+"Chadwick",
+"J. J. Thomson",
+"Goldstein",
+"Rutherford"
+],
+"ans": "C"
+},
+{
+"stem": "The gold foil experiment was performed by:",
+"opts": [
+"Bohr",
+"J. J. Thomson",
+"Chadwick",
+"Rutherford"
+],
+"ans": "D"
+},
+{
+"stem": "Rutherford's experiment showed that most of an atom is:",
+"opts": [
+"empty space",
+"solid",
+"made of protons",
+"filled with electrons"
+],
+"ans": "A"
+},
+{
+"stem": "Almost all the mass of an atom is concentrated in its:",
+"opts": [
+"electron shells",
+"nucleus",
+"valence shell",
+"empty space"
+],
+"ans": "B"
+},
+{
+"stem": "The charge on a neutron is:",
+"opts": [
+"+1",
+"−1",
+"zero",
+"+2"
+],
+"ans": "C"
+},
+{
+"stem": "The maximum number of electrons in the M shell (n = 3) is:",
+"opts": [
+"8",
+"2",
+"32",
+"18"
+],
+"ans": "D"
+},
+{
+"stem": "The maximum number of electrons in the L shell is:",
+"opts": [
+"8",
+"2",
+"18",
+"32"
+],
+"ans": "A"
+},
+{
+"stem": "The electronic configuration of sodium (Z = 11) is:",
+"opts": [
+"2, 9",
+"2, 8, 1",
+"2, 8, 2",
+"2, 1, 8"
+],
+"ans": "B"
+},
+{
+"stem": "Isotopes of an element have the same number of:",
+"opts": [
+"neutrons",
+"nucleons",
+"protons",
+"mass number"
+],
+"ans": "C"
+},
+{
+"stem": "An atom of deuterium contains:",
+"opts": [
+"no neutron",
+"2 protons",
+"2 neutrons",
+"1 proton and 1 neutron"
+],
+"ans": "D"
+},
+{
+"stem": "The number of neutrons in <sup>235</sup><sub>92</sub>U is:",
+"opts": [
+"143",
+"92",
+"235",
+"327"
+],
+"ans": "A"
+},
+{
+"stem": "The isotope used in the treatment of cancer is:",
+"opts": [
+"carbon-14",
+"cobalt-60",
+"uranium-235",
+"hydrogen-2"
+],
+"ans": "B"
+},
+{
+"stem": "The isotope used to find the age of fossils is:",
+"opts": [
+"cobalt-60",
+"iodine-131",
+"carbon-14",
+"phosphorus-32"
+],
+"ans": "C"
+},
+{
+"stem": "According to Bohr, electrons revolve in orbits that have fixed:",
+"opts": [
+"mass",
+"charge",
+"colour",
+"energy"
+],
+"ans": "D"
+},
+{
+"stem": "When an electron jumps from a higher orbit to a lower orbit, energy is:",
+"opts": [
+"emitted",
+"absorbed",
+"unchanged",
+"destroyed"
+],
+"ans": "A"
+},
+{
+"stem": "The number of valence electrons in chlorine (Z = 17) is:",
+"opts": [
+"5",
+"7",
+"8",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "The number of subshells in the L shell (n = 2) is:",
+"opts": [
+"1",
+"3",
+"2",
+"4"
+],
+"ans": "C"
+},
+{
+"stem": "The maximum number of electrons in a p subshell is:",
+"opts": [
+"2",
+"10",
+"14",
+"6"
+],
+"ans": "D"
+},
+{
+"stem": "The configuration 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>1</sup> belongs to:",
+"opts": [
+"aluminium",
+"magnesium",
+"silicon",
+"sodium"
+],
+"ans": "A"
+},
+{
+"stem": "Mass number is the total number of:",
+"opts": [
+"protons only",
+"protons and neutrons",
+"electrons and protons",
+"neutrons only"
+],
+"ans": "B"
+},
+{
+"stem": "Rutherford's model could not explain the:",
+"opts": [
+"presence of a nucleus",
+"empty space in the atom",
+"stability of the atom",
+"positive charge of the nucleus"
+],
+"ans": "C"
+},
+{
+"stem": "The isotopes of hydrogen are:",
+"opts": [
+"protium only",
+"protium and tritium only",
+"deuterium only",
+"protium, deuterium and tritium"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define atomic number and mass number. Find the number of neutrons in <sup>39</sup><sub>19</sub>K.",
+"Atomic number (Z) = number of protons; mass number (A) = protons + neutrons; neutrons = 39 − 19 = 20."
+],
+[
+"What are isotopes? Name the isotopes of carbon.",
+"Atoms of the same element with the same atomic number but different mass numbers (different numbers of neutrons); <sup>12</sup>C, <sup>13</sup>C, <sup>14</sup>C."
+],
+[
+"Write any two postulates of Bohr's atomic model.",
+"Electrons revolve around the nucleus in fixed circular orbits (shells) of definite energy; energy is emitted or absorbed only when an electron jumps from one orbit to another (ΔE = E<sub>2</sub> − E<sub>1</sub>); angular momentum is quantised (any two)."
+],
+[
+"State two defects of Rutherford's atomic model.",
+"A revolving electron should lose energy continuously and fall into the nucleus, so the atom would be unstable; the atom would give a continuous spectrum, but atoms give line spectra."
+],
+[
+"Write the electronic configuration of Mg (Z = 12) and S (Z = 16) in shells and subshells.",
+"Mg: 2, 8, 2 = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup>; S: 2, 8, 6 = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>4</sup>."
+],
+[
+"Give two uses of isotopes in medicine.",
+"Cobalt-60 for radiotherapy of cancer; iodine-131 for diagnosis / treatment of thyroid disorders; technetium-99m for imaging organs (any two)."
+],
+[
+"Differentiate between a shell and a subshell.",
+"Shell: main energy level (K, L, M… / n = 1, 2, 3…), holds up to 2n<sup>2</sup> electrons; subshell: sub-energy level within a shell (s, p, d, f), s holds 2 and p holds 6 electrons."
+],
+[
+"Find the number of protons, electrons and neutrons in the ion <sup>35</sup><sub>17</sub>Cl<sup>−</sup>.",
+"Protons = 17; electrons = 17 + 1 = 18; neutrons = 35 − 17 = 18."
+]
+],
+"long": [
+[
+[
+"Describe Rutherford's gold foil experiment and the conclusions drawn from it.",
+"Alpha particles fired at thin gold foil, detected on a zinc sulphide screen; most passed straight through → atom is mostly empty space; a few were deflected → nucleus is positively charged; very few bounced back → nucleus is very small and dense with almost all the mass; electrons revolve around the nucleus."
+],
+[
+"Chlorine has two isotopes: <sup>35</sup>Cl (75%) and <sup>37</sup>Cl (25%). Calculate the relative atomic mass of chlorine.",
+"(35 × 75 + 37 × 25) ÷ 100; = (2625 + 925) ÷ 100; = 35.5."
+]
+],
+[
+[
+"State the main postulates of Bohr's atomic model.",
+"Electrons revolve in fixed circular orbits (stationary states) without losing energy; each orbit has a fixed energy, which increases away from the nucleus; energy is absorbed when an electron jumps to a higher orbit and emitted when it falls to a lower one, ΔE = hf; angular momentum mvr = nh/2π."
+],
+[
+"Write the electronic configurations of potassium (Z = 19) and calcium (Z = 20) in shells.",
+"K: 2, 8, 8, 1; Ca: 2, 8, 8, 2."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Periodic Table and Periodicity of Properties",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+3
+]
+],
+"topics": [
+"Development of the periodic table: Mendeleev and the modern periodic law",
+"Periods, groups and blocks",
+"Shielding effect",
+"Atomic radius and ionisation energy",
+"Electron affinity and electronegativity",
+"Metallic and non-metallic character"
+],
+"mcq": [
+{
+"stem": "Mendeleev arranged the elements in order of increasing:",
+"opts": [
+"atomic mass",
+"atomic number",
+"valency",
+"density"
+],
+"ans": "A"
+},
+{
+"stem": "The modern periodic law is based on the work of:",
+"opts": [
+"Mendeleev",
+"Moseley",
+"Dalton",
+"Newlands"
+],
+"ans": "B"
+},
+{
+"stem": "The number of groups in the modern periodic table is:",
+"opts": [
+"7",
+"8",
+"18",
+"16"
+],
+"ans": "C"
+},
+{
+"stem": "The first period contains:",
+"opts": [
+"8 elements",
+"18 elements",
+"32 elements",
+"2 elements"
+],
+"ans": "D"
+},
+{
+"stem": "Group 2 elements are called:",
+"opts": [
+"alkaline earth metals",
+"alkali metals",
+"halogens",
+"noble gases"
+],
+"ans": "A"
+},
+{
+"stem": "The s-block consists of groups:",
+"opts": [
+"13 to 18",
+"1 and 2",
+"3 to 12",
+"17 and 18"
+],
+"ans": "B"
+},
+{
+"stem": "The shielding effect increases:",
+"opts": [
+"across a period",
+"only in noble gases",
+"down a group",
+"never"
+],
+"ans": "C"
+},
+{
+"stem": "The element with the highest electronegativity is:",
+"opts": [
+"caesium",
+"oxygen",
+"chlorine",
+"fluorine"
+],
+"ans": "D"
+},
+{
+"stem": "Across a period from left to right, metallic character:",
+"opts": [
+"decreases",
+"increases",
+"stays the same",
+"first decreases, then doubles"
+],
+"ans": "A"
+},
+{
+"stem": "The lanthanides and actinides belong to the:",
+"opts": [
+"s-block",
+"f-block",
+"p-block",
+"d-block"
+],
+"ans": "B"
+},
+{
+"stem": "Electron affinity is the energy ____ when an electron is added to a gaseous atom.",
+"opts": [
+"always absorbed",
+"unchanged",
+"released",
+"doubled"
+],
+"ans": "C"
+},
+{
+"stem": "The transition elements are placed in the:",
+"opts": [
+"s-block",
+"p-block",
+"f-block",
+"d-block"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the modern periodic law. Give one improvement it made over Mendeleev's table.",
+"Properties of elements are periodic functions of their atomic numbers; it removed anomalies such as Ar–K and Co–Ni and placed isotopes correctly."
+],
+[
+"What is the shielding effect? How does it change down a group?",
+"Inner-shell electrons reduce the attraction of the nucleus on the outer electrons; it increases down a group as more inner shells are added."
+],
+[
+"Why does ionisation energy decrease down a group?",
+"Atomic size and shielding increase, so the outer electron is farther from the nucleus and held less strongly; less energy is needed to remove it."
+],
+[
+"Define electronegativity. How does it change across a period?",
+"Tendency of an atom to attract a shared electron pair towards itself; increases across a period (smaller atoms, greater nuclear charge)."
+],
+[
+"Give the period and group of the elements with atomic numbers 15 and 20.",
+"Z = 15 (2, 8, 5): period 3, group 15; Z = 20 (2, 8, 8, 2): period 4, group 2."
+],
+[
+"Why are the noble gases placed in group 18? Why are they unreactive?",
+"They have completely filled outer shells (8 electrons, helium 2); this stable configuration means they do not readily gain, lose or share electrons."
+]
+],
+"long": [
+[
+[
+"Describe the main features of the modern periodic table: periods, groups and blocks.",
+"7 periods (horizontal rows, same number of shells) and 18 groups (vertical columns, same valence electrons, similar properties); s-block (groups 1–2), p-block (13–18), d-block (transition elements, 3–12), f-block (lanthanides and actinides at the bottom); metals on the left, non-metals on the right, metalloids along the staircase."
+],
+[
+"State two defects of Mendeleev's periodic table.",
+"Some elements were placed in the wrong order of mass (e.g. Ar before K, Co before Ni); no place for isotopes; position of hydrogen uncertain (any two)."
+]
+],
+[
+[
+"Explain how atomic radius and ionisation energy change across a period and down a group.",
+"Atomic radius decreases across a period (greater nuclear charge, same shell) and increases down a group (more shells); ionisation energy increases across a period and decreases down a group, for the same reasons."
+],
+[
+"Why is the second ionisation energy of sodium much higher than its first?",
+"The second electron must be removed from the complete inner shell (2, 8), which is closer to the nucleus and less shielded; the ion is also positively charged."
+]
+],
+[
+[
+"How do metallic and non-metallic character change across a period and down a group?",
+"Metallic character decreases across a period and increases down a group; non-metallic character increases across a period and decreases down a group; linked to the ease of losing or gaining electrons."
+],
+[
+"Classify Na, Mg, Si, P and Cl as metals, metalloids or non-metals.",
+"Na, Mg – metals; Si – metalloid; P, Cl – non-metals."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Chemical Bonding",
+"boards": [
+[
+"Punjab Boards (BISE)",
+3
+],
+[
+"FBISE (Federal Board)",
+4
+],
+[
+"Sindh Boards (BSEK)",
+4
+]
+],
+"topics": [
+"Why atoms form bonds: octet and duplet rules",
+"Ionic bonding",
+"Covalent bonding: single, double and triple bonds",
+"Polar and non-polar covalent bonds; coordinate bonds",
+"Metallic bonding",
+"Hydrogen bonding; properties of ionic and covalent compounds"
+],
+"mcq": [
+{
+"stem": "Atoms form chemical bonds in order to:",
+"opts": [
+"gain a stable electronic configuration",
+"increase their mass",
+"become radioactive",
+"lose protons"
+],
+"ans": "A"
+},
+{
+"stem": "According to the octet rule, atoms tend to have ____ electrons in their outermost shell.",
+"opts": [
+"2",
+"8",
+"18",
+"6"
+],
+"ans": "B"
+},
+{
+"stem": "An ionic bond is formed by:",
+"opts": [
+"sharing electrons",
+"sharing protons",
+"transfer of electrons",
+"transfer of neutrons"
+],
+"ans": "C"
+},
+{
+"stem": "Which compound is ionic?",
+"opts": [
+"HCl",
+"CH<sub>4</sub>",
+"H<sub>2</sub>O",
+"NaCl"
+],
+"ans": "D"
+},
+{
+"stem": "The bond in a Cl<sub>2</sub> molecule is:",
+"opts": [
+"non-polar covalent",
+"ionic",
+"polar covalent",
+"metallic"
+],
+"ans": "A"
+},
+{
+"stem": "The number of electrons shared in a double bond is:",
+"opts": [
+"2",
+"4",
+"6",
+"8"
+],
+"ans": "B"
+},
+{
+"stem": "Which molecule contains a triple bond?",
+"opts": [
+"O<sub>2</sub>",
+"H<sub>2</sub>",
+"N<sub>2</sub>",
+"Cl<sub>2</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "A coordinate covalent bond is present in:",
+"opts": [
+"CH<sub>4</sub>",
+"H<sub>2</sub>O",
+"NaCl",
+"NH<sub>4</sub><sup>+</sup>"
+],
+"ans": "D"
+},
+{
+"stem": "A covalent bond between atoms with different electronegativities is:",
+"opts": [
+"polar covalent",
+"non-polar covalent",
+"ionic",
+"metallic"
+],
+"ans": "A"
+},
+{
+"stem": "A metallic bond consists of positive metal ions and:",
+"opts": [
+"negative ions",
+"delocalised electrons",
+"protons",
+"neutrons"
+],
+"ans": "B"
+},
+{
+"stem": "Ionic compounds conduct electricity when they are:",
+"opts": [
+"solid",
+"cold",
+"molten or dissolved in water",
+"dry powders"
+],
+"ans": "C"
+},
+{
+"stem": "Covalent molecular compounds usually have:",
+"opts": [
+"high melting points",
+"electrical conductivity as solids",
+"an ionic lattice",
+"low melting and boiling points"
+],
+"ans": "D"
+},
+{
+"stem": "Hydrogen bonding is present between molecules of:",
+"opts": [
+"water",
+"methane",
+"oxygen",
+"nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "The element with the highest electronegativity is:",
+"opts": [
+"oxygen",
+"fluorine",
+"chlorine",
+"nitrogen"
+],
+"ans": "B"
+},
+{
+"stem": "The formula of the compound formed by Mg<sup>2+</sup> and Cl<sup>−</sup> ions is:",
+"opts": [
+"MgCl",
+"Mg<sub>2</sub>Cl",
+"MgCl<sub>2</sub>",
+"Mg<sub>2</sub>Cl<sub>3</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "The number of lone pairs on the nitrogen atom in NH<sub>3</sub> is:",
+"opts": [
+"0",
+"2",
+"3",
+"1"
+],
+"ans": "D"
+},
+{
+"stem": "Diamond is very hard because:",
+"opts": [
+"each carbon atom is covalently bonded to four others in a giant structure",
+"it contains ions",
+"it has free electrons",
+"its forces are weak"
+],
+"ans": "A"
+},
+{
+"stem": "Graphite conducts electricity because it has:",
+"opts": [
+"ions",
+"delocalised electrons between its layers",
+"hydrogen bonds",
+"a metallic lattice"
+],
+"ans": "B"
+},
+{
+"stem": "Which pair of elements forms an ionic bond?",
+"opts": [
+"H and Cl",
+"C and O",
+"Na and O",
+"N and H"
+],
+"ans": "C"
+},
+{
+"stem": "The usual valency of oxygen is:",
+"opts": [
+"1",
+"3",
+"4",
+"2"
+],
+"ans": "D"
+},
+{
+"stem": "A dative bond is another name for a:",
+"opts": [
+"coordinate covalent bond",
+"ionic bond",
+"metallic bond",
+"hydrogen bond"
+],
+"ans": "A"
+},
+{
+"stem": "Noble gases do not usually form bonds because they:",
+"opts": [
+"are metals",
+"have completely filled outer shells",
+"are very heavy",
+"have no electrons"
+],
+"ans": "B"
+},
+{
+"stem": "In a sodium chloride crystal, each Na<sup>+</sup> ion is surrounded by ____ Cl<sup>−</sup> ions.",
+"opts": [
+"4",
+"8",
+"6",
+"12"
+],
+"ans": "C"
+},
+{
+"stem": "Metals are malleable because:",
+"opts": [
+"they have ionic bonds",
+"they have covalent bonds",
+"they have hydrogen bonds",
+"layers of ions can slide in a sea of electrons"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the octet rule and give one exception.",
+"Atoms gain, lose or share electrons to have eight electrons in their outer shell; exceptions: hydrogen and lithium follow the duplet rule (2 electrons), BF<sub>3</sub> has only 6 around B."
+],
+[
+"Why do atoms form chemical bonds?",
+"To achieve a stable noble-gas electronic configuration (full outer shell); bonded atoms have lower energy and are more stable than separate atoms."
+],
+[
+"Explain the formation of magnesium oxide in terms of electron transfer.",
+"Mg (2, 8, 2) loses two electrons → Mg<sup>2+</sup>; O (2, 6) gains two electrons → O<sup>2−</sup>; oppositely charged ions attract to form the ionic bond."
+],
+[
+"Differentiate between polar and non-polar covalent bonds, with examples.",
+"Non-polar: electrons shared equally between identical atoms, e.g. H<sub>2</sub>, Cl<sub>2</sub>; polar: unequal sharing between atoms of different electronegativity, partial charges, e.g. HCl, H<sub>2</sub>O."
+],
+[
+"Why do ionic compounds have high melting points?",
+"Strong electrostatic forces between oppositely charged ions in a giant lattice need a lot of energy to overcome."
+],
+[
+"What is a metallic bond? Give two properties of metals explained by it.",
+"Attraction between positive metal ions and a sea of delocalised electrons; good electrical / thermal conductivity, malleability and ductility, lustre."
+],
+[
+"Describe the bonding in a carbon dioxide molecule (CO<sub>2</sub>).",
+"Carbon shares two electron pairs with each oxygen atom; two double covalent bonds (O=C=O); carbon and both oxygens complete their octets."
+],
+[
+"Why does water have a relatively high boiling point for such a small molecule?",
+"Water molecules are held together by hydrogen bonds (O is very electronegative); extra energy is needed to break them before water boils."
+]
+],
+"long": [
+[
+[
+"Explain the formation of the ionic bond in sodium chloride, with an electron dot-and-cross diagram.",
+"Na (2, 8, 1) transfers its outer electron to Cl (2, 8, 7); Na<sup>+</sup> (2, 8) and Cl<sup>−</sup> (2, 8, 8) both achieve octets; strong electrostatic attraction between the ions; ions arranged in a giant crystal lattice (each ion surrounded by 6 oppositely charged ions)."
+],
+[
+"Compare ionic and covalent compounds (two properties).",
+"Ionic: high melting / boiling points, conduct electricity when molten or in solution, often soluble in water; covalent (molecular): low melting / boiling points, usually do not conduct, often soluble in organic solvents (any two)."
+]
+],
+[
+[
+"Explain single, double and triple covalent bonds, giving one example of each with dot-and-cross diagrams.",
+"Single: one shared pair, e.g. H–H or H–Cl; double: two shared pairs, e.g. O=O; triple: three shared pairs, e.g. N≡N; each atom reaches a stable configuration."
+],
+[
+"Explain the formation of a coordinate covalent bond in the ammonium ion, NH<sub>4</sub><sup>+</sup>.",
+"N in NH<sub>3</sub> has a lone pair; H<sup>+</sup> has no electrons and an empty orbital; the lone pair is donated to H<sup>+</sup> to form the fourth N–H bond; once formed it is identical to the other three bonds."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Physical States of Matter",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+5
+]
+],
+"topics": [
+"Gaseous state: pressure, diffusion and the gas laws",
+"Boyle's law and Charles's law",
+"Liquid state: evaporation, vapour pressure and boiling point",
+"Solid state: crystalline and amorphous solids",
+"Allotropy"
+],
+"mcq": [
+{
+"stem": "Standard atmospheric pressure is:",
+"opts": [
+"760 mm Hg",
+"76 mm Hg",
+"100 mm Hg",
+"1 mm Hg"
+],
+"ans": "A"
+},
+{
+"stem": "Boyle's law states that, at constant temperature:",
+"opts": [
+"V ∝ T",
+"PV = constant",
+"P ∝ T",
+"V ∝ n"
+],
+"ans": "B"
+},
+{
+"stem": "Charles's law relates the volume of a gas to its:",
+"opts": [
+"pressure",
+"mass",
+"absolute temperature",
+"density only"
+],
+"ans": "C"
+},
+{
+"stem": "Which gas diffuses the fastest?",
+"opts": [
+"Cl<sub>2</sub>",
+"O<sub>2</sub>",
+"CO<sub>2</sub>",
+"H<sub>2</sub>"
+],
+"ans": "D"
+},
+{
+"stem": "Evaporation causes:",
+"opts": [
+"cooling",
+"heating",
+"no change in temperature",
+"melting"
+],
+"ans": "A"
+},
+{
+"stem": "When the external pressure is lowered, the boiling point of a liquid:",
+"opts": [
+"increases",
+"decreases",
+"stays the same",
+"doubles"
+],
+"ans": "B"
+},
+{
+"stem": "Which is an amorphous solid?",
+"opts": [
+"sodium chloride",
+"diamond",
+"glass",
+"ice"
+],
+"ans": "C"
+},
+{
+"stem": "Which pair are allotropes of carbon?",
+"opts": [
+"ozone and oxygen",
+"steel and iron",
+"water and ice",
+"diamond and graphite"
+],
+"ans": "D"
+},
+{
+"stem": "The vapour pressure of a liquid increases with an increase in:",
+"opts": [
+"temperature",
+"surface area only",
+"volume of container",
+"amount of liquid"
+],
+"ans": "A"
+},
+{
+"stem": "The SI unit of pressure is the:",
+"opts": [
+"atmosphere",
+"pascal (N m<sup>−2</sup>)",
+"mm Hg",
+"torr"
+],
+"ans": "B"
+},
+{
+"stem": "Absolute zero is:",
+"opts": [
+"0 °C",
+"100 °C",
+"−273 °C",
+"273 °C"
+],
+"ans": "C"
+},
+{
+"stem": "The particles in a solid:",
+"opts": [
+"move freely",
+"are far apart",
+"move randomly at high speed",
+"vibrate about fixed positions"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State Boyle's law and write its mathematical form.",
+"At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure; PV = constant (P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>)."
+],
+[
+"Why do gases diffuse faster than liquids?",
+"Gas molecules move much faster and have much larger spaces between them, with almost no attractive forces."
+],
+[
+"What is vapour pressure? Name two factors that affect it.",
+"Pressure exerted by the vapour in equilibrium with its liquid in a closed container; temperature and strength of intermolecular forces (nature of liquid)."
+],
+[
+"Give three differences between evaporation and boiling.",
+"Evaporation: at all temperatures, only at the surface, slow, causes cooling; boiling: at a fixed temperature, throughout the liquid, fast."
+],
+[
+"What is allotropy? Give two examples.",
+"Existence of an element in two or more forms in the same physical state; carbon (diamond, graphite), sulphur (rhombic, monoclinic), oxygen (O<sub>2</sub>, O<sub>3</sub>)."
+],
+[
+"Differentiate between crystalline and amorphous solids.",
+"Crystalline: regular arrangement of particles, definite shape, sharp melting point (e.g. NaCl); amorphous: irregular arrangement, no definite shape, melt over a range of temperatures (e.g. glass)."
+]
+],
+"long": [
+[
+[
+"State Charles's law. A gas occupies 250 cm<sup>3</sup> at 27 °C. Find its volume at 87 °C at constant pressure.",
+"Volume of a fixed mass of gas is directly proportional to its absolute temperature at constant pressure (V/T = constant); T<sub>1</sub> = 300 K, T<sub>2</sub> = 360 K; V<sub>2</sub> = 250 × 360 ÷ 300 = 300 cm<sup>3</sup>."
+],
+[
+"What is absolute zero?",
+"The lowest possible temperature (0 K = −273 °C), at which the volume of an ideal gas would theoretically become zero and molecular motion is minimum."
+]
+],
+[
+[
+"A gas occupies 2 dm<sup>3</sup> at 760 mm Hg. Find its volume at (i) 1520 mm Hg (ii) 380 mm Hg, at constant temperature.",
+"P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub>; (i) 760 × 2 ÷ 1520 = 1 dm<sup>3</sup>; (ii) 760 × 2 ÷ 380 = 4 dm<sup>3</sup>."
+],
+[
+"Explain diffusion with an example and state how the rate depends on the mass of the gas molecules.",
+"Spontaneous mixing of gas molecules due to their random motion, e.g. smell of perfume spreading in a room; lighter gases diffuse faster (Graham's law: rate ∝ 1 ÷ √molar mass), e.g. H<sub>2</sub> faster than O<sub>2</sub>."
+]
+],
+[
+[
+"Describe evaporation, vapour pressure and boiling point of liquids.",
+"Evaporation: escape of high-energy molecules from the surface at any temperature, causes cooling; vapour pressure: pressure of vapour in equilibrium with its liquid, rises with temperature; boiling point: temperature at which vapour pressure equals external pressure."
+],
+[
+"Why does water boil below 100 °C on a mountain?",
+"Atmospheric pressure is lower at high altitude, so water's vapour pressure equals it at a lower temperature."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Physical Quantities and Measurement",
+"boards": [
+[
+"FBISE (Federal Board)",
+1
+],
+[
+"Punjab Boards (BISE)",
+1
+],
+[
+"Sindh Boards (BSEK)",
+1
+]
+],
+"topics": [
+"Physical quantities: base and derived",
+"International System of Units (SI) and prefixes",
+"Scientific notation",
+"Length measuring instruments: metre rule, vernier callipers, screw gauge",
+"Mass and time measuring instruments",
+"Errors, uncertainty and significant figures",
+"Precision and accuracy"
+],
+"mcq": [
+{
+"stem": "Which of these is a base quantity?",
+"opts": [
+"mass",
+"speed",
+"force",
+"area"
+],
+"ans": "A"
+},
+{
+"stem": "The SI unit of temperature is the:",
+"opts": [
+"degree Celsius",
+"kelvin",
+"degree Fahrenheit",
+"joule"
+],
+"ans": "B"
+},
+{
+"stem": "How many base quantities are there in the SI system?",
+"opts": [
+"5",
+"6",
+"7",
+"9"
+],
+"ans": "C"
+},
+{
+"stem": "Which of these is a derived quantity?",
+"opts": [
+"length",
+"time",
+"electric current",
+"force"
+],
+"ans": "D"
+},
+{
+"stem": "The prefix 'micro' (µ) stands for:",
+"opts": [
+"10<sup>−6</sup>",
+"10<sup>−3</sup>",
+"10<sup>−9</sup>",
+"10<sup>6</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "One gigametre (1 Gm) is equal to:",
+"opts": [
+"10<sup>6</sup> m",
+"10<sup>9</sup> m",
+"10<sup>12</sup> m",
+"10<sup>−9</sup> m"
+],
+"ans": "B"
+},
+{
+"stem": "0.00045 written in scientific notation is:",
+"opts": [
+"45 × 10<sup>−5</sup>",
+"4.5 × 10<sup>4</sup>",
+"4.5 × 10<sup>−4</sup>",
+"0.45 × 10<sup>−3</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "The least count of a vernier callipers is usually:",
+"opts": [
+"1 mm",
+"0.01 mm",
+"1 cm",
+"0.1 mm"
+],
+"ans": "D"
+},
+{
+"stem": "The least count of a micrometer screw gauge is usually:",
+"opts": [
+"0.01 mm",
+"0.1 mm",
+"1 mm",
+"0.001 mm"
+],
+"ans": "A"
+},
+{
+"stem": "Which instrument measures the diameter of a thin wire most accurately?",
+"opts": [
+"metre rule",
+"micrometer screw gauge",
+"vernier callipers",
+"measuring tape"
+],
+"ans": "B"
+},
+{
+"stem": "When reading the volume of water in a measuring cylinder, you should read:",
+"opts": [
+"the top of the meniscus",
+"from any angle",
+"the bottom of the meniscus with your eye level with it",
+"the side of the cylinder"
+],
+"ans": "C"
+},
+{
+"stem": "A vernier callipers has a zero error when:",
+"opts": [
+"the instrument is broken",
+"the reading is taken at an angle",
+"the main scale is too short",
+"the zeros of the main scale and vernier scale do not coincide with the jaws closed"
+],
+"ans": "D"
+},
+{
+"stem": "How many significant figures are there in 0.00520?",
+"opts": [
+"3",
+"2",
+"5",
+"6"
+],
+"ans": "A"
+},
+{
+"stem": "How many significant figures are there in 2.050?",
+"opts": [
+"3",
+"4",
+"5",
+"2"
+],
+"ans": "B"
+},
+{
+"stem": "The precision of a measurement depends mainly on:",
+"opts": [
+"the colour of the instrument",
+"the size of the object",
+"the least count of the instrument",
+"the number of observers"
+],
+"ans": "C"
+},
+{
+"stem": "Accuracy of a measurement means:",
+"opts": [
+"how close repeated readings are to each other",
+"the number of significant figures",
+"the least count",
+"how close the measured value is to the true value"
+],
+"ans": "D"
+},
+{
+"stem": "Random errors can be reduced by:",
+"opts": [
+"taking several readings and finding the average",
+"using a broken instrument",
+"taking only one reading",
+"ignoring the zero error"
+],
+"ans": "A"
+},
+{
+"stem": "A systematic error can be caused by:",
+"opts": [
+"random changes in conditions",
+"a zero error or a faulty instrument",
+"taking an average",
+"repeating the experiment"
+],
+"ans": "B"
+},
+{
+"stem": "The least count of a digital stopwatch is usually:",
+"opts": [
+"1 s",
+"0.1 s",
+"0.01 s",
+"0.001 s"
+],
+"ans": "C"
+},
+{
+"stem": "A physical balance (or electronic balance) is used to measure:",
+"opts": [
+"weight",
+"volume",
+"density",
+"mass"
+],
+"ans": "D"
+},
+{
+"stem": "Which of these is NOT an SI base unit?",
+"opts": [
+"newton",
+"metre",
+"kilogram",
+"ampere"
+],
+"ans": "A"
+},
+{
+"stem": "3.456 rounded to 2 significant figures is:",
+"opts": [
+"3.4",
+"3.5",
+"3.46",
+"3.45"
+],
+"ans": "B"
+},
+{
+"stem": "The volume of a cube of side 2.0 cm is:",
+"opts": [
+"4.0 cm<sup>3</sup>",
+"6.0 cm<sup>3</sup>",
+"8.0 cm<sup>3</sup>",
+"12 cm<sup>3</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "A light-year is a unit of:",
+"opts": [
+"time",
+"speed",
+"light intensity",
+"distance"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between base and derived quantities. Give one example of each.",
+"Base quantities are independent and defined by themselves (e.g. length, mass, time); derived quantities are obtained from base quantities (e.g. speed, area, force)."
+],
+[
+"Write 0.000 036 m and 3 600 000 m in scientific notation.",
+"3.6 × 10<sup>−5</sup> m; 3.6 × 10<sup>6</sup> m."
+],
+[
+"What is the least count of a vernier callipers? How is it found?",
+"0.1 mm (0.01 cm); least count = smallest main scale division ÷ number of vernier divisions = 1 mm ÷ 10 = 0.1 mm."
+],
+[
+"What is zero error? How is a reading corrected for it?",
+"The reading shown when the jaws are closed / zero is not obtained; corrected reading = observed reading − zero error (taking the sign of the zero error into account)."
+],
+[
+"Differentiate between precision and accuracy.",
+"Precision: how close repeated readings are to each other / depends on least count; accuracy: how close a measurement is to the true value."
+],
+[
+"How many significant figures are there in (a) 0.0045 (b) 1.200 (c) 3005?",
+"(a) 2 (b) 4 (c) 4."
+],
+[
+"Why is it better to time 20 oscillations of a pendulum than just one?",
+"The reaction-time error is spread over 20 oscillations, so the percentage error is much smaller; period = total time ÷ 20."
+],
+[
+"Convert (a) 2.5 km into metres (b) 450 mg into kilograms.",
+"(a) 2.5 × 10<sup>3</sup> m = 2500 m (b) 450 × 10<sup>−6</sup> kg = 4.5 × 10<sup>−4</sup> kg."
+]
+],
+"long": [
+[
+[
+"Describe a vernier callipers and explain how it is used to measure the diameter of a cylinder.",
+"Main scale (cm/mm) and sliding vernier scale with 10 divisions = 9 mm; outer jaws hold the cylinder; check zero error with jaws closed; read main scale just before vernier zero; find vernier division that coincides with a main scale line; reading = main scale + (coinciding division × least count) − zero error."
+],
+[
+"The main scale reading of a vernier callipers is 2.3 cm and the 6th vernier division coincides with a main scale line. The zero error is +0.02 cm. Find the corrected diameter.",
+"Least count = 0.01 cm; observed = 2.3 + 6 × 0.01 = 2.36 cm; corrected = 2.36 − 0.02 = 2.34 cm."
+]
+],
+[
+[
+"What is a micrometer screw gauge? Explain how its least count is found and how it is used.",
+"Instrument for very small lengths (e.g. wire diameter); pitch = distance moved for one rotation, e.g. 0.5 mm; thimble has 50 divisions; least count = pitch ÷ number of thimble divisions = 0.5 ÷ 50 = 0.01 mm; close with ratchet, read main (sleeve) scale + thimble division × least count, correct for zero error."
+],
+[
+"A screw gauge shows a main scale reading of 3.5 mm and the 28th thimble division on the reference line. The zero error is −0.03 mm. Find the diameter of the wire.",
+"Observed = 3.5 + 28 × 0.01 = 3.78 mm; corrected = 3.78 − (−0.03); = 3.81 mm."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Kinematics",
+"boards": [
+[
+"FBISE (Federal Board)",
+2
+],
+[
+"Punjab Boards (BISE)",
+2
+],
+[
+"Sindh Boards (BSEK)",
+2
+]
+],
+"topics": [
+"Rest and motion; types of motion",
+"Scalars and vectors",
+"Distance and displacement; speed and velocity",
+"Acceleration",
+"Distance–time and speed–time graphs",
+"Equations of motion",
+"Free fall"
+],
+"mcq": [
+{
+"stem": "The branch of mechanics that describes motion without considering its cause is:",
+"opts": [
+"kinematics",
+"dynamics",
+"statics",
+"thermodynamics"
+],
+"ans": "A"
+},
+{
+"stem": "Which of these is a vector quantity?",
+"opts": [
+"speed",
+"displacement",
+"distance",
+"time"
+],
+"ans": "B"
+},
+{
+"stem": "The SI unit of acceleration is:",
+"opts": [
+"m s<sup>−1</sup>",
+"m",
+"m s<sup>−2</sup>",
+"s"
+],
+"ans": "C"
+},
+{
+"stem": "The motion of a child on a swing is:",
+"opts": [
+"translatory motion",
+"rotatory motion",
+"random motion",
+"vibratory motion"
+],
+"ans": "D"
+},
+{
+"stem": "The motion of the blades of a ceiling fan is:",
+"opts": [
+"rotatory motion",
+"vibratory motion",
+"random motion",
+"linear motion"
+],
+"ans": "A"
+},
+{
+"stem": "The motion of gas molecules in a container is:",
+"opts": [
+"linear",
+"random",
+"circular",
+"vibratory"
+],
+"ans": "B"
+},
+{
+"stem": "A car covers 100 m in 5 s. Its average speed is:",
+"opts": [
+"500 m s<sup>−1</sup>",
+"5 m s<sup>−1</sup>",
+"20 m s<sup>−1</sup>",
+"0.05 m s<sup>−1</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "The rate of change of displacement is called:",
+"opts": [
+"speed",
+"acceleration",
+"distance",
+"velocity"
+],
+"ans": "D"
+},
+{
+"stem": "The area under a speed–time graph gives the:",
+"opts": [
+"distance travelled",
+"acceleration",
+"speed",
+"time"
+],
+"ans": "A"
+},
+{
+"stem": "The slope of a distance–time graph gives the:",
+"opts": [
+"acceleration",
+"speed",
+"distance",
+"force"
+],
+"ans": "B"
+},
+{
+"stem": "The slope of a velocity–time graph gives the:",
+"opts": [
+"displacement",
+"speed",
+"acceleration",
+"distance"
+],
+"ans": "C"
+},
+{
+"stem": "A horizontal line on a distance–time graph shows that the body is:",
+"opts": [
+"moving with uniform speed",
+"accelerating",
+"decelerating",
+"at rest"
+],
+"ans": "D"
+},
+{
+"stem": "A horizontal line on a speed–time graph shows:",
+"opts": [
+"uniform speed",
+"uniform acceleration",
+"rest",
+"deceleration"
+],
+"ans": "A"
+},
+{
+"stem": "The acceleration due to gravity near the Earth's surface is about:",
+"opts": [
+"1.6 m s<sup>−2</sup>",
+"9.8 m s<sup>−2</sup>",
+"98 m s<sup>−2</sup>",
+"0.98 m s<sup>−2</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "A body that starts from rest has an initial velocity of:",
+"opts": [
+"1 m s<sup>−1</sup>",
+"9.8 m s<sup>−1</sup>",
+"zero",
+"its maximum value"
+],
+"ans": "C"
+},
+{
+"stem": "When the velocity of a body decreases with time, its acceleration is:",
+"opts": [
+"positive",
+"zero",
+"increasing",
+"negative"
+],
+"ans": "D"
+},
+{
+"stem": "Which equation of motion is correct?",
+"opts": [
+"<i>v</i><sub>f</sub> = <i>v</i><sub>i</sub> + <i>at</i>",
+"<i>S</i> = <i>v</i><sub>i</sub><i>t</i> + <i>at</i><sup>2</sup>",
+"<i>v</i><sub>f</sub><sup>2</sup> = <i>v</i><sub>i</sub><sup>2</sup> + <i>aS</i>",
+"<i>S</i> = <i>at</i>"
+],
+"ans": "A"
+},
+{
+"stem": "A car starts from rest and accelerates at 2 m s<sup>−2</sup> for 5 s. Its final velocity is:",
+"opts": [
+"2.5 m s<sup>−1</sup>",
+"10 m s<sup>−1</sup>",
+"7 m s<sup>−1</sup>",
+"20 m s<sup>−1</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "A body starts from rest with an acceleration of 2 m s<sup>−2</sup>. The distance it covers in 4 s is:",
+"opts": [
+"8 m",
+"32 m",
+"16 m",
+"4 m"
+],
+"ans": "C"
+},
+{
+"stem": "Which of these is a scalar quantity?",
+"opts": [
+"velocity",
+"displacement",
+"acceleration",
+"speed"
+],
+"ans": "D"
+},
+{
+"stem": "The shortest distance between two points in a particular direction is:",
+"opts": [
+"displacement",
+"distance",
+"speed",
+"path length"
+],
+"ans": "A"
+},
+{
+"stem": "A ball is thrown vertically upwards. At its highest point, its velocity is:",
+"opts": [
+"maximum",
+"zero",
+"9.8 m s<sup>−1</sup> upwards",
+"9.8 m s<sup>−1</sup> downwards"
+],
+"ans": "B"
+},
+{
+"stem": "A body moving in a circle at constant speed has:",
+"opts": [
+"constant velocity",
+"zero acceleration",
+"changing velocity",
+"no displacement at any time"
+],
+"ans": "C"
+},
+{
+"stem": "A vector quantity has:",
+"opts": [
+"magnitude only",
+"direction only",
+"neither magnitude nor direction",
+"both magnitude and direction"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between distance and displacement.",
+"Distance: total length of the path covered, scalar; displacement: shortest distance between initial and final positions in a particular direction, vector."
+],
+[
+"Define speed and velocity. Why is velocity a vector quantity?",
+"Speed = distance ÷ time (scalar); velocity = rate of change of displacement / displacement ÷ time; velocity has both magnitude and direction."
+],
+[
+"Name four types of motion and give one example of each.",
+"Translatory – car on a straight road; rotatory – ceiling fan; vibratory – swing / pendulum; random – gas molecules / dust particles."
+],
+[
+"Differentiate between scalar and vector quantities, with two examples of each.",
+"Scalar: magnitude only, e.g. mass, time, speed, distance; vector: magnitude and direction, e.g. displacement, velocity, force, acceleration."
+],
+[
+"A car changes its velocity from 10 m s<sup>−1</sup> to 25 m s<sup>−1</sup> in 5 s. Find its acceleration.",
+"<i>a</i> = (<i>v</i><sub>f</sub> − <i>v</i><sub>i</sub>) ÷ <i>t</i>; = (25 − 10) ÷ 5; = 3 m s<sup>−2</sup>."
+],
+[
+"What do the slope of a speed–time graph and the area under it tell us?",
+"Slope gives acceleration; area under the graph gives distance travelled."
+],
+[
+"A stone falls freely from rest. Find its velocity after 3 s (take <i>g</i> = 10 m s<sup>−2</sup>).",
+"<i>v</i><sub>f</sub> = <i>v</i><sub>i</sub> + <i>gt</i>; = 0 + 10 × 3; = 30 m s<sup>−1</sup>."
+],
+[
+"What is uniform acceleration? Give one example.",
+"Velocity changes by equal amounts in equal intervals of time; e.g. a body falling freely under gravity."
+]
+],
+"long": [
+[
+[
+"Derive the first equation of motion, <i>v</i><sub>f</sub> = <i>v</i><sub>i</sub> + <i>at</i>, using a speed–time graph.",
+"Draw graph: line from <i>v</i><sub>i</sub> at t = 0 to <i>v</i><sub>f</sub> at time <i>t</i>; slope = acceleration <i>a</i> = (<i>v</i><sub>f</sub> − <i>v</i><sub>i</sub>) ÷ <i>t</i>; rearrange: <i>v</i><sub>f</sub> − <i>v</i><sub>i</sub> = <i>at</i>; so <i>v</i><sub>f</sub> = <i>v</i><sub>i</sub> + <i>at</i>."
+],
+[
+"A car moving at 20 m s<sup>−1</sup> brakes uniformly and stops in 4 s. Find its deceleration and the distance it travels before stopping.",
+"<i>a</i> = (0 − 20) ÷ 4 = −5 m s<sup>−2</sup> (deceleration 5 m s<sup>−2</sup>); <i>S</i> = <i>v</i><sub>i</sub><i>t</i> + ½<i>at</i><sup>2</sup> = 80 − 40; = 40 m."
+]
+],
+[
+[
+"Derive the second equation of motion, <i>S</i> = <i>v</i><sub>i</sub><i>t</i> + ½<i>at</i><sup>2</sup>, using a speed–time graph.",
+"Distance = area under the graph = area of rectangle + area of triangle; rectangle = <i>v</i><sub>i</sub> × <i>t</i>; triangle = ½ × <i>t</i> × (<i>v</i><sub>f</sub> − <i>v</i><sub>i</sub>) = ½ × <i>t</i> × <i>at</i>; so <i>S</i> = <i>v</i><sub>i</sub><i>t</i> + ½<i>at</i><sup>2</sup>."
+],
+[
+"A stone is dropped from the top of a building and reaches the ground in 2 s. Find the height of the building and the speed with which the stone hits the ground (<i>g</i> = 10 m s<sup>−2</sup>).",
+"<i>h</i> = ½<i>gt</i><sup>2</sup> = ½ × 10 × 4; = 20 m; <i>v</i> = <i>gt</i> = 20 m s<sup>−1</sup>."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Dynamics",
+"boards": [
+[
+"FBISE (Federal Board)",
+3
+],
+[
+"Punjab Boards (BISE)",
+3
+],
+[
+"Sindh Boards (BSEK)",
+3
+]
+],
+"topics": [
+"Force, inertia and Newton's laws of motion",
+"Mass and weight",
+"Momentum and the law of conservation of momentum",
+"Impulse",
+"Friction: advantages, disadvantages and ways to reduce it",
+"Uniform circular motion and centripetal force"
+],
+"mcq": [
+{
+"stem": "The study of motion together with its causes is called:",
+"opts": [
+"dynamics",
+"kinematics",
+"statics",
+"optics"
+],
+"ans": "A"
+},
+{
+"stem": "Force is a:",
+"opts": [
+"scalar quantity",
+"vector quantity",
+"base quantity",
+"unit"
+],
+"ans": "B"
+},
+{
+"stem": "The SI unit of force is the:",
+"opts": [
+"joule",
+"watt",
+"newton",
+"pascal"
+],
+"ans": "C"
+},
+{
+"stem": "The inertia of a body depends on its:",
+"opts": [
+"speed",
+"shape",
+"volume",
+"mass"
+],
+"ans": "D"
+},
+{
+"stem": "Newton's first law of motion describes:",
+"opts": [
+"inertia",
+"momentum",
+"energy",
+"power"
+],
+"ans": "A"
+},
+{
+"stem": "The equation <i>F</i> = <i>ma</i> is a statement of Newton's:",
+"opts": [
+"first law",
+"second law",
+"third law",
+"law of gravitation"
+],
+"ans": "B"
+},
+{
+"stem": "The force needed to accelerate a 4 kg mass at 5 m s<sup>−2</sup> is:",
+"opts": [
+"9 N",
+"1.25 N",
+"20 N",
+"0.8 N"
+],
+"ans": "C"
+},
+{
+"stem": "Momentum is equal to:",
+"opts": [
+"<i>m</i> ÷ <i>v</i>",
+"<i>mg</i>",
+"<i>ma</i>",
+"<i>mv</i>"
+],
+"ans": "D"
+},
+{
+"stem": "The SI unit of momentum is:",
+"opts": [
+"kg m s<sup>−1</sup>",
+"N",
+"J",
+"N s<sup>−1</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "Action and reaction forces:",
+"opts": [
+"act on the same body",
+"act on different bodies",
+"are unequal",
+"act in the same direction"
+],
+"ans": "B"
+},
+{
+"stem": "A gun recoils when fired because of:",
+"opts": [
+"friction",
+"gravity",
+"conservation of momentum",
+"air resistance"
+],
+"ans": "C"
+},
+{
+"stem": "Rolling friction is:",
+"opts": [
+"greater than sliding friction",
+"equal to sliding friction",
+"infinite",
+"less than sliding friction"
+],
+"ans": "D"
+},
+{
+"stem": "Friction between moving parts can be reduced by:",
+"opts": [
+"lubrication with oil",
+"making surfaces rough",
+"adding weight",
+"removing wheels"
+],
+"ans": "A"
+},
+{
+"stem": "Tension in a string is a:",
+"opts": [
+"type of friction",
+"pulling force",
+"type of weight",
+"pushing force"
+],
+"ans": "B"
+},
+{
+"stem": "The weight of a 5 kg mass (<i>g</i> = 10 N kg<sup>−1</sup>) is:",
+"opts": [
+"5 N",
+"0.5 N",
+"50 N",
+"500 N"
+],
+"ans": "C"
+},
+{
+"stem": "The force that keeps a body moving in a circle is the:",
+"opts": [
+"frictional force",
+"upthrust",
+"reaction force",
+"centripetal force"
+],
+"ans": "D"
+},
+{
+"stem": "Impulse is equal to:",
+"opts": [
+"force × time",
+"force × distance",
+"force ÷ time",
+"mass ÷ velocity"
+],
+"ans": "A"
+},
+{
+"stem": "Seat belts reduce injuries in a crash by:",
+"opts": [
+"reducing the passenger's mass",
+"increasing the stopping time and so reducing the force",
+"increasing the car's speed",
+"removing inertia"
+],
+"ans": "B"
+},
+{
+"stem": "For a book at rest on a table, the forces acting on it are:",
+"opts": [
+"unbalanced",
+"zero",
+"balanced (weight and normal reaction)",
+"only its weight"
+],
+"ans": "C"
+},
+{
+"stem": "The rate of change of momentum is equal to the:",
+"opts": [
+"velocity",
+"energy",
+"power",
+"force"
+],
+"ans": "D"
+},
+{
+"stem": "If the net force on a body is zero, its acceleration is:",
+"opts": [
+"zero",
+"maximum",
+"equal to <i>g</i>",
+"negative"
+],
+"ans": "A"
+},
+{
+"stem": "Compared with its mass on Earth, the mass of an object on the Moon is:",
+"opts": [
+"one-sixth",
+"the same",
+"six times greater",
+"zero"
+],
+"ans": "B"
+},
+{
+"stem": "When two bodies collide and stick together, the total momentum before the collision:",
+"opts": [
+"is greater than after",
+"is less than after",
+"is equal to the total momentum after",
+"is always zero"
+],
+"ans": "C"
+},
+{
+"stem": "The coefficient of friction has the unit:",
+"opts": [
+"N",
+"N m",
+"kg",
+"no unit"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define inertia and give two examples from daily life.",
+"Tendency of a body to resist a change in its state of rest or motion; e.g. passengers fall forward when a bus stops suddenly; dust falls off a carpet when it is beaten."
+],
+[
+"State Newton's second law of motion and define one newton.",
+"Acceleration is directly proportional to the net force and inversely proportional to mass (<i>F</i> = <i>ma</i>); 1 N is the force that gives a 1 kg mass an acceleration of 1 m s<sup>−2</sup>."
+],
+[
+"Give three differences between mass and weight.",
+"Mass: quantity of matter, scalar, kg, measured with a balance, same everywhere; weight: force of gravity on a body, vector, newton, measured with a spring balance, changes with <i>g</i>."
+],
+[
+"State the law of conservation of momentum.",
+"When no external force acts on a system of bodies, their total momentum remains constant (momentum before = momentum after)."
+],
+[
+"Explain why a gun recoils when a bullet is fired.",
+"Total momentum before firing is zero; the bullet gains forward momentum; to keep the total zero, the gun gains equal momentum backwards (Newton's third law)."
+],
+[
+"Give two advantages and two disadvantages of friction.",
+"Advantages: lets us walk, brakes work, can write, tyres grip the road; disadvantages: wears out machine parts, wastes energy as heat, reduces efficiency."
+],
+[
+"Find the momentum of a 1500 kg car moving at 20 m s<sup>−1</sup>.",
+"<i>p</i> = <i>mv</i> = 1500 × 20; = 30 000 kg m s<sup>−1</sup>."
+],
+[
+"A force of 20 N acts on a 4 kg body. Find its acceleration.",
+"<i>a</i> = <i>F</i> ÷ <i>m</i> = 20 ÷ 4; = 5 m s<sup>−2</sup>."
+]
+],
+"long": [
+[
+[
+"State Newton's three laws of motion, giving an example of each.",
+"First: a body stays at rest or moves with uniform velocity unless a net force acts (e.g. passengers jerk forward); second: <i>F</i> = <i>ma</i> (e.g. a heavier cart needs more force for the same acceleration); third: action and reaction are equal and opposite and act on different bodies (e.g. recoil of a gun, rocket, walking)."
+],
+[
+"A force of 50 N pulls a 10 kg box along a rough floor. The friction force is 20 N. Find the acceleration of the box.",
+"Net force = 50 − 20 = 30 N; <i>a</i> = 30 ÷ 10; = 3 m s<sup>−2</sup>."
+]
+],
+[
+[
+"State and explain the law of conservation of momentum using the collision of two balls.",
+"Total momentum of an isolated system remains constant; during collision ball 1 exerts force F on ball 2 and ball 2 exerts −F on ball 1 for the same time; so the momentum gained by one equals the momentum lost by the other; <i>m</i><sub>1</sub><i>u</i><sub>1</sub> + <i>m</i><sub>2</sub><i>u</i><sub>2</sub> = <i>m</i><sub>1</sub><i>v</i><sub>1</sub> + <i>m</i><sub>2</sub><i>v</i><sub>2</sub>."
+],
+[
+"A 0.01 kg bullet is fired at 400 m s<sup>−1</sup> from a 4 kg rifle. Find the recoil velocity of the rifle.",
+"0 = 0.01 × 400 + 4<i>v</i>; <i>v</i> = −4 ÷ 4 = −1 m s<sup>−1</sup> (1 m s<sup>−1</sup> backwards)."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Turning Effect of Forces",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+4
+]
+],
+"topics": [
+"Like and unlike parallel forces",
+"Addition of forces: head-to-tail rule; resolution of forces",
+"Torque (moment of a force)",
+"Principle of moments",
+"Centre of mass and centre of gravity",
+"Couple; equilibrium and its conditions; states of equilibrium"
+],
+"mcq": [
+{
+"stem": "The turning effect of a force is called:",
+"opts": [
+"torque",
+"momentum",
+"pressure",
+"power"
+],
+"ans": "A"
+},
+{
+"stem": "The SI unit of torque is:",
+"opts": [
+"N",
+"N m",
+"J s",
+"kg m s<sup>−2</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "The torque of a force is zero when its line of action passes through:",
+"opts": [
+"the end of the rod",
+"a point far away",
+"the pivot",
+"the handle"
+],
+"ans": "C"
+},
+{
+"stem": "Two equal, opposite, parallel forces acting at different points form a:",
+"opts": [
+"moment",
+"lever",
+"resultant",
+"couple"
+],
+"ans": "D"
+},
+{
+"stem": "The resultant of forces of 10 N and 6 N acting in the same direction is:",
+"opts": [
+"16 N",
+"4 N",
+"60 N",
+"0 N"
+],
+"ans": "A"
+},
+{
+"stem": "The resultant of forces of 10 N and 6 N acting in opposite directions is:",
+"opts": [
+"16 N",
+"4 N",
+"60 N",
+"0 N"
+],
+"ans": "B"
+},
+{
+"stem": "For a body in equilibrium, the net force is:",
+"opts": [
+"maximum",
+"increasing",
+"zero",
+"equal to its weight"
+],
+"ans": "C"
+},
+{
+"stem": "In stable equilibrium, when a body is tilted slightly its centre of gravity:",
+"opts": [
+"falls",
+"stays at the same height",
+"moves outside the base",
+"rises"
+],
+"ans": "D"
+},
+{
+"stem": "A ball lying on a flat floor is in:",
+"opts": [
+"neutral equilibrium",
+"stable equilibrium",
+"unstable equilibrium",
+"no equilibrium"
+],
+"ans": "A"
+},
+{
+"stem": "The rectangular components of a force F at angle θ to the <i>x</i>-axis are:",
+"opts": [
+"F sin θ and F tan θ",
+"F cos θ and F sin θ",
+"F and F",
+"F tan θ and F cos θ"
+],
+"ans": "B"
+},
+{
+"stem": "The centre of gravity of a uniform metre rod is:",
+"opts": [
+"at one end",
+"a quarter of the way along",
+"at its midpoint",
+"outside the rod"
+],
+"ans": "C"
+},
+{
+"stem": "It is easier to turn a nut with a long spanner because:",
+"opts": [
+"the force is larger",
+"the spanner's mass is smaller",
+"friction is less",
+"the moment arm is longer"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between like and unlike parallel forces, with an example of each.",
+"Like: parallel forces in the same direction (e.g. weights of two children on a see-saw bench); unlike: parallel forces in opposite directions (e.g. forces on a steering wheel)."
+],
+[
+"Define torque. On what two factors does it depend?",
+"Turning effect of a force = force × perpendicular distance from the pivot; depends on the size of the force and the moment arm."
+],
+[
+"State the principle of moments.",
+"For a body in equilibrium, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that point."
+],
+[
+"What is a couple? Give one example.",
+"Two equal, opposite, parallel forces not in the same line that produce rotation; e.g. turning a tap, key or steering wheel."
+],
+[
+"Find the rectangular components of a 20 N force acting at 30° to the <i>x</i>-axis.",
+"F<sub>x</sub> = 20 cos 30° ≈ 17.3 N; F<sub>y</sub> = 20 sin 30° = 10 N."
+],
+[
+"Why are racing cars built low and wide?",
+"A low centre of gravity and a wide base make them more stable, so they do not topple when turning at high speed."
+]
+],
+"long": [
+[
+[
+"Explain the head-to-tail rule for adding vectors. Use it to find the resultant of 3 N towards the east and 4 N towards the north.",
+"Draw the first vector to scale; draw the second from the head of the first; the resultant joins the tail of the first to the head of the last; R = √(3<sup>2</sup> + 4<sup>2</sup>) = 5 N at tan<sup>−1</sup>(4/3) ≈ 53° north of east."
+],
+[
+"What are like and unlike parallel forces?",
+"Like: parallel forces acting in the same direction; unlike: parallel forces acting in opposite directions."
+]
+],
+[
+[
+"State the two conditions of equilibrium, giving an example of each.",
+"First condition: resultant force = 0 (ΣF = 0), e.g. a book at rest on a table or a car moving at constant velocity; second condition: resultant torque = 0 (Στ = 0), e.g. a balanced see-saw or metre rule."
+],
+[
+"A uniform metre rod is pivoted at its centre. A 10 N weight hangs 20 cm to the left of the pivot. Where must an 8 N weight be hung to balance it?",
+"10 × 20 = 8 × <i>d</i>; <i>d</i> = 25 cm to the right of the pivot."
+]
+],
+[
+[
+"Describe stable, unstable and neutral equilibrium, with an example of each.",
+"Stable: returns to original position after a small push, CG rises when tilted (cone on its base); unstable: falls further, CG falls (cone on its tip, pencil on its point); neutral: stays in the new position, CG stays at the same height (ball on a floor, cone on its side)."
+],
+[
+"Give two ways to increase the stability of a body.",
+"Lower its centre of gravity; widen its base."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Forces and Matter",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+5
+]
+],
+"topics": [
+"Elasticity and elastic limit",
+"Hooke's law and spring constant",
+"Pressure in solids",
+"Atmospheric pressure and barometers",
+"Pressure in liquids",
+"Pascal's law and the hydraulic press"
+],
+"mcq": [
+{
+"stem": "The ability of a body to return to its original shape after a force is removed is:",
+"opts": [
+"elasticity",
+"plasticity",
+"density",
+"inertia"
+],
+"ans": "A"
+},
+{
+"stem": "Hooke's law is written as:",
+"opts": [
+"F = ma",
+"F = kx",
+"F = mg",
+"F = PA"
+],
+"ans": "B"
+},
+{
+"stem": "The SI unit of spring constant is:",
+"opts": [
+"N",
+"N m",
+"N m<sup>−1</sup>",
+"kg"
+],
+"ans": "C"
+},
+{
+"stem": "A force of 100 N acts on an area of 2 m<sup>2</sup>. The pressure is:",
+"opts": [
+"200 Pa",
+"102 Pa",
+"98 Pa",
+"50 Pa"
+],
+"ans": "D"
+},
+{
+"stem": "Atmospheric pressure at sea level is about:",
+"opts": [
+"101 kPa",
+"10 kPa",
+"1 kPa",
+"1010 kPa"
+],
+"ans": "A"
+},
+{
+"stem": "A barometer is used to measure:",
+"opts": [
+"temperature",
+"atmospheric pressure",
+"humidity",
+"wind speed"
+],
+"ans": "B"
+},
+{
+"stem": "The pressure in a liquid depends on:",
+"opts": [
+"the area of the base",
+"the shape of the vessel",
+"depth and density",
+"the volume of liquid"
+],
+"ans": "C"
+},
+{
+"stem": "Pascal's law applies to:",
+"opts": [
+"solids",
+"a vacuum",
+"moving air only",
+"enclosed liquids (fluids)"
+],
+"ans": "D"
+},
+{
+"stem": "A hydraulic press multiplies:",
+"opts": [
+"force",
+"energy",
+"power",
+"work"
+],
+"ans": "A"
+},
+{
+"stem": "If a spring is stretched beyond its elastic limit, it:",
+"opts": [
+"still obeys Hooke's law",
+"becomes permanently deformed",
+"becomes shorter",
+"has no extension"
+],
+"ans": "B"
+},
+{
+"stem": "Wide straps on a school bag reduce the:",
+"opts": [
+"force",
+"weight",
+"pressure",
+"mass"
+],
+"ans": "C"
+},
+{
+"stem": "Atmospheric pressure decreases with an increase in:",
+"opts": [
+"depth",
+"temperature",
+"humidity",
+"altitude"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define elasticity and elastic limit.",
+"Elasticity: property of a body to regain its original shape and size when the deforming force is removed; elastic limit: the greatest force a body can bear and still return to its original shape."
+],
+[
+"State Hooke's law.",
+"Within the elastic limit, the extension of a spring is directly proportional to the force applied (F = kx)."
+],
+[
+"Why are the foundations of tall buildings made wide?",
+"A wider foundation spreads the weight over a larger area, reducing the pressure on the ground so the building does not sink."
+],
+[
+"Why does atmospheric pressure decrease with altitude?",
+"Higher up there is less air above, and the air is less dense, so the weight of the air column pressing down is smaller."
+],
+[
+"Explain how a drinking straw works.",
+"Sucking removes air and lowers the pressure inside the straw; atmospheric pressure on the liquid surface outside pushes the liquid up."
+],
+[
+"State Pascal's law.",
+"Pressure applied to an enclosed liquid is transmitted equally in all directions throughout the liquid."
+]
+],
+"long": [
+[
+[
+"Describe an experiment to verify Hooke's law and sketch the load–extension graph.",
+"Hang a spring next to a metre rule; note its original length; add equal loads one at a time and record the length each time; extension = new length − original length; plot load against extension: a straight line through the origin up to the limit of proportionality, then curving."
+],
+[
+"A spring stretches 4 cm with a 2 N load. Find its spring constant and its extension with a 5 N load.",
+"<i>k</i> = 2 ÷ 0.04 = 50 N m<sup>−1</sup>; <i>x</i> = 5 ÷ 50 = 0.1 m = 10 cm."
+]
+],
+[
+[
+"Describe a simple mercury barometer and explain how it measures atmospheric pressure.",
+"A 1 m glass tube is filled with mercury and inverted in a dish of mercury; the column falls to about 76 cm leaving a vacuum at the top; the pressure of the mercury column balances atmospheric pressure, so its height measures the pressure."
+],
+[
+"Find the pressure due to water at a depth of 10 m (ρ = 1000 kg m<sup>−3</sup>, <i>g</i> = 10 m s<sup>−2</sup>).",
+"<i>P</i> = ρ<i>gh</i> = 1000 × 10 × 10; = 100 000 Pa (100 kPa); adding atmospheric pressure gives about 201 kPa in total."
+]
+],
+[
+[
+"Explain the working of a hydraulic press using Pascal's law.",
+"A small force on the small piston creates pressure P = F ÷ a; the liquid transmits this pressure equally to the large piston; force on the large piston = P × A, which is much larger because A > a; used to compress cotton bales, lift cars."
+],
+[
+"The small piston of a hydraulic press has an area of 0.002 m<sup>2</sup> and the large piston 0.4 m<sup>2</sup>. A 50 N force is applied to the small piston. Find the force on the large piston.",
+"<i>F</i> = 50 × 0.4 ÷ 0.002; = 10 000 N."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Real Numbers",
+"boards": [
+[
+"FBISE (Federal Board)",
+1
+],
+[
+"Punjab Boards (BISE)",
+1
+]
+],
+"topics": [
+"Rational and irrational numbers",
+"Decimal representation of rational numbers",
+"Properties of real numbers",
+"Radicals and surds; rationalising the denominator",
+"Laws of indices (exponents)",
+"Applications: profit and loss, temperature conversion"
+],
+"mcq": [
+{
+"stem": "√2 is:",
+"opts": [
+"an irrational number",
+"a rational number",
+"an integer",
+"a natural number"
+],
+"ans": "A"
+},
+{
+"stem": "Which of these is a rational number?",
+"opts": [
+"π",
+"0.75",
+"√3",
+"√5"
+],
+"ans": "B"
+},
+{
+"stem": "The decimal form of a rational number is always:",
+"opts": [
+"non-terminating and non-recurring",
+"a whole number",
+"terminating or recurring",
+"negative"
+],
+"ans": "C"
+},
+{
+"stem": "0.333… (0.3 recurring) is equal to:",
+"opts": [
+"<sup>3</sup>⁄<sub>10</sub>",
+"<sup>33</sup>⁄<sub>100</sub>",
+"<sup>1</sup>⁄<sub>30</sub>",
+"<sup>1</sup>⁄<sub>3</sub>"
+],
+"ans": "D"
+},
+{
+"stem": "The additive identity of real numbers is:",
+"opts": [
+"0",
+"1",
+"−1",
+"10"
+],
+"ans": "A"
+},
+{
+"stem": "The multiplicative inverse of <sup>2</sup>⁄<sub>5</sub> is:",
+"opts": [
+"−<sup>2</sup>⁄<sub>5</sub>",
+"<sup>5</sup>⁄<sub>2</sub>",
+"−<sup>5</sup>⁄<sub>2</sub>",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "The property <i>a</i> + <i>b</i> = <i>b</i> + <i>a</i> is the:",
+"opts": [
+"associative property",
+"closure property",
+"commutative property of addition",
+"distributive property"
+],
+"ans": "C"
+},
+{
+"stem": "The property <i>a</i>(<i>b</i> + <i>c</i>) = <i>ab</i> + <i>ac</i> is the:",
+"opts": [
+"commutative property",
+"associative property",
+"identity property",
+"distributive property"
+],
+"ans": "D"
+},
+{
+"stem": "The additive inverse of −7 is:",
+"opts": [
+"7",
+"−7",
+"<sup>1</sup>⁄<sub>7</sub>",
+"0"
+],
+"ans": "A"
+},
+{
+"stem": "(<i>a</i> + <i>b</i>) + <i>c</i> = <i>a</i> + (<i>b</i> + <i>c</i>) is the:",
+"opts": [
+"commutative property of addition",
+"associative property of addition",
+"closure property",
+"inverse property"
+],
+"ans": "B"
+},
+{
+"stem": "The set of natural numbers is NOT closed under:",
+"opts": [
+"addition",
+"multiplication",
+"subtraction",
+"none of these"
+],
+"ans": "C"
+},
+{
+"stem": "π is:",
+"opts": [
+"a rational number",
+"exactly equal to <sup>22</sup>⁄<sub>7</sub>",
+"an integer",
+"an irrational number"
+],
+"ans": "D"
+},
+{
+"stem": "√50 in its simplest form is:",
+"opts": [
+"5√2",
+"2√5",
+"25√2",
+"10√5"
+],
+"ans": "A"
+},
+{
+"stem": "(√3)<sup>2</sup> is equal to:",
+"opts": [
+"9",
+"3",
+"6",
+"1.5"
+],
+"ans": "B"
+},
+{
+"stem": "2<sup>−3</sup> is equal to:",
+"opts": [
+"−8",
+"−6",
+"<sup>1</sup>⁄<sub>8</sub>",
+"8"
+],
+"ans": "C"
+},
+{
+"stem": "<i>a<sup>m</sup></i> × <i>a<sup>n</sup></i> is equal to:",
+"opts": [
+"<i>a<sup>mn</sup></i>",
+"<i>a</i><sup><i>m</i>−<i>n</i></sup>",
+"(<i>a<sup>m</sup></i>)<sup><i>n</i></sup>",
+"<i>a</i><sup><i>m</i>+<i>n</i></sup>"
+],
+"ans": "D"
+},
+{
+"stem": "For any non-zero real number <i>a</i>, <i>a</i><sup>0</sup> is equal to:",
+"opts": [
+"1",
+"0",
+"<i>a</i>",
+"undefined"
+],
+"ans": "A"
+},
+{
+"stem": "8<sup>1/3</sup> is equal to:",
+"opts": [
+"4",
+"2",
+"<sup>8</sup>⁄<sub>3</sub>",
+"24"
+],
+"ans": "B"
+},
+{
+"stem": "Rationalising the denominator of <sup>1</sup>⁄<sub>√2</sub> gives:",
+"opts": [
+"√2",
+"2√2",
+"<sup>√2</sup>⁄<sub>2</sub>",
+"<sup>1</sup>⁄<sub>2</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "(√5 + √3)(√5 − √3) is equal to:",
+"opts": [
+"8",
+"√2",
+"15",
+"2"
+],
+"ans": "D"
+},
+{
+"stem": "Which fraction gives a terminating decimal?",
+"opts": [
+"<sup>7</sup>⁄<sub>8</sub>",
+"<sup>1</sup>⁄<sub>3</sub>",
+"<sup>2</sup>⁄<sub>9</sub>",
+"<sup>5</sup>⁄<sub>6</sub>"
+],
+"ans": "A"
+},
+{
+"stem": "Between any two different rational numbers there are:",
+"opts": [
+"no rational numbers",
+"infinitely many rational numbers",
+"exactly one rational number",
+"only integers"
+],
+"ans": "B"
+},
+{
+"stem": "For real numbers <i>a</i> and <i>b</i>, exactly one of <i>a</i> &lt; <i>b</i>, <i>a</i> = <i>b</i>, <i>a</i> &gt; <i>b</i> is true. This is the:",
+"opts": [
+"transitive property",
+"reflexive property",
+"trichotomy property",
+"symmetric property"
+],
+"ans": "C"
+},
+{
+"stem": "If <i>a</i> &gt; <i>b</i> and <i>b</i> &gt; <i>c</i>, then <i>a</i> &gt; <i>c</i>. This is the:",
+"opts": [
+"trichotomy property",
+"additive property",
+"multiplicative property",
+"transitive property"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Express 0.4545… (0.45 recurring) in the form <sup><i>p</i></sup>⁄<sub><i>q</i></sub>.",
+"Let x = 0.4545…; 100x = 45.4545…; 99x = 45; x = <sup>45</sup>⁄<sub>99</sub> = <sup>5</sup>⁄<sub>11</sub>."
+],
+[
+"Identify each as rational or irrational: √16, √7, 0.125, π.",
+"√16 = 4 rational; √7 irrational; 0.125 rational; π irrational."
+],
+[
+"Name the property used: (i) 3 + (−3) = 0 (ii) 5 × 1 = 5 (iii) 2(<i>x</i> + 3) = 2<i>x</i> + 6 (iv) <i>ab</i> = <i>ba</i>",
+"(i) additive inverse (ii) multiplicative identity (iii) distributive property (iv) commutative property of multiplication."
+],
+[
+"Simplify √18 + √32 − √8.",
+"3√2 + 4√2 − 2√2 = 5√2."
+],
+[
+"Rationalise the denominator: <sup>2</sup>⁄<sub>(√5 − 1)</sub>",
+"<sup>2(√5 + 1)</sup>⁄<sub>(5 − 1)</sub> = <sup>(√5 + 1)</sup>⁄<sub>2</sub>."
+],
+[
+"Simplify 27<sup>2/3</sup> × 16<sup>−1/2</sup>.",
+"27<sup>2/3</sup> = 9; 16<sup>−1/2</sup> = <sup>1</sup>⁄<sub>4</sub>; answer <sup>9</sup>⁄<sub>4</sub>."
+],
+[
+"Simplify <sup>(2<sup>3</sup> × 2<sup>−5</sup>)</sup>⁄<sub>2<sup>−4</sup></sub>.",
+"2<sup>3 − 5 + 4</sup> = 2<sup>2</sup> = 4."
+],
+[
+"Find two rational numbers between <sup>1</sup>⁄<sub>2</sub> and <sup>3</sup>⁄<sub>4</sub>.",
+"Any two correct, e.g. <sup>5</sup>⁄<sub>8</sub> and <sup>9</sup>⁄<sub>16</sub> (or 0.6 and 0.7)."
+],
+[
+"Find the additive inverse and the multiplicative inverse of −<sup>3</sup>⁄<sub>7</sub>.",
+"Additive inverse <sup>3</sup>⁄<sub>7</sub>; multiplicative inverse −<sup>7</sup>⁄<sub>3</sub>."
+]
+],
+"long": [
+[
+[
+"Rationalise the denominator and simplify: <sup>(√7 + √3)</sup>⁄<sub>(√7 − √3)</sub>",
+"Multiply by (√7 + √3)/(√7 + √3); numerator (√7 + √3)<sup>2</sup> = 10 + 2√21; denominator 7 − 3 = 4; answer <sup>(5 + √21)</sup>⁄<sub>2</sub>."
+],
+[
+"If <i>x</i> = 2 + √3, find the value of <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub>.",
+"<sup>1</sup>⁄<sub><i>x</i></sub> = <sup>1</sup>⁄<sub>(2 + √3)</sub> × <sup>(2 − √3)</sup>⁄<sub>(2 − √3)</sub> = 2 − √3; <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub> = 4."
+]
+],
+[
+[
+"Simplify <sup>(<i>x</i><sup>3</sup><i>y</i><sup>−2</sup>)<sup>2</sup> × <i>x</i><sup>−4</sup><i>y</i><sup>5</sup></sup>⁄<sub><i>xy</i></sub>, giving your answer with positive indices.",
+"<i>x</i><sup>6</sup><i>y</i><sup>−4</sup> × <i>x</i><sup>−4</sup><i>y</i><sup>5</sup> = <i>x</i><sup>2</sup><i>y</i>; ÷ <i>xy</i> = <i>x</i>."
+],
+[
+"(i) A shopkeeper buys a fan for Rs 1200 and sells it for Rs 1500. Find the profit percentage. (ii) Convert 98.6 °F into °C.",
+"(i) profit = Rs 300; 300 ÷ 1200 × 100 = 25%; (ii) °C = (98.6 − 32) × <sup>5</sup>⁄<sub>9</sub> = 37 °C."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Real and Complex Numbers",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+1
+]
+],
+"topics": [
+"Rational and irrational numbers",
+"Properties of real numbers",
+"Surds and rationalising the denominator",
+"Laws of indices",
+"Complex numbers: <i>i</i>, conjugates, addition, subtraction, multiplication and division"
+],
+"mcq": [
+{
+"stem": "√2 is:",
+"opts": [
+"an irrational number",
+"a rational number",
+"an integer",
+"a natural number"
+],
+"ans": "A"
+},
+{
+"stem": "Which of these is a rational number?",
+"opts": [
+"π",
+"0.75",
+"√3",
+"√5"
+],
+"ans": "B"
+},
+{
+"stem": "The decimal form of a rational number is always:",
+"opts": [
+"non-terminating and non-recurring",
+"a whole number",
+"terminating or recurring",
+"negative"
+],
+"ans": "C"
+},
+{
+"stem": "0.333… (0.3 recurring) is equal to:",
+"opts": [
+"<sup>3</sup>⁄<sub>10</sub>",
+"<sup>33</sup>⁄<sub>100</sub>",
+"<sup>1</sup>⁄<sub>30</sub>",
+"<sup>1</sup>⁄<sub>3</sub>"
+],
+"ans": "D"
+},
+{
+"stem": "The value of <i>i</i><sup>2</sup> is:",
+"opts": [
+"1",
+"−1",
+"<i>i</i>",
+"0"
+],
+"ans": "B"
+},
+{
+"stem": "The property <i>a</i> + <i>b</i> = <i>b</i> + <i>a</i> is the:",
+"opts": [
+"associative property",
+"closure property",
+"commutative property of addition",
+"distributive property"
+],
+"ans": "C"
+},
+{
+"stem": "The property <i>a</i>(<i>b</i> + <i>c</i>) = <i>ab</i> + <i>ac</i> is the:",
+"opts": [
+"commutative property",
+"associative property",
+"identity property",
+"distributive property"
+],
+"ans": "D"
+},
+{
+"stem": "The conjugate of 3 + 4<i>i</i> is:",
+"opts": [
+"−3 + 4<i>i</i>",
+"−3 − 4<i>i</i>",
+"3 − 4<i>i</i>",
+"4 + 3<i>i</i>"
+],
+"ans": "C"
+},
+{
+"stem": "√50 in its simplest form is:",
+"opts": [
+"5√2",
+"2√5",
+"25√2",
+"10√5"
+],
+"ans": "A"
+},
+{
+"stem": "(2 + 3<i>i</i>) + (4 − <i>i</i>) is equal to:",
+"opts": [
+"6 + 4<i>i</i>",
+"2 + 2<i>i</i>",
+"6 − 2<i>i</i>",
+"6 + 2<i>i</i>"
+],
+"ans": "D"
+},
+{
+"stem": "2<sup>−3</sup> is equal to:",
+"opts": [
+"−8",
+"−6",
+"<sup>1</sup>⁄<sub>8</sub>",
+"8"
+],
+"ans": "C"
+},
+{
+"stem": "The value of <i>i</i><sup>3</sup> is:",
+"opts": [
+"−<i>i</i>",
+"<i>i</i>",
+"−1",
+"1"
+],
+"ans": "A"
+}
+],
+"short": [
+[
+"Express 0.4545… (0.45 recurring) in the form <sup><i>p</i></sup>⁄<sub><i>q</i></sub>.",
+"Let x = 0.4545…; 100x = 45.4545…; 99x = 45; x = <sup>45</sup>⁄<sub>99</sub> = <sup>5</sup>⁄<sub>11</sub>."
+],
+[
+"Simplify √18 + √32 − √8.",
+"3√2 + 4√2 − 2√2 = 5√2."
+],
+[
+"Rationalise the denominator: <sup>2</sup>⁄<sub>(√5 − 1)</sub>",
+"<sup>2(√5 + 1)</sup>⁄<sub>(5 − 1)</sub> = <sup>(√5 + 1)</sup>⁄<sub>2</sub>."
+],
+[
+"Simplify <sup>(2<sup>3</sup> × 2<sup>−5</sup>)</sup>⁄<sub>2<sup>−4</sup></sub>.",
+"2<sup>3 − 5 + 4</sup> = 2<sup>2</sup> = 4."
+],
+[
+"Simplify (2 + 3<i>i</i>)(1 − 2<i>i</i>).",
+"2 − 4<i>i</i> + 3<i>i</i> − 6<i>i</i><sup>2</sup>; = 2 − <i>i</i> + 6; = 8 − <i>i</i>."
+],
+[
+"Find the real and imaginary parts of <sup>(3 − 2<i>i</i>)</sup>⁄<sub>(1 + <i>i</i>)</sub>.",
+"Multiply by (1 − <i>i</i>)/(1 − <i>i</i>): (3 − 5<i>i</i> + 2<i>i</i><sup>2</sup>) ÷ 2 = (1 − 5<i>i</i>) ÷ 2; real part ½, imaginary part −<sup>5</sup>⁄<sub>2</sub>."
+]
+],
+"long": [
+[
+[
+"Rationalise the denominator and simplify: <sup>(√7 + √3)</sup>⁄<sub>(√7 − √3)</sub>",
+"Multiply by (√7 + √3)/(√7 + √3); numerator (√7 + √3)<sup>2</sup> = 10 + 2√21; denominator 7 − 3 = 4; answer <sup>(5 + √21)</sup>⁄<sub>2</sub>."
+],
+[
+"If <i>x</i> = 2 + √3, find the value of <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub>.",
+"<sup>1</sup>⁄<sub><i>x</i></sub> = <sup>1</sup>⁄<sub>(2 + √3)</sub> × <sup>(2 − √3)</sup>⁄<sub>(2 − √3)</sub> = 2 − √3; <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub> = 4."
+]
+],
+[
+[
+"Simplify <sup>(<i>x</i><sup>3</sup><i>y</i><sup>−2</sup>)<sup>2</sup> × <i>x</i><sup>−4</sup><i>y</i><sup>5</sup></sup>⁄<sub><i>xy</i></sub>, giving your answer with positive indices.",
+"<i>x</i><sup>6</sup><i>y</i><sup>−4</sup> × <i>x</i><sup>−4</sup><i>y</i><sup>5</sup> = <i>x</i><sup>2</sup><i>y</i>; ÷ <i>xy</i> = <i>x</i>."
+],
+[
+"Simplify √(−16) + √(−9) and write the answer in terms of <i>i</i>.",
+"√(−16) = 4<i>i</i>; √(−9) = 3<i>i</i>; sum = 7<i>i</i>."
+]
+],
+[
+[
+"If <i>z</i><sub>1</sub> = 2 + 3<i>i</i> and <i>z</i><sub>2</sub> = 1 − <i>i</i>, find <i>z</i><sub>1</sub><i>z</i><sub>2</sub> and <sup><i>z</i><sub>1</sub></sup>⁄<sub><i>z</i><sub>2</sub></sub>.",
+"<i>z</i><sub>1</sub><i>z</i><sub>2</sub> = 2 − 2<i>i</i> + 3<i>i</i> − 3<i>i</i><sup>2</sup> = 5 + <i>i</i>; <sup><i>z</i><sub>1</sub></sup>⁄<sub><i>z</i><sub>2</sub></sub> = (2 + 3<i>i</i>)(1 + <i>i</i>) ÷ 2 = (2 + 5<i>i</i> + 3<i>i</i><sup>2</sup>) ÷ 2 = <sup>(−1 + 5<i>i</i>)</sup>⁄<sub>2</sub>."
+],
+[
+"For <i>z</i> = <i>a</i> + <i>bi</i>, show that <i>z</i><i>z̄</i> = <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup>.",
+"(<i>a</i> + <i>bi</i>)(<i>a</i> − <i>bi</i>) = <i>a</i><sup>2</sup> − <i>b</i><sup>2</sup><i>i</i><sup>2</sup>; = <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> since <i>i</i><sup>2</sup> = −1."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Logarithms",
+"boards": [
+[
+"FBISE (Federal Board)",
+2
+],
+[
+"Punjab Boards (BISE)",
+2
+],
+[
+"Sindh Boards (BSEK)",
+2
+]
+],
+"topics": [
+"Scientific notation",
+"Logarithm of a number; common and natural logarithms",
+"Characteristic and mantissa",
+"Laws of logarithms",
+"Change of base",
+"Applications of logarithms"
+],
+"mcq": [
+{
+"stem": "If <i>a<sup>x</sup></i> = <i>n</i>, then <i>x</i> is equal to:",
+"opts": [
+"log<sub><i>a</i></sub> <i>n</i>",
+"log<sub><i>n</i></sub> <i>a</i>",
+"<i>a<sup>n</sup></i>",
+"<i>n<sup>a</sup></i>"
+],
+"ans": "A"
+},
+{
+"stem": "log<sub>10</sub> 100 is equal to:",
+"opts": [
+"10",
+"2",
+"1",
+"100"
+],
+"ans": "B"
+},
+{
+"stem": "log<sub><i>a</i></sub> 1 is equal to:",
+"opts": [
+"1",
+"<i>a</i>",
+"0",
+"undefined"
+],
+"ans": "C"
+},
+{
+"stem": "log<sub><i>a</i></sub> <i>a</i> is equal to:",
+"opts": [
+"0",
+"<i>a</i>",
+"10",
+"1"
+],
+"ans": "D"
+},
+{
+"stem": "A logarithm to the base 10 is called a:",
+"opts": [
+"common logarithm",
+"natural logarithm",
+"antilogarithm",
+"characteristic"
+],
+"ans": "A"
+},
+{
+"stem": "The base of the natural logarithm is:",
+"opts": [
+"10",
+"<i>e</i>",
+"2",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "log (<i>mn</i>) is equal to:",
+"opts": [
+"log <i>m</i> × log <i>n</i>",
+"log <i>m</i> − log <i>n</i>",
+"log <i>m</i> + log <i>n</i>",
+"<i>n</i> log <i>m</i>"
+],
+"ans": "C"
+},
+{
+"stem": "log (<i>m</i>/<i>n</i>) is equal to:",
+"opts": [
+"log <i>m</i> + log <i>n</i>",
+"log <i>m</i> ÷ log <i>n</i>",
+"<i>n</i> log <i>m</i>",
+"log <i>m</i> − log <i>n</i>"
+],
+"ans": "D"
+},
+{
+"stem": "log <i>m<sup>n</sup></i> is equal to:",
+"opts": [
+"<i>n</i> log <i>m</i>",
+"<i>m</i> log <i>n</i>",
+"log <i>m</i> + <i>n</i>",
+"(log <i>m</i>)<sup><i>n</i></sup>"
+],
+"ans": "A"
+},
+{
+"stem": "By the change of base formula, log<sub><i>a</i></sub> <i>n</i> is equal to:",
+"opts": [
+"log <i>n</i> × log <i>a</i>",
+"log<sub><i>b</i></sub> <i>n</i> ÷ log<sub><i>b</i></sub> <i>a</i>",
+"log<sub><i>b</i></sub> <i>a</i> ÷ log<sub><i>b</i></sub> <i>n</i>",
+"log <i>n</i> − log <i>a</i>"
+],
+"ans": "B"
+},
+{
+"stem": "6.35 × 10<sup>4</sup> in ordinary notation is:",
+"opts": [
+"6350",
+"635",
+"63 500",
+"635 000"
+],
+"ans": "C"
+},
+{
+"stem": "0.000267 in scientific notation is:",
+"opts": [
+"267 × 10<sup>−6</sup>",
+"2.67 × 10<sup>4</sup>",
+"0.267 × 10<sup>−3</sup>",
+"2.67 × 10<sup>−4</sup>"
+],
+"ans": "D"
+},
+{
+"stem": "The characteristic of log 456.7 is:",
+"opts": [
+"2",
+"3",
+"1",
+"0"
+],
+"ans": "A"
+},
+{
+"stem": "The characteristic of log 0.0352 is:",
+"opts": [
+"1",
+"−2 (written 2̄)",
+"−3",
+"0"
+],
+"ans": "B"
+},
+{
+"stem": "log<sub>2</sub> 32 is equal to:",
+"opts": [
+"4",
+"6",
+"5",
+"16"
+],
+"ans": "C"
+},
+{
+"stem": "If log<sub>3</sub> <i>x</i> = 4, then <i>x</i> is:",
+"opts": [
+"12",
+"7",
+"64",
+"81"
+],
+"ans": "D"
+},
+{
+"stem": "log 1000 − log 10 is equal to:",
+"opts": [
+"2",
+"3",
+"990",
+"100"
+],
+"ans": "A"
+},
+{
+"stem": "If log <i>x</i> = <i>y</i>, then <i>x</i> is called the … of <i>y</i>:",
+"opts": [
+"characteristic",
+"antilogarithm",
+"mantissa",
+"base"
+],
+"ans": "B"
+},
+{
+"stem": "The mantissa of a common logarithm is:",
+"opts": [
+"always negative",
+"the integral part",
+"the positive decimal part",
+"always equal to the characteristic"
+],
+"ans": "C"
+},
+{
+"stem": "2 log 5 + log 4 is equal to:",
+"opts": [
+"log 14",
+"1",
+"3",
+"2"
+],
+"ans": "D"
+},
+{
+"stem": "log<sub>5</sub> 125 is equal to:",
+"opts": [
+"3",
+"25",
+"5",
+"2"
+],
+"ans": "A"
+},
+{
+"stem": "If log <i>x</i> = log 3 + log 4, then <i>x</i> is:",
+"opts": [
+"7",
+"12",
+"1",
+"64"
+],
+"ans": "B"
+},
+{
+"stem": "log<sub>10</sub> 0.01 is equal to:",
+"opts": [
+"2",
+"−1",
+"−2",
+"0.01"
+],
+"ans": "C"
+},
+{
+"stem": "The value of <i>e</i> is approximately:",
+"opts": [
+"3.14",
+"2.17",
+"1.41",
+"2.718"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Write 0.00078 in scientific notation and 4.35 × 10<sup>5</sup> in ordinary notation.",
+"7.8 × 10<sup>−4</sup>; 435 000."
+],
+[
+"Find <i>x</i> if log<sub><i>x</i></sub> 64 = 3.",
+"<i>x</i><sup>3</sup> = 64; <i>x</i> = 4."
+],
+[
+"Expand log <sup><i>x</i><sup>3</sup><i>y</i><sup>2</sup></sup>⁄<sub><i>z</i></sub>.",
+"3 log <i>x</i> + 2 log <i>y</i> − log <i>z</i>."
+],
+[
+"Write 3 log 2 + log 5 − log 4 as a single logarithm and simplify.",
+"log 8 + log 5 − log 4 = log (40 ÷ 4); = log 10 = 1."
+],
+[
+"Evaluate log<sub>2</sub> <sup>1</sup>⁄<sub>8</sub>.",
+"<sup>1</sup>⁄<sub>8</sub> = 2<sup>−3</sup>; so log<sub>2</sub> <sup>1</sup>⁄<sub>8</sub> = −3."
+],
+[
+"Find the characteristics of log 5432 and log 0.0006.",
+"5432 = 5.432 × 10<sup>3</sup> → characteristic 3; 0.0006 = 6 × 10<sup>−4</sup> → characteristic −4 (written 4̄)."
+],
+[
+"Prove that log<sub><i>a</i></sub> (<i>mn</i>) = log<sub><i>a</i></sub> <i>m</i> + log<sub><i>a</i></sub> <i>n</i>.",
+"Let log<sub><i>a</i></sub> <i>m</i> = <i>x</i>, log<sub><i>a</i></sub> <i>n</i> = <i>y</i> → <i>m</i> = <i>a<sup>x</sup></i>, <i>n</i> = <i>a<sup>y</sup></i>; <i>mn</i> = <i>a</i><sup><i>x</i>+<i>y</i></sup>; log<sub><i>a</i></sub> (<i>mn</i>) = <i>x</i> + <i>y</i> = log<sub><i>a</i></sub> <i>m</i> + log<sub><i>a</i></sub> <i>n</i>."
+],
+[
+"Given log 2 = 0.3010 and log 3 = 0.4771, find log 6 and log 12.",
+"log 6 = 0.3010 + 0.4771 = 0.7781; log 12 = 2(0.3010) + 0.4771 = 1.0791."
+],
+[
+"Write in logarithmic form: (i) 2<sup>5</sup> = 32 (ii) 10<sup>−2</sup> = 0.01.",
+"log<sub>2</sub> 32 = 5; log<sub>10</sub> 0.01 = −2."
+]
+],
+"long": [
+[
+[
+"Given log 2 = 0.3010 and log 3 = 0.4771, find log 18 and log 1.5.",
+"log 18 = log 2 + 2 log 3 = 0.3010 + 0.9542; = 1.2552; log 1.5 = log 3 − log 2; = 0.1761."
+],
+[
+"Solve log<sub>2</sub> (<i>x</i> + 1) = 3.",
+"<i>x</i> + 1 = 2<sup>3</sup> = 8; <i>x</i> = 7."
+]
+],
+[
+[
+"Prove that (i) log<sub><i>a</i></sub> (<i>m</i>/<i>n</i>) = log<sub><i>a</i></sub> <i>m</i> − log<sub><i>a</i></sub> <i>n</i> and (ii) log<sub><i>a</i></sub> <i>m<sup>n</sup></i> = <i>n</i> log<sub><i>a</i></sub> <i>m</i>.",
+"(i) <i>m</i> = <i>a<sup>x</sup></i>, <i>n</i> = <i>a<sup>y</sup></i> → <i>m</i>/<i>n</i> = <i>a</i><sup><i>x</i>−<i>y</i></sup> → log<sub><i>a</i></sub>(<i>m</i>/<i>n</i>) = <i>x</i> − <i>y</i>; (ii) <i>m<sup>n</sup></i> = (<i>a<sup>x</sup></i>)<sup><i>n</i></sup> = <i>a<sup>nx</sup></i> → log<sub><i>a</i></sub> <i>m<sup>n</sup></i> = <i>nx</i> = <i>n</i> log<sub><i>a</i></sub> <i>m</i>."
+],
+[
+"Simplify log 25 + log 4 − log 10.",
+"log (25 × 4 ÷ 10) = log 10; = 1."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Sets and Functions",
+"boards": [
+[
+"FBISE (Federal Board)",
+3
+],
+[
+"Punjab Boards (BISE)",
+3
+]
+],
+"topics": [
+"Kinds of sets and set notation",
+"Subsets and power sets",
+"Union, intersection, difference and complement",
+"Venn diagrams and De Morgan's laws",
+"Cartesian product and relations",
+"Functions: domain, range, one-one and onto; inverse"
+],
+"mcq": [
+{
+"stem": "A set with no elements is called:",
+"opts": [
+"the empty set",
+"a singleton set",
+"the universal set",
+"an infinite set"
+],
+"ans": "A"
+},
+{
+"stem": "{<i>x</i> | <i>x</i> is a natural number less than 4} is:",
+"opts": [
+"{0, 1, 2, 3}",
+"{1, 2, 3}",
+"{1, 2, 3, 4}",
+"{4}"
+],
+"ans": "B"
+},
+{
+"stem": "The number of subsets of a set with 3 elements is:",
+"opts": [
+"3",
+"6",
+"8",
+"9"
+],
+"ans": "C"
+},
+{
+"stem": "A ∪ B contains the elements that are:",
+"opts": [
+"common to A and B",
+"only in A",
+"only in B",
+"in A or B or both"
+],
+"ans": "D"
+},
+{
+"stem": "A ∩ B contains the elements that are:",
+"opts": [
+"common to A and B",
+"in A only",
+"in either set only",
+"not in A"
+],
+"ans": "A"
+},
+{
+"stem": "If A ⊆ B, then A ∩ B is equal to:",
+"opts": [
+"B",
+"A",
+"∅",
+"U"
+],
+"ans": "B"
+},
+{
+"stem": "A − B is the set of elements that are:",
+"opts": [
+"in B but not in A",
+"in both A and B",
+"in A but not in B",
+"in neither"
+],
+"ans": "C"
+},
+{
+"stem": "The complement of the universal set U is:",
+"opts": [
+"U",
+"A",
+"A′",
+"∅"
+],
+"ans": "D"
+},
+{
+"stem": "By De Morgan's law, (A ∪ B)′ is equal to:",
+"opts": [
+"A′ ∩ B′",
+"A′ ∪ B′",
+"A ∩ B",
+"A ∪ B"
+],
+"ans": "A"
+},
+{
+"stem": "If n(A) = 5, n(B) = 4 and n(A ∩ B) = 2, then n(A ∪ B) is:",
+"opts": [
+"11",
+"7",
+"9",
+"3"
+],
+"ans": "B"
+},
+{
+"stem": "The sets {1, 2} and {2, 1} are:",
+"opts": [
+"disjoint",
+"empty",
+"equal",
+"infinite"
+],
+"ans": "C"
+},
+{
+"stem": "Sets that have no element in common are called:",
+"opts": [
+"equal sets",
+"equivalent sets",
+"overlapping sets",
+"disjoint sets"
+],
+"ans": "D"
+},
+{
+"stem": "If A = {1, 2} and B = {<i>a</i>}, then A × B is:",
+"opts": [
+"{(1, <i>a</i>), (2, <i>a</i>)}",
+"{1, 2, <i>a</i>}",
+"{(<i>a</i>, 1), (<i>a</i>, 2)}",
+"{(1, 2)}"
+],
+"ans": "A"
+},
+{
+"stem": "A relation from A to B is a subset of:",
+"opts": [
+"A ∪ B",
+"A × B",
+"A ∩ B",
+"A − B"
+],
+"ans": "B"
+},
+{
+"stem": "In a function, each element of the domain has:",
+"opts": [
+"no image",
+"two images",
+"exactly one image",
+"many images"
+],
+"ans": "C"
+},
+{
+"stem": "If <i>f</i>(<i>x</i>) = 2<i>x</i> − 1, then <i>f</i>(0) is:",
+"opts": [
+"1",
+"0",
+"2",
+"−1"
+],
+"ans": "D"
+},
+{
+"stem": "The range of <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> for <i>x</i> ∈ {−1, 0, 1} is:",
+"opts": [
+"{0, 1}",
+"{−1, 0, 1}",
+"{1}",
+"{0}"
+],
+"ans": "A"
+},
+{
+"stem": "A function in which different elements have different images is:",
+"opts": [
+"onto",
+"one-one (injective)",
+"constant",
+"empty"
+],
+"ans": "B"
+},
+{
+"stem": "The identity function is <i>f</i>(<i>x</i>) =",
+"opts": [
+"0",
+"1",
+"<i>x</i>",
+"<i>x</i><sup>2</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "If <i>f</i>(<i>x</i>) = 3<i>x</i>, then <i>f</i><sup>−1</sup>(<i>x</i>) is:",
+"opts": [
+"3<i>x</i>",
+"<i>x</i> − 3",
+"1 ÷ (3<i>x</i>)",
+"<i>x</i> ÷ 3"
+],
+"ans": "D"
+},
+{
+"stem": "Venn diagrams were introduced by:",
+"opts": [
+"John Venn",
+"Euler",
+"Georg Cantor",
+"Isaac Newton"
+],
+"ans": "A"
+},
+{
+"stem": "If n(A) = 3 and n(B) = 2, then n(A × B) is:",
+"opts": [
+"5",
+"6",
+"9",
+"8"
+],
+"ans": "B"
+},
+{
+"stem": "The universal set is usually denoted by:",
+"opts": [
+"∅",
+"A",
+"U",
+"P"
+],
+"ans": "C"
+},
+{
+"stem": "The power set of A has 16 elements. The number of elements in A is:",
+"opts": [
+"16",
+"8",
+"2",
+"4"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"If U = {1, 2, …, 10} and A = {2, 4, 6, 8, 10}, find A′.",
+"A′ = {1, 3, 5, 7, 9}."
+],
+[
+"Write all the subsets of {<i>a</i>, <i>b</i>}.",
+"∅, {<i>a</i>}, {<i>b</i>}, {<i>a</i>, <i>b</i>}."
+],
+[
+"If A = {1, 2, 3, 4} and B = {3, 4, 5}, find A − B and B − A.",
+"A − B = {1, 2}; B − A = {5}."
+],
+[
+"Verify that A ∪ B = B ∪ A when A = {1, 2} and B = {2, 3}.",
+"A ∪ B = {1, 2, 3}; B ∪ A = {1, 2, 3}; equal, verified."
+],
+[
+"If A = {1, 2} and B = {3, 4}, find A × B.",
+"{(1, 3), (1, 4), (2, 3), (2, 4)}."
+],
+[
+"If <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> − 3<i>x</i> + 2, find <i>f</i>(1), <i>f</i>(2) and <i>f</i>(−1).",
+"<i>f</i>(1) = 0; <i>f</i>(2) = 0; <i>f</i>(−1) = 6."
+],
+[
+"Is the relation {(1, 2), (2, 3), (1, 4)} a function? Give a reason.",
+"No; the element 1 has two images (2 and 4)."
+],
+[
+"Draw a Venn diagram and shade the region A ∩ B′.",
+"Two overlapping circles in a rectangle; shade the part of A that is outside B."
+],
+[
+"Find <i>f</i><sup>−1</sup>(<i>x</i>) if <i>f</i>(<i>x</i>) = (<i>x</i> + 5) ÷ 2.",
+"<i>y</i> = (<i>x</i> + 5)/2 → <i>x</i> = 2<i>y</i> − 5; <i>f</i><sup>−1</sup>(<i>x</i>) = 2<i>x</i> − 5."
+]
+],
+"long": [
+[
+[
+"If U = {1, 2, …, 10}, A = {1, 3, 5, 7, 9} and B = {1, 2, 3, 4, 5}, verify that (A ∩ B)′ = A′ ∪ B′.",
+"A ∩ B = {1, 3, 5} → (A ∩ B)′ = {2, 4, 6, 7, 8, 9, 10}; A′ = {2, 4, 6, 8, 10}, B′ = {6, 7, 8, 9, 10} → A′ ∪ B′ = {2, 4, 6, 7, 8, 9, 10}; equal, verified."
+],
+[
+"In a class of 50 students, 30 like tea, 25 like coffee and 10 like both. How many like neither?",
+"n(T ∪ C) = 30 + 25 − 10 = 45; neither = 50 − 45 = 5."
+]
+],
+[
+[
+"If <i>f</i>(<i>x</i>) = 2<i>x</i> + 1 and <i>g</i>(<i>x</i>) = <i>x</i><sup>2</sup> − 1, find <i>f</i>(<i>g</i>(2)), <i>g</i>(<i>f</i>(2)) and <i>f</i><sup>−1</sup>(<i>x</i>).",
+"<i>g</i>(2) = 3, <i>f</i>(3) = 7; <i>f</i>(2) = 5, <i>g</i>(5) = 24; <i>f</i><sup>−1</sup>(<i>x</i>) = (<i>x</i> − 1) ÷ 2."
+],
+[
+"A = {1, 2, 3}, B = {4, 5, 6} and <i>f</i> = {(1, 4), (2, 5), (3, 6)}. Is <i>f</i> one-one? Is it onto? Give reasons.",
+"One-one: different elements of A have different images; onto: every element of B is an image; so <i>f</i> is a one-one correspondence (bijective)."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Algebraic Expressions and Formulas",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+3
+]
+],
+"topics": [
+"Algebraic expressions, polynomials and degree",
+"Values of algebraic expressions",
+"Rational expressions",
+"Algebraic formulas: (a ± b)², a² − b², (a ± b)³, a³ ± b³",
+"Surds and rationalisation"
+],
+"mcq": [
+{
+"stem": "(<i>a</i> + <i>b</i>)<sup>2</sup> is equal to:",
+"opts": [
+"<i>a</i><sup>2</sup> + 2<i>ab</i> + <i>b</i><sup>2</sup>",
+"<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup>",
+"<i>a</i><sup>2</sup> − 2<i>ab</i> + <i>b</i><sup>2</sup>",
+"2<i>a</i> + 2<i>b</i>"
+],
+"ans": "A"
+},
+{
+"stem": "<i>a</i><sup>2</sup> − <i>b</i><sup>2</sup> is equal to:",
+"opts": [
+"(<i>a</i> − <i>b</i>)<sup>2</sup>",
+"(<i>a</i> − <i>b</i>)(<i>a</i> + <i>b</i>)",
+"(<i>a</i> + <i>b</i>)<sup>2</sup>",
+"<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "(<i>a</i> + <i>b</i>)<sup>3</sup> is equal to:",
+"opts": [
+"<i>a</i><sup>3</sup> + <i>b</i><sup>3</sup>",
+"<i>a</i><sup>3</sup> + 3<i>ab</i> + <i>b</i><sup>3</sup>",
+"<i>a</i><sup>3</sup> + 3<i>a</i><sup>2</sup><i>b</i> + 3<i>ab</i><sup>2</sup> + <i>b</i><sup>3</sup>",
+"<i>a</i><sup>3</sup> − 3<i>a</i><sup>2</sup><i>b</i> + 3<i>ab</i><sup>2</sup> − <i>b</i><sup>3</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "If <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub> = 2, then <i>x</i><sup>2</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>2</sup></sub> is:",
+"opts": [
+"4",
+"6",
+"0",
+"2"
+],
+"ans": "D"
+},
+{
+"stem": "The degree of the polynomial 3<i>x</i><sup>4</sup> − 2<i>x</i> + 1 is:",
+"opts": [
+"4",
+"3",
+"1",
+"2"
+],
+"ans": "A"
+},
+{
+"stem": "Which of these is a polynomial?",
+"opts": [
+"<sup>1</sup>⁄<sub><i>x</i></sub> + 2",
+"<i>x</i><sup>2</sup> + 3<i>x</i> − 1",
+"√<i>x</i> + 1",
+"<i>x</i><sup>−2</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "(<i>a</i> − <i>b</i>)<sup>2</sup> + 4<i>ab</i> is equal to:",
+"opts": [
+"(<i>a</i> − <i>b</i>)<sup>2</sup>",
+"<i>a</i><sup>2</sup> − <i>b</i><sup>2</sup>",
+"(<i>a</i> + <i>b</i>)<sup>2</sup>",
+"4<i>ab</i>"
+],
+"ans": "C"
+},
+{
+"stem": "The rationalising factor of √3 + √2 is:",
+"opts": [
+"√3 + √2",
+"√6",
+"3 + 2",
+"√3 − √2"
+],
+"ans": "D"
+},
+{
+"stem": "<i>a</i><sup>3</sup> − <i>b</i><sup>3</sup> is equal to:",
+"opts": [
+"(<i>a</i> − <i>b</i>)(<i>a</i><sup>2</sup> + <i>ab</i> + <i>b</i><sup>2</sup>)",
+"(<i>a</i> + <i>b</i>)(<i>a</i><sup>2</sup> − <i>ab</i> + <i>b</i><sup>2</sup>)",
+"(<i>a</i> − <i>b</i>)<sup>3</sup>",
+"(<i>a</i> − <i>b</i>)(<i>a</i><sup>2</sup> − <i>ab</i> + <i>b</i><sup>2</sup>)"
+],
+"ans": "A"
+},
+{
+"stem": "If <i>a</i> + <i>b</i> = 4 and <i>ab</i> = 3, then <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> is:",
+"opts": [
+"16",
+"10",
+"22",
+"7"
+],
+"ans": "B"
+},
+{
+"stem": "The value of 2<i>x</i><sup>2</sup> − 3 when <i>x</i> = −2 is:",
+"opts": [
+"−11",
+"11",
+"5",
+"−5"
+],
+"ans": "C"
+},
+{
+"stem": "A rational expression is undefined when its denominator is:",
+"opts": [
+"one",
+"negative",
+"positive",
+"zero"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"If <i>a</i> + <i>b</i> = 5 and <i>a</i> − <i>b</i> = 3, find <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> and <i>ab</i>.",
+"<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> = (25 + 9) ÷ 2 = 17; <i>ab</i> = (25 − 9) ÷ 4 = 4."
+],
+[
+"If <i>x</i> − <sup>1</sup>⁄<sub><i>x</i></sub> = 3, find <i>x</i><sup>2</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>2</sup></sub> and <i>x</i><sup>4</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>4</sup></sub>.",
+"<i>x</i><sup>2</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>2</sup></sub> = 9 + 2 = 11; <i>x</i><sup>4</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>4</sup></sub> = 121 − 2 = 119."
+],
+[
+"Simplify (<i>x</i><sup>2</sup> − 4) ÷ (<i>x</i><sup>2</sup> + 4<i>x</i> + 4).",
+"(<i>x</i> − 2)(<i>x</i> + 2) ÷ (<i>x</i> + 2)<sup>2</sup> = (<i>x</i> − 2) ÷ (<i>x</i> + 2)."
+],
+[
+"Rationalise the denominator of 2 ÷ (√5 + √3).",
+"2(√5 − √3) ÷ (5 − 3) = √5 − √3."
+],
+[
+"If 2<i>x</i> + 3<i>y</i> = 5 and <i>xy</i> = 1, find 8<i>x</i><sup>3</sup> + 27<i>y</i><sup>3</sup>.",
+"Let <i>a</i> = 2<i>x</i>, <i>b</i> = 3<i>y</i>: <i>a</i> + <i>b</i> = 5, <i>ab</i> = 6; <i>a</i><sup>3</sup> + <i>b</i><sup>3</sup> = (<i>a</i> + <i>b</i>)<sup>3</sup> − 3<i>ab</i>(<i>a</i> + <i>b</i>) = 125 − 90 = 35."
+],
+[
+"Use a formula to find 99<sup>2</sup> without a calculator.",
+"(100 − 1)<sup>2</sup> = 10 000 − 200 + 1 = 9801."
+]
+],
+"long": [
+[
+[
+"If <i>x</i> = 2 + √3, find <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub>, <i>x</i><sup>2</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>2</sup></sub> and <i>x</i><sup>3</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>3</sup></sub>.",
+"<sup>1</sup>⁄<sub><i>x</i></sub> = 2 − √3; <i>x</i> + <sup>1</sup>⁄<sub><i>x</i></sub> = 4; <i>x</i><sup>2</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>2</sup></sub> = 16 − 2 = 14; <i>x</i><sup>3</sup> + <sup>1</sup>⁄<sub><i>x</i><sup>3</sup></sub> = 4<sup>3</sup> − 3(4) = 52."
+],
+[
+"Simplify (√5 + √2)<sup>2</sup> − (√5 − √2)<sup>2</sup>.",
+"Using (<i>a</i> + <i>b</i>)<sup>2</sup> − (<i>a</i> − <i>b</i>)<sup>2</sup> = 4<i>ab</i>: 4√5√2 = 4√10."
+]
+],
+[
+[
+"If <i>a</i> + <i>b</i> + <i>c</i> = 10 and <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> + <i>c</i><sup>2</sup> = 38, find <i>ab</i> + <i>bc</i> + <i>ca</i>.",
+"(<i>a</i> + <i>b</i> + <i>c</i>)<sup>2</sup> = <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> + <i>c</i><sup>2</sup> + 2(<i>ab</i> + <i>bc</i> + <i>ca</i>); 100 = 38 + 2S; S = 31."
+],
+[
+"Expand (2<i>x</i> − 3<i>y</i>)<sup>3</sup>.",
+"8<i>x</i><sup>3</sup> − 36<i>x</i><sup>2</sup><i>y</i> + 54<i>xy</i><sup>2</sup> − 27<i>y</i><sup>3</sup>."
+]
+],
+[
+[
+"Simplify (<i>x</i><sup>3</sup> − 8) ÷ (<i>x</i><sup>2</sup> − 4).",
+"(<i>x</i> − 2)(<i>x</i><sup>2</sup> + 2<i>x</i> + 4) ÷ [(<i>x</i> − 2)(<i>x</i> + 2)] = (<i>x</i><sup>2</sup> + 2<i>x</i> + 4) ÷ (<i>x</i> + 2)."
+],
+[
+"If <i>x</i> + <i>y</i> = 7 and <i>xy</i> = 12, find <i>x</i><sup>3</sup> + <i>y</i><sup>3</sup>.",
+"(<i>x</i> + <i>y</i>)<sup>3</sup> − 3<i>xy</i>(<i>x</i> + <i>y</i>) = 343 − 252 = 91."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Factorization",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+4
+]
+],
+"topics": [
+"Factorization by taking out common factors and grouping",
+"Factorizing quadratic expressions",
+"Difference of squares; sum and difference of cubes",
+"Remainder theorem and factor theorem",
+"Factorizing cubic polynomials"
+],
+"mcq": [
+{
+"stem": "<i>x</i><sup>2</sup> − 16 is equal to:",
+"opts": [
+"(<i>x</i> − 4)(<i>x</i> + 4)",
+"(<i>x</i> − 4)<sup>2</sup>",
+"(<i>x</i> − 8)(<i>x</i> + 2)",
+"(<i>x</i> − 16)(<i>x</i> + 1)"
+],
+"ans": "A"
+},
+{
+"stem": "<i>x</i><sup>2</sup> + 7<i>x</i> + 12 is equal to:",
+"opts": [
+"(<i>x</i> + 2)(<i>x</i> + 6)",
+"(<i>x</i> + 3)(<i>x</i> + 4)",
+"(<i>x</i> + 1)(<i>x</i> + 12)",
+"(<i>x</i> − 3)(<i>x</i> − 4)"
+],
+"ans": "B"
+},
+{
+"stem": "<i>a</i><sup>3</sup> − 27 is equal to:",
+"opts": [
+"(<i>a</i> − 3)(<i>a</i><sup>2</sup> − 3<i>a</i> + 9)",
+"(<i>a</i> + 3)(<i>a</i><sup>2</sup> − 3<i>a</i> + 9)",
+"(<i>a</i> − 3)(<i>a</i><sup>2</sup> + 3<i>a</i> + 9)",
+"(<i>a</i> − 3)<sup>3</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "6<i>x</i><sup>2</sup> + 5<i>x</i> + 1 is equal to:",
+"opts": [
+"(6<i>x</i> + 1)(<i>x</i> + 1)",
+"(3<i>x</i> − 1)(2<i>x</i> − 1)",
+"(6<i>x</i> − 1)(<i>x</i> − 1)",
+"(3<i>x</i> + 1)(2<i>x</i> + 1)"
+],
+"ans": "D"
+},
+{
+"stem": "The highest common factor of 4<i>x</i><sup>2</sup> + 8<i>x</i> is:",
+"opts": [
+"4<i>x</i>",
+"8<i>x</i>",
+"<i>x</i>",
+"4"
+],
+"ans": "A"
+},
+{
+"stem": "The remainder when <i>x</i><sup>2</sup> + 3<i>x</i> − 4 is divided by <i>x</i> − 1 is:",
+"opts": [
+"4",
+"0",
+"−4",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "If <i>x</i> − 2 is a factor of <i>x</i><sup>2</sup> − <i>k</i><i>x</i> + 6, then <i>k</i> is:",
+"opts": [
+"2",
+"3",
+"5",
+"6"
+],
+"ans": "C"
+},
+{
+"stem": "<i>a</i><sup>2</sup> + 2<i>ab</i> + <i>b</i><sup>2</sup> − <i>c</i><sup>2</sup> is equal to:",
+"opts": [
+"(<i>a</i> + <i>b</i> + <i>c</i>)<sup>2</sup>",
+"(<i>a</i> − <i>b</i> − <i>c</i>)(<i>a</i> + <i>b</i> + <i>c</i>)",
+"(<i>a</i> + <i>b</i>)<sup>2</sup> + <i>c</i><sup>2</sup>",
+"(<i>a</i> + <i>b</i> − <i>c</i>)(<i>a</i> + <i>b</i> + <i>c</i>)"
+],
+"ans": "D"
+},
+{
+"stem": "By the factor theorem, (<i>x</i> − <i>a</i>) is a factor of <i>p</i>(<i>x</i>) if:",
+"opts": [
+"<i>p</i>(<i>a</i>) = 0",
+"<i>p</i>(0) = <i>a</i>",
+"<i>p</i>(−<i>a</i>) = 0",
+"<i>p</i>(<i>a</i>) = 1"
+],
+"ans": "A"
+},
+{
+"stem": "<i>x</i><sup>2</sup> − 5<i>x</i> + 6 is equal to:",
+"opts": [
+"(<i>x</i> + 2)(<i>x</i> + 3)",
+"(<i>x</i> − 2)(<i>x</i> − 3)",
+"(<i>x</i> − 1)(<i>x</i> − 6)",
+"(<i>x</i> + 1)(<i>x</i> − 6)"
+],
+"ans": "B"
+},
+{
+"stem": "8<i>x</i><sup>3</sup> + 1 is equal to:",
+"opts": [
+"(2<i>x</i> + 1)(4<i>x</i><sup>2</sup> + 2<i>x</i> + 1)",
+"(2<i>x</i> − 1)(4<i>x</i><sup>2</sup> + 2<i>x</i> + 1)",
+"(2<i>x</i> + 1)(4<i>x</i><sup>2</sup> − 2<i>x</i> + 1)",
+"(2<i>x</i> + 1)<sup>3</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "<i>x</i><sup>2</sup> + <i>x</i> − 6 is equal to:",
+"opts": [
+"(<i>x</i> − 3)(<i>x</i> + 2)",
+"(<i>x</i> + 6)(<i>x</i> − 1)",
+"(<i>x</i> − 6)(<i>x</i> + 1)",
+"(<i>x</i> + 3)(<i>x</i> − 2)"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Factorize 9<i>x</i><sup>2</sup> − 12<i>x</i> + 4.",
+"(3<i>x</i> − 2)<sup>2</sup>."
+],
+[
+"Factorize <i>x</i><sup>4</sup> − 81.",
+"(<i>x</i><sup>2</sup> − 9)(<i>x</i><sup>2</sup> + 9) = (<i>x</i> − 3)(<i>x</i> + 3)(<i>x</i><sup>2</sup> + 9)."
+],
+[
+"Factorize 2<i>x</i><sup>2</sup> − 7<i>x</i> − 15.",
+"2<i>x</i><sup>2</sup> − 10<i>x</i> + 3<i>x</i> − 15 = (2<i>x</i> + 3)(<i>x</i> − 5)."
+],
+[
+"Use the remainder theorem to find the remainder when 2<i>x</i><sup>3</sup> − 3<i>x</i> + 1 is divided by <i>x</i> + 2.",
+"<i>p</i>(−2) = −16 + 6 + 1 = −9."
+],
+[
+"Factorize <i>a</i><sup>3</sup> + 64<i>b</i><sup>3</sup>.",
+"(<i>a</i> + 4<i>b</i>)(<i>a</i><sup>2</sup> − 4<i>ab</i> + 16<i>b</i><sup>2</sup>)."
+],
+[
+"Factorize <i>x</i><sup>2</sup> − <i>y</i><sup>2</sup> − 2<i>y</i> − 1.",
+"<i>x</i><sup>2</sup> − (<i>y</i> + 1)<sup>2</sup> = (<i>x</i> − <i>y</i> − 1)(<i>x</i> + <i>y</i> + 1)."
+]
+],
+"long": [
+[
+[
+"Use the factor theorem to factorize <i>x</i><sup>3</sup> + 4<i>x</i><sup>2</sup> + <i>x</i> − 6.",
+"<i>p</i>(1) = 1 + 4 + 1 − 6 = 0, so (<i>x</i> − 1) is a factor; dividing gives <i>x</i><sup>2</sup> + 5<i>x</i> + 6 = (<i>x</i> + 2)(<i>x</i> + 3); answer (<i>x</i> − 1)(<i>x</i> + 2)(<i>x</i> + 3)."
+],
+[
+"Factorize 27<i>x</i><sup>3</sup> − 8.",
+"(3<i>x</i> − 2)(9<i>x</i><sup>2</sup> + 6<i>x</i> + 4)."
+]
+],
+[
+[
+"Factorize <i>x</i><sup>4</sup> + <i>x</i><sup>2</sup><i>y</i><sup>2</sup> + <i>y</i><sup>4</sup>.",
+"(<i>x</i><sup>2</sup> + <i>y</i><sup>2</sup>)<sup>2</sup> − <i>x</i><sup>2</sup><i>y</i><sup>2</sup> = (<i>x</i><sup>2</sup> + <i>x</i><i>y</i> + <i>y</i><sup>2</sup>)(<i>x</i><sup>2</sup> − <i>x</i><i>y</i> + <i>y</i><sup>2</sup>)."
+],
+[
+"Factorize (<i>x</i><sup>2</sup> + 3<i>x</i>)<sup>2</sup> − 2(<i>x</i><sup>2</sup> + 3<i>x</i>) − 8.",
+"Let <i>t</i> = <i>x</i><sup>2</sup> + 3<i>x</i>: <i>t</i><sup>2</sup> − 2<i>t</i> − 8 = (<i>t</i> − 4)(<i>t</i> + 2); = (<i>x</i><sup>2</sup> + 3<i>x</i> − 4)(<i>x</i><sup>2</sup> + 3<i>x</i> + 2) = (<i>x</i> + 4)(<i>x</i> − 1)(<i>x</i> + 1)(<i>x</i> + 2)."
+]
+],
+[
+[
+"Find <i>k</i> if <i>x</i> + 2 is a factor of <i>x</i><sup>3</sup> + <i>k</i><i>x</i><sup>2</sup> − <i>x</i> − 2, and then factorize the expression completely.",
+"<i>p</i>(−2) = −8 + 4<i>k</i> + 2 − 2 = 4<i>k</i> − 8 = 0 → <i>k</i> = 2; <i>x</i><sup>3</sup> + 2<i>x</i><sup>2</sup> − <i>x</i> − 2 = <i>x</i><sup>2</sup>(<i>x</i> + 2) − (<i>x</i> + 2) = (<i>x</i> + 2)(<i>x</i> − 1)(<i>x</i> + 1)."
+],
+[
+"Factorize 4<i>x</i><sup>2</sup> − 4<i>x</i><i>y</i> + <i>y</i><sup>2</sup> − 9.",
+"(2<i>x</i> − <i>y</i>)<sup>2</sup> − 9 = (2<i>x</i> − <i>y</i> − 3)(2<i>x</i> − <i>y</i> + 3)."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Algebraic Manipulations",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+5
+]
+],
+"topics": [
+"HCF and LCM of algebraic expressions (factorization and division)",
+"Relation between HCF, LCM and the product of two polynomials",
+"Simplifying algebraic fractions",
+"Square root of algebraic expressions"
+],
+"mcq": [
+{
+"stem": "The HCF of 8<i>x</i><sup>2</sup><i>y</i> and 12<i>x</i><i>y</i><sup>2</sup> is:",
+"opts": [
+"4<i>x</i><i>y</i>",
+"24<i>x</i><sup>2</sup><i>y</i><sup>2</sup>",
+"2<i>x</i><i>y</i>",
+"8<i>x</i><i>y</i>"
+],
+"ans": "A"
+},
+{
+"stem": "The LCM of 6<i>a</i> and 9<i>a</i><sup>2</sup> is:",
+"opts": [
+"54<i>a</i><sup>3</sup>",
+"18<i>a</i><sup>2</sup>",
+"3<i>a</i>",
+"18<i>a</i>"
+],
+"ans": "B"
+},
+{
+"stem": "For two polynomials, HCF × LCM is equal to their:",
+"opts": [
+"sum",
+"difference",
+"product",
+"quotient"
+],
+"ans": "C"
+},
+{
+"stem": "The HCF of <i>x</i><sup>2</sup> − 1 and <i>x</i> + 1 is:",
+"opts": [
+"<i>x</i><sup>2</sup> − 1",
+"<i>x</i> − 1",
+"1",
+"<i>x</i> + 1"
+],
+"ans": "D"
+},
+{
+"stem": "(<i>x</i><sup>2</sup> − 4) ÷ (<i>x</i> − 2) simplifies to:",
+"opts": [
+"<i>x</i> + 2",
+"<i>x</i> − 2",
+"<i>x</i><sup>2</sup> + 2",
+"2"
+],
+"ans": "A"
+},
+{
+"stem": "The LCM of (<i>x</i> − 1) and (<i>x</i> + 1) is:",
+"opts": [
+"<i>x</i> − 1",
+"<i>x</i><sup>2</sup> − 1",
+"<i>x</i> + 1",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "The square root of 9<i>x</i><sup>2</sup> is:",
+"opts": [
+"9<i>x</i>",
+"3<i>x</i><sup>2</sup>",
+"±3<i>x</i>",
+"<i>x</i> ÷ 3"
+],
+"ans": "C"
+},
+{
+"stem": "The square root of <i>x</i><sup>2</sup> + 2<i>x</i> + 1 is:",
+"opts": [
+"<i>x</i><sup>2</sup> + 1",
+"<i>x</i> + 2",
+"<i>x</i> − 1",
+"±(<i>x</i> + 1)"
+],
+"ans": "D"
+},
+{
+"stem": "<sup>1</sup>⁄<sub><i>x</i></sub> + <sup>1</sup>⁄<sub><i>y</i></sub> is equal to:",
+"opts": [
+"(<i>x</i> + <i>y</i>) ÷ <i>x</i><i>y</i>",
+"2 ÷ (<i>x</i> + <i>y</i>)",
+"1 ÷ (<i>x</i> + <i>y</i>)",
+"<i>x</i><i>y</i> ÷ (<i>x</i> + <i>y</i>)"
+],
+"ans": "A"
+},
+{
+"stem": "(<i>a</i>/<i>b</i>) ÷ (<i>c</i>/<i>d</i>) is equal to:",
+"opts": [
+"<i>ac</i>/<i>bd</i>",
+"<i>ad</i>/<i>bc</i>",
+"<i>bc</i>/<i>ad</i>",
+"<i>ab</i>/<i>cd</i>"
+],
+"ans": "B"
+},
+{
+"stem": "The HCF of 2<i>x</i> and 3<i>y</i> is:",
+"opts": [
+"6<i>x</i><i>y</i>",
+"<i>x</i><i>y</i>",
+"1",
+"2<i>x</i>"
+],
+"ans": "C"
+},
+{
+"stem": "(3<i>x</i> + 6) ÷ (<i>x</i> + 2) in its simplest form is:",
+"opts": [
+"3<i>x</i>",
+"<i>x</i> + 2",
+"6",
+"3"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Find the HCF of <i>x</i><sup>2</sup> + 5<i>x</i> + 6 and <i>x</i><sup>2</sup> − 9.",
+"(<i>x</i> + 2)(<i>x</i> + 3) and (<i>x</i> − 3)(<i>x</i> + 3); HCF = <i>x</i> + 3."
+],
+[
+"Find the LCM of <i>x</i><sup>2</sup> − 4 and <i>x</i><sup>2</sup> + <i>x</i> − 2.",
+"(<i>x</i> − 2)(<i>x</i> + 2) and (<i>x</i> + 2)(<i>x</i> − 1); LCM = (<i>x</i> − 2)(<i>x</i> + 2)(<i>x</i> − 1)."
+],
+[
+"Simplify (<i>x</i><sup>2</sup> − 9) ÷ (<i>x</i><sup>2</sup> + 3<i>x</i>).",
+"(<i>x</i> − 3)(<i>x</i> + 3) ÷ <i>x</i>(<i>x</i> + 3) = (<i>x</i> − 3) ÷ <i>x</i>."
+],
+[
+"Simplify <sup>1</sup>⁄<sub><i>x</i> − 2</sub> + <sup>1</sup>⁄<sub><i>x</i> + 2</sub>.",
+"[(<i>x</i> + 2) + (<i>x</i> − 2)] ÷ (<i>x</i><sup>2</sup> − 4) = 2<i>x</i> ÷ (<i>x</i><sup>2</sup> − 4)."
+],
+[
+"Find the square root of 4<i>x</i><sup>2</sup> − 12<i>x</i> + 9.",
+"(2<i>x</i> − 3)<sup>2</sup>, so the square root is ±(2<i>x</i> − 3)."
+],
+[
+"The HCF of two polynomials is <i>x</i> − 1 and their LCM is (<i>x</i> − 1)(<i>x</i> + 2)(<i>x</i> − 3). One polynomial is (<i>x</i> − 1)(<i>x</i> + 2). Find the other.",
+"Other = HCF × LCM ÷ first = (<i>x</i> − 1)<sup>2</sup>(<i>x</i> + 2)(<i>x</i> − 3) ÷ [(<i>x</i> − 1)(<i>x</i> + 2)] = (<i>x</i> − 1)(<i>x</i> − 3)."
+]
+],
+"long": [
+[
+[
+"Find the HCF and LCM of 2<i>x</i><sup>2</sup> − 8 and <i>x</i><sup>2</sup> + 4<i>x</i> + 4, and verify that HCF × LCM = product of the polynomials.",
+"2(<i>x</i> − 2)(<i>x</i> + 2) and (<i>x</i> + 2)<sup>2</sup>; HCF = <i>x</i> + 2; LCM = 2(<i>x</i> − 2)(<i>x</i> + 2)<sup>2</sup>; HCF × LCM = 2(<i>x</i> − 2)(<i>x</i> + 2)<sup>3</sup> = product, verified."
+],
+[
+"Simplify (<i>x</i><sup>2</sup> − 1) ÷ (<i>x</i><sup>2</sup> + 2<i>x</i> + 1) ÷ [(<i>x</i> − 1) ÷ (<i>x</i> + 1)].",
+"[(<i>x</i> − 1)(<i>x</i> + 1) ÷ (<i>x</i> + 1)<sup>2</sup>] × [(<i>x</i> + 1) ÷ (<i>x</i> − 1)] = 1."
+]
+],
+[
+[
+"Find the square root of <i>x</i><sup>2</sup>/<i>y</i><sup>2</sup> + 2 + <i>y</i><sup>2</sup>/<i>x</i><sup>2</sup>.",
+"= (<i>x</i>/<i>y</i> + <i>y</i>/<i>x</i>)<sup>2</sup>; square root = ±(<i>x</i>/<i>y</i> + <i>y</i>/<i>x</i>)."
+],
+[
+"Simplify <sup>2</sup>⁄<sub><i>x</i><sup>2</sup> − 1</sub> − <sup>1</sup>⁄<sub><i>x</i> − 1</sub>.",
+"[2 − (<i>x</i> + 1)] ÷ (<i>x</i><sup>2</sup> − 1) = (1 − <i>x</i>) ÷ [(<i>x</i> − 1)(<i>x</i> + 1)] = −1 ÷ (<i>x</i> + 1)."
+]
+],
+[
+[
+"Find the square root of <i>x</i><sup>4</sup> + 6<i>x</i><sup>3</sup> + 13<i>x</i><sup>2</sup> + 12<i>x</i> + 4 by the division method.",
+"First term <i>x</i><sup>2</sup>; next 6<i>x</i><sup>3</sup> ÷ 2<i>x</i><sup>2</sup> = 3<i>x</i>; remainder 4<i>x</i><sup>2</sup> + 12<i>x</i> + 4 ÷ (2<i>x</i><sup>2</sup> + 6<i>x</i>) gives +2, remainder 0; root = ±(<i>x</i><sup>2</sup> + 3<i>x</i> + 2)."
+],
+[
+"What must be added to <i>x</i><sup>2</sup> + 6<i>x</i> to make it a perfect square?",
+"(6 ÷ 2)<sup>2</sup> = 9; <i>x</i><sup>2</sup> + 6<i>x</i> + 9 = (<i>x</i> + 3)<sup>2</sup>."
+]
+]
+]
+},
+{
+"subject": "Computer Science",
+"title": "Fundamentals of Computer",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+1
+]
+],
+"topics": [
+"History and generations of computers",
+"Types of computers: analog, digital, hybrid; super, mainframe, mini and micro",
+"Hardware: CPU (ALU, CU, registers), motherboard and buses",
+"Memory: RAM, ROM, cache; storage devices",
+"Input and output devices",
+"Software: system and application software; language translators"
+],
+"mcq": [
+{
+"stem": "The first generation of computers used:",
+"opts": [
+"vacuum tubes",
+"transistors",
+"integrated circuits",
+"microprocessors"
+],
+"ans": "A"
+},
+{
+"stem": "The 'brain' of the computer is the:",
+"opts": [
+"monitor",
+"CPU",
+"keyboard",
+"hard disk"
+],
+"ans": "B"
+},
+{
+"stem": "Arithmetic and logical operations are done by the:",
+"opts": [
+"control unit",
+"register",
+"ALU",
+"RAM"
+],
+"ans": "C"
+},
+{
+"stem": "Which memory loses its contents when power is switched off?",
+"opts": [
+"ROM",
+"hard disk",
+"flash drive",
+"RAM"
+],
+"ans": "D"
+},
+{
+"stem": "A computer that measures continuously changing quantities such as temperature is:",
+"opts": [
+"analog",
+"digital",
+"hybrid",
+"micro"
+],
+"ans": "A"
+},
+{
+"stem": "The fastest and most powerful type of computer is the:",
+"opts": [
+"minicomputer",
+"supercomputer",
+"laptop",
+"mainframe"
+],
+"ans": "B"
+},
+{
+"stem": "Which is an output device?",
+"opts": [
+"scanner",
+"mouse",
+"printer",
+"microphone"
+],
+"ans": "C"
+},
+{
+"stem": "A small, very fast memory between the CPU and RAM is:",
+"opts": [
+"ROM",
+"virtual memory",
+"hard disk",
+"cache memory"
+],
+"ans": "D"
+},
+{
+"stem": "The bus that carries memory locations from the CPU is the:",
+"opts": [
+"address bus",
+"data bus",
+"control bus",
+"USB"
+],
+"ans": "A"
+},
+{
+"stem": "Microprocessors were introduced in the:",
+"opts": [
+"second generation",
+"fourth generation",
+"first generation",
+"third generation"
+],
+"ans": "B"
+},
+{
+"stem": "A compiler translates:",
+"opts": [
+"output into input",
+"data into information",
+"a whole high-level program into machine code at once",
+"one line of machine code into text"
+],
+"ans": "C"
+},
+{
+"stem": "Which of these is application software?",
+"opts": [
+"Windows",
+"Linux",
+"BIOS",
+"MS Word"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Name the five generations of computers and the main technology of each.",
+"1st: vacuum tubes; 2nd: transistors; 3rd: integrated circuits (ICs); 4th: microprocessors (VLSI); 5th: artificial intelligence / ULSI and parallel processing."
+],
+[
+"Differentiate between RAM and ROM.",
+"RAM: volatile, read and write, holds data and programs in current use; ROM: non-volatile, read only, holds permanent start-up instructions (BIOS)."
+],
+[
+"What is a hybrid computer? Give one example of its use.",
+"A computer with features of both analog and digital computers; e.g. ICU patient-monitoring machines, petrol pump dispensers, weather forecasting systems."
+],
+[
+"Name three types of buses and give the function of each.",
+"Data bus: carries data between CPU, memory and devices; address bus: carries memory addresses from the CPU; control bus: carries control and timing signals (read/write)."
+],
+[
+"Differentiate between system software and application software, with one example of each.",
+"System software runs and manages the computer hardware (Windows, utility programs); application software does a particular task for the user (MS Word, a web browser)."
+],
+[
+"What is the difference between a compiler and an interpreter?",
+"Compiler: translates the whole program into machine code at once and lists errors after compiling, runs fast; interpreter: translates and runs one line at a time, stops at the first error, slower."
+]
+],
+"long": [
+[
+[
+"Describe the main parts of the CPU and give the function of each.",
+"ALU: performs arithmetic (+, −, ×, ÷) and logical (comparison, AND, OR) operations; control unit: fetches and decodes instructions and directs the other parts; registers: very small, fast storage inside the CPU holding data and instructions being processed (e.g. accumulator, program counter)."
+],
+[
+"What is the motherboard?",
+"The main circuit board of the computer, which holds the CPU, memory and expansion slots and connects all parts through buses."
+]
+],
+[
+[
+"Classify computers by size and power, giving one feature or use of each type.",
+"Supercomputer: fastest, used for weather forecasting and research; mainframe: large, serves hundreds of users at once (banks, airlines); minicomputer: medium-sized, multi-user, used by small organisations; microcomputer: personal computer with a microprocessor (desktop, laptop, tablet)."
+],
+[
+"Name two input and two output devices.",
+"Input: keyboard, mouse, scanner, microphone; output: monitor, printer, speakers, projector (any two each)."
+]
+],
+[
+[
+"Describe four secondary storage devices.",
+"Hard disk: magnetic, large capacity, fixed inside the computer; SSD: flash memory, fast, no moving parts; optical disc (CD/DVD/Blu-ray): read by laser; USB flash drive: small, portable flash memory; memory card (any four with a feature each)."
+],
+[
+"Why is secondary storage needed when a computer already has RAM?",
+"RAM is volatile and limited in size, so data and programs must be saved permanently on secondary storage, which keeps them after power is switched off."
+]
+]
+]
+},
+{
+"subject": "Computer Science",
+"title": "Fundamentals of Operating System",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+2
+]
+],
+"topics": [
+"Operating system: definition and need",
+"Functions of an operating system",
+"Types of operating systems: batch, time-sharing, real-time, multiprogramming, multiprocessing, distributed",
+"User interfaces: command line and graphical",
+"Process, memory and file management",
+"Utility programs"
+],
+"mcq": [
+{
+"stem": "Software that manages computer hardware and provides services to programs is the:",
+"opts": [
+"operating system",
+"compiler",
+"word processor",
+"web browser"
+],
+"ans": "A"
+},
+{
+"stem": "Which is an example of an operating system?",
+"opts": [
+"MS Excel",
+"Linux",
+"Google Chrome",
+"Photoshop"
+],
+"ans": "B"
+},
+{
+"stem": "An operating system that responds to input within a fixed, very short time is:",
+"opts": [
+"batch",
+"time-sharing",
+"real-time",
+"single-user"
+],
+"ans": "C"
+},
+{
+"stem": "In a GUI, programs and files are shown as:",
+"opts": [
+"typed commands only",
+"machine code",
+"binary digits",
+"icons and windows"
+],
+"ans": "D"
+},
+{
+"stem": "Jobs with similar needs grouped and run together without user interaction is:",
+"opts": [
+"batch processing",
+"real-time processing",
+"multitasking",
+"online processing"
+],
+"ans": "A"
+},
+{
+"stem": "Giving each user a small slice of CPU time in turn is called:",
+"opts": [
+"batch processing",
+"time-sharing",
+"booting",
+"spooling"
+],
+"ans": "B"
+},
+{
+"stem": "MS-DOS uses a:",
+"opts": [
+"graphical user interface",
+"touch interface",
+"command line interface",
+"voice interface"
+],
+"ans": "C"
+},
+{
+"stem": "A program in execution is called a:",
+"opts": [
+"file",
+"folder",
+"driver",
+"process"
+],
+"ans": "D"
+},
+{
+"stem": "Loading the operating system into memory when the computer starts is called:",
+"opts": [
+"booting",
+"formatting",
+"compiling",
+"scanning"
+],
+"ans": "A"
+},
+{
+"stem": "A system with two or more CPUs working together is a:",
+"opts": [
+"single-user system",
+"multiprocessing system",
+"batch system",
+"real-time system"
+],
+"ans": "B"
+},
+{
+"stem": "Disk defragmenter and antivirus programs are examples of:",
+"opts": [
+"application software",
+"operating systems",
+"utility programs",
+"programming languages"
+],
+"ans": "C"
+},
+{
+"stem": "The operating system used in most Android phones is based on:",
+"opts": [
+"Windows",
+"MS-DOS",
+"macOS",
+"Linux"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is an operating system? Give two examples.",
+"System software that manages hardware and software resources and provides an interface between the user and the computer; e.g. Windows, Linux, macOS, Android."
+],
+[
+"Differentiate between a command line interface (CLI) and a graphical user interface (GUI).",
+"CLI: user types text commands, needs memorising commands, uses less memory (MS-DOS); GUI: user clicks icons, menus and windows with a mouse, easy to learn, uses more memory (Windows)."
+],
+[
+"What is a real-time operating system? Give two uses.",
+"An OS that processes data and responds within a guaranteed short time; used in air-traffic control, industrial robots, medical monitoring, anti-lock brakes."
+],
+[
+"What is file management? Name two tasks the OS performs in it.",
+"Organising and keeping track of files and folders on storage; creating, naming, copying, moving, deleting files, controlling access (any two)."
+],
+[
+"Differentiate between multiprogramming and multiprocessing.",
+"Multiprogramming: several programs kept in memory and the single CPU switches between them; multiprocessing: two or more CPUs run processes at the same time."
+],
+[
+"What are utility programs? Give two examples.",
+"System software that helps maintain, protect and optimise the computer; e.g. antivirus, disk cleanup, disk defragmenter, backup, file compression."
+]
+],
+"long": [
+[
+[
+"Describe four main functions of an operating system.",
+"Process management: creates, schedules and ends processes and shares CPU time; memory management: allocates and frees RAM for programs; file management: organises files and folders on storage; device management: controls input/output devices through drivers; also security (passwords, permissions) and user interface (any four explained)."
+],
+[
+"What is booting? Differentiate between cold and warm booting.",
+"Loading the OS into RAM when starting; cold booting: starting a computer that was switched off; warm booting: restarting a computer that is already on (restart / Ctrl + Alt + Del)."
+]
+],
+[
+[
+"Explain batch processing, time-sharing and distributed operating systems, giving one advantage of each.",
+"Batch: similar jobs grouped and run one after another without user interaction, efficient for large repeated jobs (payroll, bills); time-sharing: many users share the CPU, each getting a time slice so it seems they work at once, quick response for all users; distributed: several connected computers share processing and resources and appear as one system, faster and reliable if one computer fails."
+]
+],
+[
+[
+"Describe the three main states of a process.",
+"Ready: waiting in memory for the CPU; running: instructions being executed by the CPU; blocked/waiting: waiting for an event such as input/output to finish; (new and terminated states can also be named)."
+],
+[
+"Give three advantages of a GUI over a CLI.",
+"Easier to learn and use; no need to memorise commands; can open several windows and switch between tasks; shows pictures, icons and previews; fewer typing errors (any three)."
+]
+]
+]
+},
+{
+"subject": "Computer Science",
+"title": "Office Automation",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+3
+]
+],
+"topics": [
+"Office automation and its benefits",
+"Word processing: formatting, margins, page and section breaks, headers and footers, tables, table of contents, mail merge",
+"Spreadsheets: cells, ranges, formulas, functions, sorting, filtering and charts",
+"Presentations: slides, layouts, transitions and animations"
+],
+"mcq": [
+{
+"stem": "A software used to create letters and reports is a:",
+"opts": [
+"word processor",
+"spreadsheet",
+"database",
+"browser"
+],
+"ans": "A"
+},
+{
+"stem": "In MS Excel, the intersection of a row and a column is a:",
+"opts": [
+"range",
+"cell",
+"sheet",
+"chart"
+],
+"ans": "B"
+},
+{
+"stem": "Every formula in MS Excel must start with:",
+"opts": [
+"#",
+"@",
+"=",
+"$"
+],
+"ans": "C"
+},
+{
+"stem": "The shortcut key to save a document in MS Word is:",
+"opts": [
+"Ctrl + P",
+"Ctrl + C",
+"Ctrl + V",
+"Ctrl + S"
+],
+"ans": "D"
+},
+{
+"stem": "Which function adds the values in cells A1 to A5?",
+"opts": [
+"=SUM(A1:A5)",
+"=ADD(A1:A5)",
+"=TOTAL(A1+A5)",
+"=COUNT(A1:A5)"
+],
+"ans": "A"
+},
+{
+"stem": "The blank space around the edges of a page is called the:",
+"opts": [
+"header",
+"margin",
+"border",
+"gutter line"
+],
+"ans": "B"
+},
+{
+"stem": "A feature that sends the same letter to many people with their own names and addresses is:",
+"opts": [
+"find and replace",
+"track changes",
+"mail merge",
+"word count"
+],
+"ans": "C"
+},
+{
+"stem": "Arranging data in ascending or descending order is called:",
+"opts": [
+"filtering",
+"merging",
+"formatting",
+"sorting"
+],
+"ans": "D"
+},
+{
+"stem": "The cell reference that does not change when a formula is copied is:",
+"opts": [
+"absolute ($A$1)",
+"relative (A1)",
+"a range",
+"a label"
+],
+"ans": "A"
+},
+{
+"stem": "In MS PowerPoint, the effect used when moving from one slide to the next is a:",
+"opts": [
+"animation",
+"transition",
+"layout",
+"theme colour"
+],
+"ans": "B"
+},
+{
+"stem": "To start a new page in MS Word before the current one is full, you insert a:",
+"opts": [
+"header",
+"footnote",
+"page break",
+"bookmark"
+],
+"ans": "C"
+},
+{
+"stem": "=AVERAGE(10, 20, 30) gives:",
+"opts": [
+"60",
+"30",
+"10",
+"20"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is office automation? Give two of its benefits.",
+"Use of computers and software to create, store, process and share office information; saves time, reduces paperwork, fewer errors, easy sharing and storage (any two)."
+],
+[
+"Differentiate between a page break and a section break in MS Word.",
+"Page break: starts a new page only; section break: starts a new section, so different formatting (margins, orientation, headers, page numbering) can be used in each part of the document."
+],
+[
+"What is a header and a footer? Give one use of each.",
+"Header: text shown at the top of every page (e.g. document title, chapter name); footer: text shown at the bottom of every page (e.g. page numbers, date)."
+],
+[
+"Differentiate between relative and absolute cell references, with an example.",
+"Relative (A1): changes when the formula is copied to another cell; absolute ($A$1): stays fixed when copied, e.g. a fixed tax rate cell."
+],
+[
+"Write MS Excel formulas to find (i) the total and (ii) the highest value of the marks in cells B2 to B10.",
+"(i) =SUM(B2:B10) (ii) =MAX(B2:B10)."
+],
+[
+"Give three features of MS PowerPoint.",
+"Slide layouts and themes; inserting text, pictures, charts and videos; transitions and animations; slide show and presenter view; speaker notes (any three)."
+]
+],
+"long": [
+[
+[
+"Explain mail merge and write the steps to carry it out in MS Word.",
+"Mail merge combines a main document (letter) with a data source (list of names and addresses) to make personalised copies; steps: open Mailings tab → Start Mail Merge and choose Letters → Select Recipients (type or use an existing list) → Insert Merge Fields (name, address) → Preview Results → Finish & Merge (print or edit individual documents)."
+],
+[
+"How is a table of contents created automatically in MS Word?",
+"Apply Heading styles (Heading 1, 2) to the headings; then References tab → Table of Contents → choose a style; update it when headings change."
+]
+],
+[
+[
+"A student's marks are in cells B2 (English), C2 (Maths) and D2 (Science). Write formulas for (i) total in E2 (ii) average in F2 (iii) 'Pass' if the average is 40 or more, otherwise 'Fail', in G2.",
+"(i) =SUM(B2:D2) or =B2+C2+D2; (ii) =AVERAGE(B2:D2) or =E2/3; (iii) =IF(F2>=40,\"Pass\",\"Fail\")."
+],
+[
+"Name three types of charts in MS Excel and when each is useful.",
+"Column/bar chart: comparing values in categories; line chart: showing trends over time; pie chart: showing parts of a whole as percentages (also scatter, area)."
+]
+],
+[
+[
+"Explain sorting and filtering in MS Excel, giving the steps for each.",
+"Sorting arranges rows in order: select the data → Data tab → Sort → choose the column and order (A–Z / smallest to largest); filtering shows only rows that meet a condition and hides the rest: select the data → Data tab → Filter → click the arrow on a column heading and choose the values or condition."
+],
+[
+"Differentiate between a slide transition and an animation in MS PowerPoint.",
+"Transition: effect between one slide and the next; animation: effect applied to an object (text, picture) on a slide."
+]
+]
+]
+}
+]
