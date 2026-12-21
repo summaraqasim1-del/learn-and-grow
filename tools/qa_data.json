@@ -1560,10 +1560,18 @@
 [
 "Sindh Boards (BSEK)",
 5
+],
+[
+"FBISE (Federal Board)",
+4
+],
+[
+"Punjab Boards (BISE)",
+4
 ]
 ],
 "topics": [
-"The cell cycle: interphase and M phase",
+"Cell cycle: interphase (G1, S, G2) and M phase",
 "Mitosis and cytokinesis",
 "Significance of mitosis",
 "Meiosis and crossing over",
@@ -1690,6 +1698,126 @@
 "crossing over"
 ],
 "ans": "D"
+},
+{
+"stem": "DNA replication takes place in the:",
+"opts": [
+"S phase",
+"G<sub>1</sub> phase",
+"G<sub>2</sub> phase",
+"M phase"
+],
+"ans": "A"
+},
+{
+"stem": "Chromatin condenses into visible chromosomes during:",
+"opts": [
+"telophase",
+"prophase",
+"anaphase",
+"interphase"
+],
+"ans": "B"
+},
+{
+"stem": "In plant cells, the cell plate is formed from vesicles of the:",
+"opts": [
+"mitochondria",
+"nucleus",
+"Golgi apparatus",
+"ribosomes"
+],
+"ans": "C"
+},
+{
+"stem": "The number of daughter cells formed by one mitotic division is:",
+"opts": [
+"4",
+"1",
+"8",
+"2"
+],
+"ans": "D"
+},
+{
+"stem": "Crossing over takes place between:",
+"opts": [
+"non-sister chromatids of homologous chromosomes",
+"sister chromatids",
+"two nuclei",
+"centrioles"
+],
+"ans": "A"
+},
+{
+"stem": "A normal human body cell contains:",
+"opts": [
+"23 chromosomes",
+"46 chromosomes",
+"92 chromosomes",
+"44 chromosomes"
+],
+"ans": "B"
+},
+{
+"stem": "The nuclear envelope breaks down during:",
+"opts": [
+"metaphase",
+"anaphase",
+"prophase",
+"telophase"
+],
+"ans": "C"
+},
+{
+"stem": "During the G<sub>1</sub> phase, the cell:",
+"opts": [
+"divides its nucleus",
+"separates chromatids",
+"forms a cell plate",
+"grows and makes proteins"
+],
+"ans": "D"
+},
+{
+"stem": "The cells produced by meiosis are:",
+"opts": [
+"haploid",
+"diploid",
+"triploid",
+"identical to the parent"
+],
+"ans": "A"
+},
+{
+"stem": "A mass of cells formed by uncontrolled division is a:",
+"opts": [
+"tissue",
+"tumour",
+"gamete",
+"spindle"
+],
+"ans": "B"
+},
+{
+"stem": "The number of nuclear divisions in meiosis is:",
+"opts": [
+"1",
+"3",
+"2",
+"4"
+],
+"ans": "C"
+},
+{
+"stem": "Cells that have stopped dividing enter the:",
+"opts": [
+"S phase",
+"G<sub>2</sub> phase",
+"M phase",
+"G<sub>0</sub> phase"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -1716,6 +1844,14 @@
 [
 "Why is meiosis called reduction division?",
 "The chromosome number is halved: one diploid (2n) cell produces four haploid (n) cells."
+],
+[
+"What happens in the S phase of interphase?",
+"DNA replicates, so each chromosome comes to have two identical sister chromatids joined at the centromere."
+],
+[
+"Differentiate between benign and malignant tumours.",
+"Benign: stays in one place, grows slowly, is not cancerous; malignant: invades nearby tissues and spreads to other parts of the body (metastasis), is cancerous."
 ]
 ],
 "long": [
@@ -1723,6 +1859,10 @@
 [
 "Describe the phases of mitosis, with labelled diagrams.",
 "Prophase: chromosomes condense, nuclear membrane disappears, spindle forms; metaphase: chromosomes line up at the equator attached to spindle fibres by centromeres; anaphase: centromeres split, chromatids pulled to opposite poles; telophase: chromatids reach poles, nuclear membranes re-form; cytokinesis divides the cell into two identical daughter cells."
+],
+[
+"Give two ways in which mitosis is important for living organisms.",
+"Growth of multicellular organisms; repair and replacement of damaged or worn-out cells; asexual reproduction; keeps the chromosome number the same in daughter cells (any two)."
 ]
 ],
 [
@@ -1733,16 +1873,6 @@
 [
 "Write two points about the significance of meiosis.",
 "Produces haploid gametes so that the chromosome number stays constant after fertilisation; creates genetic variation (crossing over, independent assortment)."
-]
-],
-[
-[
-"Give four differences between mitosis and meiosis.",
-"Number of divisions (1 vs 2); daughter cells (2 vs 4); chromosome number (diploid vs haploid); identical vs genetically different; crossing over absent vs present; body cells vs reproductive cells (any four)."
-],
-[
-"What is cancer? How is it related to the cell cycle?",
-"A disease in which cells divide uncontrollably and form tumours; it results when the checkpoints that control the cell cycle fail."
 ]
 ]
 ]
@@ -2797,7 +2927,7 @@
 ],
 [
 "FBISE (Federal Board)",
-4
+5
 ],
 [
 "Sindh Boards (BSEK)",
@@ -4289,15 +4419,23 @@
 [
 "Sindh Boards (BSEK)",
 4
+],
+[
+"FBISE (Federal Board)",
+4
+],
+[
+"Punjab Boards (BISE)",
+4
 ]
 ],
 "topics": [
-"Like and unlike parallel forces",
-"Addition of forces: head-to-tail rule; resolution of forces",
+"Like and unlike parallel forces; addition and resolution of forces",
 "Torque (moment of a force)",
 "Principle of moments",
 "Centre of mass and centre of gravity",
-"Couple; equilibrium and its conditions; states of equilibrium"
+"Couple",
+"Equilibrium: conditions and states; stability"
 ],
 "mcq": [
 {
@@ -4419,6 +4557,126 @@
 "the moment arm is longer"
 ],
 "ans": "D"
+},
+{
+"stem": "Torque is given by:",
+"opts": [
+"τ = F × d",
+"τ = F ÷ d",
+"τ = m × a",
+"τ = F + d"
+],
+"ans": "A"
+},
+{
+"stem": "A force of 20 N acts 0.5 m from a pivot. The torque is:",
+"opts": [
+"40 N m",
+"10 N m",
+"20.5 N m",
+"0.025 N m"
+],
+"ans": "B"
+},
+{
+"stem": "The centre of mass of a uniform ring lies:",
+"opts": [
+"on the ring",
+"at its top",
+"at its centre",
+"anywhere on the rim"
+],
+"ans": "C"
+},
+{
+"stem": "Loading heavy luggage on the roof of a bus makes it less stable because its centre of gravity:",
+"opts": [
+"falls",
+"moves sideways",
+"disappears",
+"rises"
+],
+"ans": "D"
+},
+{
+"stem": "The point where the whole weight of a body appears to act is its:",
+"opts": [
+"centre of gravity",
+"pivot",
+"moment arm",
+"axis"
+],
+"ans": "A"
+},
+{
+"stem": "Torque is a:",
+"opts": [
+"scalar quantity",
+"vector quantity",
+"base quantity",
+"unitless number"
+],
+"ans": "B"
+},
+{
+"stem": "A body is in rotational equilibrium when the net:",
+"opts": [
+"force is maximum",
+"mass is zero",
+"torque is zero",
+"velocity is zero"
+],
+"ans": "C"
+},
+{
+"stem": "Door handles are fixed far from the hinges to:",
+"opts": [
+"reduce friction",
+"look attractive",
+"decrease the torque",
+"increase the moment arm"
+],
+"ans": "D"
+},
+{
+"stem": "A couple produces:",
+"opts": [
+"rotation only",
+"translation only",
+"no motion",
+"both translation and rotation always"
+],
+"ans": "A"
+},
+{
+"stem": "The resultant of two forces of 6 N and 8 N at right angles is:",
+"opts": [
+"14 N",
+"10 N",
+"2 N",
+"48 N"
+],
+"ans": "B"
+},
+{
+"stem": "By convention, an anticlockwise torque is taken as:",
+"opts": [
+"negative",
+"zero",
+"positive",
+"infinite"
+],
+"ans": "C"
+},
+{
+"stem": "A body at rest or moving with uniform velocity is in:",
+"opts": [
+"acceleration",
+"rotation",
+"free fall",
+"equilibrium"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -4445,19 +4703,17 @@
 [
 "Why are racing cars built low and wide?",
 "A low centre of gravity and a wide base make them more stable, so they do not topple when turning at high speed."
+],
+[
+"Define centre of mass. Where is the centre of mass of a uniform rod?",
+"The point where the whole mass of a body may be considered to be concentrated; at the midpoint of a uniform rod."
+],
+[
+"Give one example each of stable and unstable equilibrium.",
+"Stable: a cone resting on its base, a book lying flat; unstable: a cone balanced on its tip, a pencil standing on its point."
 ]
 ],
 "long": [
-[
-[
-"Explain the head-to-tail rule for adding vectors. Use it to find the resultant of 3 N towards the east and 4 N towards the north.",
-"Draw the first vector to scale; draw the second from the head of the first; the resultant joins the tail of the first to the head of the last; R = √(3<sup>2</sup> + 4<sup>2</sup>) = 5 N at tan<sup>−1</sup>(4/3) ≈ 53° north of east."
-],
-[
-"What are like and unlike parallel forces?",
-"Like: parallel forces acting in the same direction; unlike: parallel forces acting in opposite directions."
-]
-],
 [
 [
 "State the two conditions of equilibrium, giving an example of each.",
@@ -4487,6 +4743,14 @@
 [
 "Sindh Boards (BSEK)",
 5
+],
+[
+"FBISE (Federal Board)",
+6
+],
+[
+"Punjab Boards (BISE)",
+6
 ]
 ],
 "topics": [
@@ -6055,6 +6319,14 @@
 [
 "Sindh Boards (BSEK)",
 4
+],
+[
+"FBISE (Federal Board)",
+4
+],
+[
+"Punjab Boards (BISE)",
+4
 ]
 ],
 "topics": [
@@ -6252,6 +6524,14 @@
 [
 "Sindh Boards (BSEK)",
 5
+],
+[
+"FBISE (Federal Board)",
+4
+],
+[
+"Punjab Boards (BISE)",
+4
 ]
 ],
 "topics": [
@@ -8230,6 +8510,14 @@
 [
 "Sindh Boards (BSEK)",
 8
+],
+[
+"FBISE (Federal Board)",
+6
+],
+[
+"Punjab Boards (BISE)",
+6
 ]
 ],
 "topics": [
@@ -8626,15 +8914,22 @@
 [
 "Sindh Boards (BSEK)",
 6
+],
+[
+"FBISE (Federal Board)",
+5
+],
+[
+"Punjab Boards (BISE)",
+5
 ]
 ],
 "topics": [
 "Linear equations in one variable",
-"Equations involving fractions",
-"Radical equations and extraneous solutions",
-"Equations involving absolute value",
+"Equations involving fractions and radicals",
+"Equations with absolute value",
 "Linear inequalities and their properties",
-"Solving inequalities and showing solutions on a number line"
+"Solving inequalities and representing solutions on a number line"
 ],
 "mcq": [
 {
@@ -8756,6 +9051,126 @@
 "±5"
 ],
 "ans": "D"
+},
+{
+"stem": "The solution of 2(<i>x</i> + 3) = 14 is:",
+"opts": [
+"4",
+"7",
+"5",
+"11"
+],
+"ans": "A"
+},
+{
+"stem": "If <i>x</i>/5 = 3, then <i>x</i> is:",
+"opts": [
+"3/5",
+"15",
+"8",
+"5/3"
+],
+"ans": "B"
+},
+{
+"stem": "The solution of 5 − <i>x</i> = 2 is:",
+"opts": [
+"7",
+"−3",
+"3",
+"−7"
+],
+"ans": "C"
+},
+{
+"stem": "Which of these is a linear inequality?",
+"opts": [
+"2<i>x</i> + 1 = 7",
+"<i>x</i><sup>2</sup> > 4",
+"<i>x</i><sup>2</sup> + 1 = 0",
+"2<i>x</i> + 1 > 7"
+],
+"ans": "D"
+},
+{
+"stem": "The solution of |<i>x</i>| < 3 is:",
+"opts": [
+"−3 < <i>x</i> < 3",
+"<i>x</i> > 3",
+"<i>x</i> < −3",
+"<i>x</i> = ±3"
+],
+"ans": "A"
+},
+{
+"stem": "If 3<i>x</i> + 2 = 2<i>x</i> + 7, then <i>x</i> is:",
+"opts": [
+"9",
+"5",
+"1",
+"−5"
+],
+"ans": "B"
+},
+{
+"stem": "On a number line, <i>x</i> ≥ 2 is shown by:",
+"opts": [
+"an open circle at 2 and an arrow to the left",
+"a closed circle at 2 and an arrow to the left",
+"a closed circle at 2 and an arrow to the right",
+"an open circle at 2 and an arrow to the right"
+],
+"ans": "C"
+},
+{
+"stem": "The solution of 4<i>x</i> − 1 ≤ 7 is:",
+"opts": [
+"<i>x</i> ≥ 2",
+"<i>x</i> ≤ 8",
+"<i>x</i> ≥ 8",
+"<i>x</i> ≤ 2"
+],
+"ans": "D"
+},
+{
+"stem": "Equations that have the same solution are called:",
+"opts": [
+"equivalent equations",
+"identities",
+"inequalities",
+"radical equations"
+],
+"ans": "A"
+},
+{
+"stem": "If 2<i>x</i>/3 = 8, then <i>x</i> is:",
+"opts": [
+"16/3",
+"12",
+"24",
+"4"
+],
+"ans": "B"
+},
+{
+"stem": "|<i>x</i>| > 2 means:",
+"opts": [
+"−2 < <i>x</i> < 2",
+"<i>x</i> = 2",
+"<i>x</i> < −2 or <i>x</i> > 2",
+"<i>x</i> > −2"
+],
+"ans": "C"
+},
+{
+"stem": "If √<i>x</i> = 4, then <i>x</i> is:",
+"opts": [
+"2",
+"8",
+"4",
+"16"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -8782,6 +9197,18 @@
 [
 "Solve −2 < 3<i>x</i> + 1 < 7.",
 "Subtract 1: −3 < 3<i>x</i> < 6; divide by 3: −1 < <i>x</i> < 2."
+],
+[
+"Solve 2(<i>x</i> − 1) − 3(<i>x</i> + 2) = −10.",
+"2<i>x</i> − 2 − 3<i>x</i> − 6 = −10; −<i>x</i> − 8 = −10; <i>x</i> = 2."
+],
+[
+"Solve |<i>x</i> − 3| < 2.",
+"−2 < <i>x</i> − 3 < 2; 1 < <i>x</i> < 5."
+],
+[
+"Solve (<i>x</i> − 2)/4 + 1/3 = (<i>x</i> + 1)/6.",
+"Multiply by 12: 3(<i>x</i> − 2) + 4 = 2(<i>x</i> + 1); 3<i>x</i> − 2 = 2<i>x</i> + 2; <i>x</i> = 4."
 ]
 ],
 "long": [
@@ -8803,16 +9230,6 @@
 [
 "Solve (<i>x</i> + 1)/3 − (<i>x</i> − 1)/2 ≥ 0.",
 "Multiply by 6: 2(<i>x</i> + 1) − 3(<i>x</i> − 1) ≥ 0; 2<i>x</i> + 2 − 3<i>x</i> + 3 ≥ 0; −<i>x</i> + 5 ≥ 0; <i>x</i> ≤ 5."
-]
-],
-[
-[
-"The sum of three consecutive integers is 72. Find the integers.",
-"Let them be <i>x</i>, <i>x</i> + 1, <i>x</i> + 2; 3<i>x</i> + 3 = 72; <i>x</i> = 23; integers 23, 24, 25."
-],
-[
-"Solve |<i>x</i> + 2| − 3 = 4.",
-"|<i>x</i> + 2| = 7; <i>x</i> + 2 = 7 → <i>x</i> = 5; or <i>x</i> + 2 = −7 → <i>x</i> = −9."
 ]
 ]
 ]
@@ -12121,6 +12538,2249 @@
 [
 "Write a simple SQL query to show all records from a table named Students.",
 "SELECT * FROM Students;"
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Tissues, Organs and Organ Systems",
+"boards": [
+[
+"FBISE (Federal Board)",
+5
+],
+[
+"Punjab Boards (BISE)",
+5
+]
+],
+"topics": [
+"Levels of organisation: cells, tissues, organs, organ systems",
+"Plant tissues: meristematic (apical, lateral) and permanent",
+"Simple and complex permanent tissues: parenchyma, collenchyma, sclerenchyma, xylem, phloem",
+"Animal tissues: epithelial, connective, muscle and nervous",
+"Organs and organ systems in plants and humans",
+"Stem cells"
+],
+"mcq": [
+{
+"stem": "A group of similar cells performing the same function is a(n):",
+"opts": [
+"tissue",
+"organ",
+"organ system",
+"organism"
+],
+"ans": "A"
+},
+{
+"stem": "The correct order of organisation is:",
+"opts": [
+"tissue → cell → organ → organ system",
+"cell → tissue → organ → organ system",
+"organ → tissue → cell → system",
+"cell → organ → tissue → system"
+],
+"ans": "B"
+},
+{
+"stem": "Apical meristems are found at the:",
+"opts": [
+"middle of the stem",
+"leaf surface",
+"tips of roots and shoots",
+"bark"
+],
+"ans": "C"
+},
+{
+"stem": "Lateral meristems increase the plant's:",
+"opts": [
+"length",
+"number of leaves",
+"number of flowers",
+"thickness (girth)"
+],
+"ans": "D"
+},
+{
+"stem": "Living cells thickened at the corners that give flexible support are:",
+"opts": [
+"collenchyma",
+"sclerenchyma",
+"parenchyma",
+"xylem vessels"
+],
+"ans": "A"
+},
+{
+"stem": "Dead cells with thick lignified walls that give strength are:",
+"opts": [
+"parenchyma",
+"sclerenchyma",
+"collenchyma",
+"companion cells"
+],
+"ans": "B"
+},
+{
+"stem": "Food is carried in plants by the:",
+"opts": [
+"xylem",
+"epidermis",
+"phloem",
+"cortex"
+],
+"ans": "C"
+},
+{
+"stem": "The tissue that covers body surfaces and lines cavities is:",
+"opts": [
+"nervous tissue",
+"muscle tissue",
+"connective tissue",
+"epithelial tissue"
+],
+"ans": "D"
+},
+{
+"stem": "Bone and cartilage are examples of:",
+"opts": [
+"connective tissue",
+"epithelial tissue",
+"nervous tissue",
+"muscle tissue"
+],
+"ans": "A"
+},
+{
+"stem": "The muscle found only in the heart is:",
+"opts": [
+"skeletal muscle",
+"cardiac muscle",
+"smooth muscle",
+"voluntary muscle"
+],
+"ans": "B"
+},
+{
+"stem": "Neurons are the units of:",
+"opts": [
+"muscle tissue",
+"epithelial tissue",
+"nervous tissue",
+"connective tissue"
+],
+"ans": "C"
+},
+{
+"stem": "A leaf is an example of a(n):",
+"opts": [
+"cell",
+"tissue",
+"organ system",
+"organ"
+],
+"ans": "D"
+},
+{
+"stem": "The stomach, liver and intestines are parts of the:",
+"opts": [
+"digestive system",
+"respiratory system",
+"nervous system",
+"excretory system"
+],
+"ans": "A"
+},
+{
+"stem": "Unspecialised cells that can develop into many types of cells are:",
+"opts": [
+"guard cells",
+"stem cells",
+"red blood cells",
+"nerve cells"
+],
+"ans": "B"
+},
+{
+"stem": "Voluntary muscle that is attached to bones is:",
+"opts": [
+"smooth muscle",
+"cardiac muscle",
+"skeletal muscle",
+"involuntary muscle"
+],
+"ans": "C"
+},
+{
+"stem": "The epidermis of a plant mainly:",
+"opts": [
+"conducts water",
+"stores food",
+"carries out most photosynthesis",
+"protects the plant surface"
+],
+"ans": "D"
+},
+{
+"stem": "Companion cells are found next to:",
+"opts": [
+"sieve tubes",
+"xylem vessels",
+"guard cells",
+"root hairs"
+],
+"ans": "A"
+},
+{
+"stem": "Thin, flat squamous epithelium lines the:",
+"opts": [
+"stomach",
+"alveoli of the lungs",
+"bones",
+"brain"
+],
+"ans": "B"
+},
+{
+"stem": "Blood is a fluid:",
+"opts": [
+"epithelial tissue",
+"muscle tissue",
+"connective tissue",
+"nervous tissue"
+],
+"ans": "C"
+},
+{
+"stem": "Gaseous exchange is carried out by the:",
+"opts": [
+"digestive system",
+"skeletal system",
+"nervous system",
+"respiratory system"
+],
+"ans": "D"
+},
+{
+"stem": "Xylem tissue contains:",
+"opts": [
+"vessels and tracheids",
+"sieve tubes and companion cells",
+"guard cells",
+"neurons"
+],
+"ans": "A"
+},
+{
+"stem": "Cartilage is found in the:",
+"opts": [
+"heart wall",
+"ear pinna and nose",
+"brain",
+"stomach lining"
+],
+"ans": "B"
+},
+{
+"stem": "The root system and the shoot system are organ systems of:",
+"opts": [
+"animals",
+"fungi",
+"plants",
+"bacteria"
+],
+"ans": "C"
+},
+{
+"stem": "Ligaments join:",
+"opts": [
+"muscle to bone",
+"skin to muscle",
+"nerve to muscle",
+"bone to bone"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define tissue, organ and organ system, giving one example of each.",
+"Tissue: group of similar cells with a common function (xylem, muscle); organ: different tissues working together (leaf, heart, stomach); organ system: group of organs working together (digestive system, shoot system)."
+],
+[
+"Differentiate between meristematic and permanent tissues.",
+"Meristematic: small, thin-walled cells with dense cytoplasm that divide actively, found at growing points; permanent: cells that have stopped dividing and become specialised."
+],
+[
+"Differentiate between apical and lateral meristems.",
+"Apical: at tips of roots and shoots, increase length (primary growth); lateral (cambium): along the sides of stems and roots, increase thickness (secondary growth)."
+],
+[
+"Name the four types of animal tissue and give one function of each.",
+"Epithelial – covers and protects; connective – supports and binds; muscle – contracts to cause movement; nervous – carries impulses."
+],
+[
+"Give two differences between xylem and phloem.",
+"Xylem: mostly dead cells, carries water and minerals upward only; phloem: living sieve tubes and companion cells, carries food in both directions."
+],
+[
+"What are stem cells? Give one use.",
+"Unspecialised cells that can divide and develop into different types of cells; used to treat blood disorders (bone marrow transplant) and to repair damaged tissues."
+],
+[
+"Differentiate between tendons and ligaments.",
+"Tendons join muscles to bones and are strong and non-elastic; ligaments join bone to bone at joints and are slightly elastic."
+],
+[
+"Name the three types of muscle tissue and where each is found.",
+"Skeletal – attached to bones; smooth – walls of the gut, blood vessels and bladder; cardiac – wall of the heart."
+]
+],
+"long": [
+[
+[
+"Describe the three simple permanent tissues of plants: parenchyma, collenchyma and sclerenchyma.",
+"Parenchyma: thin-walled living cells, store food, photosynthesis (chlorenchyma); collenchyma: living cells thickened at the corners, give flexible support to young stems; sclerenchyma: dead cells with thick lignified walls (fibres, sclereids), give strength and support."
+],
+[
+"Name the two complex permanent tissues of plants and give the function of each.",
+"Xylem – carries water and minerals from roots upwards and gives support; phloem – carries food (sugars) from leaves to other parts."
+]
+],
+[
+[
+"Describe the four types of animal tissues, giving their structure and functions.",
+"Epithelial: closely packed cells on a basement membrane, cover surfaces and line cavities, protect, absorb and secrete (squamous, cuboidal, columnar); connective: cells in a matrix, support and bind (bone, cartilage, blood, tendons); muscle: long fibres that contract (skeletal, smooth, cardiac); nervous: neurons that carry electrical impulses and coordinate the body."
+],
+[
+"What is an organ system? Give two examples from the human body.",
+"A group of organs that work together to perform a major function; e.g. digestive system, respiratory system, circulatory system, nervous system (any two)."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Biomolecules",
+"boards": [
+[
+"FBISE (Federal Board)",
+6
+],
+[
+"Punjab Boards (BISE)",
+6
+]
+],
+"topics": [
+"Biomolecules and their importance",
+"Carbohydrates: monosaccharides, disaccharides and polysaccharides",
+"Proteins: amino acids and peptide bonds",
+"Lipids: fats, oils and phospholipids",
+"Nucleic acids: DNA and RNA",
+"Food tests: iodine, Benedict's, biuret and emulsion tests"
+],
+"mcq": [
+{
+"stem": "Glucose is a:",
+"opts": [
+"monosaccharide",
+"disaccharide",
+"polysaccharide",
+"protein"
+],
+"ans": "A"
+},
+{
+"stem": "Sucrose is made of:",
+"opts": [
+"glucose and galactose",
+"glucose and fructose",
+"two glucose units",
+"amino acids"
+],
+"ans": "B"
+},
+{
+"stem": "Starch is the storage carbohydrate of:",
+"opts": [
+"animals",
+"fungi",
+"plants",
+"bacteria only"
+],
+"ans": "C"
+},
+{
+"stem": "Amino acids are joined together by:",
+"opts": [
+"glycosidic bonds",
+"hydrogen bonds only",
+"ester bonds",
+"peptide bonds"
+],
+"ans": "D"
+},
+{
+"stem": "The building blocks of proteins are:",
+"opts": [
+"amino acids",
+"fatty acids",
+"glucose units",
+"nucleotides"
+],
+"ans": "A"
+},
+{
+"stem": "Glycogen is stored in the:",
+"opts": [
+"skin and bones",
+"liver and muscles",
+"brain and nerves",
+"blood plasma"
+],
+"ans": "B"
+},
+{
+"stem": "Fats are made of:",
+"opts": [
+"amino acids",
+"glucose and fructose",
+"fatty acids and glycerol",
+"nucleotides"
+],
+"ans": "C"
+},
+{
+"stem": "Starch gives this colour with iodine solution:",
+"opts": [
+"brick red",
+"purple",
+"milky white",
+"blue-black"
+],
+"ans": "D"
+},
+{
+"stem": "Benedict's test is used to detect:",
+"opts": [
+"reducing sugars",
+"starch",
+"proteins",
+"fats"
+],
+"ans": "A"
+},
+{
+"stem": "The biuret test is used to detect:",
+"opts": [
+"starch",
+"proteins",
+"fats",
+"glucose"
+],
+"ans": "B"
+},
+{
+"stem": "Cellulose is found in:",
+"opts": [
+"animal cell membranes",
+"the liver",
+"plant cell walls",
+"blood"
+],
+"ans": "C"
+},
+{
+"stem": "The sugar present in DNA is:",
+"opts": [
+"ribose",
+"glucose",
+"sucrose",
+"deoxyribose"
+],
+"ans": "D"
+},
+{
+"stem": "Which base is NOT found in DNA?",
+"opts": [
+"uracil",
+"adenine",
+"guanine",
+"thymine"
+],
+"ans": "A"
+},
+{
+"stem": "Lactose is found in:",
+"opts": [
+"sugar cane",
+"milk",
+"potatoes",
+"honey only"
+],
+"ans": "B"
+},
+{
+"stem": "The lipids that form cell membranes are:",
+"opts": [
+"waxes",
+"steroids",
+"phospholipids",
+"oils"
+],
+"ans": "C"
+},
+{
+"stem": "The most abundant organic compound on Earth is:",
+"opts": [
+"glucose",
+"protein",
+"DNA",
+"cellulose"
+],
+"ans": "D"
+},
+{
+"stem": "Carbohydrates are made of the elements:",
+"opts": [
+"C, H and O",
+"C, H, O and N",
+"C and H only",
+"C, H, O, N and P"
+],
+"ans": "A"
+},
+{
+"stem": "Enzymes are chemically:",
+"opts": [
+"carbohydrates",
+"proteins",
+"lipids",
+"nucleic acids"
+],
+"ans": "B"
+},
+{
+"stem": "Unsaturated fats are usually:",
+"opts": [
+"solid at room temperature",
+"found only in animals",
+"liquid at room temperature (oils)",
+"proteins"
+],
+"ans": "C"
+},
+{
+"stem": "The shape of a DNA molecule is a:",
+"opts": [
+"single straight chain",
+"branched chain",
+"ring",
+"double helix"
+],
+"ans": "D"
+},
+{
+"stem": "Monosaccharides in a polysaccharide are linked by:",
+"opts": [
+"glycosidic bonds",
+"peptide bonds",
+"ionic bonds",
+"metallic bonds"
+],
+"ans": "A"
+},
+{
+"stem": "Proteins contain an element not present in carbohydrates:",
+"opts": [
+"carbon",
+"nitrogen",
+"hydrogen",
+"oxygen"
+],
+"ans": "B"
+},
+{
+"stem": "Haemoglobin is a:",
+"opts": [
+"carbohydrate",
+"lipid",
+"protein",
+"nucleic acid"
+],
+"ans": "C"
+},
+{
+"stem": "A positive emulsion test for fats gives a:",
+"opts": [
+"blue-black colour",
+"brick-red precipitate",
+"purple colour",
+"milky white emulsion"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What are biomolecules? Name the four main groups.",
+"Organic molecules found in living things that are needed for life; carbohydrates, proteins, lipids and nucleic acids."
+],
+[
+"Differentiate between monosaccharides, disaccharides and polysaccharides, with one example of each.",
+"Monosaccharide: single sugar unit (glucose); disaccharide: two sugar units joined (sucrose, lactose, maltose); polysaccharide: many sugar units joined (starch, glycogen, cellulose)."
+],
+[
+"What is a peptide bond?",
+"The bond formed between the carboxyl group of one amino acid and the amino group of another, with the removal of a water molecule (condensation)."
+],
+[
+"Give two functions of proteins in the body.",
+"Growth and repair of tissues; enzymes; hormones (insulin); antibodies; transport (haemoglobin); structure (keratin, collagen) — any two."
+],
+[
+"Differentiate between saturated and unsaturated fats.",
+"Saturated: no C=C double bonds, usually solid at room temperature, mostly from animals (butter, ghee); unsaturated: one or more C=C double bonds, usually liquid (oils), mostly from plants."
+],
+[
+"Give two functions of lipids.",
+"Long-term energy store; insulation under the skin; protection of organs; make cell membranes (phospholipids); some hormones (steroids) — any two."
+],
+[
+"Give two differences between DNA and RNA.",
+"DNA: double-stranded, sugar deoxyribose, base thymine, found mainly in the nucleus; RNA: single-stranded, sugar ribose, base uracil, found in nucleus and cytoplasm."
+],
+[
+"Describe Benedict's test for reducing sugars.",
+"Add Benedict's solution to the food solution and heat in a water bath; a colour change from blue to green, yellow, orange or brick-red shows a reducing sugar is present."
+]
+],
+"long": [
+[
+[
+"Describe the three types of carbohydrates, giving examples and functions of each.",
+"Monosaccharides: simple sugars, sweet and soluble, e.g. glucose (energy source), fructose, galactose; disaccharides: two monosaccharides joined by a glycosidic bond, e.g. sucrose (glucose + fructose), lactose (milk sugar), maltose; polysaccharides: many units joined, not sweet, insoluble, e.g. starch (plant store), glycogen (animal store), cellulose (plant cell walls)."
+],
+[
+"Describe the test for starch.",
+"Add a few drops of iodine solution to the food; a blue-black colour shows starch is present (it stays yellow-brown if absent)."
+]
+],
+[
+[
+"Describe the structure of a DNA molecule.",
+"Made of two strands twisted into a double helix (Watson and Crick); each strand is a chain of nucleotides; each nucleotide has deoxyribose sugar, a phosphate group and a nitrogen base (A, T, G or C); sugar and phosphate form the backbone; bases pair across the strands by hydrogen bonds, A with T and G with C."
+],
+[
+"Why is DNA important?",
+"It carries genetic information (genes) from parents to offspring and controls the making of proteins, and so all activities of the cell."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Stoichiometry",
+"boards": [
+[
+"Punjab Boards (BISE)",
+4
+],
+[
+"FBISE (Federal Board)",
+6
+]
+],
+"topics": [
+"Chemical formulae: empirical and molecular formulae",
+"Relative atomic, molecular and formula masses",
+"The mole, Avogadro's number and molar mass",
+"Mole, mass, particle and gas volume calculations",
+"Balancing equations and calculations from equations",
+"Limiting reactant, theoretical and percentage yield"
+],
+"mcq": [
+{
+"stem": "Avogadro's number is:",
+"opts": [
+"6.02 × 10<sup>23</sup>",
+"6.02 × 10<sup>22</sup>",
+"3.0 × 10<sup>23</sup>",
+"1.6 × 10<sup>−19</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "The molar mass of CO<sub>2</sub> (C = 12, O = 16) is:",
+"opts": [
+"28 g mol<sup>−1</sup>",
+"44 g mol<sup>−1</sup>",
+"32 g mol<sup>−1</sup>",
+"22 g mol<sup>−1</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "The number of moles in 4 g of NaOH (40 g mol<sup>−1</sup>) is:",
+"opts": [
+"10",
+"1",
+"0.1",
+"0.4"
+],
+"ans": "C"
+},
+{
+"stem": "The empirical formula of glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) is:",
+"opts": [
+"C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+"C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>",
+"CHO",
+"CH<sub>2</sub>O"
+],
+"ans": "D"
+},
+{
+"stem": "The mass of one mole of water is:",
+"opts": [
+"18 g",
+"10 g",
+"16 g",
+"1 g"
+],
+"ans": "A"
+},
+{
+"stem": "The number of atoms in one mole of O<sub>2</sub> gas is:",
+"opts": [
+"6.02 × 10<sup>23</sup>",
+"1.204 × 10<sup>24</sup>",
+"3.01 × 10<sup>23</sup>",
+"16"
+],
+"ans": "B"
+},
+{
+"stem": "Formula mass is used for:",
+"opts": [
+"elements only",
+"covalent molecules only",
+"ionic compounds",
+"gases only"
+],
+"ans": "C"
+},
+{
+"stem": "The reactant that is used up first in a reaction is the:",
+"opts": [
+"catalyst",
+"excess reactant",
+"product",
+"limiting reactant"
+],
+"ans": "D"
+},
+{
+"stem": "The volume of one mole of any gas at STP is:",
+"opts": [
+"22.4 dm<sup>3</sup>",
+"24 dm<sup>3</sup>",
+"1 dm<sup>3</sup>",
+"11.2 dm<sup>3</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "In 2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O, the moles of O<sub>2</sub> needed to react with 2 mol H<sub>2</sub> are:",
+"opts": [
+"2",
+"1",
+"4",
+"0.5"
+],
+"ans": "B"
+},
+{
+"stem": "The mass of 0.5 mol of CaCO<sub>3</sub> (100 g mol<sup>−1</sup>) is:",
+"opts": [
+"100 g",
+"5 g",
+"50 g",
+"200 g"
+],
+"ans": "C"
+},
+{
+"stem": "The empirical formula of benzene (C<sub>6</sub>H<sub>6</sub>) is:",
+"opts": [
+"C<sub>6</sub>H<sub>6</sub>",
+"C<sub>3</sub>H<sub>3</sub>",
+"C<sub>2</sub>H<sub>2</sub>",
+"CH"
+],
+"ans": "D"
+},
+{
+"stem": "The number of molecules in 2 mol of CO<sub>2</sub> is:",
+"opts": [
+"1.204 × 10<sup>24</sup>",
+"6.02 × 10<sup>23</sup>",
+"3.01 × 10<sup>23</sup>",
+"88"
+],
+"ans": "A"
+},
+{
+"stem": "Percentage yield is:",
+"opts": [
+"theoretical yield ÷ actual yield × 100",
+"actual yield ÷ theoretical yield × 100",
+"actual yield × 100",
+"mass of reactant ÷ mass of product"
+],
+"ans": "B"
+},
+{
+"stem": "In N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub>, 3 mol of H<sub>2</sub> gives:",
+"opts": [
+"3 mol NH<sub>3</sub>",
+"1 mol NH<sub>3</sub>",
+"2 mol NH<sub>3</sub>",
+"6 mol NH<sub>3</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "Relative atomic masses are measured relative to:",
+"opts": [
+"1/12 of a hydrogen atom",
+"an oxygen atom",
+"1 gram",
+"1/12 of a carbon-12 atom"
+],
+"ans": "D"
+},
+{
+"stem": "The molar mass of H<sub>2</sub>SO<sub>4</sub> (H = 1, S = 32, O = 16) is:",
+"opts": [
+"98 g mol<sup>−1</sup>",
+"96 g mol<sup>−1</sup>",
+"49 g mol<sup>−1</sup>",
+"100 g mol<sup>−1</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "The volume of 2 mol of a gas at STP is:",
+"opts": [
+"22.4 dm<sup>3</sup>",
+"44.8 dm<sup>3</sup>",
+"11.2 dm<sup>3</sup>",
+"2 dm<sup>3</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "The gram atomic mass of sodium is:",
+"opts": [
+"11 g",
+"12 g",
+"23 g",
+"46 g"
+],
+"ans": "C"
+},
+{
+"stem": "One mole of NaCl contains, in total:",
+"opts": [
+"1 mol of ions",
+"6.02 × 10<sup>22</sup> ions",
+"3 mol of ions",
+"2 mol of ions"
+],
+"ans": "D"
+},
+{
+"stem": "A chemical equation is balanced to obey the law of:",
+"opts": [
+"conservation of mass",
+"definite proportions",
+"multiple proportions",
+"Avogadro"
+],
+"ans": "A"
+},
+{
+"stem": "The empirical formula of ethane (C<sub>2</sub>H<sub>6</sub>) is:",
+"opts": [
+"C<sub>2</sub>H<sub>6</sub>",
+"CH<sub>3</sub>",
+"CH<sub>2</sub>",
+"CH"
+],
+"ans": "B"
+},
+{
+"stem": "The mass of 3.01 × 10<sup>23</sup> molecules of O<sub>2</sub> is:",
+"opts": [
+"32 g",
+"8 g",
+"16 g",
+"64 g"
+],
+"ans": "C"
+},
+{
+"stem": "The theoretical yield is the:",
+"opts": [
+"mass actually obtained",
+"mass of the limiting reactant",
+"mass of the catalyst",
+"maximum amount of product calculated from the equation"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define the mole and Avogadro's number.",
+"Mole: the amount of substance containing 6.02 × 10<sup>23</sup> particles (atoms, molecules or ions); Avogadro's number: 6.02 × 10<sup>23</sup>, the number of particles in one mole."
+],
+[
+"Differentiate between empirical and molecular formulae, with an example.",
+"Empirical: simplest whole-number ratio of atoms (CH<sub>2</sub>O for glucose); molecular: actual number of atoms in a molecule (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>)."
+],
+[
+"How many moles are present in 9.8 g of H<sub>2</sub>SO<sub>4</sub> (98 g mol<sup>−1</sup>)?",
+"Moles = 9.8 ÷ 98 = 0.1 mol."
+],
+[
+"Calculate the number of molecules in 22 g of CO<sub>2</sub>.",
+"Moles = 22 ÷ 44 = 0.5 mol; molecules = 0.5 × 6.02 × 10<sup>23</sup> = 3.01 × 10<sup>23</sup>."
+],
+[
+"What is a limiting reactant? Give an example.",
+"The reactant that is completely used up first and so limits the amount of product; e.g. in burning a candle in a closed jar, oxygen runs out first."
+],
+[
+"Calculate the molar mass of Ca(OH)<sub>2</sub> (Ca = 40, O = 16, H = 1).",
+"40 + 2(16 + 1) = 74 g mol<sup>−1</sup>."
+],
+[
+"Balance the equation: Fe + O<sub>2</sub> → Fe<sub>2</sub>O<sub>3</sub>.",
+"4Fe + 3O<sub>2</sub> → 2Fe<sub>2</sub>O<sub>3</sub>."
+],
+[
+"The theoretical yield of a product is 20 g but only 15 g is obtained. Find the percentage yield.",
+"15 ÷ 20 × 100 = 75%."
+]
+],
+"long": [
+[
+[
+"12 g of carbon is burnt completely in oxygen (C + O<sub>2</sub> → CO<sub>2</sub>). Find the mass of CO<sub>2</sub> formed and its volume at STP.",
+"Moles of C = 12 ÷ 12 = 1 mol; mole ratio C : CO<sub>2</sub> = 1 : 1, so 1 mol CO<sub>2</sub>; mass = 1 × 44 = 44 g; volume at STP = 1 × 22.4 = 22.4 dm<sup>3</sup>."
+],
+[
+"What is molar volume?",
+"The volume occupied by one mole of any gas; 22.4 dm<sup>3</sup> at STP (0 °C and 1 atm)."
+]
+],
+[
+[
+"10 g of H<sub>2</sub> reacts with 64 g of O<sub>2</sub> (2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O). Find the limiting reactant and the mass of water formed.",
+"Moles H<sub>2</sub> = 10 ÷ 2 = 5; moles O<sub>2</sub> = 64 ÷ 32 = 2; 2 mol O<sub>2</sub> needs 4 mol H<sub>2</sub> (available 5), so O<sub>2</sub> is limiting; water formed = 2 × 2 = 4 mol = 4 × 18 = 72 g."
+],
+[
+"How much of the excess reactant is left?",
+"H<sub>2</sub> used = 4 mol; left = 1 mol = 2 g."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Energetics",
+"boards": [
+[
+"Punjab Boards (BISE)",
+5
+],
+[
+"FBISE (Federal Board)",
+8
+]
+],
+"topics": [
+"System and surroundings",
+"Exothermic and endothermic reactions",
+"Enthalpy change (ΔH) and its sign",
+"Bond breaking and bond making",
+"Energy profile diagrams and activation energy",
+"Fuels and everyday uses of energy changes"
+],
+"mcq": [
+{
+"stem": "A reaction that releases heat to the surroundings is:",
+"opts": [
+"exothermic",
+"endothermic",
+"reversible",
+"neutral"
+],
+"ans": "A"
+},
+{
+"stem": "The ΔH of an endothermic reaction is:",
+"opts": [
+"negative",
+"positive",
+"zero",
+"always 100 kJ"
+],
+"ans": "B"
+},
+{
+"stem": "The combustion of methane is:",
+"opts": [
+"endothermic",
+"neither",
+"exothermic",
+"a physical change"
+],
+"ans": "C"
+},
+{
+"stem": "Breaking chemical bonds:",
+"opts": [
+"releases energy",
+"needs no energy",
+"makes products",
+"absorbs energy"
+],
+"ans": "D"
+},
+{
+"stem": "Photosynthesis is:",
+"opts": [
+"endothermic",
+"exothermic",
+"a combustion",
+"a neutralisation"
+],
+"ans": "A"
+},
+{
+"stem": "The unit of enthalpy change is:",
+"opts": [
+"J s<sup>−1</sup>",
+"kJ mol<sup>−1</sup>",
+"mol dm<sup>−3</sup>",
+"kJ m<sup>−1</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "The minimum energy needed to start a reaction is the:",
+"opts": [
+"enthalpy",
+"bond energy",
+"activation energy",
+"kinetic energy"
+],
+"ans": "C"
+},
+{
+"stem": "When ammonium nitrate dissolves in water, the temperature:",
+"opts": [
+"rises",
+"stays the same",
+"doubles",
+"falls"
+],
+"ans": "D"
+},
+{
+"stem": "The part of the universe being studied is the:",
+"opts": [
+"system",
+"surroundings",
+"boundary",
+"universe"
+],
+"ans": "A"
+},
+{
+"stem": "In an exothermic reaction, the products have ___ energy than the reactants.",
+"opts": [
+"more",
+"less",
+"the same",
+"double"
+],
+"ans": "B"
+},
+{
+"stem": "A neutralisation reaction is:",
+"opts": [
+"endothermic",
+"a decomposition",
+"exothermic",
+"reversible only"
+],
+"ans": "C"
+},
+{
+"stem": "Forming new chemical bonds:",
+"opts": [
+"absorbs energy",
+"needs a catalyst",
+"has no energy change",
+"releases energy"
+],
+"ans": "D"
+},
+{
+"stem": "Respiration in living cells is:",
+"opts": [
+"exothermic",
+"endothermic",
+"neither",
+"a physical change"
+],
+"ans": "A"
+},
+{
+"stem": "Enthalpy change is the heat change measured at constant:",
+"opts": [
+"volume",
+"pressure",
+"mass",
+"density"
+],
+"ans": "B"
+},
+{
+"stem": "The thermal decomposition of CaCO<sub>3</sub> is:",
+"opts": [
+"exothermic",
+"a combustion",
+"endothermic",
+"a neutralisation"
+],
+"ans": "C"
+},
+{
+"stem": "When a fuel burns, chemical energy changes mainly into:",
+"opts": [
+"nuclear energy",
+"electrical energy only",
+"sound only",
+"heat and light energy"
+],
+"ans": "D"
+},
+{
+"stem": "An advantage of hydrogen as a fuel is that it:",
+"opts": [
+"produces only water when burnt",
+"is easy to store",
+"is very cheap",
+"is a fossil fuel"
+],
+"ans": "A"
+},
+{
+"stem": "An energy profile diagram shows:",
+"opts": [
+"the speed of molecules",
+"the energy of reactants, products and the activation energy",
+"the colour change",
+"the mass of products"
+],
+"ans": "B"
+},
+{
+"stem": "In an endothermic reaction, the surroundings:",
+"opts": [
+"become hotter",
+"do not change",
+"become colder",
+"catch fire"
+],
+"ans": "C"
+},
+{
+"stem": "A catalyst speeds up a reaction by:",
+"opts": [
+"raising ΔH",
+"adding heat",
+"increasing activation energy",
+"lowering the activation energy"
+],
+"ans": "D"
+},
+{
+"stem": "If more energy is released in making bonds than is absorbed in breaking bonds, the reaction is:",
+"opts": [
+"exothermic",
+"endothermic",
+"impossible",
+"at equilibrium"
+],
+"ans": "A"
+},
+{
+"stem": "Instant cold packs work because of an:",
+"opts": [
+"exothermic process",
+"endothermic process",
+"electrolysis",
+"combustion"
+],
+"ans": "B"
+},
+{
+"stem": "Everything outside the system is called the:",
+"opts": [
+"boundary",
+"reaction",
+"surroundings",
+"enthalpy"
+],
+"ans": "C"
+},
+{
+"stem": "Standard conditions for enthalpy changes are 25 °C and:",
+"opts": [
+"0 atm",
+"10 atm",
+"100 atm",
+"1 atm"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define system and surroundings with an example.",
+"System: the part being studied (the chemicals reacting in a beaker); surroundings: everything around it (the beaker, air, water bath)."
+],
+[
+"Differentiate between exothermic and endothermic reactions, with one example each.",
+"Exothermic: releases heat, ΔH negative, surroundings get hotter (burning fuel, neutralisation); endothermic: absorbs heat, ΔH positive, surroundings get colder (photosynthesis, dissolving NH<sub>4</sub>NO<sub>3</sub>)."
+],
+[
+"What is enthalpy change? What does a negative sign of ΔH show?",
+"The heat energy given out or taken in during a reaction at constant pressure; a negative ΔH shows the reaction is exothermic (heat released)."
+],
+[
+"Why is bond breaking endothermic?",
+"Energy must be supplied to overcome the attractive forces holding the atoms together."
+],
+[
+"What is activation energy?",
+"The minimum energy colliding particles must have for a reaction to take place."
+],
+[
+"Describe the energy profile diagram of an exothermic reaction.",
+"Reactants start at a higher energy level; the curve rises to a peak (activation energy) and then falls to products at a lower level; the drop from reactants to products is ΔH (negative)."
+],
+[
+"Give two everyday uses of exothermic reactions.",
+"Burning fuels for cooking and heating; self-heating cans and hand warmers; respiration to release energy in the body (any two)."
+],
+[
+"In a reaction, breaking bonds absorbs 1370 kJ and making bonds releases 1856 kJ. Find ΔH and state the type of reaction.",
+"ΔH = 1370 − 1856 = −486 kJ; the reaction is exothermic."
+]
+],
+"long": [
+[
+[
+"Explain exothermic and endothermic reactions in terms of bond breaking and bond making. Draw energy profile diagrams for both.",
+"Every reaction breaks bonds in reactants (absorbs energy) and makes bonds in products (releases energy); if more energy is released than absorbed, the reaction is exothermic (ΔH negative, products lower than reactants on the diagram); if more is absorbed than released, it is endothermic (ΔH positive, products higher); both diagrams show a hump for activation energy."
+],
+[
+"Is respiration exothermic or endothermic? Give the sign of its ΔH.",
+"Exothermic; ΔH is negative (energy is released for life processes)."
+]
+],
+[
+[
+"Describe an experiment to show that the reaction between hydrochloric acid and sodium hydroxide is exothermic.",
+"Put a measured volume of dilute HCl in a polystyrene cup and record its temperature; add an equal volume of NaOH solution at the same temperature; stir and record the highest temperature; the rise in temperature shows heat is released, so the reaction is exothermic; polystyrene reduces heat loss."
+],
+[
+"Give one advantage and one disadvantage of hydrogen as a fuel compared with fossil fuels.",
+"Advantage: produces only water, no CO<sub>2</sub> or pollution, high energy per gram; disadvantage: difficult and dangerous to store and transport (explosive), costly to produce."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Equilibria",
+"boards": [
+[
+"Punjab Boards (BISE)",
+6
+],
+[
+"FBISE (Federal Board)",
+9
+]
+],
+"topics": [
+"Reversible and irreversible reactions",
+"Dynamic equilibrium and its characteristics",
+"Law of mass action and the equilibrium constant (K<sub>c</sub>)",
+"Le Chatelier's principle: effect of concentration, temperature and pressure",
+"Industrial example: the Haber process"
+],
+"mcq": [
+{
+"stem": "A reaction that can take place in both directions is:",
+"opts": [
+"reversible",
+"irreversible",
+"a combustion",
+"a precipitation"
+],
+"ans": "A"
+},
+{
+"stem": "The symbol used for a reversible reaction is:",
+"opts": [
+"→",
+"⇌",
+"=",
+"↑"
+],
+"ans": "B"
+},
+{
+"stem": "At equilibrium, the rates of the forward and reverse reactions are:",
+"opts": [
+"both zero",
+"unequal",
+"equal",
+"increasing"
+],
+"ans": "C"
+},
+{
+"stem": "Chemical equilibrium is called dynamic because:",
+"opts": [
+"all reactions stop",
+"only products form",
+"the mixture is heated",
+"both reactions continue at equal rates"
+],
+"ans": "D"
+},
+{
+"stem": "Burning paper is an example of:",
+"opts": [
+"an irreversible reaction",
+"a reversible reaction",
+"dynamic equilibrium",
+"a physical change"
+],
+"ans": "A"
+},
+{
+"stem": "Equilibrium can be reached only in a:",
+"opts": [
+"open container",
+"closed system",
+"vacuum",
+"test tube without a lid"
+],
+"ans": "B"
+},
+{
+"stem": "The Haber process is used to make:",
+"opts": [
+"sulphuric acid",
+"nitric acid",
+"ammonia",
+"methanol"
+],
+"ans": "C"
+},
+{
+"stem": "Increasing the concentration of a reactant shifts the equilibrium:",
+"opts": [
+"backward",
+"nowhere",
+"to the reactant side",
+"forward (towards products)"
+],
+"ans": "D"
+},
+{
+"stem": "Le Chatelier's principle states that a system at equilibrium:",
+"opts": [
+"opposes any change made to it",
+"always moves forward",
+"stops reacting",
+"needs a catalyst"
+],
+"ans": "A"
+},
+{
+"stem": "For N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, increasing the pressure favours the formation of:",
+"opts": [
+"N<sub>2</sub>",
+"NH<sub>3</sub>",
+"H<sub>2</sub>",
+"neither"
+],
+"ans": "B"
+},
+{
+"stem": "A catalyst added to an equilibrium mixture:",
+"opts": [
+"shifts it forward",
+"shifts it backward",
+"helps equilibrium to be reached faster without shifting it",
+"changes K<sub>c</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "Heating blue hydrated copper(II) sulphate gives:",
+"opts": [
+"a blue solution",
+"a black solid",
+"a green solid",
+"white anhydrous copper(II) sulphate"
+],
+"ans": "D"
+},
+{
+"stem": "For H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI, K<sub>c</sub> is:",
+"opts": [
+"[HI]<sup>2</sup> ÷ [H<sub>2</sub>][I<sub>2</sub>]",
+"[H<sub>2</sub>][I<sub>2</sub>] ÷ [HI]<sup>2</sup>",
+"[HI] ÷ [H<sub>2</sub>][I<sub>2</sub>]",
+"2[HI] ÷ [H<sub>2</sub>]"
+],
+"ans": "A"
+},
+{
+"stem": "At equilibrium, the concentrations of reactants and products:",
+"opts": [
+"become zero",
+"remain constant",
+"keep increasing",
+"are always equal"
+],
+"ans": "B"
+},
+{
+"stem": "If the forward reaction is exothermic, raising the temperature shifts the equilibrium:",
+"opts": [
+"forward",
+"nowhere",
+"backward",
+"to completion"
+],
+"ans": "C"
+},
+{
+"stem": "A very large value of K<sub>c</sub> means the equilibrium mixture contains:",
+"opts": [
+"mostly reactants",
+"no products",
+"equal amounts",
+"mostly products"
+],
+"ans": "D"
+},
+{
+"stem": "The law of mass action was given by:",
+"opts": [
+"Guldberg and Waage",
+"Le Chatelier",
+"Haber",
+"Avogadro"
+],
+"ans": "A"
+},
+{
+"stem": "The catalyst used in the Haber process is:",
+"opts": [
+"platinum",
+"iron",
+"nickel",
+"vanadium(V) oxide"
+],
+"ans": "B"
+},
+{
+"stem": "Adding water to white anhydrous copper(II) sulphate turns it:",
+"opts": [
+"red",
+"black",
+"blue",
+"yellow"
+],
+"ans": "C"
+},
+{
+"stem": "In a state of dynamic equilibrium:",
+"opts": [
+"all reactions stop",
+"only the forward reaction occurs",
+"only the reverse reaction occurs",
+"both reactions continue at equal rates"
+],
+"ans": "D"
+},
+{
+"stem": "For 2NO<sub>2</sub> ⇌ N<sub>2</sub>O<sub>4</sub>, increasing the pressure:",
+"opts": [
+"produces more N<sub>2</sub>O<sub>4</sub>",
+"produces more NO<sub>2</sub>",
+"has no effect",
+"stops the reaction"
+],
+"ans": "A"
+},
+{
+"stem": "Which is a reversible reaction?",
+"opts": [
+"burning wood",
+"NH<sub>4</sub>Cl ⇌ NH<sub>3</sub> + HCl on heating",
+"cooking an egg",
+"rusting of iron"
+],
+"ans": "B"
+},
+{
+"stem": "The Haber process is carried out at about:",
+"opts": [
+"25 °C",
+"100 °C",
+"450 °C",
+"1000 °C"
+],
+"ans": "C"
+},
+{
+"stem": "Changing the pressure has no effect on an equilibrium when:",
+"opts": [
+"a catalyst is used",
+"it is exothermic",
+"the reactants are solids",
+"the number of moles of gas is the same on both sides"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between reversible and irreversible reactions, with one example each.",
+"Reversible: products can change back into reactants, written with ⇌ (H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI; heating hydrated CuSO<sub>4</sub>); irreversible: goes to completion in one direction only, written with → (burning paper, cooking food)."
+],
+[
+"What is dynamic equilibrium?",
+"The state of a reversible reaction in a closed system where the forward and reverse reactions take place at the same rate, so the concentrations stay constant."
+],
+[
+"Give two characteristics of chemical equilibrium.",
+"Reached only in a closed system; rates of forward and reverse reactions are equal; concentrations stay constant; can be approached from either side; is dynamic (any two)."
+],
+[
+"State Le Chatelier's principle.",
+"If a change in conditions (concentration, temperature or pressure) is made to a system at equilibrium, the equilibrium shifts in the direction that opposes the change."
+],
+[
+"Write the K<sub>c</sub> expression for N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>.",
+"K<sub>c</sub> = [NH<sub>3</sub>]<sup>2</sup> ÷ ([N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup>)."
+],
+[
+"What is the effect of a catalyst on a system at equilibrium?",
+"It speeds up the forward and reverse reactions equally, so equilibrium is reached faster, but the position of equilibrium and K<sub>c</sub> do not change."
+],
+[
+"Why can equilibrium be established only in a closed system?",
+"In an open system products (especially gases) escape, so the reverse reaction cannot take place."
+],
+[
+"At equilibrium [H<sub>2</sub>] = 0.1 M, [I<sub>2</sub>] = 0.1 M and [HI] = 0.8 M. Calculate K<sub>c</sub> for H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI.",
+"K<sub>c</sub> = (0.8)<sup>2</sup> ÷ (0.1 × 0.1) = 0.64 ÷ 0.01 = 64."
+]
+],
+"long": [
+[
+[
+"Explain dynamic equilibrium using the reaction H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI. Sketch a graph of the rates of the forward and reverse reactions against time.",
+"At first only H<sub>2</sub> and I<sub>2</sub> are present, so the forward rate is high and the reverse rate is zero; as HI forms, the forward rate falls (reactants used up) and the reverse rate rises; eventually both rates become equal — equilibrium; both reactions continue, so it is dynamic, and concentrations stay constant; graph: forward curve falling and reverse curve rising until they meet and run level together."
+],
+[
+"Give two characteristics of the equilibrium state.",
+"Rates equal; concentrations constant; closed system; can be reached from either direction (any two)."
+]
+],
+[
+[
+"Use Le Chatelier's principle to explain the effect of concentration, pressure and temperature on N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub> (ΔH = −92 kJ mol<sup>−1</sup>).",
+"Adding N<sub>2</sub> or H<sub>2</sub> (or removing NH<sub>3</sub>) shifts the equilibrium forward to make more NH<sub>3</sub>; increasing pressure shifts it forward because there are fewer gas moles on the right (2 instead of 4); increasing temperature shifts it backward because the forward reaction is exothermic, giving less NH<sub>3</sub>; lowering temperature favours NH<sub>3</sub> but slows the reaction."
+],
+[
+"Why is a temperature of about 450 °C used in the Haber process?",
+"It is a compromise: a lower temperature gives more ammonia but the reaction is too slow; 450 °C with an iron catalyst gives a reasonable yield at a fast enough rate."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Work, Energy and Power",
+"boards": [
+[
+"FBISE (Federal Board)",
+5
+],
+[
+"Punjab Boards (BISE)",
+5
+]
+],
+"topics": [
+"Work and its unit",
+"Energy: kinetic and potential energy",
+"Conservation and conversion of energy",
+"Sources of energy: renewable and non-renewable",
+"Advantages and disadvantages of methods of energy production",
+"Efficiency and power"
+],
+"mcq": [
+{
+"stem": "The SI unit of work is the:",
+"opts": [
+"joule",
+"watt",
+"newton",
+"pascal"
+],
+"ans": "A"
+},
+{
+"stem": "Kinetic energy is given by:",
+"opts": [
+"<i>mgh</i>",
+"½<i>mv</i><sup>2</sup>",
+"<i>mv</i>",
+"<i>Fd</i>"
+],
+"ans": "B"
+},
+{
+"stem": "Energy stored in a body because of its position is:",
+"opts": [
+"kinetic energy",
+"heat energy",
+"potential energy",
+"sound energy"
+],
+"ans": "C"
+},
+{
+"stem": "The SI unit of power is the:",
+"opts": [
+"joule",
+"newton",
+"pascal",
+"watt"
+],
+"ans": "D"
+},
+{
+"stem": "One horsepower is about:",
+"opts": [
+"746 W",
+"100 W",
+"1000 W",
+"500 W"
+],
+"ans": "A"
+},
+{
+"stem": "Which is a non-renewable source of energy?",
+"opts": [
+"solar",
+"coal",
+"wind",
+"hydroelectric"
+],
+"ans": "B"
+},
+{
+"stem": "The efficiency of a real machine is always:",
+"opts": [
+"more than 100%",
+"exactly 100%",
+"less than 100%",
+"zero"
+],
+"ans": "C"
+},
+{
+"stem": "If the speed of a body is doubled, its kinetic energy becomes:",
+"opts": [
+"half",
+"double",
+"the same",
+"four times"
+],
+"ans": "D"
+},
+{
+"stem": "Energy in food and fuels is stored as:",
+"opts": [
+"chemical energy",
+"nuclear energy",
+"electrical energy",
+"kinetic energy"
+],
+"ans": "A"
+},
+{
+"stem": "Nuclear power stations get energy from:",
+"opts": [
+"fusion of hydrogen",
+"fission of uranium",
+"burning coal",
+"solar cells"
+],
+"ans": "B"
+},
+{
+"stem": "A 2 kg book is lifted 5 m (<i>g</i> = 10 m s<sup>−2</sup>). Its gain in potential energy is:",
+"opts": [
+"10 J",
+"50 J",
+"100 J",
+"1000 J"
+],
+"ans": "C"
+},
+{
+"stem": "The law of conservation of energy states that energy:",
+"opts": [
+"is always lost",
+"can be created by machines",
+"can only be stored as heat",
+"cannot be created or destroyed"
+],
+"ans": "D"
+},
+{
+"stem": "One kilowatt-hour (kWh) is equal to:",
+"opts": [
+"3.6 × 10<sup>6</sup> J",
+"1000 J",
+"3600 J",
+"3.6 × 10<sup>3</sup> J"
+],
+"ans": "A"
+},
+{
+"stem": "The work done when a force acts at right angles to the displacement is:",
+"opts": [
+"maximum",
+"zero",
+"negative",
+"equal to Fd"
+],
+"ans": "B"
+},
+{
+"stem": "The potential energy of a 5 kg mass at a height of 4 m (<i>g</i> = 10 m s<sup>−2</sup>) is:",
+"opts": [
+"20 J",
+"50 J",
+"200 J",
+"9 J"
+],
+"ans": "C"
+},
+{
+"stem": "Solar cells convert light energy into:",
+"opts": [
+"heat energy",
+"chemical energy",
+"sound energy",
+"electrical energy"
+],
+"ans": "D"
+},
+{
+"stem": "A machine does 500 J of work in 10 s. Its power is:",
+"opts": [
+"50 W",
+"5000 W",
+"510 W",
+"0.02 W"
+],
+"ans": "A"
+},
+{
+"stem": "Efficiency is calculated as:",
+"opts": [
+"input ÷ output × 100%",
+"useful output ÷ total input × 100%",
+"output × input",
+"work ÷ time"
+],
+"ans": "B"
+},
+{
+"stem": "Geothermal energy comes from:",
+"opts": [
+"the Sun",
+"the wind",
+"heat inside the Earth",
+"the tides"
+],
+"ans": "C"
+},
+{
+"stem": "Biomass energy is obtained from:",
+"opts": [
+"uranium",
+"coal only",
+"falling water",
+"plant material and animal waste"
+],
+"ans": "D"
+},
+{
+"stem": "Kinetic energy depends on a body's:",
+"opts": [
+"mass and speed",
+"height only",
+"colour",
+"temperature only"
+],
+"ans": "A"
+},
+{
+"stem": "The kilowatt-hour is a unit of:",
+"opts": [
+"power",
+"energy",
+"force",
+"time"
+],
+"ans": "B"
+},
+{
+"stem": "Burning fossil fuels releases carbon dioxide, which causes:",
+"opts": [
+"ozone formation",
+"acid-free rain",
+"global warming",
+"more oxygen"
+],
+"ans": "C"
+},
+{
+"stem": "The energy stored in a stretched spring is:",
+"opts": [
+"kinetic energy",
+"nuclear energy",
+"chemical energy",
+"elastic potential energy"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define work. When is the work done on a body zero?",
+"Work = force × displacement in the direction of the force; it is zero when there is no displacement or when the force is perpendicular to the displacement."
+],
+[
+"Find the kinetic energy of a 1000 kg car moving at 20 m s<sup>−1</sup>.",
+"KE = ½ × 1000 × 20<sup>2</sup> = 200 000 J (200 kJ)."
+],
+[
+"Differentiate between renewable and non-renewable energy sources, with two examples of each.",
+"Renewable: replaced naturally and will not run out (solar, wind, hydro, biomass); non-renewable: limited and will run out (coal, oil, natural gas, uranium)."
+],
+[
+"Define efficiency. A motor uses 400 J of energy and gives 300 J of useful work. Find its efficiency.",
+"Efficiency = useful output ÷ total input × 100%; = 300 ÷ 400 × 100% = 75%."
+],
+[
+"Define power. A boy does 1200 J of work in 1 minute. Find his power.",
+"Power = work done ÷ time; <i>P</i> = 1200 ÷ 60 = 20 W."
+],
+[
+"Write the energy changes in a hydroelectric power station.",
+"Potential energy of stored water → kinetic energy of falling water → kinetic energy of turbine → electrical energy in the generator."
+],
+[
+"Define one joule.",
+"The work done when a force of 1 N moves a body through 1 m in the direction of the force."
+],
+[
+"A force of 50 N pushes a box 4 m along the floor in its direction. Find the work done.",
+"W = Fd = 50 × 4 = 200 J."
+]
+],
+"long": [
+[
+[
+"Derive the formula for kinetic energy, KE = ½<i>mv</i><sup>2</sup>.",
+"A force <i>F</i> accelerates a body of mass <i>m</i> from rest to speed <i>v</i> over distance <i>S</i>; work done = <i>FS</i> = <i>maS</i>; from <i>v</i><sup>2</sup> = 2<i>aS</i>, <i>aS</i> = <i>v</i><sup>2</sup>/2; so work = <i>m</i> × <i>v</i><sup>2</sup>/2; this work is stored as KE = ½<i>mv</i><sup>2</sup>."
+],
+[
+"Find the kinetic energy of a 4 kg ball moving at 5 m s<sup>−1</sup>.",
+"KE = ½ × 4 × 5<sup>2</sup> = 50 J."
+]
+],
+[
+[
+"Using a freely falling body, show that its total mechanical energy remains constant.",
+"At the top (height <i>h</i>, at rest): PE = <i>mgh</i>, KE = 0, total = <i>mgh</i>; after falling distance <i>x</i>: PE = <i>mg</i>(<i>h</i> − <i>x</i>), speed<sup>2</sup> = 2<i>gx</i> so KE = <i>mgx</i>, total = <i>mgh</i>; just before the ground: PE = 0, KE = ½<i>m</i>(2<i>gh</i>) = <i>mgh</i>; total energy stays <i>mgh</i> throughout."
+],
+[
+"A ball is dropped from a height of 20 m. Find its speed just before it hits the ground (<i>g</i> = 10 m s<sup>−2</sup>).",
+"<i>mgh</i> = ½<i>mv</i><sup>2</sup>; <i>v</i> = √(2<i>gh</i>) = √(2 × 10 × 20) = 20 m s<sup>−1</sup>."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Trigonometry",
+"boards": [
+[
+"FBISE (Federal Board)",
+6
+],
+[
+"Punjab Boards (BISE)",
+6
+]
+],
+"topics": [
+"Measurement of angles in degrees and radians; conversions",
+"Trigonometric ratios in a right-angled triangle",
+"Values for 30°, 45° and 60°",
+"Basic identity sin²θ + cos²θ = 1",
+"Solving right-angled triangles; angles of elevation and depression",
+"Bearings"
+],
+"mcq": [
+{
+"stem": "π radians is equal to:",
+"opts": [
+"180°",
+"90°",
+"360°",
+"57.3°"
+],
+"ans": "A"
+},
+{
+"stem": "One radian is about:",
+"opts": [
+"45°",
+"57.3°",
+"60°",
+"90°"
+],
+"ans": "B"
+},
+{
+"stem": "In a right-angled triangle, sin θ is:",
+"opts": [
+"adjacent ÷ hypotenuse",
+"opposite ÷ adjacent",
+"opposite ÷ hypotenuse",
+"hypotenuse ÷ opposite"
+],
+"ans": "C"
+},
+{
+"stem": "tan 45° is equal to:",
+"opts": [
+"0",
+"√3",
+"1/√3",
+"1"
+],
+"ans": "D"
+},
+{
+"stem": "sin 30° is equal to:",
+"opts": [
+"½",
+"√3/2",
+"1",
+"1/√2"
+],
+"ans": "A"
+},
+{
+"stem": "cos 60° is equal to:",
+"opts": [
+"√3/2",
+"½",
+"0",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "60° in radians is:",
+"opts": [
+"π/6",
+"π/4",
+"π/3",
+"π/2"
+],
+"ans": "C"
+},
+{
+"stem": "tan θ is equal to:",
+"opts": [
+"cos θ ÷ sin θ",
+"1 ÷ sin θ",
+"sin θ × cos θ",
+"sin θ ÷ cos θ"
+],
+"ans": "D"
+},
+{
+"stem": "sin<sup>2</sup>θ + cos<sup>2</sup>θ is equal to:",
+"opts": [
+"1",
+"0",
+"2",
+"tan θ"
+],
+"ans": "A"
+},
+{
+"stem": "cos 0° is equal to:",
+"opts": [
+"0",
+"1",
+"½",
+"undefined"
+],
+"ans": "B"
+},
+{
+"stem": "tan 60° is equal to:",
+"opts": [
+"1",
+"1/√3",
+"√3",
+"½"
+],
+"ans": "C"
+},
+{
+"stem": "A bearing is measured:",
+"opts": [
+"anticlockwise from east",
+"clockwise from south",
+"anticlockwise from north",
+"clockwise from north"
+],
+"ans": "D"
+},
+{
+"stem": "The bearing of due east is:",
+"opts": [
+"090°",
+"000°",
+"180°",
+"270°"
+],
+"ans": "A"
+},
+{
+"stem": "An angle of elevation is measured:",
+"opts": [
+"downwards from the horizontal",
+"upwards from the horizontal",
+"from the vertical",
+"from north"
+],
+"ans": "B"
+},
+{
+"stem": "3π/4 radians in degrees is:",
+"opts": [
+"45°",
+"120°",
+"135°",
+"270°"
+],
+"ans": "C"
+},
+{
+"stem": "sin 90° is equal to:",
+"opts": [
+"0",
+"½",
+"undefined",
+"1"
+],
+"ans": "D"
+},
+{
+"stem": "cos 45° is equal to:",
+"opts": [
+"1/√2",
+"½",
+"√3/2",
+"1"
+],
+"ans": "A"
+},
+{
+"stem": "In right-angled ΔABC with ∠C = 90°, BC = 3, AC = 4 and AB = 5, sin A is:",
+"opts": [
+"4/5",
+"3/5",
+"3/4",
+"5/3"
+],
+"ans": "B"
+},
+{
+"stem": "The bearing of south-west is:",
+"opts": [
+"135°",
+"315°",
+"225°",
+"045°"
+],
+"ans": "C"
+},
+{
+"stem": "sec θ is equal to:",
+"opts": [
+"1 ÷ sin θ",
+"1 ÷ tan θ",
+"sin θ ÷ cos θ",
+"1 ÷ cos θ"
+],
+"ans": "D"
+},
+{
+"stem": "The angle of depression from A to B equals the angle of elevation from B to A because they are:",
+"opts": [
+"alternate angles",
+"vertical angles",
+"supplementary",
+"complementary"
+],
+"ans": "A"
+},
+{
+"stem": "tan 30° is equal to:",
+"opts": [
+"√3",
+"1/√3",
+"1",
+"½"
+],
+"ans": "B"
+},
+{
+"stem": "If sin θ = 0.5 and θ is acute, θ is:",
+"opts": [
+"60°",
+"45°",
+"30°",
+"90°"
+],
+"ans": "C"
+},
+{
+"stem": "120° in radians is:",
+"opts": [
+"π/3",
+"3π/4",
+"5π/6",
+"2π/3"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Convert 150° into radians.",
+"150 × π/180 = 5π/6 radians."
+],
+[
+"Convert 2π/5 radians into degrees.",
+"2π/5 × 180/π = 72°."
+],
+[
+"In a right-angled triangle the side opposite angle A is 5, the adjacent side is 12 and the hypotenuse is 13. Write sin A, cos A and tan A.",
+"sin A = 5/13, cos A = 12/13, tan A = 5/12."
+],
+[
+"Find the value of sin 30° cos 60° + cos 30° sin 60°.",
+"½ × ½ + (√3/2)(√3/2) = ¼ + ¾ = 1."
+],
+[
+"Prove that sin<sup>2</sup>θ + cos<sup>2</sup>θ = 1 using a right-angled triangle.",
+"With opposite <i>a</i>, adjacent <i>b</i> and hypotenuse <i>c</i>: sin θ = <i>a</i>/<i>c</i>, cos θ = <i>b</i>/<i>c</i>; sin<sup>2</sup>θ + cos<sup>2</sup>θ = (<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup>)/<i>c</i><sup>2</sup> = <i>c</i><sup>2</sup>/<i>c</i><sup>2</sup> = 1 (Pythagoras)."
+],
+[
+"A 10 m ladder makes an angle of 60° with the ground. How high up the wall does it reach?",
+"Height = 10 sin 60° = 10 × √3/2 = 5√3 ≈ 8.66 m."
+],
+[
+"Define angle of elevation and angle of depression.",
+"Elevation: the angle between the horizontal and the line of sight to an object above the observer; depression: the angle between the horizontal and the line of sight to an object below the observer."
+],
+[
+"What is a bearing? Write the bearings of north-east and north-west.",
+"The angle measured clockwise from north, written with three figures; north-east = 045°, north-west = 315°."
+],
+[
+"Find θ (0° < θ < 90°) if tan θ = 1.",
+"θ = 45°."
+]
+],
+"long": [
+[
+[
+"From a point 50 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",
+"tan 30° = h ÷ 50; h = 50 × 1/√3 = 50/√3 ≈ 28.87 m."
+],
+[
+"Find the value of 2 sin 45° cos 45°.",
+"2 × (1/√2) × (1/√2) = 2 × ½ = 1."
+]
+],
+[
+[
+"A ship sails 8 km due east and then 6 km due north. Find its distance and bearing from the starting point.",
+"Distance = √(8<sup>2</sup> + 6<sup>2</sup>) = 10 km; angle from north: tan θ = 8/6, θ ≈ 53.1°; bearing ≈ 053°."
+],
+[
+"Convert 1.5 radians into degrees.",
+"1.5 × 180/π ≈ 85.9°."
 ]
 ]
 ]
