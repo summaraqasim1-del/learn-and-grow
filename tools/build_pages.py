@@ -36,9 +36,9 @@ def load():
     src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
     js = "const resources=" + extract(src, "resources") + ";const examPapers=" + extract(src, "examPapers") + \
          ";process.stdout.write(JSON.stringify({resources,examPapers}))"
-    data = json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout)
+    data = json.loads(subprocess.run(["node"], input=js, capture_output=True, text=True, check=True).stdout)
     m = re.search(r"const worksheetPreviews = (\{.*?\});", src, re.S)
-    prev = json.loads(subprocess.run(["node", "-e", "process.stdout.write(JSON.stringify(" + m.group(1) + "))"],
+    prev = json.loads(subprocess.run(["node"], input="process.stdout.write(JSON.stringify(" + m.group(1) + "))",
                                      capture_output=True, text=True, check=True).stdout)
     return data["resources"], data["examPapers"], prev
 
