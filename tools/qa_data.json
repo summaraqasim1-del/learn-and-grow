@@ -6442,6 +6442,2963 @@
 ]
 },
 {
+"subject": "Biology",
+"title": "Enzymes",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+6
+]
+],
+"topics": [
+"Characteristics of enzymes",
+"Mechanism of enzyme action: lock and key and induced fit models",
+"Factors affecting enzyme activity: temperature, pH, substrate and enzyme concentration",
+"Specificity of enzymes",
+"Enzyme inhibition",
+"Uses of enzymes in industry and daily life"
+],
+"mcq": [
+{
+"stem": "Enzymes are chemically made of:",
+"opts": [
+"proteins",
+"lipids",
+"carbohydrates",
+"minerals"
+],
+"ans": "A"
+},
+{
+"stem": "The part of an enzyme where the substrate binds is the:",
+"opts": [
+"coenzyme",
+"active site",
+"product",
+"inhibitor"
+],
+"ans": "B"
+},
+{
+"stem": "Most human enzymes work best at about:",
+"opts": [
+"0 °C",
+"100 °C",
+"37 °C",
+"60 °C"
+],
+"ans": "C"
+},
+{
+"stem": "Pepsin works best in:",
+"opts": [
+"neutral conditions",
+"alkaline conditions",
+"pure water",
+"acidic conditions"
+],
+"ans": "D"
+},
+{
+"stem": "The 'lock and key' model was proposed by:",
+"opts": [
+"Emil Fischer",
+"Daniel Koshland",
+"Robert Hooke",
+"Louis Pasteur"
+],
+"ans": "A"
+},
+{
+"stem": "When an enzyme loses its shape at high temperature, it is said to be:",
+"opts": [
+"activated",
+"denatured",
+"inhibited reversibly",
+"saturated"
+],
+"ans": "B"
+},
+{
+"stem": "A non-protein organic molecule that helps an enzyme to work is a:",
+"opts": [
+"substrate",
+"product",
+"coenzyme",
+"hormone"
+],
+"ans": "C"
+},
+{
+"stem": "Enzymes speed up reactions by:",
+"opts": [
+"raising the temperature",
+"increasing the activation energy",
+"adding energy",
+"lowering the activation energy"
+],
+"ans": "D"
+},
+{
+"stem": "Amylase breaks down:",
+"opts": [
+"starch",
+"proteins",
+"fats",
+"DNA"
+],
+"ans": "A"
+},
+{
+"stem": "Each enzyme acts on only one kind of substrate. This is called:",
+"opts": [
+"denaturation",
+"specificity",
+"inhibition",
+"catalysis"
+],
+"ans": "B"
+},
+{
+"stem": "At low temperature, enzymes:",
+"opts": [
+"are destroyed",
+"work faster",
+"become inactive but are not destroyed",
+"change into fats"
+],
+"ans": "C"
+},
+{
+"stem": "Biological washing powders contain:",
+"opts": [
+"hormones",
+"vitamins",
+"antibiotics",
+"enzymes such as proteases and lipases"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define enzyme and give two of its characteristics.",
+"A protein that acts as a biological catalyst, speeding up chemical reactions in living things without being used up; specific to one substrate, works best at an optimum temperature and pH, needed in small amounts, can be denatured (any two)."
+],
+[
+"What is activation energy? How do enzymes affect it?",
+"The minimum energy needed to start a chemical reaction; enzymes lower the activation energy, so reactions happen faster at body temperature."
+],
+[
+"What is meant by the optimum pH of an enzyme? Give two examples.",
+"The pH at which an enzyme works fastest; pepsin about pH 2 (stomach), trypsin about pH 8 (small intestine), salivary amylase about pH 7."
+],
+[
+"Differentiate between a coenzyme and a prosthetic group.",
+"Both are non-protein helpers; a coenzyme is an organic molecule loosely attached to the enzyme (e.g. vitamins, NAD); a prosthetic group is tightly (permanently) bound to the enzyme (e.g. haem)."
+],
+[
+"Why does enzyme activity stop rising when substrate concentration becomes very high?",
+"All active sites are occupied (the enzyme is saturated), so adding more substrate cannot increase the rate; enzyme concentration becomes the limiting factor."
+],
+[
+"Give three uses of enzymes in industry.",
+"Proteases and lipases in biological detergents; amylase in making syrups and bread; pectinase to clear fruit juices; rennin in cheese making; enzymes in the leather and textile industries (any three)."
+]
+],
+"long": [
+[
+[
+"Explain the induced fit model of enzyme action. How is it different from the lock and key model?",
+"Proposed by Koshland; the active site is flexible, not rigid; when the substrate binds, the active site changes shape slightly to fit it closely, forming the enzyme–substrate complex; after the reaction the products leave and the enzyme returns to its original shape; in the lock and key model the active site is rigid and already exactly matches the substrate."
+],
+[
+"Why is the induced fit model more widely accepted?",
+"It explains how some enzymes can act on a group of similar substrates, and how binding puts strain on substrate bonds, helping the reaction."
+]
+],
+[
+[
+"Describe the effect of temperature on enzyme activity. Sketch a graph to show it.",
+"As temperature rises, molecules move faster and collide more often, so activity increases up to the optimum temperature (about 37 °C for human enzymes); above the optimum, bonds holding the enzyme's shape break, the active site changes and the enzyme is denatured, so activity falls rapidly; graph: rising curve to a peak at the optimum, then a steep fall."
+],
+[
+"What is the effect of very low temperature on enzymes?",
+"Enzymes become inactive because molecules move slowly and collide less, but they are not destroyed; activity returns when warmed (used in refrigerating food)."
+]
+],
+[
+[
+"Describe four factors that affect the rate of enzyme action.",
+"Temperature: activity increases up to the optimum, then the enzyme is denatured; pH: each enzyme has an optimum pH, extreme pH changes the active site; substrate concentration: rate increases until all active sites are full; enzyme concentration: more enzyme gives a faster rate if substrate is plentiful; also inhibitors slow the rate."
+],
+[
+"What are enzyme inhibitors? Give one example.",
+"Substances that slow down or stop enzyme activity by blocking or changing the active site; e.g. cyanide, heavy metal ions (mercury, lead), some drugs and pesticides."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Bioenergetics",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+7
+]
+],
+"topics": [
+"Energy in living things; ATP as the energy currency",
+"Photosynthesis: equation, light and dark reactions",
+"Factors affecting photosynthesis (limiting factors)",
+"Respiration: aerobic and anaerobic",
+"Fermentation and its uses",
+"Comparison of photosynthesis and respiration"
+],
+"mcq": [
+{
+"stem": "ATP stands for:",
+"opts": [
+"adenosine triphosphate",
+"adenine diphosphate",
+"amino triphosphate",
+"adenosine tetraphosphate"
+],
+"ans": "A"
+},
+{
+"stem": "The light reactions of photosynthesis take place in the:",
+"opts": [
+"stroma",
+"thylakoids (grana)",
+"cytoplasm",
+"mitochondria"
+],
+"ans": "B"
+},
+{
+"stem": "The gas released during photosynthesis is:",
+"opts": [
+"carbon dioxide",
+"nitrogen",
+"oxygen",
+"hydrogen"
+],
+"ans": "C"
+},
+{
+"stem": "The Calvin cycle (dark reaction) takes place in the:",
+"opts": [
+"nucleus",
+"thylakoid membrane",
+"mitochondria",
+"stroma"
+],
+"ans": "D"
+},
+{
+"stem": "Splitting of water by light energy is called:",
+"opts": [
+"photolysis",
+"glycolysis",
+"fermentation",
+"hydrolysis"
+],
+"ans": "A"
+},
+{
+"stem": "Aerobic respiration takes place mainly in the:",
+"opts": [
+"chloroplast",
+"mitochondria",
+"ribosome",
+"nucleus"
+],
+"ans": "B"
+},
+{
+"stem": "Anaerobic respiration in human muscles produces:",
+"opts": [
+"ethanol",
+"oxygen",
+"lactic acid",
+"starch"
+],
+"ans": "C"
+},
+{
+"stem": "Glycolysis takes place in the:",
+"opts": [
+"mitochondria",
+"chloroplast",
+"nucleus",
+"cytoplasm"
+],
+"ans": "D"
+},
+{
+"stem": "Yeast carries out fermentation to produce:",
+"opts": [
+"ethanol and carbon dioxide",
+"lactic acid only",
+"oxygen and glucose",
+"starch and water"
+],
+"ans": "A"
+},
+{
+"stem": "How many ATP molecules are produced from one glucose in anaerobic respiration?",
+"opts": [
+"38",
+"2",
+"36",
+"0"
+],
+"ans": "B"
+},
+{
+"stem": "The factor in shortest supply that limits the rate of photosynthesis is the:",
+"opts": [
+"catalyst",
+"inhibitor",
+"limiting factor",
+"substrate"
+],
+"ans": "C"
+},
+{
+"stem": "Chlorophyll mainly absorbs:",
+"opts": [
+"green light only",
+"infrared rays",
+"ultraviolet rays",
+"red and blue light"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Why is ATP called the energy currency of the cell?",
+"ATP stores energy in its high-energy phosphate bonds and releases it quickly when needed (ATP → ADP + P + energy); every cell uses it to pay for energy-requiring activities like muscle contraction and active transport."
+],
+[
+"Write the balanced chemical equation of photosynthesis.",
+"6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub> (in the presence of light and chlorophyll)."
+],
+[
+"Name three limiting factors of photosynthesis.",
+"Light intensity, carbon dioxide concentration and temperature (also water and chlorophyll)."
+],
+[
+"What is fermentation? Give two of its uses.",
+"Anaerobic breakdown of glucose by microorganisms such as yeast and bacteria; making bread (CO<sub>2</sub> makes dough rise), alcohol, yoghurt and cheese."
+],
+[
+"Why do muscles feel tired and painful after heavy exercise?",
+"During heavy exercise muscles respire anaerobically when oxygen runs short; lactic acid builds up and causes fatigue and cramps (oxygen debt)."
+],
+[
+"Give three differences between photosynthesis and respiration.",
+"Photosynthesis: makes food, takes in CO<sub>2</sub> and releases O<sub>2</sub>, stores energy, occurs only in green cells in light; respiration: breaks down food, takes in O<sub>2</sub> and releases CO<sub>2</sub>, releases energy, occurs in all living cells all the time."
+]
+],
+"long": [
+[
+[
+"Describe the light reactions and dark reactions of photosynthesis.",
+"Light reactions (thylakoids): chlorophyll absorbs light; water is split (photolysis) into oxygen, hydrogen ions and electrons; oxygen is released; energy is stored as ATP and NADPH; dark reactions/Calvin cycle (stroma): CO<sub>2</sub> is fixed using ATP and NADPH from the light reactions to make glucose; does not need light directly."
+],
+[
+"Why are the dark reactions so called?",
+"They do not need light directly, though they use the products (ATP, NADPH) of the light reactions; they usually happen in the daytime."
+]
+],
+[
+[
+"Describe the three main stages of aerobic respiration.",
+"Glycolysis (cytoplasm): glucose is split into two pyruvic acid molecules, giving 2 ATP; Krebs cycle (mitochondrial matrix): pyruvic acid is broken down, CO<sub>2</sub> is released and hydrogen carriers (NADH) are made; electron transport chain (inner mitochondrial membrane): hydrogen/electrons pass to oxygen forming water and producing most of the ATP (about 34); total about 36–38 ATP."
+],
+[
+"Write the word equation for aerobic respiration.",
+"Glucose + oxygen → carbon dioxide + water + energy (ATP)."
+]
+],
+[
+[
+"Explain how light intensity and carbon dioxide concentration affect the rate of photosynthesis, with a graph.",
+"Rate increases as light intensity increases until another factor (CO<sub>2</sub> or temperature) becomes limiting, then the graph levels off; similarly, more CO<sub>2</sub> increases the rate until light or temperature limits it; at higher CO<sub>2</sub> the plateau is higher; graph: rising curve that flattens."
+],
+[
+"How do farmers use limiting factors in greenhouses?",
+"They supply extra light (lamps), extra CO<sub>2</sub> (burning paraffin or gas) and keep a warm temperature to increase photosynthesis and crop yield."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Nutrition",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+8
+]
+],
+"topics": [
+"Mineral nutrition in plants: nitrogen and magnesium",
+"Components of a balanced diet",
+"Deficiency diseases: kwashiorkor, marasmus, rickets, scurvy, anaemia",
+"Human digestive system: mouth to large intestine",
+"Role of the liver and pancreas",
+"Disorders of the gut: diarrhoea, constipation, ulcer"
+],
+"mcq": [
+{
+"stem": "A plant lacking nitrogen shows:",
+"opts": [
+"stunted growth and yellow older leaves",
+"purple leaves only",
+"very large flowers",
+"extra-green leaves"
+],
+"ans": "A"
+},
+{
+"stem": "Magnesium is needed by plants to make:",
+"opts": [
+"proteins",
+"chlorophyll",
+"starch",
+"cellulose"
+],
+"ans": "B"
+},
+{
+"stem": "Lack of vitamin C causes:",
+"opts": [
+"rickets",
+"night blindness",
+"scurvy",
+"goitre"
+],
+"ans": "C"
+},
+{
+"stem": "Kwashiorkor is caused by a lack of:",
+"opts": [
+"vitamin D",
+"calcium",
+"fats",
+"proteins"
+],
+"ans": "D"
+},
+{
+"stem": "Digestion of starch begins in the:",
+"opts": [
+"mouth",
+"stomach",
+"small intestine",
+"large intestine"
+],
+"ans": "A"
+},
+{
+"stem": "Bile is made by the:",
+"opts": [
+"gall bladder",
+"liver",
+"pancreas",
+"stomach"
+],
+"ans": "B"
+},
+{
+"stem": "The finger-like projections that absorb food in the small intestine are:",
+"opts": [
+"alveoli",
+"nephrons",
+"villi",
+"cilia"
+],
+"ans": "C"
+},
+{
+"stem": "Wave-like contractions that push food along the gut are called:",
+"opts": [
+"digestion",
+"egestion",
+"absorption",
+"peristalsis"
+],
+"ans": "D"
+},
+{
+"stem": "Water is mainly absorbed in the:",
+"opts": [
+"large intestine (colon)",
+"mouth",
+"oesophagus",
+"stomach"
+],
+"ans": "A"
+},
+{
+"stem": "Hydrochloric acid in the stomach:",
+"opts": [
+"digests starch",
+"kills germs and activates pepsin",
+"emulsifies fats",
+"absorbs water"
+],
+"ans": "B"
+},
+{
+"stem": "Rickets is caused by deficiency of:",
+"opts": [
+"iron",
+"vitamin A",
+"vitamin D or calcium",
+"iodine"
+],
+"ans": "C"
+},
+{
+"stem": "Dietary fibre helps to prevent:",
+"opts": [
+"anaemia",
+"goitre",
+"scurvy",
+"constipation"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is a balanced diet? Name its six components.",
+"A diet that contains all nutrients in the right amounts for good health; carbohydrates, proteins, fats, vitamins, minerals and water (plus fibre)."
+],
+[
+"What is the role of nitrogen and magnesium in plants?",
+"Nitrogen: needed to make proteins, amino acids and chlorophyll for growth; magnesium: a part of the chlorophyll molecule, needed for photosynthesis."
+],
+[
+"Differentiate between kwashiorkor and marasmus.",
+"Kwashiorkor: lack of protein though enough calories, swollen belly and legs (oedema); marasmus: lack of both protein and energy, child becomes very thin with wasted muscles."
+],
+[
+"Give two functions of the liver in digestion.",
+"Makes bile, which emulsifies fats and neutralises stomach acid; stores glucose as glycogen; breaks down excess amino acids (deamination) — any two."
+],
+[
+"What is a peptic ulcer? Give two causes.",
+"A sore in the lining of the stomach or duodenum; caused by excess acid, <i>Helicobacter pylori</i> bacteria, stress, smoking, painkillers (any two)."
+],
+[
+"What is obesity? Give two ways to prevent it.",
+"A condition of having too much body fat; eat a balanced diet with less fat and sugar, exercise regularly, avoid junk food."
+]
+],
+"long": [
+[
+[
+"Describe digestion in the mouth and stomach.",
+"Mouth: teeth chew food (mechanical digestion), saliva moistens it, salivary amylase starts breaking starch into maltose; tongue rolls food into a bolus which is swallowed; stomach: muscular walls churn food; gastric juice contains HCl (kills germs, makes acid pH) and pepsin, which breaks proteins into peptides; food becomes chyme."
+],
+[
+"What is the role of the pancreas in digestion?",
+"It releases pancreatic juice into the duodenum containing amylase (starch), trypsin (proteins) and lipase (fats), and bicarbonate to neutralise acid."
+]
+],
+[
+[
+"Describe the structure of a villus and explain how it is adapted for absorption.",
+"Finger-like fold of the small intestine lining; one-cell-thick epithelium with microvilli gives a huge surface area; network of blood capillaries absorbs glucose and amino acids; central lacteal absorbs fatty acids and glycerol; thin walls make diffusion fast."
+],
+[
+"Name the end products of digestion of carbohydrates, proteins and fats.",
+"Carbohydrates → glucose; proteins → amino acids; fats → fatty acids and glycerol."
+]
+],
+[
+[
+"Describe four deficiency diseases in humans, giving the cause and one symptom of each.",
+"Scurvy: lack of vitamin C, bleeding gums; rickets: lack of vitamin D/calcium, soft, bent leg bones; anaemia: lack of iron, tiredness and pale skin; goitre: lack of iodine, swollen thyroid in the neck; night blindness: lack of vitamin A (any four)."
+],
+[
+"Give two causes of diarrhoea and one way to treat it.",
+"Contaminated food or water (bacterial or viral infection), poor hygiene; treat with oral rehydration solution (ORS) to replace lost water and salts."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Transport",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+9
+]
+],
+"topics": [
+"Transport in plants: xylem and phloem",
+"Uptake of water and minerals by roots",
+"Transpiration and factors affecting it",
+"Translocation of food",
+"Human blood: plasma and blood cells; blood groups",
+"Heart, blood vessels and blood circulation; disorders"
+],
+"mcq": [
+{
+"stem": "Water moves up the stem through the:",
+"opts": [
+"xylem",
+"phloem",
+"cortex",
+"epidermis"
+],
+"ans": "A"
+},
+{
+"stem": "Loss of water vapour from the leaves is called:",
+"opts": [
+"guttation",
+"transpiration",
+"translocation",
+"osmosis"
+],
+"ans": "B"
+},
+{
+"stem": "Transpiration increases when:",
+"opts": [
+"humidity is high",
+"it is cold",
+"it is hot, dry and windy",
+"stomata are closed"
+],
+"ans": "C"
+},
+{
+"stem": "Movement of food through the phloem is called:",
+"opts": [
+"transpiration",
+"diffusion",
+"imbibition",
+"translocation"
+],
+"ans": "D"
+},
+{
+"stem": "Stomata are opened and closed by:",
+"opts": [
+"guard cells",
+"root hairs",
+"xylem vessels",
+"companion cells"
+],
+"ans": "A"
+},
+{
+"stem": "The liquid part of blood is:",
+"opts": [
+"serum only",
+"plasma",
+"lymph",
+"haemoglobin"
+],
+"ans": "B"
+},
+{
+"stem": "Blood cells that help in clotting are:",
+"opts": [
+"red blood cells",
+"white blood cells",
+"platelets",
+"lymphocytes"
+],
+"ans": "C"
+},
+{
+"stem": "The universal donor blood group is:",
+"opts": [
+"AB",
+"A",
+"B",
+"O"
+],
+"ans": "D"
+},
+{
+"stem": "Valves in veins:",
+"opts": [
+"prevent the backflow of blood",
+"pump blood",
+"make blood cells",
+"carry oxygen"
+],
+"ans": "A"
+},
+{
+"stem": "The largest artery in the body is the:",
+"opts": [
+"pulmonary artery",
+"aorta",
+"vena cava",
+"coronary artery"
+],
+"ans": "B"
+},
+{
+"stem": "Normal blood pressure of an adult is about:",
+"opts": [
+"80/120 mm Hg",
+"200/100 mm Hg",
+"120/80 mm Hg",
+"60/40 mm Hg"
+],
+"ans": "C"
+},
+{
+"stem": "Blockage of the coronary arteries can cause:",
+"opts": [
+"anaemia",
+"leukaemia",
+"haemophilia",
+"a heart attack"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"How do root hairs absorb water and minerals?",
+"Water enters root hair cells by osmosis from the soil (dilute) into the cell sap (concentrated); minerals are absorbed by active transport using energy; root hairs give a large surface area."
+],
+[
+"Name four factors that affect the rate of transpiration.",
+"Temperature, humidity, wind speed (air movement), light intensity (also leaf surface area and water supply)."
+],
+[
+"Give two advantages of transpiration to plants.",
+"Pulls water and minerals up through the xylem (transpiration pull); cools the leaves; keeps cells turgid."
+],
+[
+"Give three differences between arteries and veins.",
+"Arteries: carry blood away from the heart, thick muscular walls, narrow lumen, high pressure, no valves; veins: carry blood to the heart, thin walls, wide lumen, low pressure, have valves."
+],
+[
+"What is leukaemia?",
+"Cancer of the blood-forming tissue (bone marrow) in which too many abnormal white blood cells are made."
+],
+[
+"What is the ABO blood group system? Why is it important in blood transfusion?",
+"Classifies blood into groups A, B, AB and O according to antigens on red blood cells; mismatched blood makes the red cells clump (agglutinate), which can be fatal, so donor and receiver blood must be matched."
+]
+],
+"long": [
+[
+[
+"Describe the structure and function of xylem and phloem.",
+"Xylem: dead, hollow, lignified vessels and tracheids forming continuous tubes; carries water and minerals upward from the roots and supports the plant; phloem: living sieve tubes with sieve plates and companion cells; carries food (sucrose) from leaves to all parts in both directions (translocation)."
+],
+[
+"What is wilting?",
+"Drooping of leaves and stems when a plant loses more water by transpiration than it absorbs, so cells lose turgidity."
+]
+],
+[
+[
+"Describe the composition of human blood and give one function of each component.",
+"Plasma (about 55%): water with dissolved food, salts, hormones, CO<sub>2</sub> and urea, transports them; red blood cells: biconcave, no nucleus, contain haemoglobin, carry oxygen; white blood cells: have a nucleus, fight infection (phagocytes engulf germs, lymphocytes make antibodies); platelets: cell fragments that help blood clot."
+],
+[
+"Why do red blood cells have no nucleus?",
+"To make more room for haemoglobin so they can carry more oxygen."
+]
+],
+[
+[
+"Explain the working of the human heart during one heartbeat (cardiac cycle).",
+"Atrial systole: atria contract and push blood into the ventricles through the open tricuspid and bicuspid valves; ventricular systole: ventricles contract, AV valves close (lub sound), blood is pumped into the pulmonary artery and aorta through semilunar valves; diastole: heart relaxes, semilunar valves close (dub sound) and the atria fill with blood from the veins."
+],
+[
+"What is atherosclerosis? Give one cause.",
+"Narrowing and hardening of arteries due to fatty deposits (cholesterol) on their inner walls; caused by fatty diet, smoking, lack of exercise."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Solutions",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+6
+]
+],
+"topics": [
+"Solution, solute and solvent; types of solutions",
+"Saturated, unsaturated and supersaturated solutions",
+"Concentration: percentage and molarity",
+"Preparing and diluting solutions",
+"Solubility and factors affecting it",
+"True solutions, colloids and suspensions"
+],
+"mcq": [
+{
+"stem": "In a solution of sugar in water, sugar is the:",
+"opts": [
+"solute",
+"solvent",
+"colloid",
+"suspension"
+],
+"ans": "A"
+},
+{
+"stem": "Water is called the universal solvent because it:",
+"opts": [
+"is colourless",
+"dissolves a very large number of substances",
+"boils at 100 °C",
+"is cheap"
+],
+"ans": "B"
+},
+{
+"stem": "A solution that can still dissolve more solute at a given temperature is:",
+"opts": [
+"saturated",
+"supersaturated",
+"unsaturated",
+"colloidal"
+],
+"ans": "C"
+},
+{
+"stem": "Molarity is the number of moles of solute dissolved in:",
+"opts": [
+"1 kg of solvent",
+"100 g of water",
+"1 cm<sup>3</sup> of solution",
+"1 dm<sup>3</sup> of solution"
+],
+"ans": "D"
+},
+{
+"stem": "The number of moles of NaOH in 500 cm<sup>3</sup> of a 2 M solution is:",
+"opts": [
+"1 mol",
+"2 mol",
+"4 mol",
+"0.5 mol"
+],
+"ans": "A"
+},
+{
+"stem": "Milk is an example of a:",
+"opts": [
+"true solution",
+"colloid",
+"suspension",
+"pure substance"
+],
+"ans": "B"
+},
+{
+"stem": "The scattering of light by particles of a colloid is called the:",
+"opts": [
+"Brownian effect",
+"photoelectric effect",
+"Tyndall effect",
+"Doppler effect"
+],
+"ans": "C"
+},
+{
+"stem": "Chalk in water is a:",
+"opts": [
+"true solution",
+"colloid",
+"saturated solution",
+"suspension"
+],
+"ans": "D"
+},
+{
+"stem": "Solubility of most solid solutes in water:",
+"opts": [
+"increases with temperature",
+"decreases with temperature",
+"does not depend on temperature",
+"becomes zero on heating"
+],
+"ans": "A"
+},
+{
+"stem": "Brass is a solution of:",
+"opts": [
+"gas in liquid",
+"solid in solid",
+"liquid in gas",
+"liquid in liquid"
+],
+"ans": "B"
+},
+{
+"stem": "When a solution is diluted, the number of moles of solute:",
+"opts": [
+"increases",
+"decreases",
+"remains the same",
+"becomes zero"
+],
+"ans": "C"
+},
+{
+"stem": "Ionic compounds dissolve in water because water molecules are:",
+"opts": [
+"non-polar",
+"very large",
+"neutral atoms",
+"polar"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define solute, solvent and solution with an example.",
+"Solute: substance that dissolves (salt); solvent: substance in which it dissolves (water); solution: homogeneous mixture of solute and solvent (salt water)."
+],
+[
+"Give three examples of solutions with different states of solute and solvent.",
+"Gas in liquid: CO<sub>2</sub> in soft drinks; solid in solid: brass (zinc in copper); liquid in gas: water vapour in air (fog/humidity); solid in liquid: sugar in water (any three)."
+],
+[
+"How would you prepare 250 cm<sup>3</sup> of 0.1 M glucose solution (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> = 180 g mol<sup>−1</sup>)?",
+"Moles = 0.1 × 0.25 = 0.025 mol; mass = 0.025 × 180 = 4.5 g; dissolve 4.5 g glucose in a little water in a 250 cm<sup>3</sup> volumetric flask and make up to the mark."
+],
+[
+"What is a supersaturated solution? How is it prepared?",
+"A solution containing more solute than a saturated solution at that temperature; prepared by saturating a solution at a high temperature and cooling it slowly without disturbance; it is unstable."
+],
+[
+"What is meant by 'like dissolves like'? Give an example.",
+"Polar solutes dissolve in polar solvents and non-polar solutes dissolve in non-polar solvents; e.g. salt dissolves in water but not in petrol; grease dissolves in petrol but not in water."
+],
+[
+"Give three differences between a colloid and a suspension.",
+"Colloid: particle size 1–1000 nm, does not settle, cannot be filtered, shows the Tyndall effect, translucent; suspension: particles larger than 1000 nm, settle on standing, can be separated by filtration, opaque."
+]
+],
+"long": [
+[
+[
+"Define molarity. Calculate the molarity of a solution containing 4 g of NaOH in 500 cm<sup>3</sup> of solution (NaOH = 40 g mol<sup>−1</sup>).",
+"Molarity = moles of solute ÷ volume of solution in dm<sup>3</sup>; moles = 4 ÷ 40 = 0.1 mol; volume = 0.5 dm<sup>3</sup>; molarity = 0.1 ÷ 0.5 = 0.2 M."
+],
+[
+"What volume of 2 M HCl is needed to make 500 cm<sup>3</sup> of 0.5 M HCl?",
+"M<sub>1</sub>V<sub>1</sub> = M<sub>2</sub>V<sub>2</sub>: 2 × V<sub>1</sub> = 0.5 × 500; V<sub>1</sub> = 125 cm<sup>3</sup>."
+]
+],
+[
+[
+"Explain the different ways of expressing the percentage concentration of a solution, with one example of each.",
+"% m/m: mass of solute in 100 g of solution (5 g salt in 95 g water = 5% m/m); % m/v: mass of solute in 100 cm<sup>3</sup> of solution (5 g glucose in 100 cm<sup>3</sup> = 5% m/v); % v/m: volume of solute in 100 g of solution; % v/v: volume of solute in 100 cm<sup>3</sup> of solution (20 cm<sup>3</sup> alcohol in 100 cm<sup>3</sup> = 20% v/v)."
+],
+[
+"Calculate the % m/v of 12 g of sugar dissolved in water to make 300 cm<sup>3</sup> of solution.",
+"% m/v = 12 ÷ 300 × 100 = 4%."
+]
+],
+[
+[
+"What is solubility? Explain how temperature affects the solubility of (i) KNO<sub>3</sub> (ii) NaCl (iii) a gas, using solubility curves.",
+"Solubility: maximum grams of solute that dissolve in 100 g of solvent at a given temperature; (i) KNO<sub>3</sub>: solubility rises steeply with temperature (endothermic dissolving); (ii) NaCl: rises only slightly; (iii) gases: solubility falls as temperature rises; curves plotted as solubility against temperature."
+],
+[
+"Why do fish die in warm polluted water?",
+"Warm water holds less dissolved oxygen, so fish cannot get enough oxygen to breathe."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Electrochemistry",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+7
+]
+],
+"topics": [
+"Oxidation and reduction (gain/loss of oxygen, hydrogen, electrons)",
+"Oxidation states and rules for assigning them",
+"Oxidising and reducing agents",
+"Electrolytic cells and electrolysis",
+"Galvanic (Daniell) cells",
+"Corrosion and its prevention; electroplating"
+],
+"mcq": [
+{
+"stem": "Oxidation is the:",
+"opts": [
+"loss of electrons",
+"gain of electrons",
+"gain of hydrogen",
+"loss of oxygen"
+],
+"ans": "A"
+},
+{
+"stem": "The oxidation state of sulphur in H<sub>2</sub>SO<sub>4</sub> is:",
+"opts": [
+"+4",
+"+6",
+"−2",
+"+2"
+],
+"ans": "B"
+},
+{
+"stem": "The oxidation state of any free element is:",
+"opts": [
+"+1",
+"−1",
+"0",
+"+2"
+],
+"ans": "C"
+},
+{
+"stem": "A substance that accepts electrons is a(n):",
+"opts": [
+"reducing agent",
+"electrolyte",
+"metal",
+"oxidising agent"
+],
+"ans": "D"
+},
+{
+"stem": "In an electrolytic cell, electrical energy is converted into:",
+"opts": [
+"chemical energy",
+"light energy",
+"heat only",
+"nuclear energy"
+],
+"ans": "A"
+},
+{
+"stem": "In a Daniell cell, the anode is made of:",
+"opts": [
+"copper",
+"zinc",
+"graphite",
+"platinum"
+],
+"ans": "B"
+},
+{
+"stem": "In electrolysis, cations move towards the:",
+"opts": [
+"anode",
+"salt bridge",
+"cathode",
+"electrolyte"
+],
+"ans": "C"
+},
+{
+"stem": "Rust is chemically:",
+"opts": [
+"iron(II) chloride",
+"pure iron oxide",
+"iron sulphate",
+"hydrated iron(III) oxide"
+],
+"ans": "D"
+},
+{
+"stem": "Galvanising is coating iron with:",
+"opts": [
+"zinc",
+"tin",
+"chromium",
+"copper"
+],
+"ans": "A"
+},
+{
+"stem": "Which substance does NOT conduct electricity?",
+"opts": [
+"molten NaCl",
+"solid sugar",
+"copper wire",
+"salt solution"
+],
+"ans": "B"
+},
+{
+"stem": "The salt bridge in a galvanic cell:",
+"opts": [
+"stores electrons",
+"acts as the anode",
+"completes the circuit and keeps solutions neutral",
+"produces gas"
+],
+"ans": "C"
+},
+{
+"stem": "In the reaction CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O, the reducing agent is:",
+"opts": [
+"CuO",
+"Cu",
+"H<sub>2</sub>O",
+"H<sub>2</sub>"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define oxidation and reduction in terms of (i) oxygen (ii) electrons.",
+"(i) Oxidation: addition of oxygen; reduction: removal of oxygen; (ii) oxidation: loss of electrons; reduction: gain of electrons (OIL RIG)."
+],
+[
+"Find the oxidation state of: (a) Mn in KMnO<sub>4</sub> (b) Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> (c) N in HNO<sub>3</sub>.",
+"(a) +1 + Mn − 8 = 0, Mn = +7; (b) 2 + 2Cr − 14 = 0, Cr = +6; (c) 1 + N − 6 = 0, N = +5."
+],
+[
+"Differentiate between an oxidising agent and a reducing agent with one example of each.",
+"Oxidising agent: accepts electrons and is itself reduced (O<sub>2</sub>, Cl<sub>2</sub>, KMnO<sub>4</sub>); reducing agent: donates electrons and is itself oxidised (H<sub>2</sub>, C, Zn)."
+],
+[
+"Give three differences between an electrolytic cell and a galvanic cell.",
+"Electrolytic: electrical energy → chemical energy, non-spontaneous reaction, anode positive, needs a battery; galvanic: chemical energy → electrical energy, spontaneous reaction, anode negative, produces current."
+],
+[
+"What is corrosion? Give two ways to prevent the rusting of iron.",
+"Slow destruction of a metal by reaction with air, water or chemicals in its surroundings; painting, oiling, galvanising, tin plating, alloying, sacrificial protection (any two)."
+],
+[
+"Write the reactions at the electrodes during electroplating of a spoon with silver.",
+"Anode (silver): Ag → Ag<sup>+</sup> + e<sup>−</sup>; cathode (spoon): Ag<sup>+</sup> + e<sup>−</sup> → Ag; electrolyte: silver nitrate (or a silver salt) solution."
+]
+],
+"long": [
+[
+[
+"Describe the construction and working of a Daniell cell, with a labelled diagram.",
+"Zinc rod in ZnSO<sub>4</sub> solution (anode, −) and copper rod in CuSO<sub>4</sub> solution (cathode, +), joined by a wire and a salt bridge; at the anode: Zn → Zn<sup>2+</sup> + 2e<sup>−</sup> (oxidation); at the cathode: Cu<sup>2+</sup> + 2e<sup>−</sup> → Cu (reduction); electrons flow from zinc to copper through the wire; salt bridge completes the circuit; voltage about 1.1 V."
+],
+[
+"Why does the zinc rod become thinner and the copper rod thicker?",
+"Zinc atoms are oxidised into Zn<sup>2+</sup> ions that dissolve; Cu<sup>2+</sup> ions are reduced and deposited as copper metal on the copper rod."
+]
+],
+[
+[
+"Describe the electrolysis of brine (concentrated NaCl solution) in a Nelson's cell. Name the products.",
+"Brine contains Na<sup>+</sup>, Cl<sup>−</sup>, H<sup>+</sup> and OH<sup>−</sup>; anode (graphite): 2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e<sup>−</sup>; cathode (steel): 2H<sub>2</sub>O + 2e<sup>−</sup> → H<sub>2</sub> + 2OH<sup>−</sup>; Na<sup>+</sup> and OH<sup>−</sup> remain, forming NaOH; products: chlorine, hydrogen and sodium hydroxide; asbestos diaphragm keeps the products apart."
+],
+[
+"Give one use of each product.",
+"Chlorine: water purification, PVC, bleach; hydrogen: making ammonia, hydrogenation of oils; NaOH: soap and paper making."
+]
+],
+[
+[
+"What is rusting? Describe an experiment to show that both air and water are needed for rusting.",
+"Rusting is the corrosion of iron forming hydrated iron(III) oxide, Fe<sub>2</sub>O<sub>3</sub>·xH<sub>2</sub>O; three test tubes with iron nails: (A) in tap water open to air — rusts; (B) in boiled water with an oil layer (no air) — no rust; (C) in dry air with anhydrous CaCl<sub>2</sub> (no water) — no rust; so both air and water are needed."
+],
+[
+"Explain sacrificial protection with an example.",
+"A more reactive metal (zinc or magnesium) is attached to iron; it corrodes instead of the iron, e.g. zinc blocks on ship hulls and magnesium on underground pipes."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Chemical Reactivity",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+8
+]
+],
+"topics": [
+"Metals and non-metals: physical and chemical properties",
+"Electropositivity and the reactivity series",
+"Alkali metals (sodium) and alkaline earth metals (magnesium, calcium)",
+"Inert (noble) metals: silver, gold, platinum",
+"Non-metals: electronegativity and halogens",
+"Important uses of metals and non-metals"
+],
+"mcq": [
+{
+"stem": "Which is the most reactive metal?",
+"opts": [
+"potassium",
+"magnesium",
+"iron",
+"copper"
+],
+"ans": "A"
+},
+{
+"stem": "Metals tend to:",
+"opts": [
+"gain electrons",
+"lose electrons",
+"share electrons only",
+"neither lose nor gain"
+],
+"ans": "B"
+},
+{
+"stem": "Which metal is stored under kerosene oil?",
+"opts": [
+"iron",
+"gold",
+"sodium",
+"aluminium"
+],
+"ans": "C"
+},
+{
+"stem": "Gold and platinum are called noble metals because they are:",
+"opts": [
+"very reactive",
+"liquids",
+"radioactive",
+"very unreactive"
+],
+"ans": "D"
+},
+{
+"stem": "The most electronegative element is:",
+"opts": [
+"fluorine",
+"chlorine",
+"oxygen",
+"nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "Sodium reacts with water to give:",
+"opts": [
+"sodium oxide and oxygen",
+"sodium hydroxide and hydrogen",
+"sodium chloride",
+"no reaction"
+],
+"ans": "B"
+},
+{
+"stem": "Which non-metal is a liquid at room temperature?",
+"opts": [
+"chlorine",
+"iodine",
+"bromine",
+"sulphur"
+],
+"ans": "C"
+},
+{
+"stem": "Calcium belongs to the:",
+"opts": [
+"alkali metals",
+"halogens",
+"noble gases",
+"alkaline earth metals"
+],
+"ans": "D"
+},
+{
+"stem": "Which metal does NOT react with dilute HCl?",
+"opts": [
+"copper",
+"zinc",
+"magnesium",
+"iron"
+],
+"ans": "A"
+},
+{
+"stem": "Down group 17, the reactivity of halogens:",
+"opts": [
+"increases",
+"decreases",
+"stays the same",
+"first increases then decreases"
+],
+"ans": "B"
+},
+{
+"stem": "Magnesium burns in air with a:",
+"opts": [
+"blue flame",
+"yellow flame",
+"dazzling white flame",
+"green flame"
+],
+"ans": "C"
+},
+{
+"stem": "Down group 1, the reactivity of alkali metals:",
+"opts": [
+"decreases",
+"stays the same",
+"becomes zero",
+"increases"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three differences between the physical properties of metals and non-metals.",
+"Metals: shiny, good conductors of heat and electricity, malleable and ductile, mostly solids with high melting points; non-metals: dull, poor conductors (except graphite), brittle, many are gases."
+],
+[
+"What is electropositivity? How does it vary in the periodic table?",
+"The tendency of an atom to lose electrons and form positive ions; increases down a group and decreases across a period from left to right."
+],
+[
+"Why are alkali metals so reactive?",
+"They have only one electron in their outer shell, which they lose very easily to form stable positive ions."
+],
+[
+"Write the equations for the reactions of magnesium with (a) oxygen (b) steam.",
+"(a) 2Mg + O<sub>2</sub> → 2MgO; (b) Mg + H<sub>2</sub>O → MgO + H<sub>2</sub>."
+],
+[
+"Give two uses each of silver and gold.",
+"Silver: jewellery, mirrors, photographic films, electrical contacts, silver plating; gold: jewellery, coins/currency reserves, electronics (connectors), dentistry (any two each)."
+],
+[
+"Why does fluorine have a higher electronegativity than chlorine?",
+"Fluorine is smaller, so its nucleus is closer to the shared electrons and attracts them more strongly."
+]
+],
+"long": [
+[
+[
+"Describe the reactions of sodium with (i) air (ii) water (iii) chlorine, with equations.",
+"(i) Tarnishes quickly in air: 4Na + O<sub>2</sub> → 2Na<sub>2</sub>O; (ii) reacts violently with cold water, floats and moves around, giving an alkaline solution: 2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>; (iii) burns in chlorine with a yellow flame forming white sodium chloride: 2Na + Cl<sub>2</sub> → 2NaCl."
+],
+[
+"Why is sodium kept under kerosene oil?",
+"It reacts quickly with oxygen and moisture in air and violently with water; kerosene keeps air and water away."
+]
+],
+[
+[
+"What is the reactivity series? Use it to explain displacement reactions with two examples.",
+"A list of metals arranged in order of decreasing reactivity (K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au); a more reactive metal displaces a less reactive metal from its salt solution: Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu (blue colour fades, copper deposits); Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu; Cu cannot displace zinc."
+],
+[
+"Why can copper not displace hydrogen from dilute acids?",
+"Copper is below hydrogen in the reactivity series, so it is less reactive and cannot give electrons to H<sup>+</sup> ions."
+]
+],
+[
+[
+"Compare the properties of the halogens and explain the trend in their reactivity down the group.",
+"F<sub>2</sub> (pale yellow gas), Cl<sub>2</sub> (greenish-yellow gas), Br<sub>2</sub> (red-brown liquid), I<sub>2</sub> (grey-black solid); melting/boiling points and colour intensity increase down the group; reactivity decreases down the group because atoms get bigger and attract an extra electron less strongly; a more reactive halogen displaces a less reactive one: Cl<sub>2</sub> + 2KBr → 2KCl + Br<sub>2</sub>."
+],
+[
+"Give two uses of chlorine.",
+"Disinfecting drinking water and swimming pools; making bleach, PVC plastic, pesticides and hydrochloric acid (any two)."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Gravitation",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+6
+]
+],
+"topics": [
+"Newton's law of universal gravitation",
+"Gravitational constant G",
+"Gravitational field and field strength",
+"Mass of the Earth",
+"Variation of g with altitude",
+"Artificial satellites and orbital speed"
+],
+"mcq": [
+{
+"stem": "The value of the gravitational constant G is:",
+"opts": [
+"6.67 × 10<sup>−11</sup> N m<sup>2</sup> kg<sup>−2</sup>",
+"9.8 N kg<sup>−1</sup>",
+"6.67 × 10<sup>11</sup> N m<sup>2</sup> kg<sup>−2</sup>",
+"3 × 10<sup>8</sup> m s<sup>−1</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "If the distance between two masses is doubled, the gravitational force becomes:",
+"opts": [
+"double",
+"one-quarter",
+"half",
+"four times"
+],
+"ans": "B"
+},
+{
+"stem": "The gravitational force between two bodies is always:",
+"opts": [
+"repulsive",
+"zero",
+"attractive",
+"sometimes attractive, sometimes repulsive"
+],
+"ans": "C"
+},
+{
+"stem": "The value of <i>g</i> on the surface of the Earth is about:",
+"opts": [
+"6.67 m s<sup>−2</sup>",
+"1.6 m s<sup>−2</sup>",
+"0 m s<sup>−2</sup>",
+"9.8 m s<sup>−2</sup>"
+],
+"ans": "D"
+},
+{
+"stem": "The weight of a 10 kg body on the Earth (<i>g</i> = 10 m s<sup>−2</sup>) is:",
+"opts": [
+"100 N",
+"10 N",
+"1 N",
+"1000 N"
+],
+"ans": "A"
+},
+{
+"stem": "The mass of a body on the Moon compared with its mass on the Earth is:",
+"opts": [
+"one-sixth",
+"the same",
+"six times",
+"zero"
+],
+"ans": "B"
+},
+{
+"stem": "The unit of gravitational field strength is:",
+"opts": [
+"N kg",
+"kg N<sup>−1</sup>",
+"N kg<sup>−1</sup>",
+"N m"
+],
+"ans": "C"
+},
+{
+"stem": "An artificial satellite is kept in orbit by:",
+"opts": [
+"magnetic force",
+"air resistance",
+"its engine",
+"the gravitational pull of the Earth"
+],
+"ans": "D"
+},
+{
+"stem": "The time period of a geostationary satellite is:",
+"opts": [
+"24 hours",
+"12 hours",
+"1 hour",
+"365 days"
+],
+"ans": "A"
+},
+{
+"stem": "The value of <i>g</i> decreases as we go:",
+"opts": [
+"to the poles",
+"higher above the Earth's surface",
+"towards sea level",
+"nowhere; it is constant"
+],
+"ans": "B"
+},
+{
+"stem": "The orbital speed of a satellite at distance <i>r</i> from the Earth's centre is:",
+"opts": [
+"<i>GM</i>/<i>r</i>",
+"√(<i>gr</i><sup>2</sup>)",
+"√(<i>GM</i>/<i>r</i>)",
+"<i>GMr</i>"
+],
+"ans": "C"
+},
+{
+"stem": "A body weighs 600 N on the Earth. Its weight on the Moon (<i>g</i> is one-sixth) is:",
+"opts": [
+"600 N",
+"3600 N",
+"60 N",
+"100 N"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State Newton's law of universal gravitation and write its formula.",
+"Every body attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres; <i>F</i> = <i>Gm</i><sub>1</sub><i>m</i><sub>2</sub> ÷ <i>r</i><sup>2</sup>."
+],
+[
+"Why don't we feel the gravitational pull between everyday objects such as two books?",
+"G is extremely small (6.67 × 10<sup>−11</sup>) and the masses are small, so the force is far too tiny to notice."
+],
+[
+"Find the gravitational force between two 50 kg masses placed 1 m apart.",
+"<i>F</i> = 6.67 × 10<sup>−11</sup> × 50 × 50 ÷ 1<sup>2</sup> = 1.67 × 10<sup>−7</sup> N."
+],
+[
+"What is a gravitational field? Define gravitational field strength.",
+"The region around a mass where another mass feels a gravitational force; field strength = force per unit mass (<i>g</i> = <i>F</i>/<i>m</i>), about 10 N kg<sup>−1</sup> near the Earth."
+],
+[
+"Differentiate between mass and weight.",
+"Mass: quantity of matter, scalar, measured in kg, same everywhere; weight: force of gravity on a body (W = mg), vector, measured in newtons, changes with <i>g</i>."
+],
+[
+"What is a geostationary satellite? Give one use.",
+"A satellite that orbits above the equator once every 24 hours in the same direction as the Earth spins, so it stays above the same place; used for TV broadcasting, communication and weather monitoring."
+]
+],
+"long": [
+[
+[
+"Explain how the mass of the Earth can be found using the law of gravitation.",
+"A body of mass <i>m</i> on the Earth's surface has weight <i>mg</i>, which equals the gravitational force <i>GmM</i> ÷ <i>R</i><sup>2</sup>; so <i>M</i> = <i>gR</i><sup>2</sup> ÷ <i>G</i>; with <i>g</i> = 9.8 m s<sup>−2</sup>, <i>R</i> = 6.4 × 10<sup>6</sup> m: <i>M</i> = 9.8 × (6.4 × 10<sup>6</sup>)<sup>2</sup> ÷ 6.67 × 10<sup>−11</sup> ≈ 6.0 × 10<sup>24</sup> kg."
+],
+[
+"Why is G called a universal constant?",
+"Its value is the same everywhere in the universe and does not depend on the masses, the medium between them or the distance."
+]
+],
+[
+[
+"What are artificial satellites? Derive an expression for the orbital speed of a satellite.",
+"Man-made objects that orbit the Earth; the gravitational force provides the centripetal force: <i>GMm</i> ÷ <i>r</i><sup>2</sup> = <i>mv</i><sup>2</sup> ÷ <i>r</i>; so <i>v</i> = √(<i>GM</i>/<i>r</i>), where <i>r</i> = <i>R</i> + <i>h</i>; close to the Earth <i>v</i> = √(<i>gR</i>) ≈ 7.9 km s<sup>−1</sup>."
+],
+[
+"Give two uses of artificial satellites.",
+"Communication (phone, TV, internet), weather forecasting, GPS navigation, mapping and studying space (any two)."
+]
+],
+[
+[
+"Show how <i>g</i> varies with altitude. Find the value of <i>g</i> at a height equal to the Earth's radius.",
+"At the surface <i>g</i> = <i>GM</i> ÷ <i>R</i><sup>2</sup>; at height <i>h</i>, <i>g</i><sub>h</sub> = <i>GM</i> ÷ (<i>R</i> + <i>h</i>)<sup>2</sup>, so <i>g</i> decreases as <i>h</i> increases; at <i>h</i> = <i>R</i>: <i>g</i><sub>h</sub> = <i>GM</i> ÷ 4<i>R</i><sup>2</sup> = <i>g</i>/4 = 9.8 ÷ 4 ≈ 2.45 m s<sup>−2</sup>."
+],
+[
+"Why does an astronaut's weight change on the Moon but not their mass?",
+"Weight depends on <i>g</i>, which is about one-sixth on the Moon; mass is the amount of matter, which does not change."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Energy Sources and Transfer of Energy",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+7
+]
+],
+"topics": [
+"Work and its unit",
+"Forms of energy: kinetic and potential energy",
+"Law of conservation of energy and energy conversions",
+"Renewable and non-renewable energy sources",
+"Efficiency",
+"Power"
+],
+"mcq": [
+{
+"stem": "The SI unit of work is the:",
+"opts": [
+"joule",
+"watt",
+"newton",
+"pascal"
+],
+"ans": "A"
+},
+{
+"stem": "Kinetic energy is given by:",
+"opts": [
+"<i>mgh</i>",
+"½<i>mv</i><sup>2</sup>",
+"<i>mv</i>",
+"<i>Fd</i>"
+],
+"ans": "B"
+},
+{
+"stem": "Energy stored in a body because of its position is:",
+"opts": [
+"kinetic energy",
+"heat energy",
+"potential energy",
+"sound energy"
+],
+"ans": "C"
+},
+{
+"stem": "The SI unit of power is the:",
+"opts": [
+"joule",
+"newton",
+"pascal",
+"watt"
+],
+"ans": "D"
+},
+{
+"stem": "One horsepower is about:",
+"opts": [
+"746 W",
+"100 W",
+"1000 W",
+"500 W"
+],
+"ans": "A"
+},
+{
+"stem": "Which is a non-renewable source of energy?",
+"opts": [
+"solar",
+"coal",
+"wind",
+"hydroelectric"
+],
+"ans": "B"
+},
+{
+"stem": "The efficiency of a real machine is always:",
+"opts": [
+"more than 100%",
+"exactly 100%",
+"less than 100%",
+"zero"
+],
+"ans": "C"
+},
+{
+"stem": "If the speed of a body is doubled, its kinetic energy becomes:",
+"opts": [
+"half",
+"double",
+"the same",
+"four times"
+],
+"ans": "D"
+},
+{
+"stem": "Energy in food and fuels is stored as:",
+"opts": [
+"chemical energy",
+"nuclear energy",
+"electrical energy",
+"kinetic energy"
+],
+"ans": "A"
+},
+{
+"stem": "Nuclear power stations get energy from:",
+"opts": [
+"fusion of hydrogen",
+"fission of uranium",
+"burning coal",
+"solar cells"
+],
+"ans": "B"
+},
+{
+"stem": "A 2 kg book is lifted 5 m (<i>g</i> = 10 m s<sup>−2</sup>). Its gain in potential energy is:",
+"opts": [
+"10 J",
+"50 J",
+"100 J",
+"1000 J"
+],
+"ans": "C"
+},
+{
+"stem": "The law of conservation of energy states that energy:",
+"opts": [
+"is always lost",
+"can be created by machines",
+"can only be stored as heat",
+"cannot be created or destroyed"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define work. When is the work done on a body zero?",
+"Work = force × displacement in the direction of the force; it is zero when there is no displacement or when the force is perpendicular to the displacement."
+],
+[
+"Find the kinetic energy of a 1000 kg car moving at 20 m s<sup>−1</sup>.",
+"KE = ½ × 1000 × 20<sup>2</sup> = 200 000 J (200 kJ)."
+],
+[
+"Differentiate between renewable and non-renewable energy sources, with two examples of each.",
+"Renewable: replaced naturally and will not run out (solar, wind, hydro, biomass); non-renewable: limited and will run out (coal, oil, natural gas, uranium)."
+],
+[
+"Define efficiency. A motor uses 400 J of energy and gives 300 J of useful work. Find its efficiency.",
+"Efficiency = useful output ÷ total input × 100%; = 300 ÷ 400 × 100% = 75%."
+],
+[
+"Define power. A boy does 1200 J of work in 1 minute. Find his power.",
+"Power = work done ÷ time; <i>P</i> = 1200 ÷ 60 = 20 W."
+],
+[
+"Write the energy changes in a hydroelectric power station.",
+"Potential energy of stored water → kinetic energy of falling water → kinetic energy of turbine → electrical energy in the generator."
+]
+],
+"long": [
+[
+[
+"Derive the formula for kinetic energy, KE = ½<i>mv</i><sup>2</sup>.",
+"A force <i>F</i> accelerates a body of mass <i>m</i> from rest to speed <i>v</i> over distance <i>S</i>; work done = <i>FS</i> = <i>maS</i>; from <i>v</i><sup>2</sup> = 2<i>aS</i>, <i>aS</i> = <i>v</i><sup>2</sup>/2; so work = <i>m</i> × <i>v</i><sup>2</sup>/2; this work is stored as KE = ½<i>mv</i><sup>2</sup>."
+],
+[
+"Find the kinetic energy of a 4 kg ball moving at 5 m s<sup>−1</sup>.",
+"KE = ½ × 4 × 5<sup>2</sup> = 50 J."
+]
+],
+[
+[
+"Describe four sources of energy, giving one advantage and one disadvantage of each.",
+"Solar: free and clean, but not available at night/cloudy; wind: clean, but needs windy areas and is noisy; hydroelectric: cheap, reliable, but dams flood land and are costly to build; fossil fuels: reliable, high energy, but cause pollution and will run out; nuclear: huge energy from little fuel, but radioactive waste and risk of accidents (any four)."
+],
+[
+"Why should we conserve energy? Give one way to do so at home.",
+"Fossil fuels are running out and burning them pollutes the air; switch off lights and fans when not needed, use energy-saving LED bulbs."
+]
+],
+[
+[
+"Using a freely falling body, show that its total mechanical energy remains constant.",
+"At the top (height <i>h</i>, at rest): PE = <i>mgh</i>, KE = 0, total = <i>mgh</i>; after falling distance <i>x</i>: PE = <i>mg</i>(<i>h</i> − <i>x</i>), speed<sup>2</sup> = 2<i>gx</i> so KE = <i>mgx</i>, total = <i>mgh</i>; just before the ground: PE = 0, KE = ½<i>m</i>(2<i>gh</i>) = <i>mgh</i>; total energy stays <i>mgh</i> throughout."
+],
+[
+"A ball is dropped from a height of 20 m. Find its speed just before it hits the ground (<i>g</i> = 10 m s<sup>−2</sup>).",
+"<i>mgh</i> = ½<i>mv</i><sup>2</sup>; <i>v</i> = √(2<i>gh</i>) = √(2 × 10 × 20) = 20 m s<sup>−1</sup>."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Properties of Matter",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+8
+]
+],
+"topics": [
+"Kinetic molecular model of matter",
+"Plasma: the fourth state of matter",
+"Density and its measurement",
+"Upthrust and Archimedes' principle",
+"Principle of floatation",
+"Uses: ships, submarines, hydrometers, balloons"
+],
+"mcq": [
+{
+"stem": "The fourth state of matter, found in stars, is:",
+"opts": [
+"plasma",
+"vapour",
+"crystal",
+"colloid"
+],
+"ans": "A"
+},
+{
+"stem": "The SI unit of density is:",
+"opts": [
+"g",
+"kg m<sup>−3</sup>",
+"N m<sup>−2</sup>",
+"m<sup>3</sup> kg<sup>−1</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "The density of pure water is about:",
+"opts": [
+"1 kg m<sup>−3</sup>",
+"100 kg m<sup>−3</sup>",
+"1000 kg m<sup>−3</sup>",
+"10 000 kg m<sup>−3</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "A body of mass 2 kg and volume 0.001 m<sup>3</sup> has a density of:",
+"opts": [
+"0.002 kg m<sup>−3</sup>",
+"20 kg m<sup>−3</sup>",
+"200 kg m<sup>−3</sup>",
+"2000 kg m<sup>−3</sup>"
+],
+"ans": "D"
+},
+{
+"stem": "The upward force exerted by a fluid on an immersed body is called:",
+"opts": [
+"upthrust",
+"weight",
+"friction",
+"tension"
+],
+"ans": "A"
+},
+{
+"stem": "According to Archimedes' principle, upthrust equals the:",
+"opts": [
+"mass of the body",
+"weight of fluid displaced",
+"volume of the body",
+"density of the fluid"
+],
+"ans": "B"
+},
+{
+"stem": "A body floats in water if its density is:",
+"opts": [
+"more than that of water",
+"equal to that of iron",
+"less than that of water",
+"zero"
+],
+"ans": "C"
+},
+{
+"stem": "Ice floats on water because ice is:",
+"opts": [
+"heavier than water",
+"a gas",
+"made of salt",
+"less dense than water"
+],
+"ans": "D"
+},
+{
+"stem": "The density of a liquid can be measured directly with a:",
+"opts": [
+"hydrometer",
+"barometer",
+"thermometer",
+"manometer"
+],
+"ans": "A"
+},
+{
+"stem": "In a gas, the molecules:",
+"opts": [
+"are tightly packed",
+"move freely and randomly at high speed",
+"vibrate about fixed positions",
+"do not move"
+],
+"ans": "B"
+},
+{
+"stem": "An iron ship floats because it:",
+"opts": [
+"is made of light iron",
+"contains air only",
+"displaces water equal to its own weight",
+"has no weight in water"
+],
+"ans": "C"
+},
+{
+"stem": "A submarine dives by:",
+"opts": [
+"switching off its engine",
+"pumping air into its tanks",
+"reducing its volume",
+"filling its ballast tanks with water"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three main points of the kinetic molecular model of matter.",
+"Matter is made of tiny particles (molecules); the particles are always moving; there are forces of attraction between them; their speed (kinetic energy) increases with temperature."
+],
+[
+"What is plasma? Give two examples.",
+"A state of matter made of ionised gas (positive ions and free electrons) at very high temperature; found in the Sun and stars, lightning, neon signs and fluorescent lamps."
+],
+[
+"A stone has a mass of 500 g and a volume of 200 cm<sup>3</sup>. Find its density in g cm<sup>−3</sup> and kg m<sup>−3</sup>.",
+"Density = 500 ÷ 200 = 2.5 g cm<sup>−3</sup> = 2500 kg m<sup>−3</sup>."
+],
+[
+"State Archimedes' principle.",
+"When a body is wholly or partly immersed in a fluid, it experiences an upthrust equal to the weight of the fluid it displaces."
+],
+[
+"State the principle of floatation.",
+"A floating body displaces fluid whose weight is equal to its own weight."
+],
+[
+"Why is it easier to swim in sea water than in river water?",
+"Sea water is denser because of dissolved salts, so it gives a greater upthrust for the same volume displaced."
+]
+],
+"long": [
+[
+[
+"Describe an experiment to find the density of an irregular solid such as a stone.",
+"Find the mass of the stone with a balance; pour water into a measuring cylinder and note the volume V<sub>1</sub>; tie the stone with a thread and lower it gently into the water; note the new level V<sub>2</sub>; volume of stone = V<sub>2</sub> − V<sub>1</sub>; density = mass ÷ volume."
+],
+[
+"A stone of mass 60 g raises the water level in a cylinder from 50 cm<sup>3</sup> to 70 cm<sup>3</sup>. Find its density.",
+"Volume = 20 cm<sup>3</sup>; density = 60 ÷ 20 = 3 g cm<sup>−3</sup>."
+]
+],
+[
+[
+"State Archimedes' principle and describe an experiment to verify it.",
+"Upthrust equals the weight of fluid displaced; weigh a body in air with a spring balance (W<sub>1</sub>); lower it fully into a eureka (overflow) can filled with water and weigh again (W<sub>2</sub>); collect and weigh the displaced water; loss of weight W<sub>1</sub> − W<sub>2</sub> (upthrust) equals the weight of the water collected."
+],
+[
+"A body weighs 10 N in air and 6 N when fully immersed in water. Find the upthrust and the weight of water displaced.",
+"Upthrust = 10 − 6 = 4 N; weight of water displaced = 4 N."
+]
+],
+[
+[
+"Use the kinetic molecular model to explain the properties of solids, liquids and gases.",
+"Solids: particles closely packed in fixed positions, vibrate only, strong forces, so fixed shape and volume; liquids: particles close but can slide past each other, weaker forces, so fixed volume but take the shape of the container; gases: particles far apart, move freely and randomly at high speed, very weak forces, so no fixed shape or volume and easily compressed."
+],
+[
+"Why are gases easily compressed but liquids are not?",
+"Gas particles have large spaces between them that can be reduced; liquid particles are already very close together."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Thermal Properties of Matter",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+9
+]
+],
+"topics": [
+"Heat and temperature",
+"Thermometers and temperature scales (Celsius, Fahrenheit, Kelvin)",
+"Specific heat capacity",
+"Latent heat of fusion and vaporisation",
+"Evaporation",
+"Thermal expansion of solids, liquids and gases"
+],
+"mcq": [
+{
+"stem": "Temperature is a measure of the:",
+"opts": [
+"average kinetic energy of molecules",
+"total energy of a body",
+"mass of a body",
+"potential energy of molecules"
+],
+"ans": "A"
+},
+{
+"stem": "The SI unit of temperature is the:",
+"opts": [
+"degree Celsius",
+"kelvin",
+"joule",
+"degree Fahrenheit"
+],
+"ans": "B"
+},
+{
+"stem": "0 °C is equal to:",
+"opts": [
+"0 K",
+"100 K",
+"273 K",
+"−273 K"
+],
+"ans": "C"
+},
+{
+"stem": "The boiling point of water on the Fahrenheit scale is:",
+"opts": [
+"100 °F",
+"32 °F",
+"273 °F",
+"212 °F"
+],
+"ans": "D"
+},
+{
+"stem": "The specific heat capacity of water is about:",
+"opts": [
+"4200 J kg<sup>−1</sup> K<sup>−1</sup>",
+"420 J kg<sup>−1</sup> K<sup>−1</sup>",
+"900 J kg<sup>−1</sup> K<sup>−1</sup>",
+"336 J kg<sup>−1</sup> K<sup>−1</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "Mercury is used in thermometers because it:",
+"opts": [
+"is cheap",
+"expands uniformly and is a good conductor of heat",
+"is colourless",
+"freezes at 0 °C"
+],
+"ans": "B"
+},
+{
+"stem": "Heat absorbed by ice while melting without any rise in temperature is:",
+"opts": [
+"specific heat",
+"heat capacity",
+"latent heat of fusion",
+"latent heat of vaporisation"
+],
+"ans": "C"
+},
+{
+"stem": "Gaps are left between railway rails to allow for:",
+"opts": [
+"rain water",
+"contraction in winter only",
+"noise reduction",
+"thermal expansion"
+],
+"ans": "D"
+},
+{
+"stem": "The SI unit of heat is the:",
+"opts": [
+"joule",
+"kelvin",
+"calorie",
+"watt"
+],
+"ans": "A"
+},
+{
+"stem": "Normal human body temperature (37 °C) on the Kelvin scale is:",
+"opts": [
+"37 K",
+"310 K",
+"236 K",
+"98.6 K"
+],
+"ans": "B"
+},
+{
+"stem": "The heat needed to change the temperature of a body is given by:",
+"opts": [
+"<i>Q</i> = <i>mL</i>",
+"<i>Q</i> = <i>mgh</i>",
+"<i>Q</i> = <i>mc</i>Δ<i>T</i>",
+"<i>Q</i> = <i>Pt</i>"
+],
+"ans": "C"
+},
+{
+"stem": "Evaporation causes:",
+"opts": [
+"heating",
+"melting",
+"no change",
+"cooling"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between heat and temperature.",
+"Heat: energy transferred from a hotter to a colder body because of a temperature difference, measured in joules; temperature: degree of hotness or coldness, measure of average KE of molecules, measured in kelvin or °C."
+],
+[
+"Convert 40 °C into the Fahrenheit and Kelvin scales.",
+"°F = 9/5 × 40 + 32 = 104 °F; K = 40 + 273 = 313 K."
+],
+[
+"Define specific heat capacity. Why is water used in car radiators?",
+"Heat needed to raise the temperature of 1 kg of a substance by 1 K; water has a very high specific heat capacity, so it absorbs a lot of heat from the engine with only a small rise in temperature."
+],
+[
+"Find the heat needed to raise the temperature of 2 kg of water from 20 °C to 70 °C (<i>c</i> = 4200 J kg<sup>−1</sup> K<sup>−1</sup>).",
+"<i>Q</i> = <i>mc</i>Δ<i>T</i> = 2 × 4200 × 50 = 420 000 J."
+],
+[
+"Define latent heat of fusion and latent heat of vaporisation.",
+"Fusion: heat needed to change 1 kg of a solid into liquid at its melting point without change of temperature; vaporisation: heat needed to change 1 kg of a liquid into gas at its boiling point without change of temperature."
+],
+[
+"What is a bimetallic strip? Give one use.",
+"Two strips of different metals (e.g. brass and iron) joined together; when heated it bends because the metals expand by different amounts; used in thermostats, fire alarms and electric irons."
+]
+],
+"long": [
+[
+[
+"Describe a liquid-in-glass thermometer and explain how its lower and upper fixed points are marked.",
+"Thin glass capillary tube with a bulb of mercury (or alcohol) at one end and a vacuum above the liquid; the liquid expands up the tube when heated; lower fixed point: bulb placed in melting ice, the level is marked 0 °C; upper fixed point: placed in steam above boiling water at normal pressure, marked 100 °C; the gap is divided into 100 equal parts."
+],
+[
+"At what temperature do the Celsius and Fahrenheit scales give the same reading?",
+"<i>F</i> = 9/5 <i>C</i> + 32; put <i>F</i> = <i>C</i>: <i>C</i> = 9/5 <i>C</i> + 32 → −4/5 <i>C</i> = 32 → <i>C</i> = −40; so −40 °C = −40 °F."
+]
+],
+[
+[
+"Find the heat needed to raise the temperature of 0.5 kg of aluminium from 20 °C to 80 °C (<i>c</i> = 900 J kg<sup>−1</sup> K<sup>−1</sup>).",
+"<i>Q</i> = <i>mc</i>Δ<i>T</i> = 0.5 × 900 × 60; = 27 000 J."
+],
+[
+"Explain why coastal areas have a milder climate than inland areas.",
+"Water has a high specific heat capacity, so the sea heats up and cools down slowly; in the day it absorbs heat, keeping the land cooler, and at night it releases heat, keeping the land warmer; sea and land breezes also help."
+]
+],
+[
+[
+"Draw and explain the heating curve of ice at −10 °C until it becomes steam at 110 °C.",
+"Ice warms from −10 °C to 0 °C (temperature rises); at 0 °C it melts — flat section, latent heat of fusion absorbed, temperature constant; water warms from 0 °C to 100 °C; at 100 °C it boils — long flat section, latent heat of vaporisation; steam then warms above 100 °C; the vaporisation section is longer because L<sub>v</sub> is much larger than L<sub>f</sub>."
+],
+[
+"Find the heat needed to melt 2 kg of ice at 0 °C (L<sub>f</sub> = 3.36 × 10<sup>5</sup> J kg<sup>−1</sup>).",
+"<i>Q</i> = <i>mL</i> = 2 × 3.36 × 10<sup>5</sup> = 6.72 × 10<sup>5</sup> J."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Linear Equations and Inequalities",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+6
+]
+],
+"topics": [
+"Linear equations in one variable",
+"Equations involving fractions",
+"Radical equations and extraneous solutions",
+"Equations involving absolute value",
+"Linear inequalities and their properties",
+"Solving inequalities and showing solutions on a number line"
+],
+"mcq": [
+{
+"stem": "The solution of 3<i>x</i> − 7 = 8 is:",
+"opts": [
+"5",
+"3",
+"1",
+"15"
+],
+"ans": "A"
+},
+{
+"stem": "The solution of |<i>x</i>| = 4 is:",
+"opts": [
+"4 only",
+"±4",
+"−4 only",
+"0"
+],
+"ans": "B"
+},
+{
+"stem": "The solution of √(<i>x</i> + 1) = 3 is:",
+"opts": [
+"2",
+"4",
+"8",
+"10"
+],
+"ans": "C"
+},
+{
+"stem": "If <i>x</i>/2 + 1 = 4, then <i>x</i> is:",
+"opts": [
+"2",
+"3",
+"8",
+"6"
+],
+"ans": "D"
+},
+{
+"stem": "The solution of 2<i>x</i> > 6 is:",
+"opts": [
+"<i>x</i> > 3",
+"<i>x</i> < 3",
+"<i>x</i> > 12",
+"<i>x</i> < 12"
+],
+"ans": "A"
+},
+{
+"stem": "When both sides of an inequality are multiplied by a negative number, the inequality sign:",
+"opts": [
+"stays the same",
+"is reversed",
+"becomes =",
+"disappears"
+],
+"ans": "B"
+},
+{
+"stem": "The solution of −3<i>x</i> ≤ 9 is:",
+"opts": [
+"<i>x</i> ≤ −3",
+"<i>x</i> ≤ 3",
+"<i>x</i> ≥ −3",
+"<i>x</i> ≥ 3"
+],
+"ans": "C"
+},
+{
+"stem": "The solution of |<i>x</i> − 2| = 0 is:",
+"opts": [
+"0",
+"−2",
+"±2",
+"2"
+],
+"ans": "D"
+},
+{
+"stem": "The degree of a linear equation is:",
+"opts": [
+"1",
+"2",
+"0",
+"3"
+],
+"ans": "A"
+},
+{
+"stem": "The solution of <i>x</i> + 5 < 5 is:",
+"opts": [
+"<i>x</i> > 0",
+"<i>x</i> < 0",
+"<i>x</i> < 10",
+"<i>x</i> = 0"
+],
+"ans": "B"
+},
+{
+"stem": "A solution that does not satisfy the original equation is called:",
+"opts": [
+"a root",
+"a constant",
+"an extraneous solution",
+"an identity"
+],
+"ans": "C"
+},
+{
+"stem": "The solution of |2<i>x</i>| = 10 is:",
+"opts": [
+"5 only",
+"10",
+"−5 only",
+"±5"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Solve 5(<i>x</i> − 2) = 3<i>x</i> + 4.",
+"5<i>x</i> − 10 = 3<i>x</i> + 4; 2<i>x</i> = 14; <i>x</i> = 7."
+],
+[
+"Solve <i>x</i>/3 − <i>x</i>/4 = 2.",
+"Multiply by 12: 4<i>x</i> − 3<i>x</i> = 24; <i>x</i> = 24."
+],
+[
+"Solve √(2<i>x</i> + 3) = 5 and check the answer.",
+"2<i>x</i> + 3 = 25; <i>x</i> = 11; check: √25 = 5 ✓."
+],
+[
+"Solve |2<i>x</i> − 3| = 7.",
+"2<i>x</i> − 3 = 7 → <i>x</i> = 5; or 2<i>x</i> − 3 = −7 → <i>x</i> = −2."
+],
+[
+"Solve 3<i>x</i> − 4 ≤ 11 and write the solution set.",
+"3<i>x</i> ≤ 15; <i>x</i> ≤ 5; solution set {<i>x</i> | <i>x</i> ≤ 5}."
+],
+[
+"Solve −2 < 3<i>x</i> + 1 < 7.",
+"Subtract 1: −3 < 3<i>x</i> < 6; divide by 3: −1 < <i>x</i> < 2."
+]
+],
+"long": [
+[
+[
+"Solve √(<i>x</i> + 7) = <i>x</i> + 1 and check for extraneous solutions.",
+"Square both sides: <i>x</i> + 7 = <i>x</i><sup>2</sup> + 2<i>x</i> + 1; <i>x</i><sup>2</sup> + <i>x</i> − 6 = 0; (<i>x</i> + 3)(<i>x</i> − 2) = 0, <i>x</i> = 2 or −3; check <i>x</i> = 2: √9 = 3 ✓; <i>x</i> = −3: √4 = 2 but <i>x</i> + 1 = −2 ✗ (extraneous); solution set {2}."
+],
+[
+"What is an extraneous solution? Why can it appear?",
+"A value obtained while solving that does not satisfy the original equation; it can appear when both sides are squared, because squaring can turn a false equation into a true one."
+]
+],
+[
+[
+"Solve 4<i>x</i> − 3 > 2<i>x</i> + 5 and show the solution on a number line.",
+"2<i>x</i> > 8; <i>x</i> > 4; number line: open circle at 4 with an arrow to the right."
+],
+[
+"Solve (<i>x</i> + 1)/3 − (<i>x</i> − 1)/2 ≥ 0.",
+"Multiply by 6: 2(<i>x</i> + 1) − 3(<i>x</i> − 1) ≥ 0; 2<i>x</i> + 2 − 3<i>x</i> + 3 ≥ 0; −<i>x</i> + 5 ≥ 0; <i>x</i> ≤ 5."
+]
+],
+[
+[
+"The sum of three consecutive integers is 72. Find the integers.",
+"Let them be <i>x</i>, <i>x</i> + 1, <i>x</i> + 2; 3<i>x</i> + 3 = 72; <i>x</i> = 23; integers 23, 24, 25."
+],
+[
+"Solve |<i>x</i> + 2| − 3 = 4.",
+"|<i>x</i> + 2| = 7; <i>x</i> + 2 = 7 → <i>x</i> = 5; or <i>x</i> + 2 = −7 → <i>x</i> = −9."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Linear Graphs",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+7
+]
+],
+"topics": [
+"Cartesian plane: axes, origin, quadrants and ordered pairs",
+"Drawing the graph of a linear equation",
+"Graphs of lines parallel to the axes",
+"Conversion graphs (e.g. currency, temperature, distance)",
+"Graphical solution of two linear equations"
+],
+"mcq": [
+{
+"stem": "The point (0, 0) is called the:",
+"opts": [
+"origin",
+"abscissa",
+"ordinate",
+"quadrant"
+],
+"ans": "A"
+},
+{
+"stem": "The point (−3, 4) lies in quadrant:",
+"opts": [
+"I",
+"II",
+"III",
+"IV"
+],
+"ans": "B"
+},
+{
+"stem": "The <i>x</i>-coordinate of a point is also called its:",
+"opts": [
+"ordinate",
+"origin",
+"abscissa",
+"slope"
+],
+"ans": "C"
+},
+{
+"stem": "The graph of <i>y</i> = 3 is a line parallel to the:",
+"opts": [
+"<i>y</i>-axis",
+"line <i>y</i> = <i>x</i>",
+"origin",
+"<i>x</i>-axis"
+],
+"ans": "D"
+},
+{
+"stem": "The graph of <i>x</i> = 0 is the:",
+"opts": [
+"<i>y</i>-axis",
+"<i>x</i>-axis",
+"line <i>y</i> = <i>x</i>",
+"origin only"
+],
+"ans": "A"
+},
+{
+"stem": "The point (2, 0) lies on the:",
+"opts": [
+"<i>y</i>-axis",
+"<i>x</i>-axis",
+"first quadrant",
+"fourth quadrant"
+],
+"ans": "B"
+},
+{
+"stem": "Which point lies on the line <i>y</i> = 2<i>x</i> + 1?",
+"opts": [
+"(1, 2)",
+"(2, 3)",
+"(1, 3)",
+"(0, 2)"
+],
+"ans": "C"
+},
+{
+"stem": "In <i>y</i> = <i>m</i><i>x</i> + <i>c</i>, <i>m</i> is the:",
+"opts": [
+"<i>y</i>-intercept",
+"<i>x</i>-intercept",
+"origin",
+"slope (gradient)"
+],
+"ans": "D"
+},
+{
+"stem": "The graph of a linear equation in two variables is a:",
+"opts": [
+"straight line",
+"circle",
+"parabola",
+"curve"
+],
+"ans": "A"
+},
+{
+"stem": "The point (−2, −5) lies in quadrant:",
+"opts": [
+"II",
+"III",
+"IV",
+"I"
+],
+"ans": "B"
+},
+{
+"stem": "If <i>y</i> = 2<i>x</i>, then when <i>x</i> = 4, <i>y</i> is:",
+"opts": [
+"2",
+"6",
+"8",
+"16"
+],
+"ans": "C"
+},
+{
+"stem": "Using 1 inch = 2.54 cm, 10 inches on a conversion graph equals:",
+"opts": [
+"2.54 cm",
+"12.54 cm",
+"254 cm",
+"25.4 cm"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Name the quadrant in which each point lies: (3, −2), (−1, −4), (−5, 2), (4, 6).",
+"(3, −2): IV; (−1, −4): III; (−5, 2): II; (4, 6): I."
+],
+[
+"Complete the table for <i>y</i> = 2<i>x</i> − 1 when <i>x</i> = −1, 0, 1, 2.",
+"<i>y</i> = −3, −1, 1, 3; points (−1, −3), (0, −1), (1, 1), (2, 3)."
+],
+[
+"Does the point (2, 5) lie on the line 3<i>x</i> − <i>y</i> = 1? Show working.",
+"3(2) − 5 = 6 − 5 = 1 ✓, so yes, it lies on the line."
+],
+[
+"Find the points where the line <i>y</i> = 3<i>x</i> − 6 cuts the axes.",
+"<i>x</i>-axis (<i>y</i> = 0): <i>x</i> = 2, point (2, 0); <i>y</i>-axis (<i>x</i> = 0): <i>y</i> = −6, point (0, −6)."
+],
+[
+"What is a conversion graph? Give two examples.",
+"A straight-line graph used to change values from one unit to another; e.g. kilometres to miles, rupees to dollars, °C to °F, kilograms to pounds."
+],
+[
+"If 1 US dollar = Rs 280, write an equation linking dollars (<i>x</i>) and rupees (<i>y</i>) and find the rupee value of $5.",
+"<i>y</i> = 280<i>x</i>; when <i>x</i> = 5, <i>y</i> = 1400, so $5 = Rs 1400."
+]
+],
+"long": [
+[
+[
+"Draw the graph of <i>y</i> = 2<i>x</i> + 1 for values of <i>x</i> from −2 to 2.",
+"Table: <i>x</i> = −2, −1, 0, 1, 2 gives <i>y</i> = −3, −1, 1, 3, 5; plot (−2, −3), (−1, −1), (0, 1), (1, 3), (2, 5) on squared paper with a suitable scale; join them with a straight line and label it."
+],
+[
+"From the graph, find <i>y</i> when <i>x</i> = 1.5.",
+"<i>y</i> = 2(1.5) + 1 = 4 (read from the graph)."
+]
+],
+[
+[
+"Solve graphically: <i>x</i> + <i>y</i> = 5 and <i>x</i> − <i>y</i> = 1.",
+"For <i>x</i> + <i>y</i> = 5: points (0, 5), (5, 0), (2, 3); for <i>x</i> − <i>y</i> = 1: points (0, −1), (1, 0), (3, 2); draw both lines on the same axes; they intersect at (3, 2); so <i>x</i> = 3, <i>y</i> = 2; check: 3 + 2 = 5 ✓, 3 − 2 = 1 ✓."
+]
+],
+[
+[
+"Draw a conversion graph from Celsius to Fahrenheit using F = 9/5 C + 32 for C = 0, 50 and 100.",
+"C = 0 → F = 32; C = 50 → F = 122; C = 100 → F = 212; plot C on the <i>x</i>-axis and F on the <i>y</i>-axis, join the points with a straight line."
+],
+[
+"Use your graph (or the formula) to convert 37 °C into °F.",
+"F = 9/5 × 37 + 32 = 98.6 °F."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Quadratic Equations",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+8
+]
+],
+"topics": [
+"Standard form of a quadratic equation",
+"Solution by factorization",
+"Solution by completing the square",
+"Derivation and use of the quadratic formula",
+"Equations reducible to quadratic form",
+"Word problems leading to quadratic equations"
+],
+"mcq": [
+{
+"stem": "The standard form of a quadratic equation is:",
+"opts": [
+"<i>a</i><i>x</i><sup>2</sup> + <i>b</i><i>x</i> + <i>c</i> = 0, <i>a</i> ≠ 0",
+"<i>a</i><i>x</i> + <i>b</i> = 0",
+"<i>a</i><i>x</i><sup>3</sup> + <i>b</i> = 0",
+"<i>a</i><i>x</i><sup>2</sup> = 0 only"
+],
+"ans": "A"
+},
+{
+"stem": "The roots of <i>x</i><sup>2</sup> − 9 = 0 are:",
+"opts": [
+"9, −9",
+"3, −3",
+"3, 3",
+"0, 9"
+],
+"ans": "B"
+},
+{
+"stem": "The roots of <i>x</i><sup>2</sup> − 5<i>x</i> = 0 are:",
+"opts": [
+"5, −5",
+"−5, 0",
+"0, 5",
+"1, 5"
+],
+"ans": "C"
+},
+{
+"stem": "The quadratic formula is:",
+"opts": [
+"<i>x</i> = −<i>b</i> ÷ 2<i>a</i>",
+"<i>x</i> = (<i>b</i> ± √(<i>b</i><sup>2</sup> + 4<i>ac</i>)) ÷ 2<i>a</i>",
+"<i>x</i> = (−<i>b</i> ± √(<i>b</i><sup>2</sup> − 4<i>ac</i>)) ÷ <i>a</i>",
+"<i>x</i> = (−<i>b</i> ± √(<i>b</i><sup>2</sup> − 4<i>ac</i>)) ÷ 2<i>a</i>"
+],
+"ans": "D"
+},
+{
+"stem": "The roots of <i>x</i><sup>2</sup> + 6<i>x</i> + 9 = 0 are:",
+"opts": [
+"−3, −3",
+"3, 3",
+"3, −3",
+"−9, 1"
+],
+"ans": "A"
+},
+{
+"stem": "A quadratic equation has at most:",
+"opts": [
+"one root",
+"two roots",
+"three roots",
+"no roots"
+],
+"ans": "B"
+},
+{
+"stem": "To complete the square for <i>x</i><sup>2</sup> + 8<i>x</i>, we add:",
+"opts": [
+"4",
+"8",
+"16",
+"64"
+],
+"ans": "C"
+},
+{
+"stem": "The roots of (<i>x</i> − 2)(<i>x</i> + 7) = 0 are:",
+"opts": [
+"−2, 7",
+"2, 7",
+"−2, −7",
+"2, −7"
+],
+"ans": "D"
+},
+{
+"stem": "The solutions of <i>x</i><sup>2</sup> = 4<i>x</i> are:",
+"opts": [
+"0, 4",
+"4 only",
+"2, −2",
+"0, −4"
+],
+"ans": "A"
+},
+{
+"stem": "The value of <i>b</i><sup>2</sup> − 4<i>ac</i> for <i>x</i><sup>2</sup> + 2<i>x</i> + 5 = 0 is:",
+"opts": [
+"24",
+"−16",
+"16",
+"−24"
+],
+"ans": "B"
+},
+{
+"stem": "An equation of the form <i>a</i><i>x</i><sup>2</sup> + <i>c</i> = 0 is called a:",
+"opts": [
+"linear equation",
+"cubic equation",
+"pure quadratic equation",
+"radical equation"
+],
+"ans": "C"
+},
+{
+"stem": "The roots of 2<i>x</i><sup>2</sup> − 8 = 0 are:",
+"opts": [
+"4, −4",
+"8, −8",
+"2, 2",
+"2, −2"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Solve <i>x</i><sup>2</sup> − 7<i>x</i> + 12 = 0 by factorization.",
+"(<i>x</i> − 3)(<i>x</i> − 4) = 0; <i>x</i> = 3 or 4."
+],
+[
+"Solve 2<i>x</i><sup>2</sup> + 5<i>x</i> − 3 = 0 by factorization.",
+"2<i>x</i><sup>2</sup> + 6<i>x</i> − <i>x</i> − 3 = 0; 2<i>x</i>(<i>x</i> + 3) − 1(<i>x</i> + 3) = 0; (2<i>x</i> − 1)(<i>x</i> + 3) = 0; <i>x</i> = ½ or −3."
+],
+[
+"Solve <i>x</i><sup>2</sup> + 4<i>x</i> − 1 = 0 by completing the square.",
+"<i>x</i><sup>2</sup> + 4<i>x</i> = 1; add 4: (<i>x</i> + 2)<sup>2</sup> = 5; <i>x</i> = −2 ± √5."
+],
+[
+"Solve 3<i>x</i><sup>2</sup> − 2<i>x</i> − 2 = 0 using the quadratic formula.",
+"<i>a</i> = 3, <i>b</i> = −2, <i>c</i> = −2; <i>x</i> = (2 ± √(4 + 24)) ÷ 6 = (2 ± 2√7) ÷ 6 = (1 ± √7) ÷ 3."
+],
+[
+"Solve (<i>x</i> + 1)<sup>2</sup> = 16.",
+"<i>x</i> + 1 = ±4; <i>x</i> = 3 or −5."
+],
+[
+"Find two numbers whose sum is 9 and product is 20.",
+"Let the numbers be <i>x</i> and 9 − <i>x</i>: <i>x</i>(9 − <i>x</i>) = 20; <i>x</i><sup>2</sup> − 9<i>x</i> + 20 = 0; (<i>x</i> − 4)(<i>x</i> − 5) = 0; the numbers are 4 and 5."
+]
+],
+"long": [
+[
+[
+"Derive the quadratic formula by completing the square for <i>a</i><i>x</i><sup>2</sup> + <i>b</i><i>x</i> + <i>c</i> = 0.",
+"Divide by <i>a</i>: <i>x</i><sup>2</sup> + (<i>b</i>/<i>a</i>)<i>x</i> = −<i>c</i>/<i>a</i>; add (<i>b</i>/2<i>a</i>)<sup>2</sup> to both sides: (<i>x</i> + <i>b</i>/2<i>a</i>)<sup>2</sup> = (<i>b</i><sup>2</sup> − 4<i>ac</i>) ÷ 4<i>a</i><sup>2</sup>; take square roots: <i>x</i> + <i>b</i>/2<i>a</i> = ±√(<i>b</i><sup>2</sup> − 4<i>ac</i>) ÷ 2<i>a</i>; so <i>x</i> = (−<i>b</i> ± √(<i>b</i><sup>2</sup> − 4<i>ac</i>)) ÷ 2<i>a</i>."
+],
+[
+"Use the formula to solve <i>x</i><sup>2</sup> − 2<i>x</i> − 4 = 0.",
+"<i>x</i> = (2 ± √(4 + 16)) ÷ 2 = (2 ± 2√5) ÷ 2 = 1 ± √5."
+]
+],
+[
+[
+"Solve <i>x</i>/(<i>x</i> − 1) + (<i>x</i> − 1)/<i>x</i> = 5/2.",
+"Let <i>t</i> = <i>x</i>/(<i>x</i> − 1): <i>t</i> + 1/<i>t</i> = 5/2; 2<i>t</i><sup>2</sup> − 5<i>t</i> + 2 = 0; (2<i>t</i> − 1)(<i>t</i> − 2) = 0, <i>t</i> = 2 or ½; <i>t</i> = 2: <i>x</i> = 2<i>x</i> − 2, <i>x</i> = 2; <i>t</i> = ½: 2<i>x</i> = <i>x</i> − 1, <i>x</i> = −1; solutions <i>x</i> = 2, −1."
+],
+[
+"Solve <i>x</i><sup>2</sup> − 11<i>x</i> + 30 = 0.",
+"(<i>x</i> − 5)(<i>x</i> − 6) = 0; <i>x</i> = 5 or 6."
+]
+],
+[
+[
+"The length of a rectangle is 3 m more than its breadth and its area is 40 m<sup>2</sup>. Find its length and breadth.",
+"Let breadth = <i>b</i>, length = <i>b</i> + 3; <i>b</i>(<i>b</i> + 3) = 40; <i>b</i><sup>2</sup> + 3<i>b</i> − 40 = 0; (<i>b</i> + 8)(<i>b</i> − 5) = 0; <i>b</i> = 5 (length cannot be negative); breadth 5 m, length 8 m."
+],
+[
+"Solve 4<i>x</i><sup>2</sup> − 25 = 0.",
+"<i>x</i><sup>2</sup> = 25/4; <i>x</i> = ±5/2."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Congruent Triangles",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+9
+]
+],
+"topics": [
+"Congruence of triangles and correspondence",
+"S.A.S. postulate",
+"A.S.A. and S.A.A. theorems",
+"S.S.S. theorem",
+"H.S. (R.H.S.) theorem for right-angled triangles",
+"Properties of isosceles triangles"
+],
+"mcq": [
+{
+"stem": "The symbol for 'is congruent to' is:",
+"opts": [
+"≅",
+"≈",
+"~",
+"≡ only for numbers"
+],
+"ans": "A"
+},
+{
+"stem": "S.A.S. means two sides and the:",
+"opts": [
+"opposite angle",
+"included angle",
+"hypotenuse",
+"exterior angle"
+],
+"ans": "B"
+},
+{
+"stem": "By S.S.S., two triangles are congruent if:",
+"opts": [
+"two angles are equal",
+"one side is equal",
+"all three sides are equal",
+"all three angles are equal"
+],
+"ans": "C"
+},
+{
+"stem": "The H.S. (R.H.S.) theorem applies only to:",
+"opts": [
+"equilateral triangles",
+"obtuse triangles",
+"isosceles triangles",
+"right-angled triangles"
+],
+"ans": "D"
+},
+{
+"stem": "Congruent triangles have:",
+"opts": [
+"equal corresponding sides and angles",
+"only equal angles",
+"only equal areas",
+"different shapes"
+],
+"ans": "A"
+},
+{
+"stem": "Two triangles with all three angles equal are:",
+"opts": [
+"always congruent",
+"similar but not necessarily congruent",
+"right-angled",
+"isosceles"
+],
+"ans": "B"
+},
+{
+"stem": "The base angles of an isosceles triangle are:",
+"opts": [
+"supplementary",
+"unequal",
+"equal",
+"right angles"
+],
+"ans": "C"
+},
+{
+"stem": "If ΔABC ≅ ΔPQR, the side corresponding to AB is:",
+"opts": [
+"QR",
+"PR",
+"RP",
+"PQ"
+],
+"ans": "D"
+},
+{
+"stem": "Each angle of an equilateral triangle measures:",
+"opts": [
+"60°",
+"90°",
+"45°",
+"30°"
+],
+"ans": "A"
+},
+{
+"stem": "If two angles of a triangle are 50° and 60°, the third angle is:",
+"opts": [
+"90°",
+"70°",
+"80°",
+"110°"
+],
+"ans": "B"
+},
+{
+"stem": "For A.S.A. congruence we need two angles and the:",
+"opts": [
+"hypotenuse",
+"opposite side",
+"included side",
+"area"
+],
+"ans": "C"
+},
+{
+"stem": "In the H.S. theorem, H stands for:",
+"opts": [
+"height",
+"half",
+"horizontal",
+"hypotenuse"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define congruent triangles and state the S.A.S. postulate.",
+"Triangles that have the same shape and size (all corresponding sides and angles equal); S.A.S.: if two sides and the included angle of one triangle are equal to the corresponding sides and included angle of another, the triangles are congruent."
+],
+[
+"State the A.S.A. and S.S.S. congruence conditions.",
+"A.S.A.: two angles and the included side of one triangle equal to those of another; S.S.S.: three sides of one triangle equal to the three corresponding sides of another."
+],
+[
+"If ΔABC ≅ ΔDEF with AB = 5 cm and ∠B = 50°, write the values of DE and ∠E.",
+"DE = 5 cm and ∠E = 50° (corresponding parts of congruent triangles are equal)."
+],
+[
+"In ΔABC, AB = AC and ∠A = 40°. Find ∠B and ∠C.",
+"∠B = ∠C (base angles of an isosceles triangle); ∠B + ∠C = 180° − 40° = 140°; so ∠B = ∠C = 70°."
+],
+[
+"Why is A.A.A. not a condition for congruence?",
+"Two triangles can have the same three angles but different sizes (one an enlargement of the other), so they are similar, not congruent."
+],
+[
+"State the H.S. theorem.",
+"If the hypotenuse and one side of a right-angled triangle are equal to the hypotenuse and corresponding side of another right-angled triangle, the triangles are congruent."
+]
+],
+"long": [
+[
+[
+"Prove that if two sides of a triangle are equal, the angles opposite to them are also equal.",
+"Given: ΔABC with AB = AC; to prove: ∠B = ∠C; construction: draw AD bisecting ∠A, meeting BC at D; proof: in ΔABD and ΔACD, AB = AC (given), ∠BAD = ∠CAD (construction), AD = AD (common); so ΔABD ≅ ΔACD (S.A.S.); hence ∠B = ∠C (corresponding angles of congruent triangles)."
+]
+],
+[
+[
+"Prove that the perpendicular from the vertex of an isosceles triangle to its base bisects the base.",
+"Given: ΔABC with AB = AC, AD ⊥ BC; to prove: BD = CD; in right triangles ΔADB and ΔADC: hypotenuse AB = AC (given), AD = AD (common); so ΔADB ≅ ΔADC (H.S.); hence BD = CD."
+],
+[
+"What is meant by 'corresponding parts of congruent triangles'?",
+"Sides and angles that match each other in the correspondence between two congruent triangles; they are always equal."
+]
+],
+[
+[
+"Prove that the medians bisecting the equal sides of an isosceles triangle are equal in length.",
+"Given: ΔABC with AB = AC; E is the midpoint of AB and D is the midpoint of AC; to prove: CE = BD; BE = ½AB = ½AC = CD; in ΔEBC and ΔDCB: BE = CD (proved), ∠EBC = ∠DCB (base angles of an isosceles triangle), BC = CB (common); so ΔEBC ≅ ΔDCB (S.A.S.); hence CE = BD."
+]
+]
+]
+},
+{
 "subject": "Computer Science",
 "title": "Fundamentals of Computer",
 "boards": [
