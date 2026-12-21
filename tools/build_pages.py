@@ -362,6 +362,8 @@ def build_guide(papers):
         f'<div class="step"><b>{n}</b><h3>{E(t)}</h3><p>{E(d)}</p></div>' for n, (t, d) in enumerate(steps, 1)) + '</div></div></section>'
     body += '<section><div class="wrap"><h2>Choose your board</h2><div class="boards">'
     for board, slug in BOARD_SLUG.items():
+        if "Class 10" in board:
+            continue
         body += f'<div class="panel board"><h3>{E(board)}</h3>'
         for sub in SUBJ:
             ps = sorted([p for p in papers if p["board"] == board and p["subject"] == sub],
@@ -374,7 +376,14 @@ def build_guide(papers):
                 body += f'<li><a href="../{p["file"]}" target="_blank" rel="noopener">{E(p["chapter"])}: {E(p["title"])}</a>{q}</li>'
             body += "</ul>"
         body += "</div>"
-    body += "</div></div></section>"
+    body += "</div>"
+    c10 = [sub for sub in SUBJ if any(p["board"] == "Sindh Boards Class 10 (BSEK)" and p["subject"] == sub for p in papers)]
+    if c10:
+        body += ('<div class="panel" style="margin-top:18px"><h3 style="margin-top:0">Class 10 (Matric Part 2) students</h3>'
+                 '<p>Sindh Board Class 10 chapter tests, MCQs with answers and online quizzes are being added chapter by chapter: '
+                 + ", ".join(f'<a href="sindh-boards-class-10-bsek-{sub.lower().replace(" ", "-")}-practice-papers.html"><b>{E(sub)}</b></a>' for sub in c10)
+                 + '. The same 6 steps on this page work for Class 10 too.</p></div>')
+    body += "</div></section>"
     plan = [("Week 1–2", "Finish any chapters you have not studied. Do the chapter test and quiz for each chapter as you go."),
             ("Week 3", "Revise the first half of the syllabus with notes and the Important Questions guess paper (Sindh) or chapter tests (FBISE and Punjab)."),
             ("Week 4", "Revise the second half of the syllabus in the same way. Redo every quiz until you score at least 80%."),
@@ -395,7 +404,8 @@ def build_guide(papers):
             ("Are these official board papers?", "No. They are practice papers written by Learn & Grow Academy in the pattern of each board's official model papers. Links to official model papers and syllabuses are given on the Exam Prep page."),
             ("What is the BSEK Class 9 paper pattern?", "For Biology, Chemistry and Physics: 60 marks in 3 hours, with 12 MCQs, any 8 of 13 short questions (3 marks each) and any 4 of 6 descriptive questions (6 marks each). Mathematics has 75 marks: 15 MCQs, any 6 of 10 short questions and any 3 of 5 long questions."),
             ("Do the papers have answers?", "Yes. Every chapter test, guess paper and model paper has an answer key or marking points at the end, and every MCQ section also has a self-marking online quiz."),
-            ("Which boards are covered?", "Class 9 papers are available for Sindh Boards (BSEK), FBISE (Federal Board) and Punjab Boards, along with Cambridge IGCSE and O Level practice papers.")]
+            ("Which boards and classes are covered?", "Class 9 (Matric Part 1) papers are available for Sindh Boards (BSEK), FBISE (Federal Board) and Punjab Boards. Sindh Board Class 10 (Matric Part 2) chapter tests are being added chapter by chapter. There are also Cambridge IGCSE and O Level practice papers."),
+            ("Is there anything for Class 10?", "Yes. Sindh Board Class 10 now has its own section with chapter tests, MCQs with answers, short questions with answers and online quizzes for Biology, Chemistry and Physics. More chapters and a full Class 10 model paper are coming.")]
     body += '<h2 style="margin-top:28px">Frequently asked questions</h2><div class="panel">' + "".join(f"<h3 style='font-size:16px;margin:12px 0 4px'>{E(q)}</h3><p style='margin:0 0 6px'>{E(a)}</p>" for q, a in faqs) + "</div>"
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
     body += '<p style="margin-top:18px">Studying Cambridge IGCSE or O Level instead? Go to the <a href="../index.html#exam-prep"><b>Exam Prep</b></a> section and choose your board.</p></div></section>'
