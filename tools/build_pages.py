@@ -101,6 +101,7 @@ def paper_card(p):
 
 MATRIC_LINKS = {"FBISE (Federal Board)": "https://www.fbise.edu.pk/curriculum_model_paper.php",
                 "Sindh Boards (BSEK)": "https://www.bsek.edu.pk/uploads/p1.pdf",
+                "Sindh Boards Class 10 (BSEK)": "https://bsek.edu.pk/uploads/p2.pdf",
                 "Punjab Boards (BISE)": "https://www.biserawalpindi.edu.pk/Content/Uploads/Documents/28da7550-89b4-4617-9f5a-6cbcad3ea670_Smart%20Syllabus%20(ALP)%20and%20Model%20Papers%20for%20Grade-9.pdf"}
 OFFICIAL = {"0610": "cambridge-igcse-biology-0610", "0620": "cambridge-igcse-chemistry-0620", "0625": "cambridge-igcse-physics-0625",
             "5090": "cambridge-o-level-biology-5090", "5070": "cambridge-o-level-chemistry-5070", "5054": "cambridge-o-level-physics-5054",
@@ -122,20 +123,27 @@ def write(path, title, desc, crumb, h1, intro, body, extra_ld=None):
     return path
 
 
-BOARD_SHORT = {"Sindh Boards (BSEK)": "Sindh Board", "FBISE (Federal Board)": "FBISE", "Punjab Boards (BISE)": "Punjab Board"}
+def GR(b):
+    """Grade wording for a board label: ('10th', 'Matric Part 2') or ('9th', 'Matric Part 1')."""
+    return ("10th", "Matric Part 2") if "Class 10" in b else ("9th", "Matric Part 1")
+
+
+BOARD_SHORT = {"Sindh Boards Class 10 (BSEK)": "Sindh Board", "Sindh Boards (BSEK)": "Sindh Board", "FBISE (Federal Board)": "FBISE", "Punjab Boards (BISE)": "Punjab Board"}
 
 
 def matric_title(b, s, items):
-    kinds = "Guess Paper, Model Papers, MCQs & Short Questions" if any(p["chapter"].startswith("Guess") for p in items) else "Model Papers, Chapter Wise MCQs & Short Questions"
-    return f"9th Class {s} {BOARD_SHORT[b]} 2027: {kinds} | Learn & Grow Academy"
+    kinds = ("Guess Paper, Model Papers, MCQs & Short Questions" if any(p["chapter"].startswith("Guess") for p in items)
+             else "Model Papers, Chapter Wise MCQs & Short Questions" if any(p["chapter"].startswith("Full") for p in items)
+             else "Chapter Wise Tests, MCQs & Short Questions")
+    return f"{GR(b)[0]} Class {s} {BOARD_SHORT[b]} 2027: {kinds} | Learn & Grow Academy"
 
 
 def matric_desc(b, s, items):
     n_ch = sum(p["chapter"].startswith("Chapter") for p in items)
     n_mp = sum(p["chapter"].startswith("Full") for p in items)
     guess = ", guess paper 2027 (important questions)" if any(p["chapter"].startswith("Guess") for p in items) else ""
-    return (f"Free 9th class {s} (Matric Part 1) for {BOARD_SHORT[b]} 2027: chapter wise MCQs and short questions with answers, {n_ch} chapter tests{guess} "
-            f"and {n_mp} full model paper{'s' if n_mp != 1 else ''}, plus MCQs online tests.")
+    return (f"Free {GR(b)[0]} class {s} ({GR(b)[1]}) for {BOARD_SHORT[b]} 2027: chapter wise MCQs and short questions with answers, {n_ch} chapter tests{guess} " +
+            (f"and {n_mp} full model paper{'s' if n_mp != 1 else ''}, plus MCQs online tests." if n_mp else "plus MCQs online tests."))
 
 
 def item_list(name, items):
@@ -165,20 +173,21 @@ def seo_quizzes(papers):
             continue
         path = os.path.join(ROOT, q)
         h = open(path, encoding="utf-8").read()
-        m = re.search(r"Free self-marking (\d+)-question", h) or re.search(r"Free 9th class .*? (\d+) MCQs", h)
+        m = re.search(r"Free self-marking (\d+)-question", h) or re.search(r"Free \d+th class .*? (\d+) MCQs", h)
         k = m.group(1) if m else "12"
         s, ch, t = p["subject"], p["chapter"], p["title"]
+        g, mpt = GR(p["board"])
         if ch.startswith("Chapter"):
             ch = ch if len(chaps[q]) == 1 else "Chapter Wise"
-            title = f"9th Class {s} {ch} MCQs Online Test – {t} ({b} 2027)"
-            desc = f"Free 9th class {s} {ch if ch != 'Chapter Wise' else 'chapter wise'} ({t}) MCQs online test with answers for {b}, Matric Part 1. {k} MCQs, instant score, plus a printable chapter test."
+            title = f"{g} Class {s} {ch} MCQs Online Test – {t} ({b} 2027)"
+            desc = f"Free {g} class {s} {ch if ch != 'Chapter Wise' else 'chapter wise'} ({t}) MCQs online test with answers for {b}, {mpt}. {k} MCQs, instant score, plus a printable chapter test."
         elif ch.startswith("Guess"):
-            title = f"9th Class {s} Important MCQs 2027 – {b} Guess Paper Online Test"
-            desc = f"Free 9th class {s} important MCQs 2027 for {b} (Matric Part 1): {k} MCQs from the guess paper, with answers and instant score."
+            title = f"{g} Class {s} Important MCQs 2027 – {b} Guess Paper Online Test"
+            desc = f"Free {g} class {s} important MCQs 2027 for {b} ({mpt}): {k} MCQs from the guess paper, with answers and instant score."
         else:
             sm = re.search(r"Set (\d+)", t)
-            title = f"9th Class {s} MCQs Online Test – {b} Model Paper 2027 Set {sm.group(1) if sm else 1}"
-            desc = f"Free 9th class {s} full syllabus MCQs online test for {b} 2027 (Matric Part 1): {k} MCQs from model paper set {sm.group(1) if sm else 1}, with answers and instant score."
+            title = f"{g} Class {s} MCQs Online Test – {b} Model Paper 2027 Set {sm.group(1) if sm else 1}"
+            desc = f"Free {g} class {s} full syllabus MCQs online test for {b} 2027 ({mpt}): {k} MCQs from model paper set {sm.group(1) if sm else 1}, with answers and instant score."
         title = E(title + " | Learn & Grow Academy"); desc = E(desc)
         h = re.sub(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", h, count=1, flags=re.S)
         h = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{desc}">', h, count=1)
@@ -207,7 +216,7 @@ def qa_boards(c):
 
 
 def qa_paths(c):
-    base = f"pages/9th-class-{slug(c['subject'])}-{slug(c['title'])}"
+    base = f"pages/{c.get('grade', 9)}th-class-{slug(c['subject'])}-{slug(c['title'])}"
     return base + "-mcqs-with-answers.html", base + "-short-questions-with-answers.html"
 
 
@@ -219,7 +228,7 @@ def qa_links(b, s):
     cs.sort(key=lambda c: next(n for x, n in c["boards"] if x == b))
     if not cs:
         return ""
-    out = f'<h2>9th Class {E(s)} Chapter Wise MCQs and Short Questions with Answers</h2><div class="links">'
+    out = f'<h2>{GR(b)[0]} Class {E(s)} Chapter Wise MCQs and Short Questions with Answers</h2><div class="links">'
     for c in cs:
         n = next(n for x, n in c["boards"] if x == b)
         mp, sp = qa_paths(c)
@@ -236,13 +245,14 @@ def build_qa(papers):
         lab, ch, where = qa_boards(c)
         mp, sp = qa_paths(c)
         s, t = c["subject"], c["title"]
+        g, mpt = (("10th", "Matric Part 2") if c.get("grade") == 10 else ("9th", "Matric Part 1"))
         rel = [p for p in papers if p["subject"] == s and any(p["board"] == b and p["chapter"] == f"Chapter {n}" for b, n in c["boards"])]
         links = "".join(f'<a class="btn alt" href="../{p["file"]}" target="_blank" rel="noopener">{E(BOARD_SHORT[p["board"]])} chapter test (PDF)</a>' for p in rel)
         quiz = next((p["quiz"] for p in rel if p.get("quiz")), None)
         if quiz:
             links = f'<a class="btn gold" href="../{quiz}">Take the online MCQ test</a>' + links
-        subj = "".join(f'<a href="{BOARD_SLUG[b]}-{slug(s)}-practice-papers.html">All {E(BOARD_SHORT[b])} 9th class {E(s)} papers</a>' for b in sorted({b for b, _ in c["boards"]}))
-        top = (QA_CSS + f'<section><div class="wrap"><div class="panel"><p><b>Board and chapter:</b> {E(where)} (9th class / Matric Part 1, 2027 exams).</p>'
+        subj = "".join(f'<a href="{BOARD_SLUG[b]}-{slug(s)}-practice-papers.html">All {E(BOARD_SHORT[b])} {g} class {E(s)} papers</a>' for b in sorted({b for b, _ in c["boards"]}))
+        top = (QA_CSS + f'<section><div class="wrap"><div class="panel"><p><b>Board and chapter:</b> {E(where)} ({g} class / {mpt}, 2027 exams).</p>'
                + (f'<p><b>Topics:</b> {E("; ".join(re.sub("<[^>]+>", "", x) for x in c["topics"]))}.</p>' if c["topics"] else "")
                + f'<div class="btns">{links}</div><div class="links chips">{subj}</div></div>')
         # MCQs page
@@ -252,11 +262,11 @@ def build_qa(papers):
             body += (f'<div class="qa"><span class="n">{k}.</span>{q["stem"]}<ol type="A">{opts}</ol>'
                      f'<details><summary>Show answer</summary><div class="ans">Correct answer: <b>({q["ans"]})</b> {q["opts"]["ABCD".index(q["ans"])]}</div></details></div>')
         body += (f'<div class="panel"><p>Next: <a href="{os.path.basename(sp)}"><b>{E(s)} {E(t)} short questions with answers</b></a>.</p></div></div></section>')
-        made.append((write(mp, f"9th Class {s} {ch + ' ' if ch else 'Chapter Wise '}MCQs with Answers – {t} ({lab} 2027) | Learn & Grow Academy",
-                           f"{len(c['mcq'])} 9th class {s} MCQs with answers for {t} ({where}), Matric Part 1, 2027. Free, with an online MCQ test and printable chapter test.",
-                           f"9th class {s}: {t} MCQs", f"9th Class {s} {ch + ' ' if ch else ''}MCQs with Answers: {t}",
-                           f"{len(c['mcq'])} multiple-choice questions with answers for {lab} 9th class {s}. Try each one first, then tap 'Show answer'.", body),
-                     f"9th class {s} {t} MCQs", "Chapter-wise MCQs and short questions"))
+        made.append((write(mp, f"{g} Class {s} {ch + ' ' if ch else 'Chapter Wise '}MCQs with Answers – {t} ({lab} 2027) | Learn & Grow Academy",
+                           f"{len(c['mcq'])} {g} class {s} MCQs with answers for {t} ({where}), {mpt}, 2027. Free, with an online MCQ test and printable chapter test.",
+                           f"{g} class {s}: {t} MCQs", f"{g} Class {s} {ch + ' ' if ch else ''}MCQs with Answers: {t}",
+                           f"{len(c['mcq'])} multiple-choice questions with answers for {lab} {g} class {s}. Try each one first, then tap 'Show answer'.", body),
+                     f"{g} class {s} {t} MCQs", "Chapter-wise MCQs and short questions"))
         # Short questions page
         body = top + f'<h2>{E(s)} {E(ch or "Chapter")} Short Questions with Answers: {E(t)}</h2>'
         for k, (q, a) in enumerate(c["short"], 1):
@@ -268,11 +278,11 @@ def build_qa(papers):
                 ans = "".join(f'<div class="part">{"(" + "abc"[j] + ") " if len(parts) > 1 else ""}{a}</div>' for j, (_, a) in enumerate(parts))
                 body += f'<div class="qa"><span class="n">{k}.</span>{inner}<details><summary>Show answer</summary><div class="ans">{ans}</div></details></div>'
         body += (f'<div class="panel"><p>Also try: <a href="{os.path.basename(mp)}"><b>{E(s)} {E(t)} MCQs with answers</b></a>.</p></div></div></section>')
-        made.append((write(sp, f"9th Class {s} {ch + ' ' if ch else 'Chapter Wise '}Short Questions with Answers – {t} ({lab} 2027) | Learn & Grow Academy",
-                           f"9th class {s} {t} short and long questions with answers ({where}), Matric Part 1, 2027: {len(c['short'])} short and {len(c['long'])} long questions. Free.",
-                           f"9th class {s}: {t} short questions", f"9th Class {s} {ch + ' ' if ch else ''}Short Questions with Answers: {t}",
-                           f"Important short and long questions with model answers for {lab} 9th class {s}. Write your answer first, then tap 'Show answer' to check.", body),
-                     f"9th class {s} {t} short questions", "Chapter-wise MCQs and short questions"))
+        made.append((write(sp, f"{g} Class {s} {ch + ' ' if ch else 'Chapter Wise '}Short Questions with Answers – {t} ({lab} 2027) | Learn & Grow Academy",
+                           f"{g} class {s} {t} short and long questions with answers ({where}), {mpt}, 2027: {len(c['short'])} short and {len(c['long'])} long questions. Free.",
+                           f"{g} class {s}: {t} short questions", f"{g} Class {s} {ch + ' ' if ch else ''}Short Questions with Answers: {t}",
+                           f"Important short and long questions with model answers for {lab} {g} class {s}. Write your answer first, then tap 'Show answer' to check.", body),
+                     f"{g} class {s} {t} short questions", "Chapter-wise MCQs and short questions"))
     return made
 
 
@@ -329,7 +339,7 @@ def build_landing(papers):
     return out
 
 
-BOARD_SLUG = {"FBISE (Federal Board)": "fbise-federal-board", "Punjab Boards (BISE)": "punjab-boards-bise", "Sindh Boards (BSEK)": "sindh-boards-bsek"}
+BOARD_SLUG = {"Sindh Boards Class 10 (BSEK)": "sindh-boards-class-10-bsek", "FBISE (Federal Board)": "fbise-federal-board", "Punjab Boards (BISE)": "punjab-boards-bise", "Sindh Boards (BSEK)": "sindh-boards-bsek"}
 
 
 def build_guide(papers):
@@ -453,7 +463,7 @@ def main():
                  f'<a class="btn alt" href="https://www.cambridgeinternational.org/programmes-and-qualifications/{OFFICIAL.get(code, "")}/past-papers/" target="_blank" rel="noopener">Official Cambridge past papers</a></div></div></div></section>')
         made.append((write(f"pages/{slug(b.replace('Cambridge ', ''))}-{slug(s)}-practice-papers.html",
                            (f"{short} {s} {code} Practice Papers with Mark Schemes | Learn & Grow Academy" if m else matric_title(b, s, items)), (intro if m else matric_desc(b, s, items)),
-                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"9th Class {s} – {BOARD_SHORT[b]} Papers, MCQs and Answers"),
+                           f"{b} {s}", (f"{b} {s} ({code}) Practice Papers" if m else f"{GR(b)[0]} Class {s} – {BOARD_SHORT[b]} Papers, MCQs and Answers"),
                            (intro if m else matric_desc(b, s, items) + f" Chapters: {chapters}."), body,
                            [item_list(f"{b} {s} practice papers", items)]), f"{short} {s} practice papers", "Exam preparation"))
 

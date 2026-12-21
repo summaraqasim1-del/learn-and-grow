@@ -16505,5 +16505,1795 @@
 ]
 ]
 ]
+},
+{
+"subject": "Biology",
+"title": "Gaseous Exchange",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+10
+]
+],
+"topics": [
+"Gaseous exchange in plants: stomata and lenticels",
+"Human respiratory system: nose to alveoli",
+"Mechanism of breathing: inspiration and expiration",
+"Exchange of gases in the alveoli",
+"Inhaled and exhaled air",
+"Respiratory disorders and effects of smoking"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Gaseous exchange in human lungs takes place in the:",
+"opts": [
+"alveoli",
+"trachea",
+"bronchi",
+"larynx"
+],
+"ans": "A"
+},
+{
+"stem": "The windpipe is also called the:",
+"opts": [
+"oesophagus",
+"trachea",
+"pharynx",
+"bronchus"
+],
+"ans": "B"
+},
+{
+"stem": "The muscle that separates the chest from the abdomen is the:",
+"opts": [
+"intercostal muscle",
+"biceps",
+"diaphragm",
+"cardiac muscle"
+],
+"ans": "C"
+},
+{
+"stem": "During inhalation, the diaphragm:",
+"opts": [
+"relaxes and becomes dome-shaped",
+"does not move",
+"moves upward",
+"contracts and flattens"
+],
+"ans": "D"
+},
+{
+"stem": "C-shaped rings of cartilage in the trachea:",
+"opts": [
+"keep it open",
+"make mucus",
+"exchange gases",
+"close it during swallowing"
+],
+"ans": "A"
+},
+{
+"stem": "Air enters the lungs when the volume of the chest:",
+"opts": [
+"decreases and pressure rises",
+"increases and pressure falls",
+"stays the same",
+"decreases and pressure falls"
+],
+"ans": "B"
+},
+{
+"stem": "In leaves, gases are exchanged mainly through the:",
+"opts": [
+"xylem",
+"cuticle",
+"stomata",
+"phloem"
+],
+"ans": "C"
+},
+{
+"stem": "Breakdown of the walls of the alveoli, often caused by smoking, is:",
+"opts": [
+"asthma",
+"pneumonia",
+"tuberculosis",
+"emphysema"
+],
+"ans": "D"
+},
+{
+"stem": "Oxygen is carried in the blood mainly as:",
+"opts": [
+"oxyhaemoglobin",
+"carbonic acid",
+"dissolved gas in plasma",
+"bicarbonate"
+],
+"ans": "A"
+},
+{
+"stem": "The voice box is the:",
+"opts": [
+"pharynx",
+"larynx",
+"trachea",
+"epiglottis"
+],
+"ans": "B"
+},
+{
+"stem": "Pneumonia is an infection of the:",
+"opts": [
+"kidneys",
+"stomach",
+"lungs",
+"liver"
+],
+"ans": "C"
+},
+{
+"stem": "Compared with inhaled air, exhaled air contains more:",
+"opts": [
+"oxygen",
+"nitrogen only",
+"dust",
+"carbon dioxide"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between breathing and cellular respiration.",
+"Breathing: physical process of taking air in and out of the lungs; cellular respiration: chemical breakdown of glucose inside cells to release energy (ATP)."
+],
+[
+"Give three ways in which the alveoli are adapted for gas exchange.",
+"Very large surface area (millions of alveoli); walls only one cell thick; surrounded by a dense network of capillaries; moist lining; good blood supply keeps a concentration gradient (any three)."
+],
+[
+"What is the role of mucus and cilia in the respiratory tract?",
+"Mucus traps dust and germs; cilia beat to sweep the mucus up to the throat, where it is swallowed or coughed out, keeping the lungs clean."
+],
+[
+"Compare the percentages of oxygen and carbon dioxide in inhaled and exhaled air.",
+"Inhaled: about 21% oxygen and 0.04% CO<sub>2</sub>; exhaled: about 16% oxygen and 4% CO<sub>2</sub>."
+],
+[
+"Give two harmful effects of smoking on the respiratory system.",
+"Tar damages cilia and causes lung cancer; smoke causes bronchitis and emphysema; carbon monoxide reduces the oxygen-carrying capacity of blood (any two)."
+],
+[
+"How does gaseous exchange in plants differ by day and by night?",
+"By day, photosynthesis uses CO<sub>2</sub> and releases more O<sub>2</sub> than respiration uses; at night only respiration occurs, so plants take in O<sub>2</sub> and release CO<sub>2</sub>."
+]
+],
+"long": [
+[
+[
+"Describe the mechanism of breathing in humans (inspiration and expiration).",
+"Inspiration: external intercostal muscles contract and pull the ribs up and out; the diaphragm contracts and flattens; chest volume increases, pressure falls, air rushes in; expiration: intercostal muscles relax, ribs move down and in; the diaphragm relaxes and becomes dome-shaped; chest volume decreases, pressure rises, air is pushed out."
+],
+[
+"Why does the breathing rate increase during exercise?",
+"Muscles respire faster and need more oxygen and produce more CO<sub>2</sub>; the brain detects the rise in CO<sub>2</sub> and makes us breathe faster and deeper."
+]
+],
+[
+[
+"Describe the structure of the human respiratory system from the nose to the alveoli.",
+"Nostrils and nasal cavity (hairs and mucus filter, warm and moisten air); pharynx; larynx (voice box) with epiglottis; trachea with C-shaped cartilage rings; two bronchi; bronchioles; alveoli surrounded by capillaries; lungs enclosed in pleural membranes in the chest cavity."
+],
+[
+"What is asthma?",
+"A condition in which the bronchioles become narrow and inflamed, often due to allergy (dust, pollen, smoke), causing wheezing and difficulty in breathing."
+]
+],
+[
+[
+"Describe how oxygen and carbon dioxide are exchanged between the alveoli and the blood.",
+"Oxygen concentration is higher in alveolar air than in the blood, so oxygen dissolves in the moist lining and diffuses through the thin walls into the capillaries, where it combines with haemoglobin; CO<sub>2</sub> is higher in the blood, so it diffuses into the alveoli and is breathed out; blood flow and breathing keep the concentration gradients."
+],
+[
+"What is emphysema and what usually causes it?",
+"A disease in which the walls of the alveoli break down, reducing the surface area for gas exchange; usually caused by long-term smoking or air pollution."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Homeostasis",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+11
+]
+],
+"topics": [
+"Meaning and importance of homeostasis",
+"Excretion in plants",
+"Human urinary system and the nephron",
+"Formation of urine: ultrafiltration and selective reabsorption",
+"Osmoregulation and ADH",
+"Thermoregulation by the skin; kidney disorders and dialysis"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Keeping the internal environment of the body constant is called:",
+"opts": [
+"homeostasis",
+"excretion",
+"respiration",
+"digestion"
+],
+"ans": "A"
+},
+{
+"stem": "The functional unit of the kidney is the:",
+"opts": [
+"neuron",
+"nephron",
+"alveolus",
+"villus"
+],
+"ans": "B"
+},
+{
+"stem": "Urine is stored in the:",
+"opts": [
+"kidney",
+"ureter",
+"urinary bladder",
+"urethra only"
+],
+"ans": "C"
+},
+{
+"stem": "Ultrafiltration of blood takes place in the:",
+"opts": [
+"loop of Henle",
+"collecting duct",
+"ureter",
+"glomerulus and Bowman's capsule"
+],
+"ans": "D"
+},
+{
+"stem": "The main nitrogenous waste of humans is:",
+"opts": [
+"urea",
+"ammonia",
+"uric acid only",
+"carbon dioxide"
+],
+"ans": "A"
+},
+{
+"stem": "Urea is made in the:",
+"opts": [
+"kidney",
+"liver",
+"bladder",
+"lungs"
+],
+"ans": "B"
+},
+{
+"stem": "The hormone that controls the reabsorption of water in the kidney is:",
+"opts": [
+"insulin",
+"adrenaline",
+"ADH",
+"thyroxine"
+],
+"ans": "C"
+},
+{
+"stem": "Kidney stones are formed by the deposit of:",
+"opts": [
+"sugar",
+"fat",
+"protein",
+"salts such as calcium oxalate"
+],
+"ans": "D"
+},
+{
+"stem": "Sweating helps to:",
+"opts": [
+"cool the body",
+"warm the body",
+"remove urea only",
+"store water"
+],
+"ans": "A"
+},
+{
+"stem": "The normal human body temperature is about:",
+"opts": [
+"35 °C",
+"37 °C",
+"40 °C",
+"30 °C"
+],
+"ans": "B"
+},
+{
+"stem": "Plants lose excess water mainly by:",
+"opts": [
+"excretion of urea",
+"photosynthesis",
+"transpiration",
+"respiration"
+],
+"ans": "C"
+},
+{
+"stem": "Dialysis is used when a person's:",
+"opts": [
+"liver fails",
+"heart fails",
+"lungs fail",
+"kidneys fail"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define homeostasis and give two examples.",
+"Maintenance of a constant internal environment in the body; e.g. control of body temperature, blood glucose level and water content (osmoregulation)."
+],
+[
+"What is osmoregulation?",
+"Control of the water and salt balance of the body, done mainly by the kidneys under the control of ADH."
+],
+[
+"Differentiate between ultrafiltration and selective reabsorption.",
+"Ultrafiltration: blood is filtered under high pressure from the glomerulus into Bowman's capsule (water, salts, glucose, urea pass); selective reabsorption: useful substances such as glucose, water and some salts are taken back into the blood from the tubule."
+],
+[
+"What is dialysis?",
+"An artificial method of removing urea and excess water and salts from the blood when the kidneys fail, by passing blood through a machine with a partially permeable membrane."
+],
+[
+"How does the skin help to cool the body on a hot day?",
+"Sweat glands release sweat, which evaporates and takes heat away; blood vessels near the skin widen (vasodilation) so more heat is lost by radiation."
+],
+[
+"How do plants get rid of their waste products?",
+"Oxygen and CO<sub>2</sub> diffuse out through stomata; excess water is lost by transpiration; some wastes are stored in old leaves, bark or as resins and gums, which are shed."
+]
+],
+"long": [
+[
+[
+"Describe the structure of a nephron and explain how urine is formed.",
+"Nephron: Bowman's capsule with glomerulus, proximal convoluted tubule, loop of Henle, distal tubule, collecting duct; ultrafiltration in the glomerulus forms filtrate; selective reabsorption of glucose, salts and water in the tubules; secretion of some substances into the tubule; the remaining liquid (water, urea, salts) is urine."
+],
+[
+"Name two disorders of the kidneys.",
+"Kidney stones, kidney failure, urinary tract infection (any two)."
+]
+],
+[
+[
+"Describe the human urinary system.",
+"Two kidneys filter the blood; ureters carry urine from each kidney to the urinary bladder; the bladder stores urine; the urethra carries urine out of the body; renal arteries bring blood and renal veins take it away."
+],
+[
+"How and where is urea formed in the body?",
+"In the liver, excess amino acids are broken down (deamination); the amino group becomes ammonia, which is quickly converted into less toxic urea and carried in the blood to the kidneys."
+]
+],
+[
+[
+"Explain how the human body controls its temperature in hot and cold conditions.",
+"Hot: sweating, vasodilation of skin blood vessels, hairs lie flat; cold: shivering produces heat, vasoconstriction reduces heat loss, hairs stand up, less sweating; the hypothalamus in the brain detects changes and controls these responses."
+],
+[
+"Why is homeostasis important?",
+"Enzymes and cells work properly only within narrow ranges of temperature, pH and water content; big changes can damage cells or cause death."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Control and Coordination",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+12
+]
+],
+"topics": [
+"Nervous and hormonal coordination",
+"Neurons: structure and types",
+"Central and peripheral nervous system; parts of the brain",
+"Reflex action and reflex arc",
+"Receptors: structure of the eye",
+"Endocrine glands and hormones; coordination in plants"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The basic unit of the nervous system is the:",
+"opts": [
+"neuron",
+"nephron",
+"alveolus",
+"synapse"
+],
+"ans": "A"
+},
+{
+"stem": "The part of the brain that controls balance and posture is the:",
+"opts": [
+"cerebrum",
+"cerebellum",
+"medulla",
+"hypothalamus"
+],
+"ans": "B"
+},
+{
+"stem": "Simple reflex actions such as pulling the hand from a hot object are controlled by the:",
+"opts": [
+"cerebrum",
+"eye",
+"spinal cord",
+"heart"
+],
+"ans": "C"
+},
+{
+"stem": "The small gap between two neurons is a:",
+"opts": [
+"dendrite",
+"node",
+"receptor",
+"synapse"
+],
+"ans": "D"
+},
+{
+"stem": "Insulin is produced by the:",
+"opts": [
+"pancreas",
+"liver",
+"thyroid",
+"kidney"
+],
+"ans": "A"
+},
+{
+"stem": "The 'master gland' is the:",
+"opts": [
+"thyroid",
+"pituitary gland",
+"adrenal gland",
+"pancreas"
+],
+"ans": "B"
+},
+{
+"stem": "Lack of insulin causes:",
+"opts": [
+"goitre",
+"dwarfism",
+"diabetes",
+"anaemia"
+],
+"ans": "C"
+},
+{
+"stem": "The light-sensitive layer of the eye is the:",
+"opts": [
+"cornea",
+"lens",
+"iris",
+"retina"
+],
+"ans": "D"
+},
+{
+"stem": "Thyroxine is produced by the:",
+"opts": [
+"thyroid gland",
+"pituitary gland",
+"pancreas",
+"adrenal gland"
+],
+"ans": "A"
+},
+{
+"stem": "Neurons that carry impulses from receptors to the CNS are:",
+"opts": [
+"motor neurons",
+"sensory neurons",
+"relay neurons",
+"effectors"
+],
+"ans": "B"
+},
+{
+"stem": "The plant hormone that makes shoots bend towards light is:",
+"opts": [
+"insulin",
+"adrenaline",
+"auxin",
+"ADH"
+],
+"ans": "C"
+},
+{
+"stem": "The myelin sheath around an axon:",
+"opts": [
+"makes hormones",
+"stores glucose",
+"stops impulses",
+"speeds up the nerve impulse"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three differences between nervous and hormonal coordination.",
+"Nervous: electrical impulses, travel along neurons, very fast, short-lived, precise target; hormonal: chemical hormones, carried in blood, slower, longer-lasting, can affect many organs."
+],
+[
+"Name the parts of a reflex arc in order.",
+"Receptor → sensory neuron → relay neuron (in spinal cord) → motor neuron → effector (muscle or gland)."
+],
+[
+"Give three functions of the cerebrum.",
+"Thinking, memory and intelligence; voluntary movements; interpreting sensations such as sight, hearing, touch; speech (any three)."
+],
+[
+"Define receptor and effector, with one example of each.",
+"Receptor: detects a stimulus (eye, skin); effector: carries out the response (muscle, gland)."
+],
+[
+"Differentiate between endocrine and exocrine glands.",
+"Endocrine: ductless, release hormones directly into blood (thyroid, pituitary); exocrine: have ducts that carry secretions to a surface or cavity (salivary, sweat glands)."
+],
+[
+"What is phototropism? How is it useful to a plant?",
+"Growth of a plant part in response to light, e.g. shoots bending towards light; it helps the leaves get more light for photosynthesis."
+]
+],
+"long": [
+[
+[
+"Describe the structure of a neuron with a labelled diagram.",
+"Cell body (cyton) with nucleus and cytoplasm; dendrites: short branches that receive impulses; axon: long fibre that carries impulses away from the cell body; myelin sheath with nodes of Ranvier around the axon; axon terminals (nerve endings) pass impulses on at synapses."
+],
+[
+"Name the three types of neurons according to function.",
+"Sensory neurons, motor neurons and relay (inter/associative) neurons."
+]
+],
+[
+[
+"What is a reflex action? Explain the reflex arc using the example of withdrawing the hand from a hot object.",
+"A rapid, automatic response to a stimulus without conscious thought; heat receptors in the skin detect the stimulus; sensory neuron carries the impulse to the spinal cord; relay neuron passes it to a motor neuron; motor neuron carries it to the arm muscle (effector), which contracts and pulls the hand away."
+],
+[
+"Why are reflex actions important?",
+"They are very fast and protect the body from harm, e.g. blinking, coughing, pulling away from pain."
+]
+],
+[
+[
+"Describe the structure of the human eye and give the function of its main parts.",
+"Sclera (tough white outer layer, protection); cornea (transparent front, refracts light); iris (controls pupil size); pupil (lets light in); lens (focuses light, held by ciliary muscles and suspensory ligaments); retina (contains rods and cones, light-sensitive); optic nerve (carries impulses to the brain); blind spot; aqueous and vitreous humours."
+],
+[
+"What is myopia and how is it corrected?",
+"Short-sightedness: near objects are seen clearly but distant objects are blurred because the image forms in front of the retina; corrected with a concave (diverging) lens."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Chemical Equilibrium",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+9
+]
+],
+"topics": [
+"Reversible and irreversible reactions",
+"Dynamic equilibrium and its characteristics",
+"Law of mass action and the equilibrium constant (K<sub>c</sub>)",
+"Le Chatelier's principle: effect of concentration, temperature and pressure",
+"Industrial example: the Haber process"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The symbol used for a reversible reaction is:",
+"opts": [
+"→",
+"⇌",
+"=",
+"↑"
+],
+"ans": "B"
+},
+{
+"stem": "Chemical equilibrium is called dynamic because:",
+"opts": [
+"all reactions stop",
+"only products form",
+"the mixture is heated",
+"both reactions continue at equal rates"
+],
+"ans": "D"
+},
+{
+"stem": "Equilibrium can be reached only in a:",
+"opts": [
+"open container",
+"closed system",
+"vacuum",
+"test tube without a lid"
+],
+"ans": "B"
+},
+{
+"stem": "Increasing the concentration of a reactant shifts the equilibrium:",
+"opts": [
+"backward",
+"nowhere",
+"to the reactant side",
+"forward (towards products)"
+],
+"ans": "D"
+},
+{
+"stem": "For N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, increasing the pressure favours the formation of:",
+"opts": [
+"N<sub>2</sub>",
+"NH<sub>3</sub>",
+"H<sub>2</sub>",
+"neither"
+],
+"ans": "B"
+},
+{
+"stem": "Heating blue hydrated copper(II) sulphate gives:",
+"opts": [
+"a blue solution",
+"a black solid",
+"a green solid",
+"white anhydrous copper(II) sulphate"
+],
+"ans": "D"
+},
+{
+"stem": "At equilibrium, the concentrations of reactants and products:",
+"opts": [
+"become zero",
+"remain constant",
+"keep increasing",
+"are always equal"
+],
+"ans": "B"
+},
+{
+"stem": "A very large value of K<sub>c</sub> means the equilibrium mixture contains:",
+"opts": [
+"mostly reactants",
+"no products",
+"equal amounts",
+"mostly products"
+],
+"ans": "D"
+},
+{
+"stem": "The catalyst used in the Haber process is:",
+"opts": [
+"platinum",
+"iron",
+"nickel",
+"vanadium(V) oxide"
+],
+"ans": "B"
+},
+{
+"stem": "In a state of dynamic equilibrium:",
+"opts": [
+"all reactions stop",
+"only the forward reaction occurs",
+"only the reverse reaction occurs",
+"both reactions continue at equal rates"
+],
+"ans": "D"
+},
+{
+"stem": "Which is a reversible reaction?",
+"opts": [
+"burning wood",
+"NH<sub>4</sub>Cl ⇌ NH<sub>3</sub> + HCl on heating",
+"cooking an egg",
+"rusting of iron"
+],
+"ans": "B"
+},
+{
+"stem": "Changing the pressure has no effect on an equilibrium when:",
+"opts": [
+"a catalyst is used",
+"it is exothermic",
+"the reactants are solids",
+"the number of moles of gas is the same on both sides"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between reversible and irreversible reactions, with one example each.",
+"Reversible: products can change back into reactants, written with ⇌ (H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI; heating hydrated CuSO<sub>4</sub>); irreversible: goes to completion in one direction only, written with → (burning paper, cooking food)."
+],
+[
+"What is dynamic equilibrium?",
+"The state of a reversible reaction in a closed system where the forward and reverse reactions take place at the same rate, so the concentrations stay constant."
+],
+[
+"Give two characteristics of chemical equilibrium.",
+"Reached only in a closed system; rates of forward and reverse reactions are equal; concentrations stay constant; can be approached from either side; is dynamic (any two)."
+],
+[
+"State Le Chatelier's principle.",
+"If a change in conditions (concentration, temperature or pressure) is made to a system at equilibrium, the equilibrium shifts in the direction that opposes the change."
+],
+[
+"Write the K<sub>c</sub> expression for N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>.",
+"K<sub>c</sub> = [NH<sub>3</sub>]<sup>2</sup> ÷ ([N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup>)."
+],
+[
+"What is the effect of a catalyst on a system at equilibrium?",
+"It speeds up the forward and reverse reactions equally, so equilibrium is reached faster, but the position of equilibrium and K<sub>c</sub> do not change."
+]
+],
+"long": [
+[
+[
+"Explain dynamic equilibrium using the reaction H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI. Sketch a graph of the rates of the forward and reverse reactions against time.",
+"At first only H<sub>2</sub> and I<sub>2</sub> are present, so the forward rate is high and the reverse rate is zero; as HI forms, the forward rate falls (reactants used up) and the reverse rate rises; eventually both rates become equal — equilibrium; both reactions continue, so it is dynamic, and concentrations stay constant; graph: forward curve falling and reverse curve rising until they meet and run level together."
+],
+[
+"Give two characteristics of the equilibrium state.",
+"Rates equal; concentrations constant; closed system; can be reached from either direction (any two)."
+]
+],
+[
+[
+"Use Le Chatelier's principle to explain the effect of concentration, pressure and temperature on N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub> (ΔH = −92 kJ mol<sup>−1</sup>).",
+"Adding N<sub>2</sub> or H<sub>2</sub> (or removing NH<sub>3</sub>) shifts the equilibrium forward to make more NH<sub>3</sub>; increasing pressure shifts it forward because there are fewer gas moles on the right (2 instead of 4); increasing temperature shifts it backward because the forward reaction is exothermic, giving less NH<sub>3</sub>; lowering temperature favours NH<sub>3</sub> but slows the reaction."
+],
+[
+"Why is a temperature of about 450 °C used in the Haber process?",
+"It is a compromise: a lower temperature gives more ammonia but the reaction is too slow; 450 °C with an iron catalyst gives a reasonable yield at a fast enough rate."
+]
+],
+[
+[
+"Define the law of mass action and write the K<sub>c</sub> expression for 2SO<sub>2</sub> + O<sub>2</sub> ⇌ 2SO<sub>3</sub>.",
+"The rate of a reaction is proportional to the product of the active masses (molar concentrations) of the reactants, each raised to the power of its coefficient; K<sub>c</sub> = [SO<sub>3</sub>]<sup>2</sup> ÷ ([SO<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>])."
+],
+[
+"What does a very large or very small value of K<sub>c</sub> tell us?",
+"Large K<sub>c</sub>: the equilibrium mixture contains mostly products, the reaction goes nearly to completion; small K<sub>c</sub>: mostly reactants, very little product forms; K<sub>c</sub> changes only with temperature."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Acid, Base and Salt",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+10
+]
+],
+"topics": [
+"Arrhenius, Brønsted–Lowry and Lewis concepts",
+"Strong and weak acids and bases",
+"pH scale and indicators",
+"Neutralisation and salts",
+"Reactions of acids with metals, bases and carbonates",
+"Uses of acids, bases and salts"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "According to Arrhenius, a base gives in water:",
+"opts": [
+"H<sup>+</sup> ions",
+"OH<sup>−</sup> ions",
+"Cl<sup>−</sup> ions",
+"protons"
+],
+"ans": "B"
+},
+{
+"stem": "The pH of a neutral solution at 25 °C is:",
+"opts": [
+"0",
+"14",
+"1",
+"7"
+],
+"ans": "D"
+},
+{
+"stem": "Lemon juice has a pH of about:",
+"opts": [
+"7",
+"2–3",
+"9",
+"13"
+],
+"ans": "B"
+},
+{
+"stem": "Blue litmus in an acid turns:",
+"opts": [
+"green",
+"colourless",
+"blue",
+"red"
+],
+"ans": "D"
+},
+{
+"stem": "A Lewis acid is an:",
+"opts": [
+"electron pair donor",
+"electron pair acceptor",
+"OH<sup>−</sup> donor",
+"H<sup>+</sup> acceptor"
+],
+"ans": "B"
+},
+{
+"stem": "An acid reacts with a metal carbonate to give:",
+"opts": [
+"salt and hydrogen",
+"base and water",
+"salt only",
+"salt, water and carbon dioxide"
+],
+"ans": "D"
+},
+{
+"stem": "Bases that dissolve in water are called:",
+"opts": [
+"salts",
+"alkalis",
+"indicators",
+"oxides"
+],
+"ans": "B"
+},
+{
+"stem": "An acid reacts with a reactive metal such as zinc to give:",
+"opts": [
+"oxygen",
+"chlorine",
+"carbon dioxide",
+"hydrogen gas"
+],
+"ans": "D"
+},
+{
+"stem": "The conjugate base of HCl is:",
+"opts": [
+"H<sup>+</sup>",
+"Cl<sup>−</sup>",
+"OH<sup>−</sup>",
+"H<sub>2</sub>O"
+],
+"ans": "B"
+},
+{
+"stem": "Acid rain has a pH of:",
+"opts": [
+"exactly 7",
+"above 8",
+"14",
+"less than 5.6"
+],
+"ans": "D"
+},
+{
+"stem": "A weak acid ionises in water:",
+"opts": [
+"completely",
+"partially",
+"not at all",
+"only when heated"
+],
+"ans": "B"
+},
+{
+"stem": "Vinegar contains:",
+"opts": [
+"hydrochloric acid",
+"sulphuric acid",
+"citric acid",
+"acetic (ethanoic) acid"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define an acid and a base according to Arrhenius, with one example of each.",
+"Acid: gives H<sup>+</sup> ions in water (HCl); base: gives OH<sup>−</sup> ions in water (NaOH)."
+],
+[
+"Explain the Brønsted–Lowry concept using NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup>.",
+"Acid = proton donor, base = proton acceptor; H<sub>2</sub>O donates a proton (acid) and NH<sub>3</sub> accepts it (base); NH<sub>4</sub><sup>+</sup> is the conjugate acid and OH<sup>−</sup> the conjugate base."
+],
+[
+"Differentiate between strong and weak acids, with one example of each.",
+"Strong acid: ionises completely in water (HCl, H<sub>2</sub>SO<sub>4</sub>); weak acid: ionises only partially (acetic acid, carbonic acid)."
+],
+[
+"What is the pH scale?",
+"A scale from 0 to 14 showing how acidic or basic a solution is; pH < 7 acidic, 7 neutral, > 7 basic; pH = −log[H<sup>+</sup>]."
+],
+[
+"What is neutralisation? Write an equation.",
+"The reaction of an acid with a base to form a salt and water: HCl + NaOH → NaCl + H<sub>2</sub>O."
+],
+[
+"Give the colours of litmus and phenolphthalein in acidic and basic solutions.",
+"Litmus: red in acid, blue in base; phenolphthalein: colourless in acid, pink in base."
+]
+],
+"long": [
+[
+[
+"Explain the Arrhenius, Brønsted–Lowry and Lewis concepts of acids and bases, with an example of each.",
+"Arrhenius: acid gives H<sup>+</sup> in water (HCl), base gives OH<sup>−</sup> (NaOH); Brønsted–Lowry: acid is a proton donor, base a proton acceptor (HCl + NH<sub>3</sub> → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>); Lewis: acid accepts an electron pair (BF<sub>3</sub>, H<sup>+</sup>), base donates an electron pair (NH<sub>3</sub>); each concept is wider than the one before."
+],
+[
+"Identify the acid and the base in HCl + H<sub>2</sub>O → H<sub>3</sub>O<sup>+</sup> + Cl<sup>−</sup>.",
+"HCl is the acid (proton donor); H<sub>2</sub>O is the base (proton acceptor)."
+]
+],
+[
+[
+"Describe how you would prepare crystals of copper(II) sulphate from copper(II) oxide and dilute sulphuric acid.",
+"Warm dilute H<sub>2</sub>SO<sub>4</sub> and add CuO a little at a time, stirring, until some remains undissolved (excess); filter off the excess oxide; heat the blue filtrate to concentrate it; leave it to cool and crystallise; filter and dry the crystals; CuO + H<sub>2</sub>SO<sub>4</sub> → CuSO<sub>4</sub> + H<sub>2</sub>O."
+],
+[
+"Give two uses of acids or bases in daily life.",
+"Hydrochloric acid in the stomach for digestion; sulphuric acid in car batteries; NaOH in soap making; Mg(OH)<sub>2</sub> as an antacid; lime to reduce soil acidity (any two)."
+]
+],
+[
+[
+"What is pH? Find the pH of 0.01 M HCl.",
+"pH = −log[H<sup>+</sup>]; HCl is a strong acid, so [H<sup>+</sup>] = 0.01 = 10<sup>−2</sup> M; pH = 2."
+],
+[
+"Classify salts as acidic, basic or neutral, giving an example of each.",
+"Neutral: from a strong acid and a strong base (NaCl); acidic: from a strong acid and a weak base (NH<sub>4</sub>Cl); basic: from a weak acid and a strong base (Na<sub>2</sub>CO<sub>3</sub>, CH<sub>3</sub>COONa)."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Organic Chemistry",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+11
+]
+],
+"topics": [
+"Organic compounds and why carbon forms so many",
+"Sources of organic compounds: coal, petroleum, natural gas, living things",
+"Classification of organic compounds",
+"Homologous series and functional groups",
+"Alkanes, alkenes and alkynes (saturated and unsaturated)",
+"Isomerism and uses of organic compounds"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Organic chemistry is the study of:",
+"opts": [
+"carbon compounds (except oxides, carbonates and a few others)",
+"metals",
+"salts",
+"noble gases"
+],
+"ans": "A"
+},
+{
+"stem": "The ability of carbon atoms to join together into long chains is called:",
+"opts": [
+"isomerism",
+"catenation",
+"polymerisation",
+"cracking"
+],
+"ans": "B"
+},
+{
+"stem": "The general formula of alkanes is:",
+"opts": [
+"C<sub>n</sub>H<sub>2n</sub>",
+"C<sub>n</sub>H<sub>2n−2</sub>",
+"C<sub>n</sub>H<sub>2n+2</sub>",
+"C<sub>n</sub>H<sub>n</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "The functional group of alcohols is:",
+"opts": [
+"−COOH",
+"−CHO",
+"C=C",
+"−OH"
+],
+"ans": "D"
+},
+{
+"stem": "A major source of organic compounds is:",
+"opts": [
+"petroleum",
+"limestone",
+"sea salt",
+"sand"
+],
+"ans": "A"
+},
+{
+"stem": "Compounds with the same molecular formula but different structures are:",
+"opts": [
+"isotopes",
+"isomers",
+"allotropes",
+"polymers"
+],
+"ans": "B"
+},
+{
+"stem": "Ethene (C<sub>2</sub>H<sub>4</sub>) is an:",
+"opts": [
+"alkane",
+"alkyne",
+"alkene",
+"alcohol"
+],
+"ans": "C"
+},
+{
+"stem": "The name of CH<sub>4</sub> is:",
+"opts": [
+"ethane",
+"propane",
+"butane",
+"methane"
+],
+"ans": "D"
+},
+{
+"stem": "The functional group of carboxylic acids is:",
+"opts": [
+"−COOH",
+"−OH",
+"−NH<sub>2</sub>",
+"−Cl"
+],
+"ans": "A"
+},
+{
+"stem": "Neighbouring members of a homologous series differ by:",
+"opts": [
+"CH<sub>3</sub>",
+"CH<sub>2</sub>",
+"C<sub>2</sub>H<sub>4</sub>",
+"H<sub>2</sub>"
+],
+"ans": "B"
+},
+{
+"stem": "Saturated hydrocarbons contain:",
+"opts": [
+"double bonds",
+"triple bonds",
+"only single bonds between carbon atoms",
+"oxygen"
+],
+"ans": "C"
+},
+{
+"stem": "Petroleum is separated into fractions by fractional distillation according to their:",
+"opts": [
+"colours",
+"densities only",
+"melting points",
+"boiling points"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Why does carbon form a very large number of compounds?",
+"Carbon is tetravalent (forms four bonds); it shows catenation, forming long chains, branches and rings; it can form single, double and triple bonds; it bonds with many other elements."
+],
+[
+"Give three characteristics of a homologous series.",
+"Same general formula; neighbouring members differ by CH<sub>2</sub>; same functional group and similar chemical properties; gradual change in physical properties such as boiling point."
+],
+[
+"What is a functional group? Give two examples.",
+"An atom or group of atoms that gives an organic compound its characteristic properties; −OH (alcohols), −COOH (carboxylic acids), C=C (alkenes), −CHO (aldehydes)."
+],
+[
+"Differentiate between saturated and unsaturated hydrocarbons, with one example each.",
+"Saturated: only C–C single bonds (ethane, C<sub>2</sub>H<sub>6</sub>); unsaturated: at least one C=C or C≡C bond (ethene C<sub>2</sub>H<sub>4</sub>, ethyne C<sub>2</sub>H<sub>2</sub>)."
+],
+[
+"What is isomerism? Give an example.",
+"Compounds with the same molecular formula but different structural formulae; C<sub>4</sub>H<sub>10</sub> exists as n-butane (straight chain) and isobutane (branched)."
+],
+[
+"Give three uses of organic compounds.",
+"Fuels (petrol, natural gas); plastics and synthetic fibres; medicines; food (carbohydrates, proteins, fats); dyes, soaps and detergents (any three)."
+]
+],
+"long": [
+[
+[
+"Describe the main sources of organic compounds.",
+"Coal: destructive distillation gives coke, coal tar, coal gas and ammoniacal liquor; petroleum: fractional distillation gives petrol, kerosene, diesel, lubricating oil etc.; natural gas: mainly methane, used as fuel; plants and animals: give carbohydrates, proteins, fats, oils, medicines; synthesis in laboratories and industry."
+],
+[
+"What is cracking?",
+"Breaking large hydrocarbon molecules into smaller, more useful ones (such as petrol and alkenes) by heat and a catalyst."
+]
+],
+[
+[
+"Write the names, molecular formulae and structural formulae of the first four alkanes.",
+"Methane CH<sub>4</sub>; ethane C<sub>2</sub>H<sub>6</sub> (CH<sub>3</sub>–CH<sub>3</sub>); propane C<sub>3</sub>H<sub>8</sub> (CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>3</sub>); butane C<sub>4</sub>H<sub>10</sub> (CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>); structures drawn with all C–H bonds."
+],
+[
+"Use the general formula to write the formula of the alkane with 6 carbon atoms.",
+"C<sub>n</sub>H<sub>2n+2</sub> with n = 6: C<sub>6</sub>H<sub>14</sub> (hexane)."
+]
+],
+[
+[
+"Explain functional groups, naming five with their classes of compounds.",
+"A functional group decides the chemical properties of a compound; −OH alcohols (ethanol); −CHO aldehydes (methanal); C=O ketones (propanone); −COOH carboxylic acids (ethanoic acid); −NH<sub>2</sub> amines; −X halides; C=C alkenes (any five)."
+],
+[
+"Classify organic compounds into open-chain and closed-chain compounds with an example each.",
+"Open-chain (acyclic/aliphatic): carbon atoms in straight or branched chains, e.g. butane; closed-chain (cyclic): carbon atoms in rings, e.g. benzene, cyclohexane."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "General Wave Properties",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+10
+]
+],
+"topics": [
+"Oscillations and simple harmonic motion (SHM)",
+"Mass–spring system and simple pendulum",
+"Damped oscillations",
+"Waves: transverse and longitudinal",
+"Wave terms and the wave equation v = fλ",
+"Ripple tank: reflection, refraction and diffraction"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "A wave transfers:",
+"opts": [
+"energy",
+"matter",
+"mass",
+"particles from place to place"
+],
+"ans": "A"
+},
+{
+"stem": "In a transverse wave, the particles of the medium vibrate:",
+"opts": [
+"along the direction of the wave",
+"at right angles to the direction of the wave",
+"in circles only",
+"not at all"
+],
+"ans": "B"
+},
+{
+"stem": "Sound waves in air are:",
+"opts": [
+"transverse",
+"electromagnetic",
+"longitudinal",
+"stationary"
+],
+"ans": "C"
+},
+{
+"stem": "The wave equation is:",
+"opts": [
+"v = f ÷ λ",
+"v = λ ÷ f",
+"f = vλ",
+"v = fλ"
+],
+"ans": "D"
+},
+{
+"stem": "The SI unit of frequency is the:",
+"opts": [
+"hertz",
+"second",
+"metre",
+"joule"
+],
+"ans": "A"
+},
+{
+"stem": "A wave has a frequency of 50 Hz. Its time period is:",
+"opts": [
+"50 s",
+"0.02 s",
+"0.5 s",
+"2 s"
+],
+"ans": "B"
+},
+{
+"stem": "The distance between two consecutive crests is the:",
+"opts": [
+"amplitude",
+"frequency",
+"wavelength",
+"period"
+],
+"ans": "C"
+},
+{
+"stem": "The maximum displacement from the mean position is the:",
+"opts": [
+"wavelength",
+"period",
+"frequency",
+"amplitude"
+],
+"ans": "D"
+},
+{
+"stem": "In SHM, the restoring force is:",
+"opts": [
+"proportional to displacement and directed towards the mean position",
+"constant",
+"always away from the mean position",
+"zero"
+],
+"ans": "A"
+},
+{
+"stem": "The time period of a simple pendulum depends on its:",
+"opts": [
+"mass",
+"length",
+"amplitude (for small swings)",
+"colour"
+],
+"ans": "B"
+},
+{
+"stem": "The spreading of waves around an obstacle or through a gap is:",
+"opts": [
+"reflection",
+"refraction",
+"diffraction",
+"interference only"
+],
+"ans": "C"
+},
+{
+"stem": "Mechanical waves need:",
+"opts": [
+"a vacuum",
+"light",
+"electric charge",
+"a medium"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between transverse and longitudinal waves, with one example each.",
+"Transverse: particles vibrate at right angles to the wave direction, crests and troughs (water waves, waves on a string); longitudinal: particles vibrate along the wave direction, compressions and rarefactions (sound waves)."
+],
+[
+"Define simple harmonic motion and give one example.",
+"Motion in which acceleration is proportional to displacement from the mean position and always directed towards it; e.g. a mass on a spring, a simple pendulum (small swings)."
+],
+[
+"A wave has a frequency of 200 Hz and a wavelength of 1.5 m. Find its speed.",
+"v = fλ = 200 × 1.5 = 300 m s<sup>−1</sup>."
+],
+[
+"Write the formula for the time period of a simple pendulum. What happens to T if the length is made four times?",
+"T = 2π√(l/g); T becomes twice as large because T ∝ √l."
+],
+[
+"What are damped oscillations?",
+"Oscillations whose amplitude gradually decreases with time because energy is lost to friction and air resistance."
+],
+[
+"What happens to water waves in a ripple tank when they pass from deep to shallow water?",
+"Their speed and wavelength decrease while the frequency stays the same, and they change direction (refraction)."
+]
+],
+"long": [
+[
+[
+"Show that the motion of a mass attached to a spring on a smooth surface is SHM.",
+"When the mass is pulled a distance x and released, the spring exerts a restoring force F = −kx (Hooke's law); by Newton's second law a = F/m = −(k/m)x; acceleration is proportional to displacement and directed towards the mean position, so the motion is SHM; T = 2π√(m/k)."
+],
+[
+"Define time period, frequency and amplitude.",
+"Time period: time for one complete oscillation; frequency: number of oscillations per second; amplitude: maximum displacement from the mean position."
+]
+],
+[
+[
+"Describe how a ripple tank is used to show reflection, refraction and diffraction of water waves.",
+"A shallow glass tray of water with a vibrator makes plane waves, and a lamp shows the wave pattern on a screen below; reflection: a metal barrier placed in the path reflects the waves (angle of incidence = angle of reflection); refraction: a glass plate makes a shallow region where waves slow down, wavelength shortens and direction changes; diffraction: waves spread out after passing through a gap between barriers."
+],
+[
+"When is diffraction greatest?",
+"When the size of the gap is about the same as the wavelength of the waves."
+]
+],
+[
+[
+"Find the length of a simple pendulum whose time period is 2 s (g = 9.8 m s<sup>−2</sup>).",
+"T = 2π√(l/g); l = gT<sup>2</sup> ÷ 4π<sup>2</sup> = 9.8 × 4 ÷ 39.5 ≈ 0.99 m."
+],
+[
+"Water waves of frequency 5 Hz have a wavelength of 0.4 m. Find their speed and the time to travel 10 m.",
+"v = fλ = 5 × 0.4 = 2 m s<sup>−1</sup>; t = 10 ÷ 2 = 5 s."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Sound",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+11
+]
+],
+"topics": [
+"Production and propagation of sound",
+"Speed of sound in different media",
+"Characteristics of sound: loudness, pitch and quality",
+"Reflection of sound and echo",
+"Audible range, infrasound and ultrasound",
+"Noise pollution and its control"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Sound is produced by:",
+"opts": [
+"vibrating bodies",
+"stationary objects",
+"light",
+"magnets"
+],
+"ans": "A"
+},
+{
+"stem": "Sound cannot travel through:",
+"opts": [
+"air",
+"a vacuum",
+"water",
+"steel"
+],
+"ans": "B"
+},
+{
+"stem": "The speed of sound in air at room temperature is about:",
+"opts": [
+"3 × 10<sup>8</sup> m s<sup>−1</sup>",
+"1500 m s<sup>−1</sup>",
+"340 m s<sup>−1</sup>",
+"34 m s<sup>−1</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "Sound travels fastest in:",
+"opts": [
+"vacuum",
+"gases",
+"liquids",
+"solids"
+],
+"ans": "D"
+},
+{
+"stem": "The pitch of a sound depends on its:",
+"opts": [
+"frequency",
+"amplitude",
+"speed",
+"wavelength only in solids"
+],
+"ans": "A"
+},
+{
+"stem": "The loudness of a sound depends on its:",
+"opts": [
+"frequency",
+"amplitude",
+"pitch",
+"quality"
+],
+"ans": "B"
+},
+{
+"stem": "A reflected sound heard after the original sound is an:",
+"opts": [
+"overtone",
+"beat",
+"echo",
+"ultrasound"
+],
+"ans": "C"
+},
+{
+"stem": "The audible range of human hearing is about:",
+"opts": [
+"2 Hz to 2000 Hz",
+"200 Hz to 200 kHz",
+"0 Hz to 20 Hz",
+"20 Hz to 20 000 Hz"
+],
+"ans": "D"
+},
+{
+"stem": "Ultrasound has frequencies:",
+"opts": [
+"above 20 000 Hz",
+"below 20 Hz",
+"between 20 Hz and 200 Hz",
+"equal to light"
+],
+"ans": "A"
+},
+{
+"stem": "Sound level is measured in:",
+"opts": [
+"hertz",
+"decibels",
+"watts only",
+"metres"
+],
+"ans": "B"
+},
+{
+"stem": "The quality (timbre) of a sound depends on its:",
+"opts": [
+"loudness",
+"speed",
+"waveform (overtones)",
+"distance"
+],
+"ans": "C"
+},
+{
+"stem": "For an echo to be heard (sound takes at least 0.1 s, v = 340 m s<sup>−1</sup>), the reflecting surface must be at least:",
+"opts": [
+"34 m away",
+"340 m away",
+"3.4 m away",
+"17 m away"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Why does sound need a medium to travel?",
+"Sound is a mechanical wave carried by vibrating particles passing energy to neighbouring particles; in a vacuum there are no particles."
+],
+[
+"Differentiate between pitch and loudness.",
+"Pitch: how high or low a sound is, depends on frequency; loudness: how strong a sound is, depends on amplitude (and distance)."
+],
+[
+"What are the conditions for hearing an echo?",
+"The reflecting surface must be large and hard, and at least 17 m away so that the reflected sound reaches the ear at least 0.1 s after the original."
+],
+[
+"Give three uses of ultrasound.",
+"Scanning a baby in the womb; SONAR to find sea depth and shoals of fish; detecting cracks in metals; cleaning delicate objects; breaking kidney stones (any three)."
+],
+[
+"What is noise pollution? Give two ways to reduce it.",
+"Unwanted loud sounds that harm health and comfort; plant trees, use silencers on vehicles, soundproof walls, ear protection, keep factories away from homes (any two)."
+],
+[
+"A boy hears an echo from a cliff 2 s after shouting. Find the distance of the cliff (v = 340 m s<sup>−1</sup>).",
+"Distance = vt ÷ 2 = 340 × 2 ÷ 2 = 340 m."
+]
+],
+"long": [
+[
+[
+"Describe an experiment to show that sound needs a medium to travel.",
+"Place an electric bell inside a bell jar connected to a vacuum pump; switch the bell on and hear it ringing; pump the air out slowly – the sound becomes fainter and almost stops though the hammer is still seen striking; let air back in and the sound returns; so sound cannot pass through a vacuum."
+],
+[
+"Why do astronauts on the Moon talk to each other by radio?",
+"There is no air on the Moon, so sound cannot travel; radio waves are electromagnetic and can travel through a vacuum."
+]
+],
+[
+[
+"Explain the three characteristics of sound: loudness, pitch and quality.",
+"Loudness: depends on amplitude, larger vibrations give louder sound, also on distance and area of the vibrating body; pitch: depends on frequency, high frequency gives shrill sound (woman's voice), low frequency gives grave sound; quality: lets us tell apart two sounds of the same pitch and loudness from different instruments, depends on the waveform and overtones."
+],
+[
+"What is the unit of sound intensity level and what is the threshold of hearing?",
+"The decibel (dB); 0 dB is the faintest sound a normal ear can hear (intensity 10<sup>−12</sup> W m<sup>−2</sup>)."
+]
+],
+[
+[
+"Explain how SONAR is used to find the depth of the sea. A pulse returns after 4 s; find the depth (speed of sound in water = 1500 m s<sup>−1</sup>).",
+"A transmitter on the ship sends an ultrasonic pulse to the sea bed; it reflects back and is picked up by a receiver; the time is measured; depth = vt ÷ 2 = 1500 × 4 ÷ 2 = 3000 m."
+],
+[
+"Give two medical uses of ultrasound.",
+"Ultrasound scanning of the foetus and internal organs; breaking kidney stones; physiotherapy (any two)."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Electromagnetic Spectrum",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+12
+]
+],
+"topics": [
+"Electromagnetic waves and their properties",
+"Speed of EM waves in vacuum",
+"Parts of the spectrum: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays",
+"Uses of each part",
+"Dangers and safety precautions",
+"Comparison of EM and mechanical waves"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "All electromagnetic waves travel in a vacuum at:",
+"opts": [
+"3 × 10<sup>8</sup> m s<sup>−1</sup>",
+"340 m s<sup>−1</sup>",
+"1500 m s<sup>−1</sup>",
+"3 × 10<sup>6</sup> m s<sup>−1</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "Electromagnetic waves are:",
+"opts": [
+"longitudinal",
+"transverse",
+"mechanical",
+"sound waves"
+],
+"ans": "B"
+},
+{
+"stem": "Which has the shortest wavelength?",
+"opts": [
+"radio waves",
+"visible light",
+"gamma rays",
+"infrared"
+],
+"ans": "C"
+},
+{
+"stem": "A TV remote control uses:",
+"opts": [
+"X-rays",
+"gamma rays",
+"ultraviolet",
+"infrared"
+],
+"ans": "D"
+},
+{
+"stem": "Radiation used to sterilise surgical instruments and that causes sunburn is:",
+"opts": [
+"ultraviolet",
+"radio waves",
+"microwaves",
+"infrared"
+],
+"ans": "A"
+},
+{
+"stem": "Mobile phones and microwave ovens use:",
+"opts": [
+"X-rays",
+"microwaves",
+"gamma rays",
+"ultraviolet"
+],
+"ans": "B"
+},
+{
+"stem": "The wavelength range of visible light is about:",
+"opts": [
+"1–10 m",
+"1–10 mm",
+"400–700 nm",
+"0.01–0.1 nm"
+],
+"ans": "C"
+},
+{
+"stem": "X-rays are used to:",
+"opts": [
+"cook food",
+"send TV signals",
+"warm rooms",
+"take images of bones"
+],
+"ans": "D"
+},
+{
+"stem": "The EM waves with the highest frequency are:",
+"opts": [
+"gamma rays",
+"radio waves",
+"infrared",
+"visible light"
+],
+"ans": "A"
+},
+{
+"stem": "The EM waves with the longest wavelength are:",
+"opts": [
+"gamma rays",
+"radio waves",
+"X-rays",
+"ultraviolet"
+],
+"ans": "B"
+},
+{
+"stem": "Infrared radiation is felt as:",
+"opts": [
+"sound",
+"light only",
+"heat",
+"electric shock"
+],
+"ans": "C"
+},
+{
+"stem": "The ozone layer protects us by absorbing:",
+"opts": [
+"radio waves",
+"infrared",
+"visible light",
+"ultraviolet radiation"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three properties of electromagnetic waves.",
+"Transverse; travel in a vacuum at 3 × 10<sup>8</sup> m s<sup>−1</sup>; carry energy; can be reflected, refracted and diffracted; obey v = fλ; not affected by electric or magnetic fields (any three)."
+],
+[
+"Write the parts of the EM spectrum in order of increasing frequency.",
+"Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays."
+],
+[
+"Give one use each of radio waves and microwaves.",
+"Radio waves: radio and TV broadcasting; microwaves: mobile phones, satellite communication, radar, microwave ovens."
+],
+[
+"Give one danger each of ultraviolet and X-rays.",
+"Ultraviolet: sunburn, skin cancer, eye damage; X-rays: damage cells and can cause cancer with too much exposure."
+],
+[
+"Find the frequency of a radio wave of wavelength 3 m.",
+"f = c ÷ λ = 3 × 10<sup>8</sup> ÷ 3 = 10<sup>8</sup> Hz = 100 MHz."
+],
+[
+"Give two differences between electromagnetic waves and sound waves.",
+"EM waves are transverse and can travel through a vacuum at 3 × 10<sup>8</sup> m s<sup>−1</sup>; sound waves are longitudinal, need a medium and travel much slower (about 340 m s<sup>−1</sup> in air)."
+]
+],
+"long": [
+[
+[
+"Describe the electromagnetic spectrum, giving one use of each part.",
+"Radio waves – broadcasting and communication; microwaves – mobile phones, radar, cooking; infrared – remote controls, thermal imaging, heaters; visible light – seeing, photography, optical fibres; ultraviolet – sterilising, detecting forged notes, vitamin D; X-rays – medical imaging, airport security; gamma rays – killing cancer cells, sterilising food and equipment."
+],
+[
+"Why are gamma rays dangerous?",
+"They have very high energy and penetrate deeply into the body, damaging cells and DNA, which can cause cancer."
+]
+],
+[
+[
+"Explain the uses of infrared, ultraviolet and X-rays in medicine and daily life.",
+"Infrared: physiotherapy (heat treatment), thermal cameras to detect fever or find people in the dark, remote controls; ultraviolet: sterilising water and instruments, treating some skin conditions, detecting forged currency; X-rays: imaging broken bones and teeth, CT scans, checking luggage at airports."
+],
+[
+"Give two safety precautions when using X-rays or ultraviolet.",
+"Limit exposure time; use lead aprons and screens for X-rays; wear sunscreen and UV-protective glasses (any two)."
+]
+],
+[
+[
+"Compare electromagnetic waves with mechanical waves (three points).",
+"EM waves need no medium, mechanical waves need a medium; EM waves are always transverse, mechanical waves can be transverse or longitudinal; EM waves travel at 3 × 10<sup>8</sup> m s<sup>−1</sup> in vacuum, mechanical waves are much slower."
+],
+[
+"Find the wavelength of (i) an FM radio wave of 100 MHz (ii) a microwave of 3 GHz.",
+"(i) λ = 3 × 10<sup>8</sup> ÷ 10<sup>8</sup> = 3 m; (ii) λ = 3 × 10<sup>8</sup> ÷ 3 × 10<sup>9</sup> = 0.1 m."
+]
+]
+]
 }
 ]
