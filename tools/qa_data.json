@@ -9985,5 +9985,793 @@
 ]
 ]
 ]
+},
+{
+"subject": "Computer Science",
+"title": "Data Communication and Computer Networks",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+4
+]
+],
+"topics": [
+"Data communication and its components",
+"Transmission modes: simplex, half-duplex, full-duplex",
+"Transmission media: guided and unguided",
+"Types of networks: PAN, LAN, MAN, WAN",
+"Network topologies",
+"Network devices and models (OSI and TCP/IP)"
+],
+"mcq": [
+{
+"stem": "The set of rules that governs data communication is called a:",
+"opts": [
+"protocol",
+"medium",
+"topology",
+"router"
+],
+"ans": "A"
+},
+{
+"stem": "Radio broadcasting is an example of:",
+"opts": [
+"half-duplex",
+"simplex",
+"full-duplex",
+"duplex only"
+],
+"ans": "B"
+},
+{
+"stem": "A telephone conversation is an example of:",
+"opts": [
+"simplex",
+"half-duplex",
+"full-duplex",
+"broadcast only"
+],
+"ans": "C"
+},
+{
+"stem": "A walkie-talkie works in:",
+"opts": [
+"simplex mode",
+"full-duplex mode",
+"no mode",
+"half-duplex mode"
+],
+"ans": "D"
+},
+{
+"stem": "Which transmission medium is fastest and not affected by electrical interference?",
+"opts": [
+"fibre-optic cable",
+"twisted-pair cable",
+"coaxial cable",
+"telephone wire"
+],
+"ans": "A"
+},
+{
+"stem": "A network that connects computers within one building is a:",
+"opts": [
+"WAN",
+"LAN",
+"MAN",
+"PAN"
+],
+"ans": "B"
+},
+{
+"stem": "The Internet is the largest example of a:",
+"opts": [
+"LAN",
+"PAN",
+"WAN",
+"MAN"
+],
+"ans": "C"
+},
+{
+"stem": "In a star topology, all computers are connected to a central:",
+"opts": [
+"printer",
+"cable",
+"server only",
+"hub or switch"
+],
+"ans": "D"
+},
+{
+"stem": "A device that connects two different networks and forwards data between them is a:",
+"opts": [
+"router",
+"hub",
+"repeater",
+"modem only"
+],
+"ans": "A"
+},
+{
+"stem": "The OSI model has:",
+"opts": [
+"4 layers",
+"7 layers",
+"5 layers",
+"3 layers"
+],
+"ans": "B"
+},
+{
+"stem": "A modem converts:",
+"opts": [
+"light into sound",
+"files into folders",
+"digital signals into analog and back",
+"text into images"
+],
+"ans": "C"
+},
+{
+"stem": "Bluetooth connecting a phone to earbuds forms a:",
+"opts": [
+"WAN",
+"MAN",
+"LAN",
+"PAN"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is data communication? Name its five components.",
+"The exchange of data between two devices through a transmission medium; message, sender, receiver, transmission medium and protocol."
+],
+[
+"Differentiate between simplex, half-duplex and full-duplex modes with an example of each.",
+"Simplex: data flows in one direction only (TV, radio broadcast, keyboard to computer); half-duplex: both directions but one at a time (walkie-talkie); full-duplex: both directions at the same time (telephone, video call)."
+],
+[
+"Name three types of guided media and give one feature of each.",
+"Twisted-pair cable: cheap, used in LANs and telephones; coaxial cable: better shielding, used for cable TV; fibre-optic cable: carries light, very fast, long distance, no interference."
+],
+[
+"Differentiate between LAN and WAN.",
+"LAN: covers a small area (room, building, campus), high speed, owned by one organisation; WAN: covers a large area (countries, the world), lower speed, uses public networks (e.g. the Internet)."
+],
+[
+"Give two advantages of computer networks.",
+"Sharing of resources (printers, files, Internet); fast communication (email, messages); centralised data storage and backup; lower cost (any two)."
+],
+[
+"What is the function of a switch in a network?",
+"It connects devices in a LAN and sends each data packet only to the device it is meant for, using MAC addresses, which reduces traffic."
+]
+],
+"long": [
+[
+[
+"Describe unguided (wireless) transmission media: radio waves, microwaves, infrared and satellites.",
+"Radio waves: travel long distances and pass through walls, used for radio, Wi-Fi, mobile phones; microwaves: line-of-sight, need towers, used for long-distance telephone and TV links; infrared: very short range, cannot pass through walls, used in TV remotes; satellites: receive and send signals from space, cover very large areas, used for TV, GPS and international communication."
+],
+[
+"Give one advantage and one disadvantage of wireless media.",
+"Advantage: no cables, devices can move freely; disadvantage: affected by weather and interference, less secure."
+]
+],
+[
+[
+"Describe the TCP/IP model and give the function of each of its layers.",
+"Application layer: provides services to users (HTTP, email, FTP); transport layer: reliable end-to-end delivery, breaks data into segments (TCP, UDP); internet layer: logical IP addressing and routing of packets; network access (link) layer: sends bits over the physical medium using MAC addresses."
+],
+[
+"Why are network models (OSI and TCP/IP) needed?",
+"They give standard rules so that devices from different companies can communicate, and they divide the complex task of networking into simpler layers."
+]
+],
+[
+[
+"Explain mesh and tree topologies with one advantage and one disadvantage of each.",
+"Mesh: every device is connected to every other device; very reliable (many paths), but costly with many cables; tree: groups of star networks connected to a main backbone in a hierarchy; easy to expand and manage, but if the backbone fails the whole network is affected."
+],
+[
+"Differentiate between a hub and a router.",
+"Hub: connects devices in one LAN and sends data to all of them; router: connects different networks and chooses the best path to send data to its destination."
+]
+]
+]
+},
+{
+"subject": "Computer Science",
+"title": "Computer Security and Ethics",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+5
+]
+],
+"topics": [
+"Computer security and why it is needed",
+"Malware: virus, worm, Trojan horse, spyware, adware, ransomware",
+"Cybercrime, hacking and phishing",
+"Protection: antivirus, firewall, authentication, encryption, backup",
+"Computer ethics",
+"Intellectual property, copyright and plagiarism"
+],
+"mcq": [
+{
+"stem": "A program that pretends to be useful but harms the computer is a:",
+"opts": [
+"Trojan horse",
+"worm",
+"firewall",
+"compiler"
+],
+"ans": "A"
+},
+{
+"stem": "Malware that locks files and asks for money to unlock them is:",
+"opts": [
+"adware",
+"ransomware",
+"spyware",
+"freeware"
+],
+"ans": "B"
+},
+{
+"stem": "Software that secretly collects a user's information is:",
+"opts": [
+"antivirus",
+"firmware",
+"spyware",
+"shareware"
+],
+"ans": "C"
+},
+{
+"stem": "A fake email that tries to steal passwords or bank details is called:",
+"opts": [
+"spam filtering",
+"encryption",
+"debugging",
+"phishing"
+],
+"ans": "D"
+},
+{
+"stem": "A firewall is used to:",
+"opts": [
+"block unauthorised access to a network",
+"speed up the CPU",
+"repair hardware",
+"store passwords"
+],
+"ans": "A"
+},
+{
+"stem": "Converting data into a secret code so others cannot read it is:",
+"opts": [
+"compression",
+"encryption",
+"formatting",
+"decryption"
+],
+"ans": "B"
+},
+{
+"stem": "Fingerprint and face recognition are examples of:",
+"opts": [
+"passwords",
+"encryption",
+"biometric authentication",
+"malware"
+],
+"ans": "C"
+},
+{
+"stem": "Which is the strongest password?",
+"opts": [
+"123456",
+"password",
+"ali2010",
+"T7#m!q9Lz"
+],
+"ans": "D"
+},
+{
+"stem": "Copying someone else's work and presenting it as your own is:",
+"opts": [
+"plagiarism",
+"encryption",
+"backup",
+"piracy of hardware"
+],
+"ans": "A"
+},
+{
+"stem": "Using a second code sent to your phone after entering a password is:",
+"opts": [
+"single sign-on",
+"two-factor authentication",
+"phishing",
+"a firewall rule"
+],
+"ans": "B"
+},
+{
+"stem": "Making illegal copies of software is called:",
+"opts": [
+"programming",
+"debugging",
+"software piracy",
+"installation"
+],
+"ans": "C"
+},
+{
+"stem": "Keeping a copy of important data on another device is called:",
+"opts": [
+"formatting",
+"hacking",
+"spamming",
+"backup"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is computer security? Why is it important?",
+"Protection of computers, networks and data from theft, damage and unauthorised access; important to keep personal and financial data private, prevent loss of data and avoid fraud."
+],
+[
+"Differentiate between a virus and a worm.",
+"Virus: attaches itself to a file or program and spreads when the infected file is run; worm: a standalone program that copies itself and spreads automatically through networks without user action."
+],
+[
+"Give three rules for making a strong password.",
+"At least 8–12 characters; mix capital and small letters, numbers and symbols; avoid names, birthdays and common words; do not reuse it on many sites (any three)."
+],
+[
+"What is encryption? Give one use.",
+"Changing data into a coded form (ciphertext) that only someone with the key can read; used in online banking, WhatsApp messages, secure websites (HTTPS)."
+],
+[
+"What is copyright? Give one example of breaking copyright.",
+"The legal right of a creator to control the copying and use of their work; e.g. downloading pirated films, copying software or a book without permission."
+],
+[
+"Give three ethical rules for using computers.",
+"Do not use another person's computer, account or files without permission; do not spread false information or bully others online; do not copy or pirate software; respect privacy; credit sources of information (any three)."
+]
+],
+"long": [
+[
+[
+"Describe four types of malware and how each harms a computer.",
+"Virus: attaches to files and corrupts or deletes data; worm: spreads through networks and slows them down; Trojan horse: looks useful but opens a back door for hackers; spyware: secretly records activities and passwords; adware: shows unwanted ads; ransomware: locks files and demands payment (any four)."
+],
+[
+"How can you tell that a computer may be infected?",
+"It becomes very slow, programs crash, files disappear or change, strange pop-ups appear, settings change by themselves (any two)."
+]
+],
+[
+[
+"Describe four ways to protect a computer and its data.",
+"Install and regularly update antivirus software; use a firewall; use strong passwords and two-factor authentication; keep the operating system and software updated; make regular backups; avoid unknown links, emails and downloads; encrypt sensitive data (any four, explained)."
+],
+[
+"What is a firewall?",
+"Hardware or software that checks data coming into and going out of a network and blocks anything that does not meet security rules."
+]
+],
+[
+[
+"What is cybercrime? Describe four examples.",
+"Crime committed using computers or the Internet; hacking: breaking into systems without permission; phishing: fake messages to steal passwords or bank details; identity theft: using someone's personal details to commit fraud; cyberbullying: harassing people online; spreading malware; online fraud (any four)."
+],
+[
+"Differentiate between ethical hacking and illegal hacking.",
+"Ethical hacking is done with permission to find and fix security weaknesses; illegal (black-hat) hacking breaks into systems without permission to steal or damage data."
+]
+]
+]
+},
+{
+"subject": "Computer Science",
+"title": "Web Development with HTML",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+6
+]
+],
+"topics": [
+"Website, web page, web browser, URL and web server",
+"Structure of an HTML document",
+"Text formatting tags and headings",
+"Lists: ordered and unordered",
+"Hyperlinks and images",
+"Tables in HTML"
+],
+"mcq": [
+{
+"stem": "HTML stands for:",
+"opts": [
+"Hyper Text Markup Language",
+"High Text Making Language",
+"Hyper Transfer Markup Language",
+"Home Tool Markup Language"
+],
+"ans": "A"
+},
+{
+"stem": "Software used to view web pages is a:",
+"opts": [
+"web server",
+"web browser",
+"compiler",
+"search engine only"
+],
+"ans": "B"
+},
+{
+"stem": "The address of a web page, such as https://www.bsek.edu.pk, is called a:",
+"opts": [
+"protocol",
+"domain only",
+"URL",
+"browser"
+],
+"ans": "C"
+},
+{
+"stem": "The visible content of a web page is written inside the:",
+"opts": [
+"&lt;head&gt; tag",
+"&lt;title&gt; tag",
+"&lt;html&gt; tag only",
+"&lt;body&gt; tag"
+],
+"ans": "D"
+},
+{
+"stem": "The tag used to make text bold is:",
+"opts": [
+"&lt;b&gt;",
+"&lt;i&gt;",
+"&lt;u&gt;",
+"&lt;p&gt;"
+],
+"ans": "A"
+},
+{
+"stem": "The tag for a line break is:",
+"opts": [
+"&lt;lb&gt;",
+"&lt;br&gt;",
+"&lt;break&gt;",
+"&lt;hr&gt;"
+],
+"ans": "B"
+},
+{
+"stem": "Which tag displays an image?",
+"opts": [
+"&lt;image&gt;",
+"&lt;pic&gt;",
+"&lt;img&gt;",
+"&lt;src&gt;"
+],
+"ans": "C"
+},
+{
+"stem": "In an &lt;a&gt; tag, the address of the linked page is given in the:",
+"opts": [
+"src attribute",
+"alt attribute",
+"title attribute",
+"href attribute"
+],
+"ans": "D"
+},
+{
+"stem": "A table row is created with the tag:",
+"opts": [
+"&lt;tr&gt;",
+"&lt;td&gt;",
+"&lt;th&gt;",
+"&lt;row&gt;"
+],
+"ans": "A"
+},
+{
+"stem": "The smallest heading tag is:",
+"opts": [
+"&lt;h1&gt;",
+"&lt;h6&gt;",
+"&lt;h3&gt;",
+"&lt;small&gt;"
+],
+"ans": "B"
+},
+{
+"stem": "Each item of a list is written inside the tag:",
+"opts": [
+"&lt;ul&gt;",
+"&lt;ol&gt;",
+"&lt;li&gt;",
+"&lt;dl&gt;"
+],
+"ans": "C"
+},
+{
+"stem": "The text shown on the browser's title bar or tab comes from the:",
+"opts": [
+"&lt;h1&gt; tag",
+"&lt;body&gt; tag",
+"&lt;p&gt; tag",
+"&lt;title&gt; tag"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between a website and a web page.",
+"Web page: a single document on the web; website: a collection of related web pages under one domain name, e.g. a school's website with home, about and contact pages."
+],
+[
+"Write the basic structure of an HTML document.",
+"&lt;html&gt; &lt;head&gt; &lt;title&gt;…&lt;/title&gt; &lt;/head&gt; &lt;body&gt; … page content … &lt;/body&gt; &lt;/html&gt;."
+],
+[
+"Differentiate between container (paired) tags and empty tags with examples.",
+"Container tags have an opening and a closing tag around content (&lt;p&gt;…&lt;/p&gt;, &lt;b&gt;…&lt;/b&gt;); empty tags have no closing tag (&lt;br&gt;, &lt;hr&gt;, &lt;img&gt;)."
+],
+[
+"What are attributes in HTML? Give two examples.",
+"Extra information written inside the opening tag to change how an element works or looks; e.g. href in &lt;a&gt;, src and alt in &lt;img&gt;, border in &lt;table&gt;."
+],
+[
+"Write HTML code to show a picture 'flower.jpg' with the alternative text 'Rose'.",
+"&lt;img src=\"flower.jpg\" alt=\"Rose\"&gt;"
+],
+[
+"What is the difference between the &lt;th&gt; and &lt;td&gt; tags?",
+"&lt;th&gt; makes a header cell (bold and centred by default); &lt;td&gt; makes an ordinary data cell."
+]
+],
+"long": [
+[
+[
+"Write HTML code for a table showing the names and marks of three students, with a heading row and a border.",
+"&lt;table border=\"1\"&gt; &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Marks&lt;/th&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Ali&lt;/td&gt;&lt;td&gt;85&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Sara&lt;/td&gt;&lt;td&gt;90&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Hamza&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;&lt;/tr&gt; &lt;/table&gt;"
+],
+[
+"Name the tags used to create a table, a row and a data cell.",
+"&lt;table&gt;, &lt;tr&gt; and &lt;td&gt;."
+]
+],
+[
+[
+"Write HTML code for an ordered list of three subjects and an unordered list of three fruits.",
+"&lt;ol&gt; &lt;li&gt;Biology&lt;/li&gt; &lt;li&gt;Chemistry&lt;/li&gt; &lt;li&gt;Physics&lt;/li&gt; &lt;/ol&gt; &lt;ul&gt; &lt;li&gt;Mango&lt;/li&gt; &lt;li&gt;Apple&lt;/li&gt; &lt;li&gt;Banana&lt;/li&gt; &lt;/ul&gt;"
+],
+[
+"How can an ordered list be numbered with capital letters (A, B, C)?",
+"Use the type attribute: &lt;ol type=\"A\"&gt;."
+]
+],
+[
+[
+"Explain hyperlinks. Write the code for (i) a link to another website (ii) a link that opens an email to learnandgrow.pk26@gmail.com.",
+"A hyperlink is clickable text or an image that takes the user to another page or place; (i) &lt;a href=\"https://www.bsek.edu.pk\"&gt;BSEK&lt;/a&gt;; (ii) &lt;a href=\"mailto:learnandgrow.pk26@gmail.com\"&gt;Email us&lt;/a&gt;; links are usually shown underlined in blue."
+],
+[
+"Name two text formatting tags and their effect.",
+"&lt;b&gt; bold, &lt;i&gt; italic, &lt;u&gt; underline, &lt;sub&gt; subscript, &lt;sup&gt; superscript (any two)."
+]
+]
+]
+},
+{
+"subject": "Computer Science",
+"title": "Introduction to Database System",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+7
+]
+],
+"topics": [
+"Data, information and databases",
+"Database management system (DBMS) and its advantages",
+"Tables, fields and records; data types",
+"Keys: primary key and foreign key",
+"Relationships: one-to-one, one-to-many, many-to-many",
+"Entity-relationship (ER) diagrams and simple queries"
+],
+"mcq": [
+{
+"stem": "Processed data that is meaningful is called:",
+"opts": [
+"information",
+"a field",
+"a byte",
+"a record"
+],
+"ans": "A"
+},
+{
+"stem": "Software used to create and manage databases is called a:",
+"opts": [
+"word processor",
+"DBMS",
+"compiler",
+"browser"
+],
+"ans": "B"
+},
+{
+"stem": "Which is an example of a DBMS?",
+"opts": [
+"MS Word",
+"Paint",
+"MS Access",
+"Notepad"
+],
+"ans": "C"
+},
+{
+"stem": "In a database table, a row is called a:",
+"opts": [
+"field",
+"key",
+"column",
+"record"
+],
+"ans": "D"
+},
+{
+"stem": "In a database table, a column is called a:",
+"opts": [
+"field",
+"record",
+"query",
+"report"
+],
+"ans": "A"
+},
+{
+"stem": "A field in one table that refers to the primary key of another table is a:",
+"opts": [
+"candidate key",
+"foreign key",
+"record",
+"query"
+],
+"ans": "B"
+},
+{
+"stem": "The relationship 'one class has many students' is:",
+"opts": [
+"one-to-one",
+"many-to-many",
+"one-to-many",
+"none"
+],
+"ans": "C"
+},
+{
+"stem": "Repeating the same data in many places in a database is called:",
+"opts": [
+"integrity",
+"security",
+"sharing",
+"data redundancy"
+],
+"ans": "D"
+},
+{
+"stem": "A request to get specific information from a database is a:",
+"opts": [
+"query",
+"form",
+"table",
+"macro"
+],
+"ans": "A"
+},
+{
+"stem": "The most suitable data type for 'Date of Birth' is:",
+"opts": [
+"Text",
+"Date/Time",
+"Currency",
+"Yes/No"
+],
+"ans": "B"
+},
+{
+"stem": "In an ER diagram, an entity is drawn as a:",
+"opts": [
+"diamond",
+"oval",
+"rectangle",
+"line"
+],
+"ans": "C"
+},
+{
+"stem": "SQL is used to:",
+"opts": [
+"draw pictures",
+"design web pages",
+"write letters",
+"create and query databases"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between data and information with an example.",
+"Data: raw facts and figures with no meaning on their own (e.g. 85, 90, 78); information: processed, organised data that has meaning (e.g. 'Sara scored the highest marks: 90')."
+],
+[
+"What is a database? Give two examples of where databases are used.",
+"An organised collection of related data stored so that it can be easily accessed, managed and updated; school student records, bank accounts, hospital patient records, NADRA, online shopping (any two)."
+],
+[
+"Give three advantages of a DBMS over a manual (paper) filing system.",
+"Fast searching and sorting; less data redundancy; better security with passwords; easy backup; many users can share data; data integrity and consistency (any three)."
+],
+[
+"What is a primary key? Give an example.",
+"A field that uniquely identifies each record in a table and cannot be empty or repeated; e.g. Roll No. in a Students table, CNIC number."
+],
+[
+"Name four common data types used in a database, with an example field for each.",
+"Text (Name), Number (Marks), Date/Time (Date of Birth), Currency (Fee), Yes/No (Fee Paid) — any four."
+],
+[
+"Define (a) entity (b) attribute.",
+"(a) Entity: a real-world object or thing about which data is stored (Student, Teacher); (b) attribute: a property of an entity, which becomes a field (Name, Roll No., Class)."
+]
+],
+"long": [
+[
+[
+"Explain one-to-one, one-to-many and many-to-many relationships, with an example of each.",
+"One-to-one: one record in table A is linked to only one record in table B (one student has one CNIC/B-form); one-to-many: one record in A is linked to many records in B (one class has many students, but each student is in one class); many-to-many: many records in A are linked to many in B (students and subjects: a student takes many subjects and each subject has many students), usually handled with a third (linking) table."
+]
+],
+[
+[
+"Design a 'Students' table for a school database. Give at least five fields with suitable data types and choose a primary key.",
+"Roll_No – Number (primary key); Name – Text; Father_Name – Text; Date_of_Birth – Date/Time; Class – Text; Phone – Text; Fee_Paid – Yes/No (any five sensible fields with types); Roll_No is chosen as the primary key because it is unique for each student."
+],
+[
+"Why is a foreign key needed?",
+"It links two tables together (e.g. Class_ID in Students referring to the Classes table), so related data can be combined and kept consistent."
+]
+],
+[
+[
+"What is a DBMS? Describe four of its functions.",
+"Software used to create, store, manage and retrieve data in databases (e.g. MS Access, MySQL, Oracle); functions: storing and organising data in tables; retrieving data with queries and reports; updating, adding and deleting records; controlling security and user access; making backups and recovery; keeping data consistent (integrity) — any four."
+],
+[
+"Write a simple SQL query to show all records from a table named Students.",
+"SELECT * FROM Students;"
+]
+]
+]
 }
 ]
