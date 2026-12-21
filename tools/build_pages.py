@@ -46,6 +46,11 @@ def load():
 SUBJ = ["Biology", "Chemistry", "Physics", "Mathematics", "Computer Science"]
 
 
+def chap_key(ch):
+    m = re.match(r"Chapter (\d+)", ch)
+    return (0, int(m.group(1)), ch) if m else (1, 0, ch)
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("–", "-").replace("&", "and")).strip("-")
 
@@ -295,7 +300,7 @@ def build_landing(papers):
     body = '<section><div class="wrap">'
     for b in ["Sindh Boards (BSEK)", "FBISE (Federal Board)", "Punjab Boards (BISE)"]:
         body += f'<h2>{E(b)} Class 9 MCQ Tests</h2><div class="links">'
-        for p in sorted([p for p in mq if p["board"] == b], key=lambda p: (SUBJ.index(p["subject"]), p["chapter"])):
+        for p in sorted([p for p in mq if p["board"] == b], key=lambda p: (SUBJ.index(p["subject"]), chap_key(p["chapter"]))):
             body += f'<a href="../{p["quiz"]}">{E(p["subject"])} – {E(p["chapter"])}: {E(p["title"])}</a>'
         body += "</div>"
     body += '<div class="panel" style="margin-top:22px"><p>Each test marks itself as you answer and explains the result at the end. Free, with no sign-up. For full written papers, see the <a href="class-9-study-guide.html"><b>Class 9 study guide</b></a>.</p></div></div></section>'
@@ -309,7 +314,7 @@ def build_landing(papers):
     body += 'chapter wise tests with answers, and MCQs online tests. Written by Learn &amp; Grow Academy from the syllabus and past exam patterns, not leaked or official questions.</p></div>'
     for sub in SUBJ:
         g = [p for p in sg if p["subject"] == sub and p["chapter"].startswith("Guess")]
-        c = sorted([p for p in sg if p["subject"] == sub and p["chapter"].startswith("Chapter")], key=lambda p: p["chapter"])
+        c = sorted([p for p in sg if p["subject"] == sub and p["chapter"].startswith("Chapter")], key=lambda p: chap_key(p["chapter"]))
         if not (g or c):
             continue
         body += f'<h2>9th Class {sub} Important Questions 2027 (Sindh Board)</h2><div class="grid">' + "".join(paper_card(p) for p in g + c) + "</div>"
@@ -350,7 +355,7 @@ def build_guide(papers):
         body += f'<div class="panel board"><h3>{E(board)}</h3>'
         for sub in SUBJ:
             ps = sorted([p for p in papers if p["board"] == board and p["subject"] == sub],
-                        key=lambda p: (0 if p["chapter"].startswith("Chapter") else 1 if p["chapter"].startswith("Guess") else 2, p["chapter"], p["title"]))
+                        key=lambda p: (0 if p["chapter"].startswith("Chapter") else 1 if p["chapter"].startswith("Guess") else 2, chap_key(p["chapter"]), p["title"]))
             if not ps:
                 continue
             body += f'<h4><a href="{slug}-{sub.lower().replace(' ', '-')}-practice-papers.html">{sub} →</a></h4><ul>'

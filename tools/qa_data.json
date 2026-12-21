@@ -9399,6 +9399,1357 @@
 ]
 },
 {
+"subject": "Mathematics",
+"title": "Parallelograms and Triangles",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+10
+]
+],
+"topics": [
+"Properties of a parallelogram: opposite sides, opposite angles, diagonals",
+"Condition for a quadrilateral to be a parallelogram",
+"Mid-point theorem",
+"Medians of a triangle and the centroid",
+"Special parallelograms: rectangle, rhombus, square"
+],
+"mcq": [
+{
+"stem": "The opposite sides of a parallelogram are:",
+"opts": [
+"equal",
+"perpendicular",
+"unequal",
+"always 90° apart"
+],
+"ans": "A"
+},
+{
+"stem": "The diagonals of a parallelogram:",
+"opts": [
+"are always equal",
+"bisect each other",
+"are always perpendicular",
+"never meet"
+],
+"ans": "B"
+},
+{
+"stem": "The opposite angles of a parallelogram are:",
+"opts": [
+"supplementary",
+"complementary",
+"equal",
+"right angles"
+],
+"ans": "C"
+},
+{
+"stem": "Adjacent angles of a parallelogram are:",
+"opts": [
+"equal",
+"complementary",
+"both acute",
+"supplementary"
+],
+"ans": "D"
+},
+{
+"stem": "The segment joining the midpoints of two sides of a triangle is parallel to the third side and:",
+"opts": [
+"half of it",
+"equal to it",
+"double it",
+"perpendicular to it"
+],
+"ans": "A"
+},
+{
+"stem": "The medians of a triangle meet at the:",
+"opts": [
+"circumcentre",
+"centroid",
+"incentre",
+"orthocentre"
+],
+"ans": "B"
+},
+{
+"stem": "The centroid divides each median in the ratio:",
+"opts": [
+"1 : 1",
+"1 : 2 from the vertex",
+"2 : 1 from the vertex",
+"3 : 1"
+],
+"ans": "C"
+},
+{
+"stem": "If one angle of a parallelogram is 70°, the adjacent angle is:",
+"opts": [
+"70°",
+"20°",
+"90°",
+"110°"
+],
+"ans": "D"
+},
+{
+"stem": "A parallelogram with all four sides equal is a:",
+"opts": [
+"rhombus",
+"rectangle",
+"trapezium",
+"kite"
+],
+"ans": "A"
+},
+{
+"stem": "The diagonals of a rectangle are:",
+"opts": [
+"always perpendicular",
+"equal",
+"unequal",
+"parallel"
+],
+"ans": "B"
+},
+{
+"stem": "In ΔABC, D and E are the midpoints of AB and AC. If BC = 10 cm, then DE is:",
+"opts": [
+"10 cm",
+"20 cm",
+"5 cm",
+"2.5 cm"
+],
+"ans": "C"
+},
+{
+"stem": "The number of medians of a triangle is:",
+"opts": [
+"1",
+"2",
+"6",
+"3"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"In parallelogram ABCD, ∠A = 65°. Find ∠B, ∠C and ∠D.",
+"∠C = ∠A = 65° (opposite angles); ∠B = ∠D = 180° − 65° = 115° (adjacent angles are supplementary)."
+],
+[
+"State the mid-point theorem.",
+"The line segment joining the midpoints of two sides of a triangle is parallel to the third side and equal to half of its length."
+],
+[
+"In ΔABC, D and E are the midpoints of AB and AC and DE = 4.5 cm. Find BC.",
+"BC = 2 × DE = 9 cm."
+],
+[
+"Define a median and the centroid of a triangle.",
+"Median: a line segment joining a vertex to the midpoint of the opposite side; centroid: the point where the three medians meet (it divides each median in the ratio 2 : 1)."
+],
+[
+"Give two differences between the diagonals of a rectangle and a rhombus.",
+"Rectangle: diagonals are equal, but not perpendicular (in general); rhombus: diagonals are perpendicular and bisect the angles, but are not equal (in general); both bisect each other."
+],
+[
+"ABCD is a parallelogram whose diagonals meet at O. If AC = 12 cm and BD = 8 cm, find AO and BO.",
+"Diagonals bisect each other: AO = 6 cm, BO = 4 cm."
+]
+],
+"long": [
+[
+[
+"Prove that in a parallelogram the opposite sides are equal and the opposite angles are equal.",
+"Given: parallelogram ABCD; to prove: AB = DC, AD = BC, ∠B = ∠D, ∠A = ∠C; construction: join AC; in ΔABC and ΔCDA: ∠BAC = ∠DCA (alternate angles, AB ∥ DC), ∠BCA = ∠DAC (alternate angles, AD ∥ BC), AC = CA (common); so ΔABC ≅ ΔCDA (A.S.A.); hence AB = CD, BC = DA and ∠B = ∠D; similarly, joining BD gives ∠A = ∠C."
+]
+],
+[
+[
+"Prove the mid-point theorem.",
+"Given: ΔABC, D and E midpoints of AB and AC; to prove: DE ∥ BC and DE = ½BC; construction: produce DE to F so that EF = DE, join CF; ΔADE ≅ ΔCFE (S.A.S.: AE = CE, ∠AED = ∠CEF vertical angles, DE = FE); so AD = CF and ∠ADE = ∠CFE, hence AD ∥ CF; thus BD = AD = CF and BD ∥ CF, so BCFD is a parallelogram; therefore DF ∥ BC and DF = BC, so DE ∥ BC and DE = ½DF = ½BC."
+],
+[
+"In ΔPQR, X and Y are the midpoints of PQ and PR. If XY = 3.5 cm, find QR.",
+"QR = 2 × 3.5 = 7 cm."
+]
+],
+[
+[
+"Prove that if the diagonals of a quadrilateral bisect each other, it is a parallelogram.",
+"Given: quadrilateral ABCD with diagonals meeting at O, AO = OC and BO = OD; in ΔAOB and ΔCOD: AO = CO, ∠AOB = ∠COD (vertical angles), BO = DO; so ΔAOB ≅ ΔCOD (S.A.S.), giving AB = CD and ∠OAB = ∠OCD, so AB ∥ CD (alternate angles); similarly ΔAOD ≅ ΔCOB gives AD ∥ BC; hence ABCD is a parallelogram."
+],
+[
+"The centroid G of ΔABC lies on median AD of length 9 cm. Find AG and GD.",
+"AG : GD = 2 : 1; AG = 6 cm, GD = 3 cm."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Line Bisectors and Angle Bisectors",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+11
+]
+],
+"topics": [
+"Right (perpendicular) bisector of a line segment",
+"Points on the right bisector are equidistant from the end points",
+"Concurrency of right bisectors: circumcentre",
+"Bisector of an angle",
+"Points on an angle bisector are equidistant from its arms",
+"Concurrency of angle bisectors: incentre"
+],
+"mcq": [
+{
+"stem": "The right bisector of a line segment is perpendicular to it and passes through its:",
+"opts": [
+"midpoint",
+"end point",
+"extension",
+"one-third point"
+],
+"ans": "A"
+},
+{
+"stem": "Any point on the right bisector of AB is:",
+"opts": [
+"nearer to A",
+"equidistant from A and B",
+"nearer to B",
+"on AB only"
+],
+"ans": "B"
+},
+{
+"stem": "The right bisectors of the sides of a triangle meet at the:",
+"opts": [
+"centroid",
+"incentre",
+"circumcentre",
+"orthocentre"
+],
+"ans": "C"
+},
+{
+"stem": "The bisectors of the angles of a triangle meet at the:",
+"opts": [
+"centroid",
+"circumcentre",
+"orthocentre",
+"incentre"
+],
+"ans": "D"
+},
+{
+"stem": "Any point on the bisector of an angle is equidistant from:",
+"opts": [
+"its arms",
+"its vertex only",
+"the midpoint",
+"any two points"
+],
+"ans": "A"
+},
+{
+"stem": "The point equidistant from all three vertices of a triangle is the:",
+"opts": [
+"incentre",
+"circumcentre",
+"centroid",
+"orthocentre"
+],
+"ans": "B"
+},
+{
+"stem": "The circumcentre of a right-angled triangle lies:",
+"opts": [
+"inside the triangle",
+"outside the triangle",
+"at the midpoint of the hypotenuse",
+"at the right angle"
+],
+"ans": "C"
+},
+{
+"stem": "The bisector of an angle divides it into:",
+"opts": [
+"two right angles",
+"three equal parts",
+"two supplementary angles",
+"two equal angles"
+],
+"ans": "D"
+},
+{
+"stem": "The incentre of a triangle always lies:",
+"opts": [
+"inside the triangle",
+"outside the triangle",
+"on a side",
+"at a vertex"
+],
+"ans": "A"
+},
+{
+"stem": "The point equidistant from all three sides of a triangle is the:",
+"opts": [
+"circumcentre",
+"incentre",
+"centroid",
+"midpoint"
+],
+"ans": "B"
+},
+{
+"stem": "The circumcentre of an obtuse-angled triangle lies:",
+"opts": [
+"inside the triangle",
+"on the longest side",
+"outside the triangle",
+"at the obtuse vertex"
+],
+"ans": "C"
+},
+{
+"stem": "The number of angle bisectors of a triangle is:",
+"opts": [
+"1",
+"2",
+"6",
+"3"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define the right bisector of a line segment.",
+"A line perpendicular to the segment that passes through its midpoint."
+],
+[
+"State the theorem about points on the right bisector of a line segment and its converse.",
+"Any point on the right bisector of a segment is equidistant from its end points; conversely, any point equidistant from the end points of a segment lies on its right bisector."
+],
+[
+"Define the circumcentre and the incentre of a triangle.",
+"Circumcentre: point where the right bisectors of the sides meet; it is equidistant from the vertices (centre of the circumcircle); incentre: point where the angle bisectors meet; it is equidistant from the sides (centre of the incircle)."
+],
+[
+"Where does the circumcentre lie in an acute, a right and an obtuse triangle?",
+"Acute: inside the triangle; right: at the midpoint of the hypotenuse; obtuse: outside the triangle."
+],
+[
+"P lies on the right bisector of AB and PA = 5 cm. Find PB. Give the reason.",
+"PB = 5 cm, because every point on the right bisector is equidistant from A and B."
+],
+[
+"P lies on the bisector of ∠ABC and is 3 cm from arm BA. How far is it from arm BC? Why?",
+"3 cm, because every point on an angle bisector is equidistant from the arms of the angle."
+]
+],
+"long": [
+[
+[
+"Prove that any point on the right bisector of a line segment is equidistant from its end points.",
+"Given: line LM is the right bisector of AB, meeting it at C, and P is any point on LM; to prove: PA = PB; construction: join PA and PB; in ΔPCA and ΔPCB: AC = BC (C is the midpoint), ∠PCA = ∠PCB = 90° (LM ⊥ AB), PC = PC (common); so ΔPCA ≅ ΔPCB (S.A.S.); hence PA = PB."
+]
+],
+[
+[
+"Prove that any point on the bisector of an angle is equidistant from its arms.",
+"Given: BD bisects ∠ABC, P is any point on BD, PL ⊥ BA and PM ⊥ BC; to prove: PL = PM; in ΔPLB and ΔPMB: ∠PLB = ∠PMB = 90°, ∠PBL = ∠PBM (BD bisects ∠ABC), PB = PB (common); so ΔPLB ≅ ΔPMB (S.A.A.); hence PL = PM."
+],
+[
+"What is the special property of the incentre?",
+"It is equidistant from all three sides of the triangle, so a circle (incircle) drawn with it as centre touches all three sides."
+]
+],
+[
+[
+"Prove that the right bisectors of the sides of a triangle are concurrent.",
+"Given: ΔABC; let the right bisectors of AB and BC meet at O; O is on the right bisector of AB, so OA = OB; O is on the right bisector of BC, so OB = OC; hence OA = OC, so O is equidistant from A and C and therefore lies on the right bisector of AC; so all three right bisectors pass through O (they are concurrent)."
+],
+[
+"Why can a circle be drawn through the three vertices of any triangle?",
+"The circumcentre O is equidistant from A, B and C (OA = OB = OC), so a circle with centre O and radius OA passes through all three vertices."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Sides and Angles of a Triangle",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+12
+]
+],
+"topics": [
+"The greater side has the greater angle opposite to it",
+"The greater angle has the greater side opposite to it",
+"Triangle inequality: sum of any two sides is greater than the third",
+"The perpendicular is the shortest distance from a point to a line"
+],
+"mcq": [
+{
+"stem": "In ΔABC, if AB > AC, then:",
+"opts": [
+"∠C > ∠B",
+"∠B > ∠C",
+"∠A = ∠B",
+"∠B = ∠C"
+],
+"ans": "A"
+},
+{
+"stem": "The side opposite the greater angle of a triangle is:",
+"opts": [
+"smaller",
+"greater",
+"equal",
+"parallel"
+],
+"ans": "B"
+},
+{
+"stem": "The sum of the lengths of any two sides of a triangle is ___ the third side.",
+"opts": [
+"equal to",
+"less than",
+"greater than",
+"half of"
+],
+"ans": "C"
+},
+{
+"stem": "In a right-angled triangle, the longest side is the:",
+"opts": [
+"base",
+"perpendicular",
+"altitude",
+"hypotenuse"
+],
+"ans": "D"
+},
+{
+"stem": "Which set of lengths can form a triangle?",
+"opts": [
+"3 cm, 4 cm, 5 cm",
+"1 cm, 2 cm, 3 cm",
+"2 cm, 2 cm, 5 cm",
+"1 cm, 1 cm, 3 cm"
+],
+"ans": "A"
+},
+{
+"stem": "The shortest distance from a point to a line is along the:",
+"opts": [
+"slanting line",
+"perpendicular",
+"parallel line",
+"bisector"
+],
+"ans": "B"
+},
+{
+"stem": "In ΔABC, ∠A = 50°, ∠B = 60°, ∠C = 70°. The longest side is:",
+"opts": [
+"BC",
+"AC",
+"AB",
+"all are equal"
+],
+"ans": "C"
+},
+{
+"stem": "In ΔPQR, PQ = 5 cm, QR = 7 cm and PR = 6 cm. The smallest angle is:",
+"opts": [
+"∠P",
+"∠Q",
+"all are equal",
+"∠R"
+],
+"ans": "D"
+},
+{
+"stem": "Two sides of a triangle are 4 cm and 7 cm. The third side must lie between:",
+"opts": [
+"3 cm and 11 cm",
+"4 cm and 7 cm",
+"0 cm and 4 cm",
+"7 cm and 14 cm"
+],
+"ans": "A"
+},
+{
+"stem": "A triangle with angles 90°, 45° and 45° is:",
+"opts": [
+"equilateral",
+"isosceles right-angled",
+"obtuse",
+"scalene"
+],
+"ans": "B"
+},
+{
+"stem": "The difference of any two sides of a triangle is ___ the third side.",
+"opts": [
+"greater than",
+"equal to",
+"less than",
+"double"
+],
+"ans": "C"
+},
+{
+"stem": "In an obtuse-angled triangle, the longest side is opposite the:",
+"opts": [
+"smallest angle",
+"acute angle",
+"right angle",
+"obtuse angle"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the theorem relating the greater side of a triangle to the angle opposite it.",
+"If two sides of a triangle are unequal, the longer side has the greater angle opposite to it."
+],
+[
+"In ΔABC, AB = 6 cm, BC = 8 cm and CA = 5 cm. Arrange the angles in descending order.",
+"Largest angle is opposite the longest side: ∠A (opposite BC = 8), then ∠C (opposite AB = 6), then ∠B (opposite CA = 5); ∠A > ∠C > ∠B."
+],
+[
+"Can lengths 2 cm, 3 cm and 6 cm form a triangle? Give a reason.",
+"No, because 2 + 3 = 5, which is less than 6; the sum of any two sides must be greater than the third."
+],
+[
+"In ΔABC, ∠A = 40° and ∠B = 75°. Find ∠C and name the longest and shortest sides.",
+"∠C = 180° − 115° = 65°; longest side AC (opposite the largest angle ∠B); shortest side BC (opposite the smallest angle ∠A)."
+],
+[
+"Show that the hypotenuse is the longest side of a right-angled triangle.",
+"The right angle (90°) is the greatest angle, because the other two angles add to 90°; the side opposite the greatest angle is the longest, so the hypotenuse is the longest side."
+],
+[
+"Two sides of a triangle are 5 cm and 9 cm. Find the possible range for the third side.",
+"9 − 5 < third side < 9 + 5, i.e. 4 cm < third side < 14 cm."
+]
+],
+"long": [
+[
+[
+"Prove that if two angles of a triangle are unequal, the side opposite the greater angle is longer than the side opposite the smaller angle.",
+"Given: ΔABC with ∠B > ∠C; to prove: AC > AB; proof (by contradiction): if AC = AB, then ∠B = ∠C (angles opposite equal sides), which contradicts ∠B > ∠C; if AC < AB, then ∠B < ∠C (the greater side has the greater angle opposite to it), which also contradicts ∠B > ∠C; hence AC > AB."
+]
+],
+[
+[
+"Prove that the sum of the lengths of any two sides of a triangle is greater than the length of the third side.",
+"Given: ΔABC; to prove AB + AC > BC; produce BA to D so that AD = AC and join CD; in ΔACD, AD = AC so ∠ACD = ∠ADC; ∠BCD = ∠BCA + ∠ACD > ∠ACD = ∠BDC; in ΔBCD the side opposite the greater angle is greater, so BD > BC; BD = BA + AD = BA + AC; hence AB + AC > BC."
+],
+[
+"Check whether 3 cm, 4 cm and 8 cm can be the sides of a triangle.",
+"3 + 4 = 7 < 8, so they cannot form a triangle."
+]
+],
+[
+[
+"Prove that the perpendicular from a point to a line is the shortest distance from the point to the line.",
+"Given: line AB, point P outside it, PL ⊥ AB and M any other point on AB; to prove: PL < PM; in ΔPLM, ∠PLM = 90°, so ∠PML < 90° (angles of a triangle add to 180°); thus ∠PLM > ∠PML; the side opposite the greater angle is greater, so PM > PL."
+],
+[
+"In ΔABC, ∠A = 90°, AB = 6 cm and AC = 8 cm. Find BC and name the largest angle.",
+"BC = √(36 + 64) = 10 cm; ∠A (90°) is the largest angle, opposite BC."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Practical Geometry – Triangles",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+13
+]
+],
+"topics": [
+"Construction of triangles: S.S.S., S.A.S., A.S.A. and R.H.S.",
+"Constructing angles of 60°, 30°, 90° and 45° with compasses",
+"Drawing angle bisectors and right bisectors of the sides",
+"Drawing medians and altitudes",
+"Concurrency: centroid, incentre, circumcentre and orthocentre"
+],
+"mcq": [
+{
+"stem": "To construct a triangle when its three sides are given, we use:",
+"opts": [
+"S.S.S.",
+"A.S.A.",
+"R.H.S.",
+"S.A.A."
+],
+"ans": "A"
+},
+{
+"stem": "The altitudes of a triangle meet at the:",
+"opts": [
+"centroid",
+"orthocentre",
+"incentre",
+"circumcentre"
+],
+"ans": "B"
+},
+{
+"stem": "The medians of a triangle meet at the:",
+"opts": [
+"orthocentre",
+"incentre",
+"centroid",
+"circumcentre"
+],
+"ans": "C"
+},
+{
+"stem": "The right bisectors of the sides of a triangle meet at the:",
+"opts": [
+"centroid",
+"orthocentre",
+"incentre",
+"circumcentre"
+],
+"ans": "D"
+},
+{
+"stem": "A triangle CANNOT be constructed with sides:",
+"opts": [
+"2 cm, 3 cm, 6 cm",
+"3 cm, 4 cm, 5 cm",
+"4 cm, 4 cm, 4 cm",
+"5 cm, 6 cm, 7 cm"
+],
+"ans": "A"
+},
+{
+"stem": "An angle of 60° can be constructed with compasses because:",
+"opts": [
+"a right angle is 60°",
+"each angle of an equilateral triangle is 60°",
+"a straight angle is 60°",
+"a protractor is used"
+],
+"ans": "B"
+},
+{
+"stem": "An altitude of a triangle is a line from a vertex:",
+"opts": [
+"to the midpoint of the opposite side",
+"parallel to the opposite side",
+"perpendicular to the opposite side",
+"bisecting the angle"
+],
+"ans": "C"
+},
+{
+"stem": "A median joins a vertex to the:",
+"opts": [
+"opposite vertex",
+"incentre",
+"foot of the altitude",
+"midpoint of the opposite side"
+],
+"ans": "D"
+},
+{
+"stem": "In an obtuse-angled triangle, the orthocentre lies:",
+"opts": [
+"outside the triangle",
+"inside the triangle",
+"on a side",
+"at the centroid"
+],
+"ans": "A"
+},
+{
+"stem": "The angle bisectors of a triangle meet at the:",
+"opts": [
+"centroid",
+"incentre",
+"circumcentre",
+"orthocentre"
+],
+"ans": "B"
+},
+{
+"stem": "To construct a right-angled triangle when the hypotenuse and one side are given, we use:",
+"opts": [
+"S.S.S.",
+"S.A.S.",
+"R.H.S.",
+"A.S.A."
+],
+"ans": "C"
+},
+{
+"stem": "An angle of 45° can be obtained by bisecting an angle of:",
+"opts": [
+"60°",
+"30°",
+"120°",
+"90°"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Write the steps to construct ΔABC with AB = 5 cm, BC = 4 cm and CA = 3 cm.",
+"Draw AB = 5 cm; with centre A and radius 3 cm draw an arc; with centre B and radius 4 cm draw another arc cutting the first at C; join AC and BC."
+],
+[
+"Write the steps to bisect a given angle ∠ABC.",
+"With centre B draw an arc cutting BA at P and BC at Q; with centres P and Q and the same radius draw arcs meeting at R; join BR; BR bisects ∠ABC."
+],
+[
+"Write the steps to draw the right bisector of a line segment AB.",
+"With centres A and B and radius more than half of AB, draw arcs above and below AB meeting at P and Q; join PQ; PQ is the right bisector of AB."
+],
+[
+"Define an altitude and the orthocentre of a triangle.",
+"Altitude: perpendicular from a vertex to the opposite side (or its extension); orthocentre: the point where the three altitudes meet."
+],
+[
+"How can you construct an angle of 30° using compasses?",
+"Construct an angle of 60° (using an equilateral-triangle arc) and then bisect it."
+],
+[
+"Why can a triangle with sides 3 cm, 4 cm and 8 cm not be constructed?",
+"3 + 4 = 7 is less than 8, so the two arcs will never meet; the sum of any two sides must be greater than the third."
+]
+],
+"long": [
+[
+[
+"Construct ΔABC in which AB = 6 cm, ∠A = 60° and ∠B = 45°. Draw the bisectors of its angles and show that they are concurrent.",
+"Draw AB = 6 cm; at A construct 60° with compasses; at B construct 45° (bisect 90°); the arms meet at C; bisect ∠A, ∠B and ∠C with compasses; the three bisectors meet at one point I (the incentre), showing they are concurrent; (neat construction with all arcs shown)."
+]
+],
+[
+[
+"Construct ΔPQR with PQ = 5 cm, QR = 6 cm and PR = 7 cm. Draw its medians and show that they are concurrent.",
+"Construct the triangle by S.S.S.; find the midpoint of each side by drawing its right bisector; join each vertex to the midpoint of the opposite side; the three medians meet at one point G (the centroid)."
+],
+[
+"What is special about the point where the medians meet?",
+"It is the centroid; it divides each median in the ratio 2 : 1 from the vertex, and it is the balancing point (centre of gravity) of the triangle."
+]
+],
+[
+[
+"Construct a right-angled triangle whose hypotenuse is 6 cm and one side is 4 cm.",
+"Draw the side BC = 4 cm; at B construct an angle of 90°; with centre C and radius 6 cm draw an arc cutting the perpendicular at A; join AC; ΔABC is the required triangle (R.H.S.)."
+],
+[
+"Calculate the length of the third side of this triangle.",
+"AB = √(6<sup>2</sup> − 4<sup>2</sup>) = √20 ≈ 4.5 cm."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Theorems Related with Area",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+14
+]
+],
+"topics": [
+"Area of parallelograms and triangles",
+"Parallelograms on the same base and between the same parallels",
+"Triangles on the same base and between the same parallels",
+"Triangles on equal bases with the same altitude",
+"A median divides a triangle into two triangles of equal area"
+],
+"mcq": [
+{
+"stem": "The area of a parallelogram is:",
+"opts": [
+"base × height",
+"½ × base × height",
+"base + height",
+"2(base + height)"
+],
+"ans": "A"
+},
+{
+"stem": "Parallelograms on the same base and between the same parallels are:",
+"opts": [
+"congruent",
+"equal in area",
+"equal in perimeter",
+"rectangles"
+],
+"ans": "B"
+},
+{
+"stem": "The area of a triangle is:",
+"opts": [
+"base × height",
+"base + height",
+"½ × base × height",
+"2 × base × height"
+],
+"ans": "C"
+},
+{
+"stem": "A median divides a triangle into two triangles of:",
+"opts": [
+"unequal area",
+"equal perimeter",
+"right angles",
+"equal area"
+],
+"ans": "D"
+},
+{
+"stem": "A triangle and a parallelogram on the same base and between the same parallels: the area of the triangle is:",
+"opts": [
+"half that of the parallelogram",
+"equal to the parallelogram",
+"double the parallelogram",
+"one-third of it"
+],
+"ans": "A"
+},
+{
+"stem": "Triangles on equal bases and between the same parallels are:",
+"opts": [
+"congruent",
+"equal in area",
+"right-angled",
+"isosceles"
+],
+"ans": "B"
+},
+{
+"stem": "The area of a rectangle 8 cm long and 5 cm wide is:",
+"opts": [
+"13 cm<sup>2</sup>",
+"26 cm<sup>2</sup>",
+"40 cm<sup>2</sup>",
+"80 cm<sup>2</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "The altitude of a triangle is the:",
+"opts": [
+"longest side",
+"median",
+"angle bisector",
+"perpendicular distance from a vertex to the opposite side"
+],
+"ans": "D"
+},
+{
+"stem": "A parallelogram has base 10 cm and height 6 cm. Its area is:",
+"opts": [
+"60 cm<sup>2</sup>",
+"30 cm<sup>2</sup>",
+"16 cm<sup>2</sup>",
+"32 cm<sup>2</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "A triangle has base 12 cm and height 5 cm. Its area is:",
+"opts": [
+"60 cm<sup>2</sup>",
+"30 cm<sup>2</sup>",
+"17 cm<sup>2</sup>",
+"120 cm<sup>2</sup>"
+],
+"ans": "B"
+},
+{
+"stem": "A diagonal divides a parallelogram into two triangles of:",
+"opts": [
+"different areas",
+"different shapes",
+"equal area",
+"right angles"
+],
+"ans": "C"
+},
+{
+"stem": "Two parallelograms of equal area on the same base:",
+"opts": [
+"must be congruent",
+"must be rectangles",
+"have different heights",
+"have equal heights"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the theorem about parallelograms on the same base and between the same parallels.",
+"Parallelograms on the same base and between the same parallel lines are equal in area."
+],
+[
+"Prove that a median of a triangle divides it into two triangles of equal area.",
+"AD is a median of ΔABC, so BD = DC; ΔABD and ΔADC have equal bases BD and DC and the same height (the perpendicular from A to BC); so their areas (½ × base × height) are equal."
+],
+[
+"The area of parallelogram ABCD is 48 cm<sup>2</sup>. Find the area of ΔABC.",
+"The diagonal AC divides the parallelogram into two equal triangles; area of ΔABC = 24 cm<sup>2</sup>."
+],
+[
+"A triangle has base 8 cm and height 5 cm. Find its area and the area of a parallelogram on the same base and between the same parallels.",
+"Triangle = ½ × 8 × 5 = 20 cm<sup>2</sup>; parallelogram = 8 × 5 = 40 cm<sup>2</sup>."
+],
+[
+"The area of a parallelogram is 72 cm<sup>2</sup> and its base is 9 cm. Find its height.",
+"Height = area ÷ base = 72 ÷ 9 = 8 cm."
+],
+[
+"What is meant by figures 'between the same parallels'?",
+"Figures whose bases lie on one line and whose opposite vertices (or sides) lie on a second line parallel to it, so they have the same height."
+]
+],
+"long": [
+[
+[
+"Prove that parallelograms on the same base and between the same parallels are equal in area.",
+"Given: parallelograms ABCD and ABEF on the same base AB, with D, C, F, E on a line parallel to AB (in that order); to prove: area ABCD = area ABEF; in ΔADF and ΔBCE: AD = BC (opposite sides of ABCD), AF = BE (opposite sides of ABEF), DF = DC + CF = AB + CF = FE + CF = CE; so ΔADF ≅ ΔBCE (S.S.S.) and they have equal areas; area ABCD = area of trapezium ABED − area ΔBCE, and area ABEF = area ABED − area ΔADF; hence area ABCD = area ABEF."
+]
+],
+[
+[
+"Prove that triangles on the same base and between the same parallels are equal in area.",
+"Given: ΔABC and ΔABD on base AB with C and D on a line parallel to AB; draw BE ∥ AC and BF ∥ AD meeting the line CD at E and F; ACEB and ADFB are parallelograms on the same base AB between the same parallels, so they have equal areas; each triangle is half of its parallelogram (a diagonal divides a parallelogram into two equal triangles); hence area ΔABC = area ΔABD."
+],
+[
+"The area of ΔABC is 35 cm<sup>2</sup> and its base BC is 10 cm. Find the altitude on BC.",
+"½ × 10 × h = 35; h = 7 cm."
+]
+],
+[
+[
+"In ΔABC, AD is a median. Prove that area ΔABD = area ΔADC.",
+"BD = DC (D is the midpoint of BC); both triangles have the same altitude AL from A to BC; area ΔABD = ½ × BD × AL = ½ × DC × AL = area ΔADC."
+],
+[
+"The area of ΔABC is 50 cm<sup>2</sup>, AD is a median and E is the midpoint of AD. Find the areas of ΔABD and ΔBED.",
+"Area ΔABD = ½ × 50 = 25 cm<sup>2</sup>; BE is a median of ΔABD, so area ΔBED = ½ × 25 = 12.5 cm<sup>2</sup>."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Projection of a Side of a Triangle",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+15
+]
+],
+"topics": [
+"Projection of a point and of a line segment on a line",
+"Obtuse-angled triangle theorem",
+"Acute-angled triangle theorem",
+"Apollonius' theorem (median theorem)",
+"Classifying triangles as acute, right or obtuse from their sides"
+],
+"mcq": [
+{
+"stem": "The projection of a point on a line is the:",
+"opts": [
+"foot of the perpendicular from the point to the line",
+"point itself",
+"midpoint of the line",
+"end of the line"
+],
+"ans": "A"
+},
+{
+"stem": "The projection of a line segment perpendicular to a given line is:",
+"opts": [
+"the segment itself",
+"a point",
+"double the segment",
+"half the segment"
+],
+"ans": "B"
+},
+{
+"stem": "In a right-angled triangle with hypotenuse <i>c</i>:",
+"opts": [
+"<i>c</i> = <i>a</i> + <i>b</i>",
+"<i>c</i><sup>2</sup> = <i>a</i><sup>2</sup> − <i>b</i><sup>2</sup>",
+"<i>c</i><sup>2</sup> = <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup>",
+"<i>c</i> = <i>ab</i>"
+],
+"ans": "C"
+},
+{
+"stem": "In ΔABC with ∠C obtuse and D the foot of the perpendicular from A on BC produced:",
+"opts": [
+"AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> − 2BC·CD",
+"AB<sup>2</sup> = AC<sup>2</sup> − BC<sup>2</sup>",
+"AB = AC + BC",
+"AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> + 2BC·CD"
+],
+"ans": "D"
+},
+{
+"stem": "In ΔABC with ∠C acute and CD the projection of AC on BC:",
+"opts": [
+"AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> − 2BC·CD",
+"AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> + 2BC·CD",
+"AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup>",
+"AB = AC − BC"
+],
+"ans": "A"
+},
+{
+"stem": "In Apollonius' theorem, AB<sup>2</sup> + AC<sup>2</sup> = 2AD<sup>2</sup> + 2BD<sup>2</sup>, AD is the:",
+"opts": [
+"altitude",
+"median",
+"angle bisector",
+"right bisector"
+],
+"ans": "B"
+},
+{
+"stem": "The projection of a segment parallel to a line on that line is:",
+"opts": [
+"a point",
+"half the segment",
+"equal in length to the segment",
+"zero"
+],
+"ans": "C"
+},
+{
+"stem": "If <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> > <i>c</i><sup>2</sup>, where <i>c</i> is the longest side, the angle opposite <i>c</i> is:",
+"opts": [
+"right",
+"obtuse",
+"straight",
+"acute"
+],
+"ans": "D"
+},
+{
+"stem": "If <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> < <i>c</i><sup>2</sup>, the angle opposite <i>c</i> is:",
+"opts": [
+"obtuse",
+"acute",
+"right",
+"zero"
+],
+"ans": "A"
+},
+{
+"stem": "A triangle with sides 3 cm, 4 cm and 5 cm is:",
+"opts": [
+"acute-angled",
+"right-angled",
+"obtuse-angled",
+"equilateral"
+],
+"ans": "B"
+},
+{
+"stem": "A triangle with sides 4 cm, 5 cm and 7 cm is:",
+"opts": [
+"acute-angled",
+"right-angled",
+"obtuse-angled",
+"equilateral"
+],
+"ans": "C"
+},
+{
+"stem": "A triangle with sides 5 cm, 6 cm and 7 cm is:",
+"opts": [
+"obtuse-angled",
+"right-angled",
+"isosceles",
+"acute-angled"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define the projection of a point and of a line segment on a line.",
+"Projection of a point: the foot of the perpendicular drawn from the point to the line; projection of a segment: the part of the line between the projections of its two end points."
+],
+[
+"Is a triangle with sides 6 cm, 8 cm and 10 cm acute, right or obtuse?",
+"6<sup>2</sup> + 8<sup>2</sup> = 36 + 64 = 100 = 10<sup>2</sup>, so it is right-angled."
+],
+[
+"Is a triangle with sides 7 cm, 8 cm and 12 cm acute, right or obtuse?",
+"7<sup>2</sup> + 8<sup>2</sup> = 113 < 12<sup>2</sup> = 144, so it is obtuse-angled."
+],
+[
+"State the theorem for an obtuse-angled triangle.",
+"In an obtuse-angled triangle, the square on the side opposite the obtuse angle equals the sum of the squares on the other two sides plus twice the rectangle contained by one of those sides and the projection of the other side on it."
+],
+[
+"State Apollonius' theorem.",
+"In any triangle, the sum of the squares on two sides equals twice the square on half the third side plus twice the square on the median to that side: AB<sup>2</sup> + AC<sup>2</sup> = 2AD<sup>2</sup> + 2BD<sup>2</sup>."
+],
+[
+"In ΔABC, AB = 5 cm, AC = 7 cm, BC = 8 cm and AD is the median to BC. Find AD.",
+"BD = 4; 25 + 49 = 2AD<sup>2</sup> + 2(16); 74 − 32 = 2AD<sup>2</sup>; AD<sup>2</sup> = 21; AD = √21 ≈ 4.58 cm."
+]
+],
+"long": [
+[
+[
+"Prove that in an obtuse-angled triangle, the square on the side opposite the obtuse angle equals the sum of the squares on the other two sides plus twice the rectangle contained by one side and the projection of the other on it.",
+"Given: ΔABC with ∠ACB obtuse; draw AD ⊥ BC produced, so CD is the projection of AC on BC; to prove: AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> + 2BC·CD; in right ΔADB: AB<sup>2</sup> = AD<sup>2</sup> + BD<sup>2</sup> = AD<sup>2</sup> + (BC + CD)<sup>2</sup> = AD<sup>2</sup> + BC<sup>2</sup> + CD<sup>2</sup> + 2BC·CD; in right ΔADC: AD<sup>2</sup> + CD<sup>2</sup> = AC<sup>2</sup>; substituting, AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> + 2BC·CD."
+]
+],
+[
+[
+"Prove Apollonius' theorem.",
+"Given: ΔABC with median AD (BD = DC) and AE ⊥ BC; suppose ∠ADB is obtuse, so ∠ADC is acute; in ΔABD (obtuse at D): AB<sup>2</sup> = AD<sup>2</sup> + BD<sup>2</sup> + 2BD·DE; in ΔADC (acute at D): AC<sup>2</sup> = AD<sup>2</sup> + DC<sup>2</sup> − 2DC·DE; adding and using BD = DC: AB<sup>2</sup> + AC<sup>2</sup> = 2AD<sup>2</sup> + 2BD<sup>2</sup>."
+],
+[
+"In ΔABC, AB = 6 cm, AC = 8 cm and BC = 10 cm. Find the median AD.",
+"BD = 5; 36 + 64 = 2AD<sup>2</sup> + 50; AD<sup>2</sup> = 25; AD = 5 cm."
+]
+],
+[
+[
+"In ΔABC, ∠C is acute, BC = 7 cm, AC = 8 cm and the projection of AC on BC is CD = 4 cm. Find AB.",
+"AB<sup>2</sup> = AC<sup>2</sup> + BC<sup>2</sup> − 2BC·CD = 64 + 49 − 2(7)(4) = 57; AB = √57 ≈ 7.55 cm."
+],
+[
+"Classify the triangles with sides (i) 9, 12, 15 (ii) 5, 7, 9 (iii) 6, 7, 8.",
+"(i) 81 + 144 = 225 = 15<sup>2</sup>: right-angled; (ii) 25 + 49 = 74 < 81: obtuse-angled; (iii) 36 + 49 = 85 > 64: acute-angled."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Introduction to Coordinate Geometry",
+"boards": [
+[
+"Sindh Boards (BSEK)",
+16
+]
+],
+"topics": [
+"Distance between two points (distance formula)",
+"Collinear points",
+"Using distances to identify triangles and quadrilaterals",
+"Mid-point formula",
+"Finding an unknown coordinate"
+],
+"mcq": [
+{
+"stem": "The distance between (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>) and (<i>x</i><sub>2</sub>, <i>y</i><sub>2</sub>) is:",
+"opts": [
+"√((<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)<sup>2</sup> + (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)<sup>2</sup>)",
+"(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) + (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)",
+"√(<i>x</i><sub>1</sub><i>x</i><sub>2</sub> + <i>y</i><sub>1</sub><i>y</i><sub>2</sub>)",
+"(<i>x</i><sub>1</sub> + <i>x</i><sub>2</sub>)/2"
+],
+"ans": "A"
+},
+{
+"stem": "The distance between (0, 0) and (3, 4) is:",
+"opts": [
+"7",
+"5",
+"25",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "The midpoint of (2, 4) and (6, 8) is:",
+"opts": [
+"(8, 12)",
+"(2, 2)",
+"(4, 6)",
+"(3, 4)"
+],
+"ans": "C"
+},
+{
+"stem": "The distance between (1, 2) and (1, 7) is:",
+"opts": [
+"1",
+"9",
+"6",
+"5"
+],
+"ans": "D"
+},
+{
+"stem": "Points are collinear if they:",
+"opts": [
+"lie on the same straight line",
+"form a triangle",
+"are equidistant from the origin",
+"lie in the same quadrant"
+],
+"ans": "A"
+},
+{
+"stem": "The midpoint of (−2, 3) and (4, −5) is:",
+"opts": [
+"(2, −2)",
+"(1, −1)",
+"(3, −4)",
+"(−1, 1)"
+],
+"ans": "B"
+},
+{
+"stem": "If AB = BC = CA, then ΔABC is:",
+"opts": [
+"right-angled",
+"scalene",
+"equilateral",
+"obtuse"
+],
+"ans": "C"
+},
+{
+"stem": "The distance of the point (−6, 8) from the origin is:",
+"opts": [
+"2",
+"14",
+"100",
+"10"
+],
+"ans": "D"
+},
+{
+"stem": "The midpoint of the segment joining (<i>a</i>, <i>b</i>) and (−<i>a</i>, −<i>b</i>) is:",
+"opts": [
+"(0, 0)",
+"(<i>a</i>, <i>b</i>)",
+"(2<i>a</i>, 2<i>b</i>)",
+"(<i>a</i>, 0)"
+],
+"ans": "A"
+},
+{
+"stem": "If the midpoint of AB is (3, 4) and A is (1, 2), then B is:",
+"opts": [
+"(2, 3)",
+"(5, 6)",
+"(4, 6)",
+"(7, 8)"
+],
+"ans": "B"
+},
+{
+"stem": "The distance between (2, 3) and (5, 7) is:",
+"opts": [
+"7",
+"25",
+"5",
+"√7"
+],
+"ans": "C"
+},
+{
+"stem": "Points A, B and C (with B between A and C) are collinear if:",
+"opts": [
+"AB = BC",
+"AB = AC",
+"AB + AC = BC",
+"AB + BC = AC"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Find the distance between A(−1, 3) and B(5, −5).",
+"AB = √((5 + 1)<sup>2</sup> + (−5 − 3)<sup>2</sup>) = √(36 + 64) = 10."
+],
+[
+"Find the midpoint of the segment joining (−3, 7) and (5, −1).",
+"((−3 + 5)/2, (7 − 1)/2) = (1, 3)."
+],
+[
+"Show that (0, 0), (3, 0) and (0, 4) are the vertices of a right-angled triangle.",
+"Sides are 3, 4 and √(9 + 16) = 5; 3<sup>2</sup> + 4<sup>2</sup> = 25 = 5<sup>2</sup>, so it is right-angled (at the origin)."
+],
+[
+"Find <i>x</i> if the distance between (<i>x</i>, 2) and (3, 6) is 5.",
+"(3 − <i>x</i>)<sup>2</sup> + 16 = 25; (3 − <i>x</i>)<sup>2</sup> = 9; 3 − <i>x</i> = ±3; <i>x</i> = 0 or 6."
+],
+[
+"Show that A(1, 1), B(2, 2) and C(4, 4) are collinear.",
+"AB = √2, BC = √8 = 2√2, AC = √18 = 3√2; AB + BC = 3√2 = AC, so the points are collinear."
+],
+[
+"The midpoint of PQ is (2, −1) and P is (−1, 3). Find Q.",
+"(−1 + <i>x</i>)/2 = 2 → <i>x</i> = 5; (3 + <i>y</i>)/2 = −1 → <i>y</i> = −5; Q = (5, −5)."
+]
+],
+"long": [
+[
+[
+"Show that A(0, 0), B(4, 0) and C(2, 5) are the vertices of an isosceles triangle.",
+"AB = 4; AC = √(4 + 25) = √29; BC = √((2 − 4)<sup>2</sup> + 25) = √29; AC = BC, so ΔABC is isosceles."
+],
+[
+"Find the perimeter of this triangle.",
+"4 + 2√29 ≈ 4 + 10.77 = 14.77 units."
+]
+],
+[
+[
+"Show that the points A(−1, −1), B(2, 3) and C(8, 11) are collinear.",
+"AB = √(3<sup>2</sup> + 4<sup>2</sup>) = 5; BC = √(6<sup>2</sup> + 8<sup>2</sup>) = 10; AC = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = 15; AB + BC = 5 + 10 = 15 = AC; so A, B and C lie on one straight line (collinear)."
+]
+],
+[
+[
+"Show that the points (0, 0), (5, 0), (5, 5) and (0, 5) are the vertices of a square.",
+"All four sides = 5 units; diagonals: √(25 + 25) = √50 each, so they are equal; four equal sides with equal diagonals make a square."
+],
+[
+"Show that the diagonals of this square bisect each other.",
+"Midpoint of (0, 0) and (5, 5) = (2.5, 2.5); midpoint of (5, 0) and (0, 5) = (2.5, 2.5); same point, so the diagonals bisect each other."
+]
+]
+]
+},
+{
 "subject": "Computer Science",
 "title": "Fundamentals of Computer",
 "boards": [
