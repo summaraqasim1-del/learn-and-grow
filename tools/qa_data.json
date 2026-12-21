@@ -2726,13 +2726,21 @@
 [
 "Sindh Boards (BSEK)",
 3
+],
+[
+"FBISE (Federal Board)",
+4
+],
+[
+"Punjab Boards (BISE)",
+8
 ]
 ],
 "topics": [
 "Development of the periodic table: Mendeleev and the modern periodic law",
-"Periods, groups and blocks",
-"Shielding effect",
-"Atomic radius and ionisation energy",
+"Groups, periods and blocks",
+"Position of an element from its electronic configuration",
+"Periodic trends: atomic radius, shielding, ionisation energy",
 "Electron affinity and electronegativity",
 "Metallic and non-metallic character"
 ],
@@ -2856,6 +2864,126 @@
 "d-block"
 ],
 "ans": "D"
+},
+{
+"stem": "The number of periods in the modern periodic table is:",
+"opts": [
+"7",
+"18",
+"8",
+"9"
+],
+"ans": "A"
+},
+{
+"stem": "Group 18 elements are called:",
+"opts": [
+"halogens",
+"noble gases",
+"alkali metals",
+"transition metals"
+],
+"ans": "B"
+},
+{
+"stem": "Group 17 elements are called:",
+"opts": [
+"noble gases",
+"alkaline earth metals",
+"halogens",
+"lanthanides"
+],
+"ans": "C"
+},
+{
+"stem": "An element with electronic configuration 2, 8, 2 is in period:",
+"opts": [
+"2",
+"1",
+"4",
+"3"
+],
+"ans": "D"
+},
+{
+"stem": "An element with electronic configuration 2, 8, 7 belongs to group:",
+"opts": [
+"17",
+"7",
+"1",
+"15"
+],
+"ans": "A"
+},
+{
+"stem": "Group 1 elements are called:",
+"opts": [
+"halogens",
+"alkali metals",
+"noble gases",
+"metalloids"
+],
+"ans": "B"
+},
+{
+"stem": "The number of elements in period 2 is:",
+"opts": [
+"2",
+"18",
+"8",
+"32"
+],
+"ans": "C"
+},
+{
+"stem": "Elements in the same group have the same number of:",
+"opts": [
+"shells",
+"neutrons",
+"protons",
+"valence electrons"
+],
+"ans": "D"
+},
+{
+"stem": "Across a period, ionisation energy generally:",
+"opts": [
+"increases",
+"decreases",
+"stays the same",
+"becomes zero"
+],
+"ans": "A"
+},
+{
+"stem": "Down a group, atomic radius:",
+"opts": [
+"decreases",
+"increases",
+"stays the same",
+"first decreases then increases"
+],
+"ans": "B"
+},
+{
+"stem": "The p-block contains groups:",
+"opts": [
+"1 and 2",
+"3 to 12",
+"13 to 18",
+"only 18"
+],
+"ans": "C"
+},
+{
+"stem": "The most metallic element in period 3 is:",
+"opts": [
+"chlorine",
+"argon",
+"aluminium",
+"sodium"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -2882,6 +3010,14 @@
 [
 "Why are the noble gases placed in group 18? Why are they unreactive?",
 "They have completely filled outer shells (8 electrons, helium 2); this stable configuration means they do not readily gain, lose or share electrons."
+],
+[
+"Differentiate between a group and a period.",
+"Group: vertical column; elements have the same number of valence electrons and similar properties; period: horizontal row; elements have the same number of shells."
+],
+[
+"Why does atomic radius decrease across a period?",
+"Nuclear charge increases while electrons are added to the same shell, so they are pulled closer to the nucleus."
 ]
 ],
 "long": [
@@ -2903,16 +3039,6 @@
 [
 "Why is the second ionisation energy of sodium much higher than its first?",
 "The second electron must be removed from the complete inner shell (2, 8), which is closer to the nucleus and less shielded; the ion is also positively charged."
-]
-],
-[
-[
-"How do metallic and non-metallic character change across a period and down a group?",
-"Metallic character decreases across a period and increases down a group; non-metallic character increases across a period and decreases down a group; linked to the ease of losing or gaining electrons."
-],
-[
-"Classify Na, Mg, Si, P and Cl as metals, metalloids or non-metals.",
-"Na, Mg – metals; Si – metalloid; P, Cl – non-metals."
 ]
 ]
 ]
@@ -6728,15 +6854,23 @@
 [
 "Sindh Boards (BSEK)",
 6
+],
+[
+"FBISE (Federal Board)",
+7
+],
+[
+"Punjab Boards (BISE)",
+7
 ]
 ],
 "topics": [
-"Characteristics of enzymes",
-"Mechanism of enzyme action: lock and key and induced fit models",
-"Factors affecting enzyme activity: temperature, pH, substrate and enzyme concentration",
-"Specificity of enzymes",
+"Characteristics of enzymes; intracellular and extracellular enzymes",
+"Mechanism of action: lock and key and induced fit",
+"Factors affecting enzyme activity",
+"Specificity, cofactors and coenzymes",
 "Enzyme inhibition",
-"Uses of enzymes in industry and daily life"
+"Uses of enzymes"
 ],
 "mcq": [
 {
@@ -6858,6 +6992,126 @@
 "enzymes such as proteases and lipases"
 ],
 "ans": "D"
+},
+{
+"stem": "Enzymes are made in cells on the:",
+"opts": [
+"ribosomes",
+"lysosomes",
+"vacuoles",
+"cell wall"
+],
+"ans": "A"
+},
+{
+"stem": "Enzymes that work inside the cells that make them are:",
+"opts": [
+"extracellular",
+"intracellular",
+"digestive only",
+"inhibitors"
+],
+"ans": "B"
+},
+{
+"stem": "An inorganic cofactor of an enzyme is usually a:",
+"opts": [
+"vitamin",
+"sugar",
+"metal ion",
+"fatty acid"
+],
+"ans": "C"
+},
+{
+"stem": "Lipase breaks down fats into:",
+"opts": [
+"amino acids",
+"glucose",
+"maltose",
+"fatty acids and glycerol"
+],
+"ans": "D"
+},
+{
+"stem": "Protease enzymes break down:",
+"opts": [
+"proteins",
+"starch",
+"fats",
+"DNA only"
+],
+"ans": "A"
+},
+{
+"stem": "The enzyme–substrate complex forms when the substrate:",
+"opts": [
+"is denatured",
+"binds to the active site",
+"leaves the enzyme",
+"becomes a product"
+],
+"ans": "B"
+},
+{
+"stem": "A competitive inhibitor works by:",
+"opts": [
+"raising the temperature",
+"adding more substrate",
+"binding to the active site",
+"breaking the enzyme into amino acids"
+],
+"ans": "C"
+},
+{
+"stem": "Trypsin acts in the:",
+"opts": [
+"mouth",
+"stomach",
+"large intestine",
+"small intestine"
+],
+"ans": "D"
+},
+{
+"stem": "Enzymes are needed only in small amounts because they:",
+"opts": [
+"are reused again and again",
+"are very large",
+"are used up quickly",
+"work only once"
+],
+"ans": "A"
+},
+{
+"stem": "The names of most enzymes end in:",
+"opts": [
+"-ose",
+"-ase",
+"-ide",
+"-ine"
+],
+"ans": "B"
+},
+{
+"stem": "Catalase breaks down:",
+"opts": [
+"starch",
+"urea",
+"hydrogen peroxide",
+"glucose"
+],
+"ans": "C"
+},
+{
+"stem": "Rennin, used in cheese making, acts on:",
+"opts": [
+"starch",
+"fats",
+"sugar",
+"milk protein"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -6884,6 +7138,14 @@
 [
 "Give three uses of enzymes in industry.",
 "Proteases and lipases in biological detergents; amylase in making syrups and bread; pectinase to clear fruit juices; rennin in cheese making; enzymes in the leather and textile industries (any three)."
+],
+[
+"Differentiate between intracellular and extracellular enzymes.",
+"Intracellular: work inside the cell that makes them (respiratory enzymes); extracellular: released out of the cell to work outside it (digestive enzymes such as amylase)."
+],
+[
+"What is the enzyme–substrate complex?",
+"The temporary structure formed when the substrate binds to the active site of the enzyme; the reaction happens in this complex and the products are then released."
 ]
 ],
 "long": [
@@ -6895,16 +7157,6 @@
 [
 "Why is the induced fit model more widely accepted?",
 "It explains how some enzymes can act on a group of similar substrates, and how binding puts strain on substrate bonds, helping the reaction."
-]
-],
-[
-[
-"Describe the effect of temperature on enzyme activity. Sketch a graph to show it.",
-"As temperature rises, molecules move faster and collide more often, so activity increases up to the optimum temperature (about 37 °C for human enzymes); above the optimum, bonds holding the enzyme's shape break, the active site changes and the enzyme is denatured, so activity falls rapidly; graph: rising curve to a peak at the optimum, then a steep fall."
-],
-[
-"What is the effect of very low temperature on enzymes?",
-"Enzymes become inactive because molecules move slowly and collide less, but they are not destroyed; activity returns when warmed (used in refrigerating food)."
 ]
 ],
 [
@@ -6926,14 +7178,22 @@
 [
 "Sindh Boards (BSEK)",
 7
+],
+[
+"FBISE (Federal Board)",
+8
+],
+[
+"Punjab Boards (BISE)",
+8
 ]
 ],
 "topics": [
-"Energy in living things; ATP as the energy currency",
+"Energy in living things and ATP",
 "Photosynthesis: equation, light and dark reactions",
-"Factors affecting photosynthesis (limiting factors)",
-"Respiration: aerobic and anaerobic",
-"Fermentation and its uses",
+"Limiting factors of photosynthesis",
+"Aerobic respiration: glycolysis, Krebs cycle, electron transport chain",
+"Anaerobic respiration and fermentation",
 "Comparison of photosynthesis and respiration"
 ],
 "mcq": [
@@ -7056,6 +7316,126 @@
 "red and blue light"
 ],
 "ans": "D"
+},
+{
+"stem": "Energy released in respiration is stored in:",
+"opts": [
+"ATP",
+"DNA",
+"starch",
+"chlorophyll"
+],
+"ans": "A"
+},
+{
+"stem": "When ATP is broken down, it gives:",
+"opts": [
+"glucose and oxygen",
+"ADP, phosphate and energy",
+"AMP and water only",
+"carbon dioxide"
+],
+"ans": "B"
+},
+{
+"stem": "Photosynthesis takes place in the:",
+"opts": [
+"mitochondria",
+"nucleus",
+"chloroplasts",
+"ribosomes"
+],
+"ans": "C"
+},
+{
+"stem": "The by-product of photosynthesis is:",
+"opts": [
+"carbon dioxide",
+"water",
+"glucose",
+"oxygen"
+],
+"ans": "D"
+},
+{
+"stem": "The final electron acceptor in aerobic respiration is:",
+"opts": [
+"oxygen",
+"carbon dioxide",
+"glucose",
+"NAD"
+],
+"ans": "A"
+},
+{
+"stem": "The Krebs cycle takes place in the:",
+"opts": [
+"cytoplasm",
+"mitochondrial matrix",
+"chloroplast",
+"nucleus"
+],
+"ans": "B"
+},
+{
+"stem": "Glycolysis produces:",
+"opts": [
+"ethanol",
+"oxygen",
+"pyruvic acid",
+"starch"
+],
+"ans": "C"
+},
+{
+"stem": "The energy for photosynthesis comes from:",
+"opts": [
+"the soil",
+"ATP from respiration",
+"heat",
+"sunlight"
+],
+"ans": "D"
+},
+{
+"stem": "The raw materials of photosynthesis are:",
+"opts": [
+"carbon dioxide and water",
+"glucose and oxygen",
+"oxygen and water",
+"starch and water"
+],
+"ans": "A"
+},
+{
+"stem": "Fermentation by yeast is used to make:",
+"opts": [
+"yoghurt",
+"bread and alcohol",
+"cheese only",
+"vinegar only"
+],
+"ans": "B"
+},
+{
+"stem": "The net number of ATP produced in glycolysis is:",
+"opts": [
+"38",
+"36",
+"2",
+"0"
+],
+"ans": "C"
+},
+{
+"stem": "Organisms that make their own food are called:",
+"opts": [
+"heterotrophs",
+"decomposers",
+"consumers",
+"autotrophs"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -7082,6 +7462,14 @@
 [
 "Give three differences between photosynthesis and respiration.",
 "Photosynthesis: makes food, takes in CO<sub>2</sub> and releases O<sub>2</sub>, stores energy, occurs only in green cells in light; respiration: breaks down food, takes in O<sub>2</sub> and releases CO<sub>2</sub>, releases energy, occurs in all living cells all the time."
+],
+[
+"Differentiate between autotrophs and heterotrophs.",
+"Autotrophs make their own food from simple inorganic substances (green plants by photosynthesis); heterotrophs get food from other organisms (animals, fungi)."
+],
+[
+"Why is glycolysis common to both aerobic and anaerobic respiration?",
+"It takes place in the cytoplasm and does not need oxygen, so it is the first stage of both types."
 ]
 ],
 "long": [
@@ -7103,16 +7491,6 @@
 [
 "Write the word equation for aerobic respiration.",
 "Glucose + oxygen → carbon dioxide + water + energy (ATP)."
-]
-],
-[
-[
-"Explain how light intensity and carbon dioxide concentration affect the rate of photosynthesis, with a graph.",
-"Rate increases as light intensity increases until another factor (CO<sub>2</sub> or temperature) becomes limiting, then the graph levels off; similarly, more CO<sub>2</sub> increases the rate until light or temperature limits it; at higher CO<sub>2</sub> the plateau is higher; graph: rising curve that flattens."
-],
-[
-"How do farmers use limiting factors in greenhouses?",
-"They supply extra light (lamps), extra CO<sub>2</sub> (burning paraffin or gas) and keep a warm temperature to increase photosynthesis and crop yield."
 ]
 ]
 ]
@@ -7718,15 +8096,19 @@
 [
 "Sindh Boards (BSEK)",
 7
+],
+[
+"FBISE (Federal Board)",
+7
 ]
 ],
 "topics": [
-"Oxidation and reduction (gain/loss of oxygen, hydrogen, electrons)",
-"Oxidation states and rules for assigning them",
+"Oxidation and reduction",
+"Oxidation states and redox reactions",
 "Oxidising and reducing agents",
-"Electrolytic cells and electrolysis",
-"Galvanic (Daniell) cells",
-"Corrosion and its prevention; electroplating"
+"Electrolytes, electrolytic cells and electrolysis",
+"Galvanic (Daniell) cell",
+"Corrosion and electroplating"
 ],
 "mcq": [
 {
@@ -7848,6 +8230,126 @@
 "H<sub>2</sub>"
 ],
 "ans": "D"
+},
+{
+"stem": "In the electrolysis of acidified water, the gas formed at the cathode is:",
+"opts": [
+"hydrogen",
+"oxygen",
+"chlorine",
+"nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "An electrolyte is a substance that:",
+"opts": [
+"never conducts electricity",
+"conducts electricity when molten or dissolved",
+"is always a metal",
+"is always a gas"
+],
+"ans": "B"
+},
+{
+"stem": "The oxidation state of oxygen in H<sub>2</sub>O<sub>2</sub> is:",
+"opts": [
+"−2",
+"+2",
+"−1",
+"0"
+],
+"ans": "C"
+},
+{
+"stem": "In Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu, zinc is:",
+"opts": [
+"reduced",
+"unchanged",
+"a catalyst",
+"oxidised"
+],
+"ans": "D"
+},
+{
+"stem": "In the electrolysis of water, the volumes of hydrogen and oxygen are in the ratio:",
+"opts": [
+"2 : 1",
+"1 : 1",
+"1 : 2",
+"3 : 1"
+],
+"ans": "A"
+},
+{
+"stem": "In an electrolytic cell, the anode is:",
+"opts": [
+"negative",
+"positive",
+"neutral",
+"made of zinc always"
+],
+"ans": "B"
+},
+{
+"stem": "In refining copper by electrolysis, the impure copper is used as the:",
+"opts": [
+"cathode",
+"electrolyte",
+"anode",
+"salt bridge"
+],
+"ans": "C"
+},
+{
+"stem": "Tin plating is used for:",
+"opts": [
+"jewellery",
+"car bodies",
+"electric wires",
+"food cans"
+],
+"ans": "D"
+},
+{
+"stem": "A redox reaction involves:",
+"opts": [
+"both oxidation and reduction",
+"only oxidation",
+"only reduction",
+"neither"
+],
+"ans": "A"
+},
+{
+"stem": "In a galvanic cell, electrons flow through the wire from the:",
+"opts": [
+"cathode to anode",
+"anode to cathode",
+"salt bridge to anode",
+"electrolyte to cathode"
+],
+"ans": "B"
+},
+{
+"stem": "The voltage of a Daniell cell is about:",
+"opts": [
+"0.5 V",
+"3 V",
+"1.1 V",
+"12 V"
+],
+"ans": "C"
+},
+{
+"stem": "Which is a non-electrolyte?",
+"opts": [
+"salt solution",
+"dilute acid",
+"molten NaCl",
+"sugar solution"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -7874,6 +8376,14 @@
 [
 "Write the reactions at the electrodes during electroplating of a spoon with silver.",
 "Anode (silver): Ag → Ag<sup>+</sup> + e<sup>−</sup>; cathode (spoon): Ag<sup>+</sup> + e<sup>−</sup> → Ag; electrolyte: silver nitrate (or a silver salt) solution."
+],
+[
+"What is an electrolyte? Differentiate between strong and weak electrolytes.",
+"A substance that conducts electricity when molten or dissolved, with chemical change; strong electrolytes ionise completely (NaCl, HCl); weak electrolytes ionise partially (acetic acid)."
+],
+[
+"Why does pure water conduct electricity very poorly?",
+"It is only very slightly ionised, so it has very few ions to carry the current."
 ]
 ],
 "long": [
@@ -7895,16 +8405,6 @@
 [
 "Give one use of each product.",
 "Chlorine: water purification, PVC, bleach; hydrogen: making ammonia, hydrogenation of oils; NaOH: soap and paper making."
-]
-],
-[
-[
-"What is rusting? Describe an experiment to show that both air and water are needed for rusting.",
-"Rusting is the corrosion of iron forming hydrated iron(III) oxide, Fe<sub>2</sub>O<sub>3</sub>·xH<sub>2</sub>O; three test tubes with iron nails: (A) in tap water open to air — rusts; (B) in boiled water with an oil layer (no air) — no rust; (C) in dry air with anhydrous CaCl<sub>2</sub> (no water) — no rust; so both air and water are needed."
-],
-[
-"Explain sacrificial protection with an example.",
-"A more reactive metal (zinc or magnesium) is attached to iron; it corrodes instead of the iron, e.g. zinc blocks on ship hulls and magnesium on underground pipes."
 ]
 ]
 ]
@@ -8716,15 +9216,23 @@
 [
 "Sindh Boards (BSEK)",
 9
+],
+[
+"FBISE (Federal Board)",
+7
+],
+[
+"Punjab Boards (BISE)",
+7
 ]
 ],
 "topics": [
-"Heat and temperature",
-"Thermometers and temperature scales (Celsius, Fahrenheit, Kelvin)",
-"Specific heat capacity",
+"Heat, temperature and internal energy",
+"Thermometers and temperature scales",
+"Specific heat capacity and thermal capacity",
 "Latent heat of fusion and vaporisation",
 "Evaporation",
-"Thermal expansion of solids, liquids and gases"
+"Thermal expansion of solids and liquids"
 ],
 "mcq": [
 {
@@ -8846,6 +9354,126 @@
 "cooling"
 ],
 "ans": "D"
+},
+{
+"stem": "Absolute zero is:",
+"opts": [
+"0 K (−273 °C)",
+"0 °C",
+"−100 °C",
+"273 K"
+],
+"ans": "A"
+},
+{
+"stem": "The unit of the coefficient of linear expansion is:",
+"opts": [
+"m",
+"K<sup>−1</sup>",
+"J kg<sup>−1</sup>",
+"m K"
+],
+"ans": "B"
+},
+{
+"stem": "Water has its maximum density at:",
+"opts": [
+"0 °C",
+"100 °C",
+"4 °C",
+"−4 °C"
+],
+"ans": "C"
+},
+{
+"stem": "To change °C into kelvin, we:",
+"opts": [
+"subtract 273",
+"multiply by 273",
+"divide by 273",
+"add 273"
+],
+"ans": "D"
+},
+{
+"stem": "A clinical thermometer usually reads from:",
+"opts": [
+"35 °C to 42 °C",
+"0 °C to 100 °C",
+"−10 °C to 110 °C",
+"20 °C to 30 °C"
+],
+"ans": "A"
+},
+{
+"stem": "Thermal (heat) capacity of a body is:",
+"opts": [
+"mass ÷ c",
+"mass × specific heat capacity",
+"heat × time",
+"temperature × volume"
+],
+"ans": "B"
+},
+{
+"stem": "The boiling point of pure water at sea level is:",
+"opts": [
+"0 °C",
+"37 °C",
+"100 °C",
+"273 °C"
+],
+"ans": "C"
+},
+{
+"stem": "Burns from steam are worse than from boiling water because steam:",
+"opts": [
+"is hotter than 200 °C",
+"is a liquid",
+"has less energy",
+"gives out latent heat when it condenses"
+],
+"ans": "D"
+},
+{
+"stem": "A thermocouple is used to measure:",
+"opts": [
+"very high temperatures",
+"body temperature only",
+"mass",
+"pressure"
+],
+"ans": "A"
+},
+{
+"stem": "For the same temperature rise, liquids expand:",
+"opts": [
+"less than solids",
+"more than solids",
+"the same as solids",
+"not at all"
+],
+"ans": "B"
+},
+{
+"stem": "The rate of evaporation increases with greater:",
+"opts": [
+"humidity",
+"pressure",
+"surface area",
+"depth"
+],
+"ans": "C"
+},
+{
+"stem": "Heat always flows naturally from a:",
+"opts": [
+"cold body to a hot body",
+"large body to a small body",
+"liquid to a solid",
+"hot body to a cold body"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -8872,6 +9500,14 @@
 [
 "What is a bimetallic strip? Give one use.",
 "Two strips of different metals (e.g. brass and iron) joined together; when heated it bends because the metals expand by different amounts; used in thermostats, fire alarms and electric irons."
+],
+[
+"Why are burns from steam more severe than burns from boiling water at the same temperature?",
+"Steam gives out its large latent heat of vaporisation when it condenses on the skin, in addition to the heat from cooling."
+],
+[
+"Why does a clinical thermometer have a narrow constriction (kink) near the bulb?",
+"It stops the mercury from flowing back into the bulb, so the maximum temperature can be read after removing it from the mouth."
 ]
 ],
 "long": [
@@ -8883,16 +9519,6 @@
 [
 "At what temperature do the Celsius and Fahrenheit scales give the same reading?",
 "<i>F</i> = 9/5 <i>C</i> + 32; put <i>F</i> = <i>C</i>: <i>C</i> = 9/5 <i>C</i> + 32 → −4/5 <i>C</i> = 32 → <i>C</i> = −40; so −40 °C = −40 °F."
-]
-],
-[
-[
-"Find the heat needed to raise the temperature of 0.5 kg of aluminium from 20 °C to 80 °C (<i>c</i> = 900 J kg<sup>−1</sup> K<sup>−1</sup>).",
-"<i>Q</i> = <i>mc</i>Δ<i>T</i> = 0.5 × 900 × 60; = 27 000 J."
-],
-[
-"Explain why coastal areas have a milder climate than inland areas.",
-"Water has a high specific heat capacity, so the sea heats up and cools down slowly; in the day it absorbs heat, keeping the land cooler, and at night it releases heat, keeping the land warmer; sea and land breezes also help."
 ]
 ],
 [
@@ -10980,14 +11606,23 @@
 [
 "Sindh Boards (BSEK)",
 16
+],
+[
+"FBISE (Federal Board)",
+7
+],
+[
+"Punjab Boards (BISE)",
+7
 ]
 ],
 "topics": [
-"Distance between two points (distance formula)",
-"Collinear points",
-"Using distances to identify triangles and quadrilaterals",
+"Cartesian plane, quadrants and ordered pairs",
+"Distance formula",
 "Mid-point formula",
-"Finding an unknown coordinate"
+"Slope (gradient) of a line",
+"Collinear points; parallel and perpendicular lines",
+"Proving properties of figures using coordinates"
 ],
 "mcq": [
 {
@@ -11109,6 +11744,126 @@
 "AB + BC = AC"
 ],
 "ans": "D"
+},
+{
+"stem": "Every point on the <i>x</i>-axis has:",
+"opts": [
+"<i>y</i> = 0",
+"<i>x</i> = 0",
+"<i>x</i> = <i>y</i>",
+"<i>y</i> = 1"
+],
+"ans": "A"
+},
+{
+"stem": "The point (−4, −3) lies in quadrant:",
+"opts": [
+"II",
+"III",
+"IV",
+"I"
+],
+"ans": "B"
+},
+{
+"stem": "The distance between (3, 0) and (0, 4) is:",
+"opts": [
+"7",
+"1",
+"5",
+"25"
+],
+"ans": "C"
+},
+{
+"stem": "The midpoint of (0, 0) and (8, 6) is:",
+"opts": [
+"(8, 6)",
+"(2, 3)",
+"(16, 12)",
+"(4, 3)"
+],
+"ans": "D"
+},
+{
+"stem": "The slope of the line through (1, 2) and (3, 6) is:",
+"opts": [
+"2",
+"½",
+"4",
+"−2"
+],
+"ans": "A"
+},
+{
+"stem": "The slope of a horizontal line is:",
+"opts": [
+"1",
+"0",
+"undefined",
+"−1"
+],
+"ans": "B"
+},
+{
+"stem": "Parallel lines have:",
+"opts": [
+"slopes whose product is −1",
+"zero slopes only",
+"equal slopes",
+"undefined slopes"
+],
+"ans": "C"
+},
+{
+"stem": "The distance of (5, 12) from the origin is:",
+"opts": [
+"17",
+"7",
+"169",
+"13"
+],
+"ans": "D"
+},
+{
+"stem": "The slope of the line through (<i>x</i><sub>1</sub>, <i>y</i><sub>1</sub>) and (<i>x</i><sub>2</sub>, <i>y</i><sub>2</sub>) is:",
+"opts": [
+"(<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>) ÷ (<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>)",
+"(<i>x</i><sub>2</sub> − <i>x</i><sub>1</sub>) ÷ (<i>y</i><sub>2</sub> − <i>y</i><sub>1</sub>)",
+"(<i>y</i><sub>2</sub> + <i>y</i><sub>1</sub>) ÷ 2",
+"<i>x</i><sub>2</sub><i>y</i><sub>2</sub> − <i>x</i><sub>1</sub><i>y</i><sub>1</sub>"
+],
+"ans": "A"
+},
+{
+"stem": "The points (1, 1), (2, 2) and (3, 3) are:",
+"opts": [
+"vertices of a right triangle",
+"collinear",
+"vertices of an equilateral triangle",
+"on the <i>x</i>-axis"
+],
+"ans": "B"
+},
+{
+"stem": "If the midpoint of (<i>a</i>, 4) and (6, <i>b</i>) is (4, 5), then:",
+"opts": [
+"<i>a</i> = 4, <i>b</i> = 5",
+"<i>a</i> = 6, <i>b</i> = 2",
+"<i>a</i> = 2, <i>b</i> = 6",
+"<i>a</i> = 1, <i>b</i> = 3"
+],
+"ans": "C"
+},
+{
+"stem": "If two lines are perpendicular, the product of their slopes is:",
+"opts": [
+"1",
+"0",
+"2",
+"−1"
+],
+"ans": "D"
 }
 ],
 "short": [
@@ -11135,6 +11890,18 @@
 [
 "The midpoint of PQ is (2, −1) and P is (−1, 3). Find Q.",
 "(−1 + <i>x</i>)/2 = 2 → <i>x</i> = 5; (3 + <i>y</i>)/2 = −1 → <i>y</i> = −5; Q = (5, −5)."
+],
+[
+"Find the slope of the line through (−2, 3) and (4, −9).",
+"(−9 − 3) ÷ (4 + 2) = −12 ÷ 6 = −2."
+],
+[
+"Use slopes to show that (−1, −2), (1, 0) and (3, 2) are collinear.",
+"Slope of first two points = 2/2 = 1; slope of last two = 2/2 = 1; equal slopes through a common point, so collinear."
+],
+[
+"Find <i>k</i> if the distance between (<i>k</i>, 0) and (0, 3) is 5.",
+"<i>k</i><sup>2</sup> + 9 = 25; <i>k</i><sup>2</sup> = 16; <i>k</i> = ±4."
 ]
 ],
 "long": [
@@ -11146,12 +11913,6 @@
 [
 "Find the perimeter of this triangle.",
 "4 + 2√29 ≈ 4 + 10.77 = 14.77 units."
-]
-],
-[
-[
-"Show that the points A(−1, −1), B(2, 3) and C(8, 11) are collinear.",
-"AB = √(3<sup>2</sup> + 4<sup>2</sup>) = 5; BC = √(6<sup>2</sup> + 8<sup>2</sup>) = 10; AC = √(9<sup>2</sup> + 12<sup>2</sup>) = √225 = 15; AB + BC = 5 + 10 = 15 = AC; so A, B and C lie on one straight line (collinear)."
 ]
 ],
 [
@@ -14781,6 +15542,966 @@
 [
 "Convert 1.5 radians into degrees.",
 "1.5 × 180/π ≈ 85.9°."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Plant Physiology",
+"boards": [
+[
+"FBISE (Federal Board)",
+9
+],
+[
+"Punjab Boards (BISE)",
+9
+]
+],
+"topics": [
+"Mineral nutrition in plants: nitrogen and magnesium",
+"Gaseous exchange in plants: stomata and lenticels",
+"Uptake of water and minerals by roots",
+"Transport of water: transpiration and the transpiration pull",
+"Factors affecting transpiration",
+"Translocation of food in the phloem"
+],
+"mcq": [
+{
+"stem": "Water moves up the stem through the:",
+"opts": [
+"xylem",
+"phloem",
+"cortex",
+"epidermis"
+],
+"ans": "A"
+},
+{
+"stem": "Loss of water vapour from the leaves is called:",
+"opts": [
+"guttation",
+"transpiration",
+"translocation",
+"osmosis"
+],
+"ans": "B"
+},
+{
+"stem": "Transpiration increases when:",
+"opts": [
+"humidity is high",
+"it is cold",
+"it is hot, dry and windy",
+"stomata are closed"
+],
+"ans": "C"
+},
+{
+"stem": "Movement of food through the phloem is called:",
+"opts": [
+"transpiration",
+"diffusion",
+"imbibition",
+"translocation"
+],
+"ans": "D"
+},
+{
+"stem": "Stomata are opened and closed by:",
+"opts": [
+"guard cells",
+"root hairs",
+"xylem vessels",
+"companion cells"
+],
+"ans": "A"
+},
+{
+"stem": "A plant lacking nitrogen shows:",
+"opts": [
+"stunted growth and yellow older leaves",
+"purple leaves only",
+"very large flowers",
+"extra-green leaves"
+],
+"ans": "A"
+},
+{
+"stem": "Magnesium is needed by plants to make:",
+"opts": [
+"proteins",
+"chlorophyll",
+"starch",
+"cellulose"
+],
+"ans": "B"
+},
+{
+"stem": "Stomata are found mostly on the:",
+"opts": [
+"lower surface of leaves",
+"roots",
+"upper surface only",
+"stem tips"
+],
+"ans": "A"
+},
+{
+"stem": "Gases are exchanged in leaves through the:",
+"opts": [
+"xylem",
+"stomata",
+"phloem",
+"cuticle"
+],
+"ans": "B"
+},
+{
+"stem": "At night, plants mainly give out:",
+"opts": [
+"oxygen",
+"nitrogen",
+"carbon dioxide",
+"water only"
+],
+"ans": "C"
+},
+{
+"stem": "Water enters root hair cells by:",
+"opts": [
+"active transport",
+"translocation",
+"transpiration",
+"osmosis"
+],
+"ans": "D"
+},
+{
+"stem": "Mineral ions are often absorbed by roots by:",
+"opts": [
+"active transport",
+"osmosis",
+"transpiration",
+"photosynthesis"
+],
+"ans": "A"
+},
+{
+"stem": "The cohesion–tension theory explains:",
+"opts": [
+"food transport",
+"the rise of water in the xylem",
+"opening of flowers",
+"gas exchange"
+],
+"ans": "B"
+},
+{
+"stem": "Stomata open when the guard cells:",
+"opts": [
+"lose water",
+"die",
+"become turgid",
+"become flaccid"
+],
+"ans": "C"
+},
+{
+"stem": "Fertilisers are added to soil to supply:",
+"opts": [
+"oxygen",
+"water only",
+"sunlight",
+"mineral nutrients"
+],
+"ans": "D"
+},
+{
+"stem": "The transpiration pull is created by:",
+"opts": [
+"evaporation of water from leaves",
+"root pressure only",
+"phloem",
+"sunlight on roots"
+],
+"ans": "A"
+},
+{
+"stem": "The main sugar carried in the phloem is:",
+"opts": [
+"glucose",
+"sucrose",
+"starch",
+"cellulose"
+],
+"ans": "B"
+},
+{
+"stem": "A potometer is used to measure the rate of:",
+"opts": [
+"photosynthesis",
+"respiration",
+"water uptake (transpiration)",
+"translocation"
+],
+"ans": "C"
+},
+{
+"stem": "Lenticels for gas exchange are found in:",
+"opts": [
+"leaves",
+"flowers",
+"root hairs",
+"woody stems"
+],
+"ans": "D"
+},
+{
+"stem": "Lack of magnesium causes:",
+"opts": [
+"yellowing between the veins of older leaves",
+"very large leaves",
+"purple roots",
+"extra flowers"
+],
+"ans": "A"
+},
+{
+"stem": "In translocation, the main source of sugar is the:",
+"opts": [
+"root",
+"leaf",
+"fruit",
+"seed"
+],
+"ans": "B"
+},
+{
+"stem": "Root pressure pushes water:",
+"opts": [
+"down the phloem",
+"out of the leaves",
+"up the xylem from the roots",
+"into the soil"
+],
+"ans": "C"
+},
+{
+"stem": "Wilting happens when:",
+"opts": [
+"a plant is watered",
+"it rains",
+"humidity is high",
+"water loss is greater than water uptake"
+],
+"ans": "D"
+},
+{
+"stem": "At the compensation point:",
+"opts": [
+"photosynthesis and respiration rates are equal",
+"photosynthesis stops",
+"respiration stops",
+"stomata close"
+],
+"ans": "A"
+}
+],
+"short": [
+[
+"How do root hairs absorb water and minerals?",
+"Water enters root hair cells by osmosis from the soil (dilute) into the cell sap (concentrated); minerals are absorbed by active transport using energy; root hairs give a large surface area."
+],
+[
+"Name four factors that affect the rate of transpiration.",
+"Temperature, humidity, wind speed (air movement), light intensity (also leaf surface area and water supply)."
+],
+[
+"Give two advantages of transpiration to plants.",
+"Pulls water and minerals up through the xylem (transpiration pull); cools the leaves; keeps cells turgid."
+],
+[
+"What is the role of nitrogen and magnesium in plants?",
+"Nitrogen: needed to make proteins, amino acids and chlorophyll for growth; magnesium: a part of the chlorophyll molecule, needed for photosynthesis."
+],
+[
+"How do guard cells open and close stomata?",
+"In light, guard cells take in water and become turgid; their thick inner walls make them curve apart, opening the pore; when they lose water they become flaccid and the stoma closes."
+],
+[
+"Differentiate between a source and a sink in translocation.",
+"Source: where sugar is made or released (leaves, storage organs in spring); sink: where sugar is used or stored (roots, growing tips, fruits, seeds)."
+],
+[
+"What is the compensation point?",
+"The light intensity at which the rate of photosynthesis equals the rate of respiration, so there is no net gas exchange."
+],
+[
+"Why do farmers add fertilisers to soil?",
+"Crops remove mineral ions such as nitrate, phosphate and potassium from the soil; fertilisers replace them for healthy growth and higher yield."
+]
+],
+"long": [
+[
+[
+"Describe the structure and function of xylem and phloem.",
+"Xylem: dead, hollow, lignified vessels and tracheids forming continuous tubes; carries water and minerals upward from the roots and supports the plant; phloem: living sieve tubes with sieve plates and companion cells; carries food (sucrose) from leaves to all parts in both directions (translocation)."
+],
+[
+"What is wilting?",
+"Drooping of leaves and stems when a plant loses more water by transpiration than it absorbs, so cells lose turgidity."
+]
+],
+[
+[
+"Explain how water moves from the soil to the leaves of a plant.",
+"Water enters root hairs by osmosis; it passes across the cortex to the xylem; root pressure pushes it a little way up; evaporation from leaf cells and loss through stomata (transpiration) create a pull; water molecules stick together (cohesion) and to xylem walls (adhesion), so a continuous column is drawn up the xylem."
+],
+[
+"Name two factors that increase the rate of transpiration and explain one.",
+"Higher temperature, wind, low humidity, bright light (any two); e.g. wind removes water vapour near the leaf, keeping a steep concentration gradient so more water evaporates."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Acids, Bases and Salts",
+"boards": [
+[
+"Punjab Boards (BISE)",
+7
+],
+[
+"FBISE (Federal Board)",
+10
+]
+],
+"topics": [
+"Arrhenius, Brønsted–Lowry and Lewis concepts",
+"Strong and weak acids and bases",
+"pH scale and indicators",
+"Neutralisation and salts",
+"Reactions of acids with metals, bases and carbonates",
+"Uses of acids, bases and salts"
+],
+"mcq": [
+{
+"stem": "According to Arrhenius, an acid gives in water:",
+"opts": [
+"H<sup>+</sup> ions",
+"OH<sup>−</sup> ions",
+"Na<sup>+</sup> ions",
+"electrons"
+],
+"ans": "A"
+},
+{
+"stem": "According to Arrhenius, a base gives in water:",
+"opts": [
+"H<sup>+</sup> ions",
+"OH<sup>−</sup> ions",
+"Cl<sup>−</sup> ions",
+"protons"
+],
+"ans": "B"
+},
+{
+"stem": "A Brønsted–Lowry acid is a:",
+"opts": [
+"proton acceptor",
+"electron donor",
+"proton donor",
+"neutral substance"
+],
+"ans": "C"
+},
+{
+"stem": "The pH of a neutral solution at 25 °C is:",
+"opts": [
+"0",
+"14",
+"1",
+"7"
+],
+"ans": "D"
+},
+{
+"stem": "Which is a strong acid?",
+"opts": [
+"HCl",
+"CH<sub>3</sub>COOH",
+"H<sub>2</sub>CO<sub>3</sub>",
+"citric acid"
+],
+"ans": "A"
+},
+{
+"stem": "Lemon juice has a pH of about:",
+"opts": [
+"7",
+"2–3",
+"9",
+"13"
+],
+"ans": "B"
+},
+{
+"stem": "The reaction of an acid with a base to form salt and water is:",
+"opts": [
+"oxidation",
+"electrolysis",
+"neutralisation",
+"combustion"
+],
+"ans": "C"
+},
+{
+"stem": "Blue litmus in an acid turns:",
+"opts": [
+"green",
+"colourless",
+"blue",
+"red"
+],
+"ans": "D"
+},
+{
+"stem": "Phenolphthalein in a basic solution is:",
+"opts": [
+"pink",
+"colourless",
+"yellow",
+"blue"
+],
+"ans": "A"
+},
+{
+"stem": "A Lewis acid is an:",
+"opts": [
+"electron pair donor",
+"electron pair acceptor",
+"OH<sup>−</sup> donor",
+"H<sup>+</sup> acceptor"
+],
+"ans": "B"
+},
+{
+"stem": "Sodium hydroxide is a:",
+"opts": [
+"weak acid",
+"salt",
+"strong base (alkali)",
+"weak base"
+],
+"ans": "C"
+},
+{
+"stem": "An acid reacts with a metal carbonate to give:",
+"opts": [
+"salt and hydrogen",
+"base and water",
+"salt only",
+"salt, water and carbon dioxide"
+],
+"ans": "D"
+},
+{
+"stem": "A solution with pH 12 is:",
+"opts": [
+"strongly basic",
+"strongly acidic",
+"neutral",
+"weakly acidic"
+],
+"ans": "A"
+},
+{
+"stem": "Bases that dissolve in water are called:",
+"opts": [
+"salts",
+"alkalis",
+"indicators",
+"oxides"
+],
+"ans": "B"
+},
+{
+"stem": "The salt formed from HCl and NaOH is:",
+"opts": [
+"NaOH",
+"HCl",
+"NaCl",
+"Na<sub>2</sub>O"
+],
+"ans": "C"
+},
+{
+"stem": "An acid reacts with a reactive metal such as zinc to give:",
+"opts": [
+"oxygen",
+"chlorine",
+"carbon dioxide",
+"hydrogen gas"
+],
+"ans": "D"
+},
+{
+"stem": "Antacid tablets are used to treat:",
+"opts": [
+"excess stomach acid",
+"anaemia",
+"fever",
+"colds"
+],
+"ans": "A"
+},
+{
+"stem": "The conjugate base of HCl is:",
+"opts": [
+"H<sup>+</sup>",
+"Cl<sup>−</sup>",
+"OH<sup>−</sup>",
+"H<sub>2</sub>O"
+],
+"ans": "B"
+},
+{
+"stem": "When ammonia dissolves in water, it acts as a:",
+"opts": [
+"salt",
+"acid",
+"base",
+"metal"
+],
+"ans": "C"
+},
+{
+"stem": "Acid rain has a pH of:",
+"opts": [
+"exactly 7",
+"above 8",
+"14",
+"less than 5.6"
+],
+"ans": "D"
+},
+{
+"stem": "Universal indicator in a solution of pH 7 is:",
+"opts": [
+"green",
+"red",
+"purple",
+"yellow"
+],
+"ans": "A"
+},
+{
+"stem": "A weak acid ionises in water:",
+"opts": [
+"completely",
+"partially",
+"not at all",
+"only when heated"
+],
+"ans": "B"
+},
+{
+"stem": "A solution of NH<sub>4</sub>Cl (salt of a strong acid and a weak base) is:",
+"opts": [
+"neutral",
+"basic",
+"acidic",
+"a strong alkali"
+],
+"ans": "C"
+},
+{
+"stem": "Vinegar contains:",
+"opts": [
+"hydrochloric acid",
+"sulphuric acid",
+"citric acid",
+"acetic (ethanoic) acid"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define an acid and a base according to Arrhenius, with one example of each.",
+"Acid: gives H<sup>+</sup> ions in water (HCl); base: gives OH<sup>−</sup> ions in water (NaOH)."
+],
+[
+"Explain the Brønsted–Lowry concept using NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup>.",
+"Acid = proton donor, base = proton acceptor; H<sub>2</sub>O donates a proton (acid) and NH<sub>3</sub> accepts it (base); NH<sub>4</sub><sup>+</sup> is the conjugate acid and OH<sup>−</sup> the conjugate base."
+],
+[
+"Differentiate between strong and weak acids, with one example of each.",
+"Strong acid: ionises completely in water (HCl, H<sub>2</sub>SO<sub>4</sub>); weak acid: ionises only partially (acetic acid, carbonic acid)."
+],
+[
+"What is the pH scale?",
+"A scale from 0 to 14 showing how acidic or basic a solution is; pH < 7 acidic, 7 neutral, > 7 basic; pH = −log[H<sup>+</sup>]."
+],
+[
+"What is neutralisation? Write an equation.",
+"The reaction of an acid with a base to form a salt and water: HCl + NaOH → NaCl + H<sub>2</sub>O."
+],
+[
+"Give the colours of litmus and phenolphthalein in acidic and basic solutions.",
+"Litmus: red in acid, blue in base; phenolphthalein: colourless in acid, pink in base."
+],
+[
+"Complete: (a) Zn + 2HCl → (b) CaCO<sub>3</sub> + 2HCl →",
+"(a) ZnCl<sub>2</sub> + H<sub>2</sub>; (b) CaCl<sub>2</sub> + H<sub>2</sub>O + CO<sub>2</sub>."
+],
+[
+"Give two uses of salts in daily life.",
+"Common salt for cooking and preserving food; baking soda in baking and antacids; washing soda for cleaning; plaster of Paris for casts (any two)."
+]
+],
+"long": [
+[
+[
+"Explain the Arrhenius, Brønsted–Lowry and Lewis concepts of acids and bases, with an example of each.",
+"Arrhenius: acid gives H<sup>+</sup> in water (HCl), base gives OH<sup>−</sup> (NaOH); Brønsted–Lowry: acid is a proton donor, base a proton acceptor (HCl + NH<sub>3</sub> → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>); Lewis: acid accepts an electron pair (BF<sub>3</sub>, H<sup>+</sup>), base donates an electron pair (NH<sub>3</sub>); each concept is wider than the one before."
+],
+[
+"Identify the acid and the base in HCl + H<sub>2</sub>O → H<sub>3</sub>O<sup>+</sup> + Cl<sup>−</sup>.",
+"HCl is the acid (proton donor); H<sub>2</sub>O is the base (proton acceptor)."
+]
+],
+[
+[
+"Describe how you would prepare crystals of copper(II) sulphate from copper(II) oxide and dilute sulphuric acid.",
+"Warm dilute H<sub>2</sub>SO<sub>4</sub> and add CuO a little at a time, stirring, until some remains undissolved (excess); filter off the excess oxide; heat the blue filtrate to concentrate it; leave it to cool and crystallise; filter and dry the crystals; CuO + H<sub>2</sub>SO<sub>4</sub> → CuSO<sub>4</sub> + H<sub>2</sub>O."
+],
+[
+"Give two uses of acids or bases in daily life.",
+"Hydrochloric acid in the stomach for digestion; sulphuric acid in car batteries; NaOH in soap making; Mg(OH)<sub>2</sub> as an antacid; lime to reduce soil acidity (any two)."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Magnetism",
+"boards": [
+[
+"FBISE (Federal Board)",
+8
+],
+[
+"Punjab Boards (BISE)",
+8
+]
+],
+"topics": [
+"Magnets and magnetic materials",
+"Magnetic poles and the laws of magnetism",
+"Magnetic fields and field lines",
+"Induced magnetism; soft iron and steel",
+"Magnetisation and demagnetisation; domain theory",
+"Electromagnets and their uses"
+],
+"mcq": [
+{
+"stem": "Like magnetic poles:",
+"opts": [
+"repel each other",
+"attract each other",
+"have no effect",
+"cancel each other"
+],
+"ans": "A"
+},
+{
+"stem": "Outside a magnet, magnetic field lines go from:",
+"opts": [
+"south to north",
+"north to south",
+"the centre outwards",
+"east to west"
+],
+"ans": "B"
+},
+{
+"stem": "Soft iron is used in electromagnets because it:",
+"opts": [
+"keeps its magnetism",
+"is non-magnetic",
+"is easily magnetised and demagnetised",
+"is very heavy"
+],
+"ans": "C"
+},
+{
+"stem": "Steel is used for permanent magnets because it:",
+"opts": [
+"is cheap",
+"loses magnetism easily",
+"is non-metallic",
+"keeps its magnetism"
+],
+"ans": "D"
+},
+{
+"stem": "The Earth's geographic North Pole is near its:",
+"opts": [
+"magnetic south pole",
+"magnetic north pole",
+"equator",
+"geographic south pole"
+],
+"ans": "A"
+},
+{
+"stem": "A compass needle points towards the:",
+"opts": [
+"east",
+"north",
+"west",
+"nearest metal"
+],
+"ans": "B"
+},
+{
+"stem": "Which group contains magnetic materials only?",
+"opts": [
+"copper, aluminium, gold",
+"glass, wood, plastic",
+"iron, cobalt, nickel",
+"silver, zinc, tin"
+],
+"ans": "C"
+},
+{
+"stem": "Which material is non-magnetic?",
+"opts": [
+"iron",
+"nickel",
+"steel",
+"copper"
+],
+"ans": "D"
+},
+{
+"stem": "The magnetic field around a straight current-carrying wire is in the form of:",
+"opts": [
+"concentric circles",
+"straight lines",
+"a figure of eight",
+"no pattern"
+],
+"ans": "A"
+},
+{
+"stem": "The direction of the field around a current-carrying wire is given by the:",
+"opts": [
+"left-hand rule",
+"right-hand grip rule",
+"head-to-tail rule",
+"principle of moments"
+],
+"ans": "B"
+},
+{
+"stem": "The strength of an electromagnet increases if we:",
+"opts": [
+"use fewer turns",
+"use a wooden core",
+"increase the current or number of turns",
+"reduce the current"
+],
+"ans": "C"
+},
+{
+"stem": "The SI unit of magnetic flux density is the:",
+"opts": [
+"weber",
+"newton",
+"volt",
+"tesla"
+],
+"ans": "D"
+},
+{
+"stem": "In a magnetised material, the magnetic domains are:",
+"opts": [
+"aligned in one direction",
+"randomly arranged",
+"destroyed",
+"removed"
+],
+"ans": "A"
+},
+{
+"stem": "Heating a magnet strongly:",
+"opts": [
+"makes it stronger",
+"weakens or destroys its magnetism",
+"has no effect",
+"reverses its poles only"
+],
+"ans": "B"
+},
+{
+"stem": "When an iron nail is placed near a magnet and becomes a magnet itself, this is:",
+"opts": [
+"demagnetisation",
+"electrolysis",
+"induced magnetism",
+"friction"
+],
+"ans": "C"
+},
+{
+"stem": "Sensitive instruments are shielded from magnetic fields using:",
+"opts": [
+"plastic",
+"copper",
+"glass",
+"soft iron"
+],
+"ans": "D"
+},
+{
+"stem": "Electromagnets are used in:",
+"opts": [
+"electric bells and scrap-yard cranes",
+"thermometers",
+"lenses",
+"barometers"
+],
+"ans": "A"
+},
+{
+"stem": "Magnetic field lines are closest together where the field is:",
+"opts": [
+"weakest",
+"strongest",
+"zero",
+"reversed"
+],
+"ans": "B"
+},
+{
+"stem": "A freely suspended bar magnet comes to rest pointing:",
+"opts": [
+"east–west",
+"up and down",
+"north–south",
+"in any direction"
+],
+"ans": "C"
+},
+{
+"stem": "The only sure test that an object is a magnet is:",
+"opts": [
+"attraction",
+"colour",
+"weight",
+"repulsion"
+],
+"ans": "D"
+},
+{
+"stem": "The magnetic field of a solenoid carrying current is like that of a:",
+"opts": [
+"bar magnet",
+"horseshoe only",
+"single wire",
+"point charge"
+],
+"ans": "A"
+},
+{
+"stem": "A magnet can be demagnetised by:",
+"opts": [
+"keeping it with a keeper",
+"placing it in a coil carrying alternating current and slowly pulling it out",
+"cooling it",
+"painting it"
+],
+"ans": "B"
+},
+{
+"stem": "Iron filings sprinkled around a bar magnet show its:",
+"opts": [
+"mass",
+"temperature",
+"magnetic field pattern",
+"electric charge"
+],
+"ans": "C"
+},
+{
+"stem": "Magnetic poles always exist:",
+"opts": [
+"singly",
+"only at the centre",
+"in threes",
+"in pairs"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three properties of magnets.",
+"Attract magnetic materials; have two poles (north and south) where attraction is strongest; like poles repel and unlike poles attract; a freely suspended magnet points north–south."
+],
+[
+"Differentiate between magnetic and non-magnetic materials, with two examples of each.",
+"Magnetic: attracted by a magnet and can be magnetised (iron, nickel, cobalt, steel); non-magnetic: not attracted (copper, aluminium, wood, plastic)."
+],
+[
+"Give two differences between soft iron and steel as magnetic materials.",
+"Soft iron: easily magnetised and easily loses magnetism (temporary magnets, electromagnet cores); steel: harder to magnetise but keeps magnetism (permanent magnets)."
+],
+[
+"Give three properties of magnetic field lines.",
+"They go from north to south outside the magnet; they never cross each other; they are closer together where the field is stronger."
+],
+[
+"State the right-hand grip rule.",
+"Grip the wire with the right hand with the thumb pointing in the direction of the current; the curled fingers show the direction of the magnetic field."
+],
+[
+"Give two uses of electromagnets.",
+"Electric bells, scrap-yard cranes, relays, loudspeakers, MRI machines, magnetic door locks (any two)."
+],
+[
+"Give two ways to demagnetise a magnet.",
+"Heat it strongly; hammer it repeatedly while it lies east–west; put it in a coil carrying alternating current and slowly pull it out (any two)."
+],
+[
+"Explain the domain theory of magnetism.",
+"A magnetic material is made of tiny regions called domains, each a small magnet; in an unmagnetised material they point randomly and cancel; when magnetised they line up in the same direction."
+]
+],
+"long": [
+[
+[
+"Describe how you would plot the magnetic field lines around a bar magnet using a small compass.",
+"Place the magnet on paper and draw round it; put the compass near the north pole and mark the position of its needle's tip with a dot; move the compass so its tail is on that dot and mark again; repeat until reaching the south pole; join the dots to make a field line; repeat from different starting points; add arrows from N to S."
+],
+[
+"Sketch the field between two like poles placed near each other. What is a neutral point?",
+"Field lines from both poles push away from each other and curve outwards; a neutral point is a place where the two fields cancel, so the resultant magnetic field is zero."
+]
+],
+[
+[
+"What is an electromagnet? Describe the factors that affect its strength and explain how it is used in an electric bell.",
+"A coil of insulated wire wound on a soft iron core that becomes a magnet when current flows; strength increases with more current, more turns and a soft iron core; in a bell, current magnetises the core, which pulls the iron armature so the hammer strikes the gong; this breaks the circuit, the core loses magnetism, the spring pulls the armature back and the cycle repeats."
+],
+[
+"Give two differences between an electromagnet and a permanent magnet.",
+"An electromagnet can be switched on and off and its strength can be changed; a permanent magnet always stays magnetised and its strength is fixed."
 ]
 ]
 ]
