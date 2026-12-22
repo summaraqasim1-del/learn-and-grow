@@ -83,6 +83,24 @@ GRADES = [("Early Years", ["Baby 3–6 months", "Baby 6–12 months", "Early Yea
 AGES = ["Babies 3–6 months", "Babies 6–12 months", "Ages 3–4 (Nursery)", "Ages 4–5 (KG)"]
 
 
+
+EY_APPROACH = (
+    '<div class="panel" style="margin-bottom:22px"><h2 style="margin-top:0">How we plan our Early Years worksheets</h2>'
+    "<p>Our Early Years worksheets are <b>inspired by Finland's National Core Curriculum for Early Childhood Education and Care (2022)</b> and combined with the "
+    "<b>Cambridge Early Years</b> curriculum. Learning is play-based: children talk, move, explore, make things and learn with an adult, and the worksheets are one part of that play.</p>"
+    '<table class="plan" style="width:100%;border-collapse:collapse;font-size:14px;background:#fff"><tr><th style="border:1px solid #dfe3ea;padding:8px;text-align:left;background:#f1f3f8">Finnish learning area</th>'
+    '<th style="border:1px solid #dfe3ea;padding:8px;text-align:left;background:#f1f3f8">Cambridge Early Years area</th><th style="border:1px solid #dfe3ea;padding:8px;text-align:left;background:#f1f3f8">What children do</th></tr>'
+    + "".join(f'<tr><td style="border:1px solid #dfe3ea;padding:8px"><b>{a}</b></td><td style="border:1px solid #dfe3ea;padding:8px">{b}</td><td style="border:1px solid #dfe3ea;padding:8px">{c}</td></tr>' for a, b, c in [
+        ("Rich world of languages", "Communication, Language and Literacy", "Talk, listen, rhyme, share stories and meet letters and sounds in English and Urdu"),
+        ("Diverse forms of expression", "Creative Expression", "Draw, colour, sing, move to music and make things"),
+        ("Me and our community", "Personal, Social and Emotional Development", "Feelings, friends, family, taking turns and looking after each other"),
+        ("Exploring my environment", "Mathematics · Understanding the World", "Count, sort, find shapes and patterns, explore nature, animals and the senses, care for the planet"),
+        ("I grow, move and develop", "Physical Development", "Look, reach, move, use hands and fingers, eat well and stay safe")])
+    + "</table><p style='font-size:13px;margin:10px 0 0'>Sources: <a href='https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-ecec-nutshell' target='_blank' rel='noopener'>Finnish National Agency for Education</a> · "
+    "<a href='https://help.cambridgeinternational.org/hc/en-gb/articles/15391923464593-What-is-in-the-Cambridge-Early-Years-curriculum' target='_blank' rel='noopener'>Cambridge Early Years curriculum</a>. "
+    "These are free practice worksheets by Learn &amp; Grow Academy, not official Finnish or Cambridge materials.</p></div>")
+
+
 def res_card(r, prev):
     img = prev.get(r.get("file", ""))
     cover = f'<img src="../{E(img)}" alt="First page of {E(r["title"])}" loading="lazy">' if img else "<span>LEARN &amp; GROW</span>"
@@ -90,7 +108,9 @@ def res_card(r, prev):
     href = f if f.startswith("http") else "../" + f
     btn = f'<a class="btn" href="{E(href)}" target="_blank" rel="noopener">Open →</a>' if f else ""
     return (f'<article class="card"><div class="cover">{cover}</div><div class="body"><div class="tags"><span class="tag t">{E(r["subject"])}</span>'
-            f'<span class="tag">{E(r.get("age") or r["grade"])}</span></div><h3>{E(r["title"])}</h3><p>{E(r["desc"])}</p><div class="btns">{btn}</div></div></article>')
+            f'<span class="tag">{E(r.get("age") or r["grade"])}</span>'
+            + (f'<span class="tag" style="background:#e7f5ff;color:#1864ab">Finland: {E(r["area"])}</span><span class="tag" style="background:#fff4e6;color:#d9480f">Cambridge: {E(r["cam"])}</span>' if r.get("area") else "")
+            + f'</div><h3>{E(r["title"])}</h3><p>{E(r["desc"])}</p><div class="btns">{btn}</div></div></article>')
 
 
 def paper_card(p):
@@ -523,6 +543,7 @@ def main():
         subs = sorted({r["subject"] for r in items})
         body = '<section><div class="wrap">'
         if g == "Early Years":
+            body += EY_APPROACH
             for age in AGES:
                 grp = [r for r in items if r.get("age") == age]
                 if grp:

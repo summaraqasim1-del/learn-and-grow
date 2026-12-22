@@ -1,0 +1,35 @@
+# Early Years worksheet plan (Learn & Grow Academy)
+
+Summara's instruction (22 Dec 2026): from now on, plan every Early Years worksheet using
+**Finland's National Core Curriculum for ECEC (2022)** combined with the **Cambridge Early Years** curriculum.
+On the website, say "inspired by Finland's early childhood curriculum" and link the official sources.
+Never call the worksheets official Finnish or Cambridge material.
+
+## Learning areas (every worksheet gets one `area` and one `cam` in index.html)
+
+| Finland learning area (`area`) | Cambridge Early Years area (`cam`) |
+|---|---|
+| Rich world of languages | Communication, Language and Literacy |
+| Diverse forms of expression | Creative Expression |
+| Me and our community | Personal, Social and Emotional Development |
+| Exploring my environment | Mathematics / Understanding the World |
+| I grow, move and develop | Physical Development |
+
+## Age groups (`age` in index.html)
+Babies 3–6 months · Babies 6–12 months · Ages 3–4 (Nursery, Cambridge EY1) · Ages 4–5 (KG, Cambridge EY2).
+Cambridge EY3 is ages 5–6.
+
+## How every new Early Years worksheet should be built
+- **Play first:** each sheet includes a hands-on, movement, talk or outdoor activity beside the paper task.
+- **Transversal skills (Finland):** thinking and learning; cultural competence, interaction and expression;
+  taking care of oneself and managing daily life; multiliteracy and ICT; participation and involvement.
+- **Mixed-subject themes:** link areas around one theme (e.g. "Water around us": counting drops, water words,
+  floating and sinking, saving water). Aim for at least one theme pack a term.
+- **Sustainability and nature:** caring for plants, animals, water and the environment.
+- **Child's voice:** add a "What do you think?" or "Draw your idea" task so the child shares choices.
+- **Kid-friendly style:** colourful, pictorial, Ollie the Owl mascot, big pictures, colour-a-star reward,
+  "For parents" note and answer/tips page (see /home/claude/exam/kids.py).
+- **Gap to fill next:** "Me and our community" (feelings, friends, family, taking turns) has no worksheets yet.
+
+Sources: https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-ecec-nutshell ·
+https://help.cambridgeinternational.org/hc/en-gb/articles/15391923464593-What-is-in-the-Cambridge-Early-Years-curriculum
