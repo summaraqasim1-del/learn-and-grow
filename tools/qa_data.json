@@ -16508,6 +16508,2224 @@
 },
 {
 "subject": "Biology",
+"title": "Reproduction in Plants",
+"boards": [
+[
+"Punjab Boards (BISE)",
+10
+]
+],
+"topics": [
+"Asexual reproduction in plants: vegetative propagation, grafting, tissue culture",
+"Structure of a flower",
+"Pollination: self and cross; wind and insect pollination",
+"Fertilisation and formation of seed and fruit",
+"Seed dispersal",
+"Seed structure and germination"
+],
+"mcq": [
+{
+"stem": "Asexual reproduction involves:",
+"opts": [
+"only one parent",
+"two parents",
+"gametes from two organisms",
+"fertilisation"
+],
+"ans": "A"
+},
+{
+"stem": "Binary fission is seen in:",
+"opts": [
+"yeast",
+"Amoeba and bacteria",
+"potato",
+"mango"
+],
+"ans": "B"
+},
+{
+"stem": "Budding is a method of asexual reproduction in:",
+"opts": [
+"Amoeba",
+"mosses",
+"yeast and Hydra",
+"human beings"
+],
+"ans": "C"
+},
+{
+"stem": "A plant that reproduces vegetatively by stem tubers is the:",
+"opts": [
+"onion",
+"rose",
+"mango",
+"potato"
+],
+"ans": "D"
+},
+{
+"stem": "The male part of a flower is the:",
+"opts": [
+"stamen",
+"carpel",
+"sepal",
+"petal"
+],
+"ans": "A"
+},
+{
+"stem": "The transfer of pollen from an anther to a stigma is:",
+"opts": [
+"fertilisation",
+"pollination",
+"germination",
+"dispersal"
+],
+"ans": "B"
+},
+{
+"stem": "After fertilisation, the ovary develops into the:",
+"opts": [
+"seed",
+"flower",
+"fruit",
+"root"
+],
+"ans": "C"
+},
+{
+"stem": "After fertilisation, the ovule develops into the:",
+"opts": [
+"fruit",
+"petal",
+"stamen",
+"seed"
+],
+"ans": "D"
+},
+{
+"stem": "Bread mould (<i>Rhizopus</i>) reproduces asexually by:",
+"opts": [
+"binary fission",
+"budding",
+"cuttings",
+"spores"
+],
+"ans": "D"
+},
+{
+"stem": "The part of the carpel that receives pollen is the:",
+"opts": [
+"stigma",
+"style",
+"ovary",
+"anther"
+],
+"ans": "A"
+},
+{
+"stem": "Pollen grains are produced in the:",
+"opts": [
+"ovary",
+"anther",
+"stigma",
+"sepal"
+],
+"ans": "B"
+},
+{
+"stem": "The fusion of male and female gametes is:",
+"opts": [
+"pollination",
+"germination",
+"fertilisation",
+"dispersal"
+],
+"ans": "C"
+},
+{
+"stem": "Seeds of cotton and dandelion are dispersed by:",
+"opts": [
+"water",
+"animals",
+"explosion",
+"wind"
+],
+"ans": "D"
+},
+{
+"stem": "Grafting is commonly used to grow:",
+"opts": [
+"mango and citrus plants",
+"wheat",
+"grass",
+"ferns"
+],
+"ans": "A"
+},
+{
+"stem": "Tissue culture is used to produce:",
+"opts": [
+"new varieties by mixing genes",
+"many identical plants quickly",
+"only seeds",
+"fertilisers"
+],
+"ans": "B"
+},
+{
+"stem": "A flower that has both stamens and carpels is:",
+"opts": [
+"unisexual",
+"male",
+"bisexual",
+"sterile"
+],
+"ans": "C"
+},
+{
+"stem": "The endosperm of a seed:",
+"opts": [
+"protects the seed",
+"makes pollen",
+"absorbs water",
+"stores food"
+],
+"ans": "D"
+},
+{
+"stem": "Insect-pollinated flowers usually have:",
+"opts": [
+"bright petals, scent and nectar",
+"feathery stigmas",
+"very light, dry pollen",
+"no petals"
+],
+"ans": "A"
+},
+{
+"stem": "Runners are a means of vegetative propagation in:",
+"opts": [
+"onion",
+"strawberry",
+"potato",
+"ginger"
+],
+"ans": "B"
+},
+{
+"stem": "The tough outer coat of a seed is the:",
+"opts": [
+"cotyledon",
+"plumule",
+"testa",
+"radicle"
+],
+"ans": "C"
+},
+{
+"stem": "The micropyle of a seed lets:",
+"opts": [
+"pollen in",
+"roots out",
+"food out",
+"water enter the seed"
+],
+"ans": "D"
+},
+{
+"stem": "An advantage of asexual reproduction is that it:",
+"opts": [
+"is quick and keeps good traits unchanged",
+"produces variation",
+"needs two parents",
+"needs pollination"
+],
+"ans": "A"
+},
+{
+"stem": "Seeds need these conditions to germinate:",
+"opts": [
+"light, soil and fertiliser",
+"water, oxygen and a suitable temperature",
+"carbon dioxide and light",
+"only soil"
+],
+"ans": "B"
+},
+{
+"stem": "Plants that reproduce by bulbs include:",
+"opts": [
+"potato",
+"ginger",
+"onion",
+"strawberry"
+],
+"ans": "C"
+}
+],
+"short": [
+[
+"Give three differences between asexual and sexual reproduction.",
+"Asexual: one parent, no gametes, offspring identical (clones), fast; sexual: two parents, gametes fuse (fertilisation), offspring show variation, slower."
+],
+[
+"What is vegetative propagation? Give three examples.",
+"Growing new plants from a vegetative part (root, stem, leaf); potato tubers, onion bulbs, ginger rhizomes, rose cuttings, Bryophyllum leaves, grafting of mango (any three)."
+],
+[
+"Differentiate between self-pollination and cross-pollination.",
+"Self: pollen moves to the stigma of the same flower or another flower of the same plant; cross: pollen moves to a flower of a different plant of the same species, giving more variation."
+],
+[
+"Give two differences between wind-pollinated and insect-pollinated flowers.",
+"Wind-pollinated: small, dull, no scent or nectar, light and plentiful pollen, feathery stigmas; insect-pollinated: large, bright, scented, nectar, sticky pollen, stigma inside the flower."
+],
+[
+"Name the main parts of a seed and give the function of each.",
+"Testa (seed coat) – protects; cotyledons – store food; embryo (plumule and radicle) – grows into the new plant."
+],
+[
+"What is tissue culture? Give two advantages.",
+"Growing new plants from small pieces of plant tissue on a nutrient medium in sterile conditions; produces many identical plants quickly, disease-free plants, plants that are hard to grow from seed."
+],
+[
+"Describe four methods of seed dispersal with an example of each.",
+"Wind (light or winged seeds: cotton, dandelion); water (floating fruits: coconut); animals (hooked or edible fruits: burr, mango); explosion (pods burst: pea, balsam)."
+],
+[
+"Differentiate between a fruit and a seed.",
+"A fruit develops from the ovary after fertilisation and contains seeds; a seed develops from the ovule and contains the embryo."
+]
+],
+"long": [
+[
+[
+"Describe the structure of a typical flower, giving the function of each part.",
+"Sepals (calyx) protect the bud; petals (corolla) attract insects; stamens (anther and filament) – male part, anther makes pollen; carpel/pistil (stigma, style, ovary) – female part, stigma receives pollen, ovary contains ovules; receptacle holds the parts; nectaries make nectar."
+],
+[
+"Give one advantage of cross-pollination.",
+"It produces variation in offspring, which helps species adapt and survive changes in the environment."
+]
+],
+[
+[
+"Describe the germination of a bean seed and the conditions needed for it.",
+"Seed absorbs water and swells; testa bursts; radicle grows down to form the root; plumule grows up; food stored in the cotyledons is used until leaves make food; conditions: water, oxygen (for respiration) and a suitable temperature."
+],
+[
+"Differentiate between epigeal and hypogeal germination.",
+"Epigeal: cotyledons come above the ground (bean); hypogeal: cotyledons stay below the ground (pea, maize)."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Biostatistics",
+"boards": [
+[
+"Punjab Boards (BISE)",
+11
+]
+],
+"topics": [
+"Biostatistics and its importance in biology",
+"Types of data: qualitative and quantitative; discrete and continuous",
+"Primary and secondary data; populations and samples",
+"Frequency tables",
+"Mean, median, mode and range",
+"Presenting data: bar charts, histograms, pie charts and line graphs"
+],
+"mcq": [
+{
+"stem": "The branch of science that collects and analyses biological data is:",
+"opts": [
+"biostatistics",
+"biotechnology",
+"biochemistry",
+"biophysics"
+],
+"ans": "A"
+},
+{
+"stem": "The average of a set of values is the:",
+"opts": [
+"mode",
+"mean",
+"range",
+"median"
+],
+"ans": "B"
+},
+{
+"stem": "The middle value of data arranged in order is the:",
+"opts": [
+"mean",
+"mode",
+"median",
+"range"
+],
+"ans": "C"
+},
+{
+"stem": "The value that occurs most often is the:",
+"opts": [
+"mean",
+"median",
+"range",
+"mode"
+],
+"ans": "D"
+},
+{
+"stem": "The mean of 2, 4, 6 and 8 is:",
+"opts": [
+"5",
+"4",
+"6",
+"20"
+],
+"ans": "A"
+},
+{
+"stem": "The median of 3, 7 and 9 is:",
+"opts": [
+"3",
+"7",
+"6.3",
+"9"
+],
+"ans": "B"
+},
+{
+"stem": "The mode of 2, 3, 3, 5, 7 is:",
+"opts": [
+"2",
+"4",
+"3",
+"7"
+],
+"ans": "C"
+},
+{
+"stem": "The heights of students are:",
+"opts": [
+"qualitative data",
+"discrete data only",
+"not data",
+"quantitative continuous data"
+],
+"ans": "D"
+},
+{
+"stem": "Data about eye colour is:",
+"opts": [
+"qualitative",
+"quantitative",
+"continuous",
+"numerical"
+],
+"ans": "A"
+},
+{
+"stem": "Continuous data such as heights is best shown on a:",
+"opts": [
+"pie chart",
+"histogram",
+"Venn diagram",
+"pictogram only"
+],
+"ans": "B"
+},
+{
+"stem": "A pie chart shows:",
+"opts": [
+"change over time",
+"the relation between two variables",
+"parts of a whole",
+"individual values only"
+],
+"ans": "C"
+},
+{
+"stem": "The number of leaves on a plant (counted) is:",
+"opts": [
+"continuous data",
+"qualitative data",
+"secondary data",
+"discrete data"
+],
+"ans": "D"
+},
+{
+"stem": "The range of 4, 9, 2 and 7 is:",
+"opts": [
+"7",
+"5",
+"22",
+"9"
+],
+"ans": "A"
+},
+{
+"stem": "Data collected by the researcher himself is:",
+"opts": [
+"secondary data",
+"primary data",
+"qualitative only",
+"a sample"
+],
+"ans": "B"
+},
+{
+"stem": "A small group chosen from a population for study is a:",
+"opts": [
+"species",
+"census",
+"sample",
+"frequency"
+],
+"ans": "C"
+},
+{
+"stem": "In an experiment, the factor that the scientist changes is the:",
+"opts": [
+"dependent variable",
+"controlled variable",
+"constant",
+"independent variable"
+],
+"ans": "D"
+},
+{
+"stem": "The angles of a pie chart add up to:",
+"opts": [
+"360°",
+"180°",
+"100°",
+"90°"
+],
+"ans": "A"
+},
+{
+"stem": "The median of 2, 4, 6 and 8 is:",
+"opts": [
+"4",
+"5",
+"6",
+"20"
+],
+"ans": "B"
+},
+{
+"stem": "A table showing how often each value occurs is a:",
+"opts": [
+"data sheet",
+"graph",
+"frequency table",
+"pie chart"
+],
+"ans": "C"
+},
+{
+"stem": "A bar chart is best used for:",
+"opts": [
+"continuous data",
+"a single value",
+"trends over time only",
+"categories (discrete data)"
+],
+"ans": "D"
+},
+{
+"stem": "The mean of 10, 20 and 30 is:",
+"opts": [
+"20",
+"30",
+"60",
+"10"
+],
+"ans": "A"
+},
+{
+"stem": "Data taken from books, reports or the internet is:",
+"opts": [
+"primary data",
+"secondary data",
+"raw data only",
+"a sample"
+],
+"ans": "B"
+},
+{
+"stem": "A line graph is useful to show:",
+"opts": [
+"parts of a whole",
+"categories",
+"change over time",
+"eye colours"
+],
+"ans": "C"
+},
+{
+"stem": "A larger sample usually gives:",
+"opts": [
+"less accurate results",
+"no results",
+"the same results always",
+"more reliable results"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is biostatistics? Why is it important in biology?",
+"The use of statistical methods to collect, organise, analyse and interpret biological data; it helps draw reliable conclusions from experiments, compare groups and make predictions (e.g. in medicine, agriculture, ecology)."
+],
+[
+"Differentiate between qualitative and quantitative data with examples.",
+"Qualitative: descriptive categories, not numbers (flower colour, blood group); quantitative: measured or counted numbers (height, number of seeds)."
+],
+[
+"Differentiate between discrete and continuous data.",
+"Discrete: whole-number counts with gaps (number of leaves); continuous: any value within a range, measured (height, mass, time)."
+],
+[
+"Find the mean, median and mode of 5, 7, 7, 9, 12.",
+"Mean = 40 ÷ 5 = 8; median = 7 (middle value); mode = 7."
+],
+[
+"Differentiate between primary and secondary data.",
+"Primary: collected first-hand by the researcher through experiments or surveys; secondary: collected by someone else and taken from books, reports or the internet."
+],
+[
+"Differentiate between a histogram and a bar chart.",
+"Histogram: for continuous data, bars touch, width shows class interval; bar chart: for categories or discrete data, bars are separate."
+],
+[
+"Why should a scientist use a large sample?",
+"A large sample reduces the effect of unusual individuals and chance errors, so the results are more reliable and represent the whole population better."
+],
+[
+"In a garden, 25 of 100 plants have red flowers. What angle represents them in a pie chart?",
+"25 ÷ 100 × 360° = 90°."
+]
+],
+"long": [
+[
+[
+"The heights (cm) of 10 seedlings are 12, 15, 11, 15, 14, 13, 15, 16, 12, 17. Find the mean, median, mode and range.",
+"Sum = 140, mean = 140 ÷ 10 = 14 cm; in order: 11, 12, 12, 13, 14, 15, 15, 15, 16, 17; median = (14 + 15) ÷ 2 = 14.5 cm; mode = 15 cm; range = 17 − 11 = 6 cm."
+],
+[
+"Which graph would you use to show these heights grouped in classes? Why?",
+"A histogram, because height is continuous data and the classes follow each other without gaps."
+]
+],
+[
+[
+"Describe the steps of collecting and presenting data in an experiment to find the percentage germination of seeds.",
+"Choose a large sample of seeds and keep conditions the same (controlled variables); count the seeds that germinate each day and record in a table (primary data); calculate percentage germination = germinated ÷ total × 100; present the results in a table and graph (bar chart or line graph); analyse and draw a conclusion; repeat to check reliability."
+],
+[
+"In a class, blood groups are A 30%, B 25%, AB 10% and O 35%. Find the angle of each sector in a pie chart.",
+"A = 108°, B = 90°, AB = 36°, O = 126° (each % × 3.6°)."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Nature of Science",
+"boards": [
+[
+"Punjab Boards (BISE)",
+9
+]
+],
+"topics": [
+"Science and physics; branches of physics",
+"Interdisciplinary fields of physics",
+"Scientific method: observation, hypothesis, experiment, theory and law",
+"Science, technology and engineering",
+"Physics in everyday life and medicine",
+"Nature and limitations of scientific knowledge"
+],
+"mcq": [
+{
+"stem": "The branch of science that studies matter, energy and their interactions is:",
+"opts": [
+"physics",
+"biology",
+"geology",
+"botany"
+],
+"ans": "A"
+},
+{
+"stem": "The branch of physics that deals with heat is:",
+"opts": [
+"optics",
+"thermodynamics",
+"acoustics",
+"mechanics"
+],
+"ans": "B"
+},
+{
+"stem": "The branch of physics that deals with light is:",
+"opts": [
+"acoustics",
+"electronics",
+"optics",
+"mechanics"
+],
+"ans": "C"
+},
+{
+"stem": "The branch that studies the atomic nucleus is:",
+"opts": [
+"astrophysics",
+"optics",
+"biophysics",
+"nuclear physics"
+],
+"ans": "D"
+},
+{
+"stem": "The scientific method begins with:",
+"opts": [
+"observation",
+"a law",
+"a theory",
+"a conclusion"
+],
+"ans": "A"
+},
+{
+"stem": "A testable explanation for an observation is a:",
+"opts": [
+"law",
+"hypothesis",
+"theory",
+"fact"
+],
+"ans": "B"
+},
+{
+"stem": "A well-tested hypothesis that explains many observations is a:",
+"opts": [
+"guess",
+"question",
+"theory",
+"variable"
+],
+"ans": "C"
+},
+{
+"stem": "The use of scientific knowledge for practical purposes is:",
+"opts": [
+"philosophy",
+"observation",
+"hypothesis",
+"technology"
+],
+"ans": "D"
+},
+{
+"stem": "Biophysics links physics with:",
+"opts": [
+"biology",
+"geology",
+"chemistry only",
+"astronomy"
+],
+"ans": "A"
+},
+{
+"stem": "Mechanics deals with:",
+"opts": [
+"light",
+"motion and forces",
+"heat only",
+"electric circuits"
+],
+"ans": "B"
+},
+{
+"stem": "Electromagnetism deals with the relationship between:",
+"opts": [
+"heat and light",
+"mass and weight",
+"electricity and magnetism",
+"sound and light"
+],
+"ans": "C"
+},
+{
+"stem": "Astrophysics studies:",
+"opts": [
+"living cells",
+"rocks",
+"chemical reactions",
+"stars, planets and the universe"
+],
+"ans": "D"
+},
+{
+"stem": "A field that combines physics and chemistry is:",
+"opts": [
+"physical chemistry (chemical physics)",
+"zoology",
+"botany",
+"economics"
+],
+"ans": "A"
+},
+{
+"stem": "A scientific law:",
+"opts": [
+"can never be tested",
+"describes a regular pattern in nature",
+"is a guess",
+"explains nothing"
+],
+"ans": "B"
+},
+{
+"stem": "Scientific knowledge is:",
+"opts": [
+"fixed forever",
+"based on opinion",
+"open to change when new evidence appears",
+"never tested"
+],
+"ans": "C"
+},
+{
+"stem": "Medical imaging such as X-rays, ultrasound and MRI is based on:",
+"opts": [
+"botany",
+"history",
+"economics",
+"physics"
+],
+"ans": "D"
+},
+{
+"stem": "Geophysics is the study of the:",
+"opts": [
+"Earth",
+"Sun",
+"human body",
+"atom only"
+],
+"ans": "A"
+},
+{
+"stem": "A variable kept the same in an experiment is a:",
+"opts": [
+"dependent variable",
+"controlled variable",
+"independent variable",
+"hypothesis"
+],
+"ans": "B"
+},
+{
+"stem": "Quantum physics mainly deals with:",
+"opts": [
+"planets",
+"large machines",
+"atoms and subatomic particles",
+"weather"
+],
+"ans": "C"
+},
+{
+"stem": "Engineering uses scientific principles to:",
+"opts": [
+"write laws",
+"observe stars only",
+"make guesses",
+"design and build useful things"
+],
+"ans": "D"
+},
+{
+"stem": "The laws of motion were given by:",
+"opts": [
+"Isaac Newton",
+"Albert Einstein",
+"Galileo",
+"Faraday"
+],
+"ans": "A"
+},
+{
+"stem": "The theory of relativity was proposed by:",
+"opts": [
+"Newton",
+"Albert Einstein",
+"Bohr",
+"Archimedes"
+],
+"ans": "B"
+},
+{
+"stem": "Plasma physics studies:",
+"opts": [
+"solids",
+"liquids",
+"ionised gases",
+"crystals"
+],
+"ans": "C"
+},
+{
+"stem": "Results that other scientists can repeat and get the same are called:",
+"opts": [
+"hypotheses",
+"opinions",
+"assumptions",
+"reproducible"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define science and physics.",
+"Science: organised knowledge of the natural world gained by observation and experiment; physics: the branch of science that studies matter, energy, and their interactions."
+],
+[
+"Name four branches of physics and what each studies.",
+"Mechanics (motion and forces); thermodynamics (heat); optics (light); electromagnetism (electricity and magnetism); nuclear physics (nucleus); acoustics (sound) — any four."
+],
+[
+"Write the main steps of the scientific method.",
+"Observation → question → hypothesis → experiment (testing) → analysis of results → conclusion → theory or law (and sharing results)."
+],
+[
+"Differentiate between a hypothesis and a theory.",
+"Hypothesis: a tentative, testable explanation; theory: a hypothesis that has been tested many times and explains a wide range of observations."
+],
+[
+"Differentiate between science and technology.",
+"Science seeks to understand nature (knowledge); technology applies that knowledge to make tools and solve practical problems (e.g. the science of electromagnetism → electric motors)."
+],
+[
+"Give two examples of interdisciplinary fields of physics.",
+"Biophysics, geophysics, astrophysics, medical physics, chemical physics (any two)."
+],
+[
+"Give three uses of physics in medicine.",
+"X-rays for imaging bones; ultrasound scanning; MRI; radiotherapy for cancer; lasers in eye surgery (any three)."
+],
+[
+"Why is scientific knowledge said to be tentative?",
+"It is based on present evidence; new observations or better instruments can show that a theory needs to be changed or replaced."
+]
+],
+"long": [
+[
+[
+"Describe the steps of the scientific method using an example.",
+"Observation: a pendulum's swing time seems to depend on its length; question: what affects the time period?; hypothesis: a longer pendulum has a longer period; experiment: vary the length, keep mass and amplitude the same, time 20 swings; analysis: plot period against length; conclusion: period increases with length (T ∝ √l); results can be repeated and become part of theory."
+],
+[
+"Why must controlled variables be kept constant?",
+"So that only the independent variable affects the result, making the test fair and the conclusion reliable."
+]
+],
+[
+[
+"Explain the relationship between science, technology and engineering, with examples.",
+"Science discovers how nature works; engineering uses this knowledge to design and build solutions; technology is the resulting tools and products; e.g. discovery of electromagnetic induction (science) → design of generators (engineering) → power stations and electricity supply (technology); semiconductors → computers and mobile phones."
+],
+[
+"Name two technologies based on physics.",
+"Mobile phones, computers, X-ray machines, solar panels, GPS, electric motors (any two)."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Group Properties and Elements",
+"boards": [
+[
+"Punjab Boards (BISE)",
+9
+]
+],
+"topics": [
+"Group 1: alkali metals and their reactions",
+"Group 2: alkaline earth metals",
+"Group 17: halogens and displacement reactions",
+"Group 18: noble gases and their uses",
+"Transition elements",
+"Metalloids and trends in groups"
+],
+"mcq": [
+{
+"stem": "Which is the most reactive metal?",
+"opts": [
+"potassium",
+"magnesium",
+"iron",
+"copper"
+],
+"ans": "A"
+},
+{
+"stem": "Metals tend to:",
+"opts": [
+"gain electrons",
+"lose electrons",
+"share electrons only",
+"neither lose nor gain"
+],
+"ans": "B"
+},
+{
+"stem": "Which metal is stored under kerosene oil?",
+"opts": [
+"iron",
+"gold",
+"sodium",
+"aluminium"
+],
+"ans": "C"
+},
+{
+"stem": "Gold and platinum are called noble metals because they are:",
+"opts": [
+"very reactive",
+"liquids",
+"radioactive",
+"very unreactive"
+],
+"ans": "D"
+},
+{
+"stem": "The most electronegative element is:",
+"opts": [
+"fluorine",
+"chlorine",
+"oxygen",
+"nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "Sodium reacts with water to give:",
+"opts": [
+"sodium oxide and oxygen",
+"sodium hydroxide and hydrogen",
+"sodium chloride",
+"no reaction"
+],
+"ans": "B"
+},
+{
+"stem": "Which non-metal is a liquid at room temperature?",
+"opts": [
+"chlorine",
+"iodine",
+"bromine",
+"sulphur"
+],
+"ans": "C"
+},
+{
+"stem": "Calcium belongs to the:",
+"opts": [
+"alkali metals",
+"halogens",
+"noble gases",
+"alkaline earth metals"
+],
+"ans": "D"
+},
+{
+"stem": "Which metal does NOT react with dilute HCl?",
+"opts": [
+"copper",
+"zinc",
+"magnesium",
+"iron"
+],
+"ans": "A"
+},
+{
+"stem": "Down group 17, the reactivity of halogens:",
+"opts": [
+"increases",
+"decreases",
+"stays the same",
+"first increases then decreases"
+],
+"ans": "B"
+},
+{
+"stem": "Magnesium burns in air with a:",
+"opts": [
+"blue flame",
+"yellow flame",
+"dazzling white flame",
+"green flame"
+],
+"ans": "C"
+},
+{
+"stem": "Down group 1, the reactivity of alkali metals:",
+"opts": [
+"decreases",
+"stays the same",
+"becomes zero",
+"increases"
+],
+"ans": "D"
+},
+{
+"stem": "Alkaline earth metals are in group:",
+"opts": [
+"2",
+"1",
+"17",
+"18"
+],
+"ans": "A"
+},
+{
+"stem": "Hydroxides of group 1 metals are:",
+"opts": [
+"acidic",
+"strongly alkaline",
+"neutral",
+"insoluble"
+],
+"ans": "B"
+},
+{
+"stem": "The most reactive halogen is:",
+"opts": [
+"iodine",
+"chlorine",
+"fluorine",
+"bromine"
+],
+"ans": "C"
+},
+{
+"stem": "Noble gases are:",
+"opts": [
+"very reactive",
+"metals",
+"coloured",
+"unreactive"
+],
+"ans": "D"
+},
+{
+"stem": "Argon is used to fill:",
+"opts": [
+"electric light bulbs",
+"balloons",
+"fire extinguishers",
+"batteries"
+],
+"ans": "A"
+},
+{
+"stem": "Helium is used to fill weather balloons because it is:",
+"opts": [
+"heavy and reactive",
+"light and unreactive",
+"coloured",
+"flammable"
+],
+"ans": "B"
+},
+{
+"stem": "When chlorine water is added to potassium iodide solution, the element released is:",
+"opts": [
+"chlorine",
+"potassium",
+"iodine",
+"hydrogen"
+],
+"ans": "C"
+},
+{
+"stem": "Transition elements usually form:",
+"opts": [
+"colourless compounds only",
+"gases",
+"no compounds",
+"coloured compounds"
+],
+"ans": "D"
+},
+{
+"stem": "Silicon is a:",
+"opts": [
+"metalloid",
+"noble gas",
+"halogen",
+"alkali metal"
+],
+"ans": "A"
+},
+{
+"stem": "Group 14 includes:",
+"opts": [
+"sodium and potassium",
+"carbon and silicon",
+"fluorine and chlorine",
+"helium and neon"
+],
+"ans": "B"
+},
+{
+"stem": "Magnesium oxide is a:",
+"opts": [
+"acidic oxide",
+"neutral oxide",
+"basic oxide",
+"amphoteric gas"
+],
+"ans": "C"
+},
+{
+"stem": "Neon is used in:",
+"opts": [
+"fertilisers",
+"batteries",
+"cooking",
+"advertising signs"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three differences between the physical properties of metals and non-metals.",
+"Metals: shiny, good conductors of heat and electricity, malleable and ductile, mostly solids with high melting points; non-metals: dull, poor conductors (except graphite), brittle, many are gases."
+],
+[
+"What is electropositivity? How does it vary in the periodic table?",
+"The tendency of an atom to lose electrons and form positive ions; increases down a group and decreases across a period from left to right."
+],
+[
+"Why are alkali metals so reactive?",
+"They have only one electron in their outer shell, which they lose very easily to form stable positive ions."
+],
+[
+"Write the equations for the reactions of magnesium with (a) oxygen (b) steam.",
+"(a) 2Mg + O<sub>2</sub> → 2MgO; (b) Mg + H<sub>2</sub>O → MgO + H<sub>2</sub>."
+],
+[
+"Give two uses each of silver and gold.",
+"Silver: jewellery, mirrors, photographic films, electrical contacts, silver plating; gold: jewellery, coins/currency reserves, electronics (connectors), dentistry (any two each)."
+],
+[
+"Why does fluorine have a higher electronegativity than chlorine?",
+"Fluorine is smaller, so its nucleus is closer to the shared electrons and attracts them more strongly."
+],
+[
+"Why are the noble gases unreactive?",
+"They have complete outer electron shells (duplet for helium, octet for others), so they do not need to gain, lose or share electrons."
+],
+[
+"Give two properties of transition elements.",
+"Hard metals with high melting points; form coloured compounds; show variable valency; act as catalysts (iron in Haber process) — any two."
+]
+],
+"long": [
+[
+[
+"Describe the reactions of sodium with (i) air (ii) water (iii) chlorine, with equations.",
+"(i) Tarnishes quickly in air: 4Na + O<sub>2</sub> → 2Na<sub>2</sub>O; (ii) reacts violently with cold water, floats and moves around, giving an alkaline solution: 2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>; (iii) burns in chlorine with a yellow flame forming white sodium chloride: 2Na + Cl<sub>2</sub> → 2NaCl."
+],
+[
+"Why is sodium kept under kerosene oil?",
+"It reacts quickly with oxygen and moisture in air and violently with water; kerosene keeps air and water away."
+]
+],
+[
+[
+"Compare the properties of the halogens and explain the trend in their reactivity down the group.",
+"F<sub>2</sub> (pale yellow gas), Cl<sub>2</sub> (greenish-yellow gas), Br<sub>2</sub> (red-brown liquid), I<sub>2</sub> (grey-black solid); melting/boiling points and colour intensity increase down the group; reactivity decreases down the group because atoms get bigger and attract an extra electron less strongly; a more reactive halogen displaces a less reactive one: Cl<sub>2</sub> + 2KBr → 2KCl + Br<sub>2</sub>."
+],
+[
+"Give two uses of chlorine.",
+"Disinfecting drinking water and swimming pools; making bleach, PVC plastic, pesticides and hydrochloric acid (any two)."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Environmental Chemistry",
+"boards": [
+[
+"Punjab Boards (BISE)",
+10
+]
+],
+"topics": [
+"The atmosphere and air pollutants",
+"Acid rain, greenhouse effect and ozone depletion",
+"Water: hard and soft water",
+"Water pollution and its effects",
+"Water purification and treatment",
+"Reducing pollution"
+],
+"mcq": [
+{
+"stem": "The most abundant gas in the air is:",
+"opts": [
+"nitrogen",
+"oxygen",
+"carbon dioxide",
+"argon"
+],
+"ans": "A"
+},
+{
+"stem": "The ozone layer is found in the:",
+"opts": [
+"troposphere",
+"stratosphere",
+"mesosphere",
+"thermosphere"
+],
+"ans": "B"
+},
+{
+"stem": "Depletion of the ozone layer is mainly caused by:",
+"opts": [
+"oxygen",
+"nitrogen",
+"CFCs",
+"water vapour"
+],
+"ans": "C"
+},
+{
+"stem": "A major greenhouse gas is:",
+"opts": [
+"nitrogen",
+"oxygen",
+"argon",
+"carbon dioxide"
+],
+"ans": "D"
+},
+{
+"stem": "Acid rain is caused mainly by:",
+"opts": [
+"sulphur dioxide and nitrogen oxides",
+"oxygen and nitrogen",
+"carbon monoxide only",
+"ozone"
+],
+"ans": "A"
+},
+{
+"stem": "Carbon monoxide is dangerous because it:",
+"opts": [
+"causes acid rain",
+"combines with haemoglobin",
+"destroys ozone",
+"has a strong smell"
+],
+"ans": "B"
+},
+{
+"stem": "Weather takes place in the:",
+"opts": [
+"stratosphere",
+"mesosphere",
+"troposphere",
+"exosphere"
+],
+"ans": "C"
+},
+{
+"stem": "Smog is a mixture of:",
+"opts": [
+"water and oil",
+"ozone and nitrogen",
+"dust and sand",
+"smoke and fog"
+],
+"ans": "D"
+},
+{
+"stem": "Catalytic converters in cars reduce the release of:",
+"opts": [
+"CO and nitrogen oxides",
+"oxygen",
+"water vapour",
+"nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "The percentage of oxygen in dry air is about:",
+"opts": [
+"78%",
+"21%",
+"1%",
+"0.04%"
+],
+"ans": "B"
+},
+{
+"stem": "One effect of global warming is:",
+"opts": [
+"more ozone",
+"colder summers",
+"melting of glaciers and rising sea levels",
+"less carbon dioxide"
+],
+"ans": "C"
+},
+{
+"stem": "Lead pollution in air mainly came from:",
+"opts": [
+"trees",
+"volcanoes only",
+"sea spray",
+"leaded petrol and battery industries"
+],
+"ans": "D"
+},
+{
+"stem": "Hardness of water is caused by dissolved:",
+"opts": [
+"Ca<sup>2+</sup> and Mg<sup>2+</sup> salts",
+"Na<sup>+</sup> and K<sup>+</sup> salts",
+"oxygen",
+"carbon dioxide only"
+],
+"ans": "A"
+},
+{
+"stem": "Temporary hardness of water can be removed by:",
+"opts": [
+"adding salt",
+"boiling",
+"freezing",
+"filtering"
+],
+"ans": "B"
+},
+{
+"stem": "Permanent hardness can be removed by adding:",
+"opts": [
+"sugar",
+"vinegar",
+"washing soda (Na<sub>2</sub>CO<sub>3</sub>)",
+"chlorine"
+],
+"ans": "C"
+},
+{
+"stem": "Chlorine is added to drinking water to:",
+"opts": [
+"soften it",
+"add taste",
+"remove hardness",
+"kill germs"
+],
+"ans": "D"
+},
+{
+"stem": "A disease spread by contaminated water is:",
+"opts": [
+"cholera",
+"asthma",
+"diabetes",
+"anaemia"
+],
+"ans": "A"
+},
+{
+"stem": "Eutrophication of lakes is caused mainly by:",
+"opts": [
+"sand",
+"fertilisers containing nitrates and phosphates",
+"oxygen",
+"salt only"
+],
+"ans": "B"
+},
+{
+"stem": "Soap forms scum with:",
+"opts": [
+"soft water",
+"distilled water",
+"hard water",
+"rain water"
+],
+"ans": "C"
+},
+{
+"stem": "BOD (biochemical oxygen demand) measures the oxygen used by:",
+"opts": [
+"fish only",
+"plants",
+"the atmosphere",
+"microorganisms decomposing organic matter"
+],
+"ans": "D"
+},
+{
+"stem": "Domestic sewage contains:",
+"opts": [
+"organic matter and germs",
+"only pure water",
+"only metals",
+"only salts"
+],
+"ans": "A"
+},
+{
+"stem": "A small amount of fluoride in water helps to protect:",
+"opts": [
+"hair",
+"teeth",
+"lungs",
+"skin"
+],
+"ans": "B"
+},
+{
+"stem": "Arsenic in drinking water can cause:",
+"opts": [
+"stronger bones",
+"better eyesight",
+"skin lesions and cancer",
+"faster growth"
+],
+"ans": "C"
+},
+{
+"stem": "Water is a very good solvent because its molecules are:",
+"opts": [
+"non-polar",
+"large",
+"metallic",
+"polar"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Name the four main layers of the atmosphere in order from the Earth's surface.",
+"Troposphere, stratosphere, mesosphere, thermosphere (then exosphere)."
+],
+[
+"Differentiate between primary and secondary pollutants with one example each.",
+"Primary: released directly into the air (CO, SO<sub>2</sub>, smoke); secondary: formed in the air by reactions of primary pollutants (ozone in smog, sulphuric acid in acid rain)."
+],
+[
+"Give three harmful effects of acid rain.",
+"Damages buildings and statues (marble, limestone); makes lakes acidic and kills fish; harms trees and crops by leaching nutrients from soil; corrodes metals (any three)."
+],
+[
+"What is the greenhouse effect?",
+"The trapping of heat (infrared radiation) from the Earth's surface by gases such as CO<sub>2</sub>, methane and water vapour, which keeps the Earth warm; an increase in these gases causes global warming."
+],
+[
+"Give three ways to reduce air pollution.",
+"Use catalytic converters and unleaded fuel; use public transport and renewable energy; fit filters and scrubbers in factory chimneys; plant trees; avoid burning waste (any three)."
+],
+[
+"Differentiate between hard water and soft water.",
+"Hard water contains dissolved calcium and magnesium salts and does not lather easily with soap (forms scum); soft water lathers easily."
+],
+[
+"How is temporary hardness removed by boiling? Write the equation.",
+"Boiling decomposes calcium hydrogencarbonate into insoluble calcium carbonate: Ca(HCO<sub>3</sub>)<sub>2</sub> → CaCO<sub>3</sub> + H<sub>2</sub>O + CO<sub>2</sub>."
+],
+[
+"What is eutrophication?",
+"Over-enrichment of water with nutrients from fertilisers and sewage, causing rapid algae growth; when algae die, bacteria use up oxygen and fish die."
+]
+],
+"long": [
+[
+[
+"Describe the causes and effects of acid rain.",
+"Burning fossil fuels in power stations, factories and vehicles releases SO<sub>2</sub> and nitrogen oxides; these react with water and oxygen in the air to form sulphuric and nitric acids, which fall as acid rain (pH below 5.6); effects: corrodes buildings and metals, acidifies lakes and kills fish, damages forests and soil, harms human health."
+],
+[
+"Give two ways to control acid rain.",
+"Remove sulphur from fuels; use scrubbers in chimneys; use catalytic converters; use renewable energy; add lime to acidic lakes (any two)."
+]
+],
+[
+[
+"Describe the main sources of water pollution and their effects.",
+"Industrial waste (heavy metals, chemicals) – poisons aquatic life and people; domestic sewage – spreads diseases (cholera, typhoid) and lowers oxygen; agricultural run-off (fertilisers, pesticides) – eutrophication and poisoning; oil spills – kill birds and fish; plastics – harm animals."
+],
+[
+"Describe two steps used to purify drinking water.",
+"Filtration through sand and gravel beds removes suspended particles; chlorination (or UV) kills germs; also sedimentation with alum (any two)."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Similar Figures",
+"boards": [
+[
+"Punjab Boards (BISE)",
+9
+]
+],
+"topics": [
+"Similar figures and scale factor",
+"Conditions for similar triangles: AA, SAS and SSS",
+"Ratio of perimeters, areas and volumes of similar figures",
+"Basic proportionality (a line parallel to one side of a triangle)",
+"Applications: maps, models and shadows"
+],
+"mcq": [
+{
+"stem": "Similar figures have:",
+"opts": [
+"the same shape but may differ in size",
+"the same size only",
+"different shapes",
+"equal areas always"
+],
+"ans": "A"
+},
+{
+"stem": "Corresponding angles of similar triangles are:",
+"opts": [
+"supplementary",
+"equal",
+"proportional",
+"complementary"
+],
+"ans": "B"
+},
+{
+"stem": "Corresponding sides of similar triangles are:",
+"opts": [
+"equal",
+"perpendicular",
+"proportional",
+"parallel"
+],
+"ans": "C"
+},
+{
+"stem": "If the scale factor is 2, the ratio of areas is:",
+"opts": [
+"2",
+"8",
+"1/2",
+"4"
+],
+"ans": "D"
+},
+{
+"stem": "If the scale factor is 3, the ratio of volumes is:",
+"opts": [
+"27",
+"9",
+"3",
+"6"
+],
+"ans": "A"
+},
+{
+"stem": "Two triangles are similar if two angles of one equal two angles of the other. This is:",
+"opts": [
+"SSS",
+"AA",
+"RHS",
+"SAS"
+],
+"ans": "B"
+},
+{
+"stem": "Congruent figures are also:",
+"opts": [
+"unequal",
+"never similar",
+"similar",
+"rectangles"
+],
+"ans": "C"
+},
+{
+"stem": "If ΔABC ~ ΔPQR, then AB/PQ is equal to:",
+"opts": [
+"AB/QR",
+"AC/PQ",
+"PR/AB",
+"BC/QR"
+],
+"ans": "D"
+},
+{
+"stem": "All circles are:",
+"opts": [
+"similar",
+"congruent",
+"of equal area",
+"of equal radius"
+],
+"ans": "A"
+},
+{
+"stem": "Triangles with sides 3, 4, 5 and 6, 8, 10 are:",
+"opts": [
+"not similar",
+"similar with scale factor 2",
+"congruent",
+"similar with scale factor 3"
+],
+"ans": "B"
+},
+{
+"stem": "On a map of scale 1 : 1000, a length of 5 cm represents:",
+"opts": [
+"5 m",
+"500 m",
+"50 m",
+"5 km"
+],
+"ans": "C"
+},
+{
+"stem": "Two squares are always:",
+"opts": [
+"congruent",
+"of equal area",
+"unequal",
+"similar"
+],
+"ans": "D"
+},
+{
+"stem": "If the ratio of areas of two similar figures is 9 : 16, the ratio of their lengths is:",
+"opts": [
+"3 : 4",
+"9 : 16",
+"81 : 256",
+"4 : 3"
+],
+"ans": "A"
+},
+{
+"stem": "Rectangles of 2 cm × 3 cm and 4 cm × 5 cm are:",
+"opts": [
+"similar",
+"not similar",
+"congruent",
+"squares"
+],
+"ans": "B"
+},
+{
+"stem": "Two similar triangles have corresponding sides 4 cm and 6 cm. If the smaller has area 16 cm<sup>2</sup>, the larger has area:",
+"opts": [
+"24 cm<sup>2</sup>",
+"32 cm<sup>2</sup>",
+"36 cm<sup>2</sup>",
+"54 cm<sup>2</sup>"
+],
+"ans": "C"
+},
+{
+"stem": "A line parallel to one side of a triangle divides the other two sides:",
+"opts": [
+"equally always",
+"at right angles",
+"not at all",
+"proportionally"
+],
+"ans": "D"
+},
+{
+"stem": "If the ratio of volumes of two similar solids is 8 : 27, the ratio of their lengths is:",
+"opts": [
+"2 : 3",
+"4 : 9",
+"8 : 27",
+"3 : 2"
+],
+"ans": "A"
+},
+{
+"stem": "The ratio of perimeters of similar triangles equals the ratio of their:",
+"opts": [
+"areas",
+"corresponding sides",
+"angles",
+"volumes"
+],
+"ans": "B"
+},
+{
+"stem": "A 2 m stick casts a 3 m shadow. At the same time a tree casts a 12 m shadow. The tree's height is:",
+"opts": [
+"18 m",
+"6 m",
+"8 m",
+"4 m"
+],
+"ans": "C"
+},
+{
+"stem": "An enlargement with scale factor ½ gives a figure that is:",
+"opts": [
+"larger",
+"the same size",
+"a different shape",
+"smaller"
+],
+"ans": "D"
+},
+{
+"stem": "Two isosceles right-angled triangles are:",
+"opts": [
+"always similar",
+"never similar",
+"always congruent",
+"equal in area"
+],
+"ans": "A"
+},
+{
+"stem": "The SAS similarity condition needs two pairs of sides in proportion and:",
+"opts": [
+"any angle equal",
+"the included angles equal",
+"all angles equal",
+"a right angle"
+],
+"ans": "B"
+},
+{
+"stem": "A model car is made to a scale of 1 : 20. If the real car is 4 m long, the model is:",
+"opts": [
+"2 cm",
+"80 cm",
+"20 cm",
+"40 cm"
+],
+"ans": "C"
+},
+{
+"stem": "Two equilateral triangles are:",
+"opts": [
+"never similar",
+"always congruent",
+"equal in area",
+"always similar"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define similar figures.",
+"Figures that have the same shape: corresponding angles are equal and corresponding lengths are in the same ratio (scale factor)."
+],
+[
+"State the three conditions for two triangles to be similar.",
+"AA: two angles equal; SAS: two sides in proportion and the included angles equal; SSS: all three pairs of sides in proportion."
+],
+[
+"ΔABC ~ ΔDEF with AB = 4 cm, DE = 6 cm and BC = 5 cm. Find EF.",
+"Scale factor = 6/4 = 1.5; EF = 5 × 1.5 = 7.5 cm."
+],
+[
+"The areas of two similar triangles are 25 cm<sup>2</sup> and 49 cm<sup>2</sup>. Find the ratio of their corresponding sides.",
+"√25 : √49 = 5 : 7."
+],
+[
+"Two similar cylinders have heights 3 cm and 6 cm. Find the ratio of their volumes.",
+"Length ratio 1 : 2, so volume ratio 1<sup>3</sup> : 2<sup>3</sup> = 1 : 8."
+],
+[
+"A 1.5 m tall boy casts a 2 m shadow. A pole casts an 8 m shadow at the same time. Find the height of the pole.",
+"1.5/2 = h/8; h = 6 m."
+],
+[
+"On a map with scale 1 : 50 000, two towns are 4 cm apart. Find the real distance.",
+"4 × 50 000 = 200 000 cm = 2 km."
+],
+[
+"Show that triangles with sides 5, 12, 13 and 10, 24, 26 are similar.",
+"10/5 = 24/12 = 26/13 = 2; all sides are in the same ratio, so they are similar (SSS)."
+],
+[
+"State the basic proportionality theorem.",
+"If a line is drawn parallel to one side of a triangle, it divides the other two sides in the same ratio."
+]
+],
+"long": [
+[
+[
+"In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 3 cm, DB = 2 cm and AE = 4.5 cm. Find EC and the ratio DE : BC.",
+"AD/DB = AE/EC: 3/2 = 4.5/EC, EC = 3 cm; ΔADE ~ ΔABC (AA), so DE/BC = AD/AB = 3/5."
+],
+[
+"Find the ratio of the areas of ΔADE and ΔABC.",
+"(3/5)<sup>2</sup> = 9/25, i.e. 9 : 25."
+]
+],
+[
+[
+"The surface areas of two similar solids are in the ratio 4 : 9. Find the ratio of their volumes. If the smaller solid has volume 160 cm<sup>3</sup>, find the volume of the larger.",
+"Length ratio = √4 : √9 = 2 : 3; volume ratio = 8 : 27; larger volume = 160 × 27/8 = 540 cm<sup>3</sup>."
+],
+[
+"A map has a scale of 1 : 50 000. A park covers 2 cm<sup>2</sup> on the map. Find its real area in km<sup>2</sup>.",
+"Area scale = 1 : 50 000<sup>2</sup>; real area = 2 × 2.5 × 10<sup>9</sup> cm<sup>2</sup> = 5 × 10<sup>9</sup> cm<sup>2</sup> = 0.5 km<sup>2</sup>."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Graphs of Functions",
+"boards": [
+[
+"Punjab Boards (BISE)",
+10
+]
+],
+"topics": [
+"Functions and their graphs; domain and range",
+"Linear graphs: gradient and intercept",
+"Quadratic graphs: vertex, axis of symmetry and roots",
+"Cubic, reciprocal and exponential graphs",
+"Solving equations graphically"
+],
+"mcq": [
+{
+"stem": "A function assigns to each element of the domain:",
+"opts": [
+"exactly one image",
+"two images",
+"no image",
+"any number of images"
+],
+"ans": "A"
+},
+{
+"stem": "The set of all inputs of a function is its:",
+"opts": [
+"range",
+"domain",
+"co-domain only",
+"graph"
+],
+"ans": "B"
+},
+{
+"stem": "If f(<i>x</i>) = 2<i>x</i> + 3, then f(2) is:",
+"opts": [
+"5",
+"4",
+"7",
+"10"
+],
+"ans": "C"
+},
+{
+"stem": "The graph of <i>y</i> = <i>x</i><sup>2</sup> is a:",
+"opts": [
+"straight line",
+"circle",
+"hyperbola",
+"parabola"
+],
+"ans": "D"
+},
+{
+"stem": "The vertex of <i>y</i> = <i>x</i><sup>2</sup> is:",
+"opts": [
+"(0, 0)",
+"(1, 1)",
+"(0, 1)",
+"(1, 0)"
+],
+"ans": "A"
+},
+{
+"stem": "The parabola <i>y</i> = −<i>x</i><sup>2</sup> opens:",
+"opts": [
+"upward",
+"downward",
+"to the right",
+"to the left"
+],
+"ans": "B"
+},
+{
+"stem": "The graph of a linear function is a:",
+"opts": [
+"parabola",
+"circle",
+"straight line",
+"curve with a vertex"
+],
+"ans": "C"
+},
+{
+"stem": "The range of f(<i>x</i>) = <i>x</i><sup>2</sup> (for all real <i>x</i>) is:",
+"opts": [
+"<i>y</i> ≤ 0",
+"all real numbers",
+"<i>y</i> < 0",
+"<i>y</i> ≥ 0"
+],
+"ans": "D"
+},
+{
+"stem": "The vertical line test is used to check whether a graph represents a:",
+"opts": [
+"function",
+"circle",
+"matrix",
+"set"
+],
+"ans": "A"
+},
+{
+"stem": "The graph of <i>y</i> = <i>x</i><sup>2</sup> − 4 cuts the <i>x</i>-axis at:",
+"opts": [
+"0 and 4",
+"−2 and 2",
+"−4 and 4",
+"only 2"
+],
+"ans": "B"
+},
+{
+"stem": "The axis of symmetry of <i>y</i> = (<i>x</i> − 3)<sup>2</sup> is:",
+"opts": [
+"<i>x</i> = −3",
+"<i>y</i> = 3",
+"<i>x</i> = 3",
+"<i>y</i> = −3"
+],
+"ans": "C"
+},
+{
+"stem": "If f(<i>x</i>) = 3<i>x</i>, then f<sup>−1</sup>(<i>x</i>) is:",
+"opts": [
+"3<i>x</i>",
+"−3<i>x</i>",
+"<i>x</i> − 3",
+"<i>x</i>/3"
+],
+"ans": "D"
+},
+{
+"stem": "The graph of <i>y</i> = <i>x</i><sup>3</sup> passes through the:",
+"opts": [
+"origin",
+"point (0, 1)",
+"point (1, 0)",
+"point (0, −1)"
+],
+"ans": "A"
+},
+{
+"stem": "The graph of <i>y</i> = 1/<i>x</i> is a:",
+"opts": [
+"parabola",
+"hyperbola",
+"straight line",
+"circle"
+],
+"ans": "B"
+},
+{
+"stem": "The gradient of <i>y</i> = 3<i>x</i> − 2 is:",
+"opts": [
+"−2",
+"2",
+"3",
+"−3"
+],
+"ans": "C"
+},
+{
+"stem": "The <i>y</i>-intercept of <i>y</i> = 3<i>x</i> − 2 is:",
+"opts": [
+"3",
+"2",
+"0",
+"−2"
+],
+"ans": "D"
+},
+{
+"stem": "The graph of <i>y</i> = |<i>x</i>| is:",
+"opts": [
+"V-shaped",
+"U-shaped",
+"a straight line through the origin only",
+"a circle"
+],
+"ans": "A"
+},
+{
+"stem": "The graph of <i>y</i> = 2<sup><i>x</i></sup> passes through:",
+"opts": [
+"(0, 0)",
+"(0, 1)",
+"(1, 0)",
+"(2, 2)"
+],
+"ans": "B"
+},
+{
+"stem": "Which two lines are parallel?",
+"opts": [
+"<i>y</i> = 2<i>x</i> + 1 and <i>y</i> = 3<i>x</i> + 1",
+"<i>y</i> = <i>x</i> and <i>y</i> = −<i>x</i>",
+"<i>y</i> = 2<i>x</i> + 1 and <i>y</i> = 2<i>x</i> − 5",
+"<i>y</i> = 2 and <i>x</i> = 2"
+],
+"ans": "C"
+},
+{
+"stem": "The gradient of the line through (0, 0) and (2, 6) is:",
+"opts": [
+"2",
+"6",
+"1/3",
+"3"
+],
+"ans": "D"
+},
+{
+"stem": "The graph of <i>y</i> = <i>c</i> (a constant) is a:",
+"opts": [
+"horizontal line",
+"vertical line",
+"parabola",
+"line through the origin"
+],
+"ans": "A"
+},
+{
+"stem": "A quadratic graph <i>y</i> = <i>a</i><i>x</i><sup>2</sup> + <i>b</i><i>x</i> + <i>c</i> with <i>a</i> > 0 has a:",
+"opts": [
+"maximum point",
+"minimum point",
+"no turning point",
+"vertical asymptote"
+],
+"ans": "B"
+},
+{
+"stem": "The roots of f(<i>x</i>) = 0 are read from a graph where it:",
+"opts": [
+"cuts the <i>y</i>-axis",
+"has its vertex",
+"cuts the <i>x</i>-axis",
+"is highest"
+],
+"ans": "C"
+},
+{
+"stem": "As <i>x</i> increases, <i>y</i> = 2<sup><i>x</i></sup>:",
+"opts": [
+"decreases",
+"stays constant",
+"becomes negative",
+"increases rapidly"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define a function, its domain and its range.",
+"A function is a rule that gives each element of a set A (domain) exactly one element of a set B; the domain is the set of inputs; the range is the set of actual outputs."
+],
+[
+"If f(<i>x</i>) = <i>x</i><sup>2</sup> − 3<i>x</i> + 2, find f(0), f(1) and f(−2).",
+"f(0) = 2; f(1) = 1 − 3 + 2 = 0; f(−2) = 4 + 6 + 2 = 12."
+],
+[
+"Is the relation {(1, 2), (2, 3), (1, 4)} a function? Give a reason.",
+"No, because the element 1 has two different images (2 and 4)."
+],
+[
+"Find the inverse of f(<i>x</i>) = 2<i>x</i> − 5.",
+"Let <i>y</i> = 2<i>x</i> − 5; <i>x</i> = (<i>y</i> + 5)/2; so f<sup>−1</sup>(<i>x</i>) = (<i>x</i> + 5)/2."
+],
+[
+"Find the vertex and the axis of symmetry of <i>y</i> = <i>x</i><sup>2</sup> − 4<i>x</i> + 3.",
+"<i>x</i> = −<i>b</i>/2<i>a</i> = 2; <i>y</i> = 4 − 8 + 3 = −1; vertex (2, −1); axis <i>x</i> = 2."
+],
+[
+"The graph of <i>y</i> = <i>x</i><sup>2</sup> − <i>x</i> − 6 cuts the <i>x</i>-axis at two points. Find them.",
+"<i>x</i><sup>2</sup> − <i>x</i> − 6 = (<i>x</i> − 3)(<i>x</i> + 2) = 0; <i>x</i> = 3 or −2; points (3, 0) and (−2, 0)."
+],
+[
+"Find the gradient and <i>y</i>-intercept of 2<i>y</i> = 4<i>x</i> + 6.",
+"<i>y</i> = 2<i>x</i> + 3; gradient 2, <i>y</i>-intercept 3."
+],
+[
+"Complete the table for <i>y</i> = <i>x</i><sup>3</sup> when <i>x</i> = −2, −1, 0, 1, 2.",
+"<i>y</i> = −8, −1, 0, 1, 8."
+],
+[
+"Describe the shape of the graph of <i>y</i> = 1/<i>x</i>.",
+"Two separate curves (a hyperbola) in the first and third quadrants; it never touches the axes (the axes are asymptotes); undefined at <i>x</i> = 0."
+]
+],
+"long": [
+[
+[
+"If f(<i>x</i>) = 3<i>x</i> + 1 and g(<i>x</i>) = <i>x</i><sup>2</sup>, find f(g(2)) and g(f(2)).",
+"g(2) = 4, f(4) = 13; f(2) = 7, g(7) = 49; so f(g(2)) = 13 and g(f(2)) = 49 (composition is not commutative)."
+],
+[
+"Explain one-one and onto functions, with an example of each.",
+"One-one: different inputs give different outputs, e.g. f(<i>x</i>) = 2<i>x</i> + 1; onto: every element of the co-domain is an image of some input, e.g. f(<i>x</i>) = <i>x</i> + 1 from real numbers to real numbers (also one-one); <i>x</i><sup>2</sup> on all reals is not one-one."
+]
+],
+[
+[
+"Solve graphically <i>y</i> = <i>x</i><sup>2</sup> and <i>y</i> = <i>x</i> + 2.",
+"Draw the parabola <i>y</i> = <i>x</i><sup>2</sup> and the line <i>y</i> = <i>x</i> + 2 on the same axes; they meet where <i>x</i><sup>2</sup> = <i>x</i> + 2, i.e. <i>x</i><sup>2</sup> − <i>x</i> − 2 = 0, <i>x</i> = 2 or −1; intersection points (2, 4) and (−1, 1)."
+],
+[
+"Sketch <i>y</i> = −<i>x</i><sup>2</sup> + 4 and state its maximum value.",
+"An upside-down parabola with vertex (0, 4) cutting the <i>x</i>-axis at ±2; maximum value 4 at x = 0."
+]
+]
+]
+},
+{
+"subject": "Biology",
 "title": "Gaseous Exchange",
 "boards": [
 [
