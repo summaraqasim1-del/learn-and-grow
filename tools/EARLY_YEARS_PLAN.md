@@ -33,3 +33,12 @@ Cambridge EY3 is ages 5–6.
 
 Sources: https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-ecec-nutshell ·
 https://help.cambridgeinternational.org/hc/en-gb/articles/15391923464593-What-is-in-the-Cambridge-Early-Years-curriculum
+
+## Next batches (requested 22 Dec 2026): more baby printables from 23 Dec
+Babies 3–6 months (looking, tracking, tummy time, faces, first sounds):
+- Black-and-white faces and animal cards · Tummy-time fold-out strip · Red-black-white "first colour" cards ·
+  Tracking mobile cut-outs · Mirror-and-faces talk cards · Song and rhyme cards for parents (original rhymes only)
+Babies 6–12 months (reaching, texture, cause and effect, first words, object permanence):
+- Peekaboo lift-the-flap cards · First words picture cards (mama, ball, cup, dog) · Touch-and-feel texture board ·
+  Where is it? hiding game cards · Animal sounds cards · Daily routine cards (bath, eat, sleep) · Clap and wave action cards
+Tag each with Finland area + Cambridge area; include parent guide and safety note.
