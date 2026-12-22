@@ -18295,5 +18295,1795 @@
 ]
 ]
 ]
+},
+{
+"subject": "Biology",
+"title": "Support and Movement",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+13
+]
+],
+"topics": [
+"Human skeleton: axial and appendicular",
+"Functions of the skeleton",
+"Bone and cartilage",
+"Joints: immovable, slightly movable and freely movable (synovial)",
+"Muscles and movement: antagonistic pairs, tendons",
+"Disorders: arthritis and osteoporosis"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The adult human skeleton has:",
+"opts": [
+"206 bones",
+"300 bones",
+"106 bones",
+"196 bones"
+],
+"ans": "A"
+},
+{
+"stem": "The axial skeleton is made of the:",
+"opts": [
+"arms and legs",
+"skull, vertebral column, ribs and sternum",
+"pelvic girdle only",
+"shoulder blades only"
+],
+"ans": "B"
+},
+{
+"stem": "The joints at the elbow and knee are:",
+"opts": [
+"ball and socket joints",
+"pivot joints",
+"hinge joints",
+"immovable joints"
+],
+"ans": "C"
+},
+{
+"stem": "Ball and socket joints are found at the:",
+"opts": [
+"elbow and knee",
+"skull",
+"fingers",
+"shoulder and hip"
+],
+"ans": "D"
+},
+{
+"stem": "Bones are joined to other bones at joints by:",
+"opts": [
+"ligaments",
+"tendons",
+"cartilage only",
+"nerves"
+],
+"ans": "A"
+},
+{
+"stem": "Muscles that work in pairs, one contracting while the other relaxes, are:",
+"opts": [
+"voluntary",
+"antagonistic",
+"cardiac",
+"smooth"
+],
+"ans": "B"
+},
+{
+"stem": "When the biceps contracts, the forearm:",
+"opts": [
+"straightens",
+"rotates",
+"bends (flexes)",
+"does not move"
+],
+"ans": "C"
+},
+{
+"stem": "Painful inflammation of the joints is called:",
+"opts": [
+"anaemia",
+"osteoporosis",
+"rickets",
+"arthritis"
+],
+"ans": "D"
+},
+{
+"stem": "Weak, brittle bones caused by loss of calcium is:",
+"opts": [
+"osteoporosis",
+"arthritis",
+"goitre",
+"scurvy"
+],
+"ans": "A"
+},
+{
+"stem": "Cartilage at the ends of bones:",
+"opts": [
+"makes blood cells",
+"reduces friction at joints",
+"joins muscles to bones",
+"stores fat"
+],
+"ans": "B"
+},
+{
+"stem": "The human vertebral column has:",
+"opts": [
+"12 vertebrae",
+"24 vertebrae",
+"33 vertebrae",
+"206 vertebrae"
+],
+"ans": "C"
+},
+{
+"stem": "Movement in plants mainly results from:",
+"opts": [
+"muscles",
+"bones",
+"nerves",
+"growth and changes in turgor"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between the axial and appendicular skeleton.",
+"Axial: the central part — skull, vertebral column, ribs and sternum, which protects organs; appendicular: limbs and the girdles (shoulder and pelvic) that attach them, used for movement."
+],
+[
+"Name the three types of joints with one example of each.",
+"Immovable (fixed): joints of the skull; slightly movable: between vertebrae; freely movable (synovial): knee, elbow, shoulder, hip."
+],
+[
+"What is the function of synovial fluid?",
+"It lubricates the joint, reduces friction between the bones and absorbs shocks."
+],
+[
+"What are antagonistic muscles? Give an example.",
+"Pairs of muscles that produce opposite movements, one contracting while the other relaxes; e.g. biceps and triceps in the upper arm."
+],
+[
+"What is osteoporosis? Give one cause and one way to prevent it.",
+"A condition in which bones become weak and brittle; caused by lack of calcium or vitamin D, ageing, lack of exercise; prevented by a calcium-rich diet, vitamin D and regular exercise."
+],
+[
+"Give four functions of the skeleton.",
+"Support and shape; protection of organs (skull protects brain, ribs protect heart and lungs); movement with muscles; making blood cells in bone marrow; storing calcium and phosphorus (any four)."
+]
+],
+"long": [
+[
+[
+"Describe the structure of a synovial joint with a labelled diagram.",
+"Ends of two bones covered with smooth cartilage; a joint capsule (synovial membrane) encloses the joint and secretes synovial fluid; the fluid lubricates the joint; strong ligaments hold the bones together; e.g. the knee joint."
+],
+[
+"Differentiate between hinge joints and ball and socket joints.",
+"Hinge: movement in one plane only, like a door (elbow, knee); ball and socket: movement in all directions and rotation (shoulder, hip)."
+]
+],
+[
+[
+"Explain how the biceps and triceps muscles bend and straighten the arm.",
+"Both are attached to bones by tendons; to bend the arm, the biceps contracts and pulls the forearm up while the triceps relaxes; to straighten it, the triceps contracts and pulls the forearm down while the biceps relaxes; muscles can only pull, so they work in antagonistic pairs; the elbow acts as a hinge."
+],
+[
+"What is a tendon?",
+"A tough, non-elastic band of connective tissue that joins a muscle to a bone and transmits the pull of the muscle."
+]
+],
+[
+[
+"Describe the human skeleton, naming the main bones of the axial and appendicular skeleton.",
+"Axial: skull (cranium and facial bones), vertebral column (33 vertebrae), 12 pairs of ribs and the sternum; appendicular: pectoral girdle (clavicle, scapula), arms (humerus, radius, ulna, carpals, metacarpals, phalanges), pelvic girdle (hip bones), legs (femur, tibia, fibula, tarsals, metatarsals, phalanges)."
+],
+[
+"Name two disorders of the skeletal system.",
+"Arthritis (inflamed, painful joints); osteoporosis (weak, brittle bones); also fractures and rickets (any two)."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Reproduction",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+14
+]
+],
+"topics": [
+"Asexual reproduction: binary fission, budding, spore formation, vegetative propagation",
+"Sexual reproduction in flowering plants: flower structure, pollination, fertilisation",
+"Seed and fruit formation; germination",
+"Human reproductive systems",
+"Fertilisation, implantation and the role of the placenta"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Asexual reproduction involves:",
+"opts": [
+"only one parent",
+"two parents",
+"gametes from two organisms",
+"fertilisation"
+],
+"ans": "A"
+},
+{
+"stem": "Binary fission is seen in:",
+"opts": [
+"yeast",
+"Amoeba and bacteria",
+"potato",
+"mango"
+],
+"ans": "B"
+},
+{
+"stem": "Budding is a method of asexual reproduction in:",
+"opts": [
+"Amoeba",
+"mosses",
+"yeast and Hydra",
+"human beings"
+],
+"ans": "C"
+},
+{
+"stem": "A plant that reproduces vegetatively by stem tubers is the:",
+"opts": [
+"onion",
+"rose",
+"mango",
+"potato"
+],
+"ans": "D"
+},
+{
+"stem": "The male part of a flower is the:",
+"opts": [
+"stamen",
+"carpel",
+"sepal",
+"petal"
+],
+"ans": "A"
+},
+{
+"stem": "The transfer of pollen from an anther to a stigma is:",
+"opts": [
+"fertilisation",
+"pollination",
+"germination",
+"dispersal"
+],
+"ans": "B"
+},
+{
+"stem": "After fertilisation, the ovary develops into the:",
+"opts": [
+"seed",
+"flower",
+"fruit",
+"root"
+],
+"ans": "C"
+},
+{
+"stem": "After fertilisation, the ovule develops into the:",
+"opts": [
+"fruit",
+"petal",
+"stamen",
+"seed"
+],
+"ans": "D"
+},
+{
+"stem": "In human males, sperms are produced in the:",
+"opts": [
+"testes",
+"prostate gland",
+"urethra",
+"ovary"
+],
+"ans": "A"
+},
+{
+"stem": "In humans, fertilisation usually takes place in the:",
+"opts": [
+"uterus",
+"oviduct (fallopian tube)",
+"vagina",
+"ovary"
+],
+"ans": "B"
+},
+{
+"stem": "The embryo becomes implanted in the wall of the:",
+"opts": [
+"oviduct",
+"ovary",
+"uterus",
+"cervix"
+],
+"ans": "C"
+},
+{
+"stem": "Bread mould (<i>Rhizopus</i>) reproduces asexually by:",
+"opts": [
+"binary fission",
+"budding",
+"cuttings",
+"spores"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Give three differences between asexual and sexual reproduction.",
+"Asexual: one parent, no gametes, offspring identical (clones), fast; sexual: two parents, gametes fuse (fertilisation), offspring show variation, slower."
+],
+[
+"What is vegetative propagation? Give three examples.",
+"Growing new plants from a vegetative part (root, stem, leaf); potato tubers, onion bulbs, ginger rhizomes, rose cuttings, Bryophyllum leaves, grafting of mango (any three)."
+],
+[
+"Differentiate between self-pollination and cross-pollination.",
+"Self: pollen moves to the stigma of the same flower or another flower of the same plant; cross: pollen moves to a flower of a different plant of the same species, giving more variation."
+],
+[
+"Give two differences between wind-pollinated and insect-pollinated flowers.",
+"Wind-pollinated: small, dull, no scent or nectar, light and plentiful pollen, feathery stigmas; insect-pollinated: large, bright, scented, nectar, sticky pollen, stigma inside the flower."
+],
+[
+"Name the main parts of a seed and give the function of each.",
+"Testa (seed coat) – protects; cotyledons – store food; embryo (plumule and radicle) – grows into the new plant."
+],
+[
+"Give two functions of the placenta.",
+"Passes oxygen and food from mother to foetus; removes carbon dioxide and wastes from foetus; makes hormones; acts as a barrier to some germs (any two)."
+]
+],
+"long": [
+[
+[
+"Describe the structure of a typical flower, giving the function of each part.",
+"Sepals (calyx) protect the bud; petals (corolla) attract insects; stamens (anther and filament) – male part, anther makes pollen; carpel/pistil (stigma, style, ovary) – female part, stigma receives pollen, ovary contains ovules; receptacle holds the parts; nectaries make nectar."
+],
+[
+"Give one advantage of cross-pollination.",
+"It produces variation in offspring, which helps species adapt and survive changes in the environment."
+]
+],
+[
+[
+"Describe the human female reproductive system.",
+"Two ovaries produce eggs (ova) and hormones; oviducts (fallopian tubes) carry the egg to the uterus and are the site of fertilisation; the uterus (womb) is where the embryo develops; the cervix is the neck of the uterus; the vagina receives sperms and is the birth canal."
+],
+[
+"What is the role of the placenta?",
+"It joins the foetus to the mother's uterus through the umbilical cord and exchanges food, oxygen and wastes between their blood without mixing it."
+]
+],
+[
+[
+"Describe the germination of a bean seed and the conditions needed for it.",
+"Seed absorbs water and swells; testa bursts; radicle grows down to form the root; plumule grows up; food stored in the cotyledons is used until leaves make food; conditions: water, oxygen (for respiration) and a suitable temperature."
+],
+[
+"Differentiate between epigeal and hypogeal germination.",
+"Epigeal: cotyledons come above the ground (bean); hypogeal: cotyledons stay below the ground (pea, maize)."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Inheritance",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+15
+]
+],
+"topics": [
+"Chromosomes, DNA and genes",
+"Genes and alleles: dominant and recessive",
+"Genotype and phenotype; homozygous and heterozygous",
+"Mendel's laws and the monohybrid cross",
+"Sex determination in humans",
+"Variation and mutation"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The 'father of genetics' is:",
+"opts": [
+"Gregor Mendel",
+"Charles Darwin",
+"Robert Hooke",
+"Louis Pasteur"
+],
+"ans": "A"
+},
+{
+"stem": "The unit of inheritance is the:",
+"opts": [
+"cell",
+"gene",
+"nucleus",
+"ribosome"
+],
+"ans": "B"
+},
+{
+"stem": "Different forms of the same gene are called:",
+"opts": [
+"chromatids",
+"loci",
+"alleles",
+"genotypes"
+],
+"ans": "C"
+},
+{
+"stem": "The genetic make-up of an organism is its:",
+"opts": [
+"phenotype",
+"allele",
+"chromosome",
+"genotype"
+],
+"ans": "D"
+},
+{
+"stem": "The observable characteristics of an organism are its:",
+"opts": [
+"phenotype",
+"genotype",
+"genes",
+"DNA"
+],
+"ans": "A"
+},
+{
+"stem": "An organism with the genotype Tt is:",
+"opts": [
+"homozygous dominant",
+"heterozygous",
+"homozygous recessive",
+"a mutant"
+],
+"ans": "B"
+},
+{
+"stem": "Mendel carried out his experiments on:",
+"opts": [
+"fruit flies",
+"maize",
+"pea plants",
+"mice"
+],
+"ans": "C"
+},
+{
+"stem": "The phenotypic ratio in the F<sub>2</sub> generation of a monohybrid cross is:",
+"opts": [
+"1 : 1",
+"1 : 2 : 1",
+"9 : 3 : 3 : 1",
+"3 : 1"
+],
+"ans": "D"
+},
+{
+"stem": "A human male has the sex chromosomes:",
+"opts": [
+"XY",
+"XX",
+"YY",
+"XO"
+],
+"ans": "A"
+},
+{
+"stem": "Chromosomes are found in the:",
+"opts": [
+"ribosomes",
+"nucleus",
+"cell wall",
+"vacuole"
+],
+"ans": "B"
+},
+{
+"stem": "A sudden change in a gene or chromosome is a:",
+"opts": [
+"variation",
+"phenotype",
+"mutation",
+"dominant allele"
+],
+"ans": "C"
+},
+{
+"stem": "Variation in height among people is an example of:",
+"opts": [
+"discontinuous variation",
+"a mutation",
+"a blood group",
+"continuous variation"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define gene, allele and locus.",
+"Gene: a part of DNA that controls a characteristic; allele: one of the different forms of a gene (T or t); locus: the position of a gene on a chromosome."
+],
+[
+"Differentiate between dominant and recessive alleles.",
+"Dominant: shows its effect even when only one copy is present (T); recessive: shows only when two copies are present (tt)."
+],
+[
+"Differentiate between homozygous and heterozygous.",
+"Homozygous: two identical alleles for a trait (TT or tt); heterozygous: two different alleles (Tt)."
+],
+[
+"State Mendel's law of segregation.",
+"The two alleles of a gene separate from each other during gamete formation, so each gamete carries only one allele."
+],
+[
+"Differentiate between continuous and discontinuous variation, with one example of each.",
+"Continuous: a range of values with no clear groups, often affected by environment (height, weight); discontinuous: distinct groups with no in-between (blood group, tongue rolling)."
+],
+[
+"Why is there an equal chance of a baby being a boy or a girl?",
+"The mother's eggs all carry X; half of the father's sperms carry X and half carry Y; so the chance of XX (girl) or XY (boy) is 50% each."
+]
+],
+"long": [
+[
+[
+"Explain Mendel's monohybrid cross between pure tall (TT) and pure dwarf (tt) pea plants up to the F<sub>2</sub> generation, using a Punnett square.",
+"Parents TT × tt; gametes T and t; F<sub>1</sub>: all Tt (tall), as tall is dominant; F<sub>1</sub> self-crossed Tt × Tt; gametes T, t from each; Punnett square gives TT, Tt, Tt, tt; F<sub>2</sub> phenotypes 3 tall : 1 dwarf."
+],
+[
+"Give the genotypic ratio of the F<sub>2</sub> generation.",
+"1 TT : 2 Tt : 1 tt."
+]
+],
+[
+[
+"Explain sex determination in humans with a diagram.",
+"Humans have 23 pairs of chromosomes, one pair is sex chromosomes; females XX, males XY; all eggs carry X; sperms carry X or Y; X sperm + egg → XX (girl); Y sperm + egg → XY (boy); diagram of the cross shows 1 : 1 ratio."
+],
+[
+"Which parent decides the sex of the child?",
+"The father, because his sperm can carry either an X or a Y chromosome."
+]
+],
+[
+[
+"What is variation? Describe four causes of variation.",
+"Differences between individuals of the same species; mutations (changes in genes or chromosomes); crossing over and independent assortment in meiosis; random fertilisation of gametes; environmental factors such as diet, climate and exercise."
+],
+[
+"Name one genetic disorder and its cause.",
+"Colour blindness or haemophilia (recessive genes on the X chromosome); Down syndrome (an extra chromosome 21) — any one with cause."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Hydrocarbons",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+12
+]
+],
+"topics": [
+"Hydrocarbons: alkanes, alkenes and alkynes",
+"General formulae and naming",
+"Preparation of methane, ethene and ethyne",
+"Reactions: combustion, substitution and addition",
+"Test for unsaturation",
+"Uses of hydrocarbons"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Hydrocarbons contain only:",
+"opts": [
+"carbon and hydrogen",
+"carbon and oxygen",
+"hydrogen and oxygen",
+"carbon, hydrogen and nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "The general formula of alkenes is:",
+"opts": [
+"C<sub>n</sub>H<sub>2n+2</sub>",
+"C<sub>n</sub>H<sub>2n</sub>",
+"C<sub>n</sub>H<sub>2n−2</sub>",
+"C<sub>n</sub>H<sub>n</sub>"
+],
+"ans": "B"
+},
+{
+"stem": "The general formula of alkynes is:",
+"opts": [
+"C<sub>n</sub>H<sub>2n</sub>",
+"C<sub>n</sub>H<sub>2n+2</sub>",
+"C<sub>n</sub>H<sub>2n−2</sub>",
+"C<sub>n</sub>H<sub>2n+1</sub>"
+],
+"ans": "C"
+},
+{
+"stem": "The common name of ethyne is:",
+"opts": [
+"ethylene",
+"marsh gas",
+"methane",
+"acetylene"
+],
+"ans": "D"
+},
+{
+"stem": "Alkanes react with chlorine in sunlight by:",
+"opts": [
+"substitution",
+"addition",
+"polymerisation",
+"neutralisation"
+],
+"ans": "A"
+},
+{
+"stem": "Alkenes typically undergo:",
+"opts": [
+"substitution only",
+"addition reactions",
+"no reactions",
+"neutralisation"
+],
+"ans": "B"
+},
+{
+"stem": "When bubbled into bromine water, ethene:",
+"opts": [
+"turns it blue",
+"makes it darker",
+"decolourises it",
+"has no effect"
+],
+"ans": "C"
+},
+{
+"stem": "The main component of natural gas is:",
+"opts": [
+"ethane",
+"propane",
+"butane",
+"methane"
+],
+"ans": "D"
+},
+{
+"stem": "Ethene is used to make:",
+"opts": [
+"polythene",
+"PVC only",
+"nylon",
+"glass"
+],
+"ans": "A"
+},
+{
+"stem": "Complete combustion of methane produces:",
+"opts": [
+"CO and H<sub>2</sub>",
+"CO<sub>2</sub> and H<sub>2</sub>O",
+"C and H<sub>2</sub>O",
+"CH<sub>3</sub>OH"
+],
+"ans": "B"
+},
+{
+"stem": "The catalyst used for the hydrogenation of alkenes is:",
+"opts": [
+"iron",
+"platinum only",
+"nickel",
+"copper"
+],
+"ans": "C"
+},
+{
+"stem": "The oxy-acetylene flame is used for:",
+"opts": [
+"cooking",
+"lighting homes",
+"making fertilisers",
+"welding and cutting metals"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"How can you distinguish between ethane and ethene?",
+"Bubble each gas through bromine water: ethene (unsaturated) decolourises the orange-brown colour; ethane (saturated) has no effect."
+],
+[
+"Write the balanced equation for the complete combustion of methane.",
+"CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O + heat."
+],
+[
+"How is ethene prepared in the laboratory?",
+"By heating ethanol with excess concentrated sulphuric acid at about 170 °C (dehydration): C<sub>2</sub>H<sub>5</sub>OH → C<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O."
+],
+[
+"What is halogenation of methane? Write the first step.",
+"Replacement of hydrogen atoms in methane by chlorine in diffused sunlight (substitution): CH<sub>4</sub> + Cl<sub>2</sub> → CH<sub>3</sub>Cl + HCl."
+],
+[
+"Give three uses of alkanes.",
+"Fuels (natural gas, LPG, petrol, kerosene); solvents; making other chemicals; paraffin wax for candles; lubricating oils (any three)."
+],
+[
+"Write the names of C<sub>2</sub>H<sub>6</sub>, C<sub>3</sub>H<sub>6</sub> and C<sub>2</sub>H<sub>2</sub>.",
+"Ethane, propene, ethyne."
+]
+],
+"long": [
+[
+[
+"Describe three addition reactions of ethene with equations: hydrogenation, halogenation and polymerisation.",
+"Hydrogenation: C<sub>2</sub>H<sub>4</sub> + H<sub>2</sub> → C<sub>2</sub>H<sub>6</sub> (nickel, 250 °C); halogenation: C<sub>2</sub>H<sub>4</sub> + Br<sub>2</sub> → C<sub>2</sub>H<sub>4</sub>Br<sub>2</sub> (1,2-dibromoethane); polymerisation: n CH<sub>2</sub>=CH<sub>2</sub> → (–CH<sub>2</sub>–CH<sub>2</sub>–)<sub>n</sub> polythene (high pressure, catalyst)."
+],
+[
+"Describe the bromine water test for unsaturation.",
+"Shake the hydrocarbon with orange-brown bromine water; it becomes colourless if a C=C or C≡C bond is present."
+]
+],
+[
+[
+"Describe the preparation of ethyne from calcium carbide and give two of its uses.",
+"Water is dropped slowly onto calcium carbide in a flask; ethyne gas forms and is collected over water: CaC<sub>2</sub> + 2H<sub>2</sub>O → C<sub>2</sub>H<sub>2</sub> + Ca(OH)<sub>2</sub>; uses: oxy-acetylene welding and cutting; ripening fruits; making plastics such as PVC and synthetic rubber."
+],
+[
+"Describe the bonding in an ethyne molecule.",
+"The two carbon atoms are joined by a triple covalent bond (H–C≡C–H) and each carbon forms one single bond with hydrogen; the molecule is linear."
+]
+],
+[
+[
+"Explain the chlorination of methane step by step.",
+"In diffused sunlight methane reacts with chlorine by substitution; CH<sub>4</sub> → CH<sub>3</sub>Cl (chloromethane) → CH<sub>2</sub>Cl<sub>2</sub> → CHCl<sub>3</sub> (chloroform) → CCl<sub>4</sub>; HCl is formed in each step."
+],
+[
+"What happens when a hydrocarbon burns in too little air? Why is this dangerous?",
+"Incomplete combustion gives carbon monoxide and soot (carbon); CO is colourless and odourless and combines with haemoglobin, stopping blood from carrying oxygen, which can cause death."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Biochemistry",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+13
+]
+],
+"topics": [
+"Carbohydrates: monosaccharides, disaccharides and polysaccharides",
+"Proteins: amino acids and peptide bonds",
+"Lipids: fats and oils; saponification",
+"Nucleic acids: DNA and RNA",
+"Vitamins: fat-soluble and water-soluble",
+"Sources and uses of biomolecules"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Carbohydrates are compounds of:",
+"opts": [
+"carbon, hydrogen and oxygen",
+"carbon and hydrogen only",
+"carbon, hydrogen and nitrogen",
+"carbon and oxygen only"
+],
+"ans": "A"
+},
+{
+"stem": "Glucose is a:",
+"opts": [
+"polysaccharide",
+"monosaccharide",
+"disaccharide",
+"protein"
+],
+"ans": "B"
+},
+{
+"stem": "Proteins are made up of:",
+"opts": [
+"fatty acids",
+"glucose units",
+"amino acids",
+"nucleotides"
+],
+"ans": "C"
+},
+{
+"stem": "The bond joining amino acids in proteins is the:",
+"opts": [
+"glycosidic bond",
+"ester bond",
+"hydrogen bond",
+"peptide bond"
+],
+"ans": "D"
+},
+{
+"stem": "Fats and oils are esters of:",
+"opts": [
+"glycerol and fatty acids",
+"glucose and fructose",
+"amino acids",
+"ethanol and acetic acid"
+],
+"ans": "A"
+},
+{
+"stem": "The hydrolysis of fats by an alkali to make soap is:",
+"opts": [
+"esterification",
+"saponification",
+"hydrogenation",
+"fermentation"
+],
+"ans": "B"
+},
+{
+"stem": "The chemical name of vitamin C is:",
+"opts": [
+"retinol",
+"calciferol",
+"ascorbic acid",
+"thiamine"
+],
+"ans": "C"
+},
+{
+"stem": "The nucleic acid that contains deoxyribose sugar is:",
+"opts": [
+"RNA",
+"ATP",
+"protein",
+"DNA"
+],
+"ans": "D"
+},
+{
+"stem": "Starch gives this colour with iodine:",
+"opts": [
+"blue-black",
+"brick-red",
+"purple",
+"yellow"
+],
+"ans": "A"
+},
+{
+"stem": "The fat-soluble vitamins are:",
+"opts": [
+"B and C",
+"A, D, E and K",
+"B<sub>1</sub> and B<sub>12</sub> only",
+"C and K"
+],
+"ans": "B"
+},
+{
+"stem": "The biuret test is used to detect:",
+"opts": [
+"starch",
+"fats",
+"proteins",
+"glucose"
+],
+"ans": "C"
+},
+{
+"stem": "Oils are liquid at room temperature mainly because they contain:",
+"opts": [
+"more glycerol",
+"saturated fatty acids",
+"proteins",
+"unsaturated fatty acids"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Classify carbohydrates, giving one example of each class.",
+"Monosaccharides (glucose, fructose); disaccharides (sucrose, lactose, maltose); polysaccharides (starch, cellulose, glycogen)."
+],
+[
+"Give two sources and two uses of carbohydrates.",
+"Sources: rice, wheat, potatoes, sugar cane, fruits; uses: main source of energy, cellulose for paper and cloth, starch in food and textile industries (any two each)."
+],
+[
+"Give three functions of proteins.",
+"Growth and repair of tissues; enzymes; hormones; antibodies; transport (haemoglobin) (any three)."
+],
+[
+"What is saponification?",
+"The alkaline hydrolysis of fats or oils with NaOH or KOH to form soap (sodium salts of fatty acids) and glycerol."
+],
+[
+"Differentiate between fat-soluble and water-soluble vitamins.",
+"Fat-soluble (A, D, E, K): dissolve in fat and can be stored in the body; water-soluble (B group, C): dissolve in water, not stored, so needed daily."
+],
+[
+"Give two differences between DNA and RNA.",
+"DNA: double-stranded, deoxyribose sugar, thymine base, mainly in nucleus; RNA: single-stranded, ribose sugar, uracil base, in nucleus and cytoplasm."
+]
+],
+"long": [
+[
+[
+"Describe the classification of carbohydrates with examples.",
+"Monosaccharides: simple sugars that cannot be hydrolysed further, sweet and soluble (glucose C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, fructose); disaccharides: two monosaccharides joined, hydrolyse to give monosaccharides (sucrose → glucose + fructose; lactose; maltose); polysaccharides: many units joined, not sweet, insoluble (starch – plant food store, glycogen – animal store, cellulose – plant cell walls)."
+],
+[
+"Describe Benedict's (or Fehling's) test for glucose.",
+"Heat the sugar solution with Benedict's solution; a brick-red precipitate of copper(I) oxide shows a reducing sugar such as glucose."
+]
+],
+[
+[
+"Describe the structure and functions of proteins.",
+"Proteins are polymers of amino acids joined by peptide bonds (–CO–NH–); each amino acid has an amino group, a carboxyl group and a side chain; chains fold into specific shapes; functions: body-building and repair, enzymes, hormones (insulin), antibodies, transport (haemoglobin), structural proteins (keratin, collagen)."
+],
+[
+"What is denaturation of a protein?",
+"Loss of the protein's shape and function caused by heat, strong acids or alkalis, e.g. boiling an egg."
+]
+],
+[
+[
+"Describe fats and oils: their sources, differences and uses. How is vegetable ghee made from oils?",
+"Fats (solid, mostly animal: butter, ghee) and oils (liquid, mostly plant: sunflower, olive) are esters of glycerol and fatty acids; oils contain more unsaturated fatty acids; uses: energy store, cooking, soap making, insulation; vegetable ghee is made by hydrogenating oil with hydrogen and a nickel catalyst, which saturates the C=C bonds and makes it solid."
+],
+[
+"Write the word equation for saponification.",
+"Fat (oil) + sodium hydroxide → soap + glycerol."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Environmental Chemistry I: The Atmosphere",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+14
+]
+],
+"topics": [
+"Composition and layers of the atmosphere",
+"Air pollutants: primary and secondary",
+"Acid rain: causes, effects and control",
+"Greenhouse effect and global warming",
+"Ozone layer and its depletion",
+"Control of air pollution"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The most abundant gas in the air is:",
+"opts": [
+"nitrogen",
+"oxygen",
+"carbon dioxide",
+"argon"
+],
+"ans": "A"
+},
+{
+"stem": "The ozone layer is found in the:",
+"opts": [
+"troposphere",
+"stratosphere",
+"mesosphere",
+"thermosphere"
+],
+"ans": "B"
+},
+{
+"stem": "Depletion of the ozone layer is mainly caused by:",
+"opts": [
+"oxygen",
+"nitrogen",
+"CFCs",
+"water vapour"
+],
+"ans": "C"
+},
+{
+"stem": "A major greenhouse gas is:",
+"opts": [
+"nitrogen",
+"oxygen",
+"argon",
+"carbon dioxide"
+],
+"ans": "D"
+},
+{
+"stem": "Acid rain is caused mainly by:",
+"opts": [
+"sulphur dioxide and nitrogen oxides",
+"oxygen and nitrogen",
+"carbon monoxide only",
+"ozone"
+],
+"ans": "A"
+},
+{
+"stem": "Carbon monoxide is dangerous because it:",
+"opts": [
+"causes acid rain",
+"combines with haemoglobin",
+"destroys ozone",
+"has a strong smell"
+],
+"ans": "B"
+},
+{
+"stem": "Weather takes place in the:",
+"opts": [
+"stratosphere",
+"mesosphere",
+"troposphere",
+"exosphere"
+],
+"ans": "C"
+},
+{
+"stem": "Smog is a mixture of:",
+"opts": [
+"water and oil",
+"ozone and nitrogen",
+"dust and sand",
+"smoke and fog"
+],
+"ans": "D"
+},
+{
+"stem": "Catalytic converters in cars reduce the release of:",
+"opts": [
+"CO and nitrogen oxides",
+"oxygen",
+"water vapour",
+"nitrogen"
+],
+"ans": "A"
+},
+{
+"stem": "The percentage of oxygen in dry air is about:",
+"opts": [
+"78%",
+"21%",
+"1%",
+"0.04%"
+],
+"ans": "B"
+},
+{
+"stem": "One effect of global warming is:",
+"opts": [
+"more ozone",
+"colder summers",
+"melting of glaciers and rising sea levels",
+"less carbon dioxide"
+],
+"ans": "C"
+},
+{
+"stem": "Lead pollution in air mainly came from:",
+"opts": [
+"trees",
+"volcanoes only",
+"sea spray",
+"leaded petrol and battery industries"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Name the four main layers of the atmosphere in order from the Earth's surface.",
+"Troposphere, stratosphere, mesosphere, thermosphere (then exosphere)."
+],
+[
+"Differentiate between primary and secondary pollutants with one example each.",
+"Primary: released directly into the air (CO, SO<sub>2</sub>, smoke); secondary: formed in the air by reactions of primary pollutants (ozone in smog, sulphuric acid in acid rain)."
+],
+[
+"Give three harmful effects of acid rain.",
+"Damages buildings and statues (marble, limestone); makes lakes acidic and kills fish; harms trees and crops by leaching nutrients from soil; corrodes metals (any three)."
+],
+[
+"Why is the ozone layer important?",
+"It absorbs most of the harmful ultraviolet radiation from the Sun, protecting living things from skin cancer, eye damage and crop damage."
+],
+[
+"What is the greenhouse effect?",
+"The trapping of heat (infrared radiation) from the Earth's surface by gases such as CO<sub>2</sub>, methane and water vapour, which keeps the Earth warm; an increase in these gases causes global warming."
+],
+[
+"Give three ways to reduce air pollution.",
+"Use catalytic converters and unleaded fuel; use public transport and renewable energy; fit filters and scrubbers in factory chimneys; plant trees; avoid burning waste (any three)."
+]
+],
+"long": [
+[
+[
+"Describe the causes and effects of acid rain.",
+"Burning fossil fuels in power stations, factories and vehicles releases SO<sub>2</sub> and nitrogen oxides; these react with water and oxygen in the air to form sulphuric and nitric acids, which fall as acid rain (pH below 5.6); effects: corrodes buildings and metals, acidifies lakes and kills fish, damages forests and soil, harms human health."
+],
+[
+"Give two ways to control acid rain.",
+"Remove sulphur from fuels; use scrubbers in chimneys; use catalytic converters; use renewable energy; add lime to acidic lakes (any two)."
+]
+],
+[
+[
+"Explain the greenhouse effect and global warming.",
+"Sunlight passes through the atmosphere and warms the Earth; the Earth gives off infrared radiation; greenhouse gases (CO<sub>2</sub>, methane, water vapour, CFCs) absorb and re-emit it, keeping heat in; burning fossil fuels and cutting forests increase these gases, so more heat is trapped and the average temperature rises (global warming), causing melting ice, rising sea levels and extreme weather."
+],
+[
+"Give two steps to reduce global warming.",
+"Use renewable energy (solar, wind); plant trees and stop deforestation; save electricity; use public transport (any two)."
+]
+],
+[
+[
+"Explain how CFCs destroy the ozone layer and state the effects of ozone depletion.",
+"CFCs from old refrigerators, air conditioners and aerosol sprays rise to the stratosphere; UV light breaks them to release chlorine atoms; a chlorine atom reacts with ozone (Cl + O<sub>3</sub> → ClO + O<sub>2</sub>) and is regenerated, so one atom destroys thousands of ozone molecules; effects: more UV reaches Earth, causing skin cancer, cataracts, weaker immunity and crop damage."
+],
+[
+"How is the world reducing ozone depletion?",
+"The Montreal Protocol bans CFCs; safer substitutes (HFCs, hydrocarbons) are used in fridges and sprays."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Geometrical Optics",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+13
+]
+],
+"topics": [
+"Reflection of light and its laws; plane and spherical mirrors",
+"Refraction of light and Snell's law; refractive index",
+"Critical angle and total internal reflection; optical fibres",
+"Lenses: convex and concave; image formation",
+"Lens formula, magnification and power of a lens",
+"Uses of mirrors and lenses"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "'The angle of incidence equals the angle of reflection' is a:",
+"opts": [
+"law of reflection",
+"law of refraction",
+"Snell's law",
+"lens formula"
+],
+"ans": "A"
+},
+{
+"stem": "The image formed by a plane mirror is:",
+"opts": [
+"real and inverted",
+"virtual, upright and the same size",
+"real and magnified",
+"virtual and smaller"
+],
+"ans": "B"
+},
+{
+"stem": "The bending of light when it passes from one medium to another is:",
+"opts": [
+"reflection",
+"dispersion",
+"refraction",
+"diffraction"
+],
+"ans": "C"
+},
+{
+"stem": "The refractive index of a medium is:",
+"opts": [
+"sin r ÷ sin i",
+"i ÷ r",
+"sin i × sin r",
+"sin i ÷ sin r"
+],
+"ans": "D"
+},
+{
+"stem": "The speed of light in glass of refractive index 1.5 is:",
+"opts": [
+"2 × 10<sup>8</sup> m s<sup>−1</sup>",
+"3 × 10<sup>8</sup> m s<sup>−1</sup>",
+"4.5 × 10<sup>8</sup> m s<sup>−1</sup>",
+"1.5 × 10<sup>8</sup> m s<sup>−1</sup>"
+],
+"ans": "A"
+},
+{
+"stem": "Total internal reflection happens when the angle of incidence is greater than the:",
+"opts": [
+"angle of reflection",
+"critical angle",
+"angle of refraction",
+"90°"
+],
+"ans": "B"
+},
+{
+"stem": "Optical fibres work on the principle of:",
+"opts": [
+"refraction only",
+"dispersion",
+"total internal reflection",
+"diffraction"
+],
+"ans": "C"
+},
+{
+"stem": "A convex lens is a:",
+"opts": [
+"diverging lens",
+"plane lens",
+"mirror",
+"converging lens"
+],
+"ans": "D"
+},
+{
+"stem": "The unit of the power of a lens is the:",
+"opts": [
+"dioptre",
+"metre",
+"watt",
+"joule"
+],
+"ans": "A"
+},
+{
+"stem": "The power of a convex lens of focal length 0.5 m is:",
+"opts": [
+"0.5 D",
+"2 D",
+"5 D",
+"−2 D"
+],
+"ans": "B"
+},
+{
+"stem": "A concave mirror is used as a:",
+"opts": [
+"rear-view mirror in cars",
+"periscope",
+"shaving or make-up mirror",
+"plane mirror"
+],
+"ans": "C"
+},
+{
+"stem": "Magnification is equal to:",
+"opts": [
+"object distance × image distance",
+"focal length ÷ object distance",
+"power × focal length",
+"image height ÷ object height"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the two laws of reflection.",
+"The incident ray, the reflected ray and the normal all lie in the same plane; the angle of incidence equals the angle of reflection."
+],
+[
+"Define refractive index. Find the speed of light in water (n = 1.33).",
+"The ratio of the speed of light in vacuum to its speed in the medium (n = c/v); v = 3 × 10<sup>8</sup> ÷ 1.33 ≈ 2.26 × 10<sup>8</sup> m s<sup>−1</sup>."
+],
+[
+"What is the critical angle? State the two conditions for total internal reflection.",
+"The angle of incidence in the denser medium for which the angle of refraction is 90°; light must travel from a denser to a rarer medium and the angle of incidence must be greater than the critical angle."
+],
+[
+"Differentiate between real and virtual images.",
+"Real: formed where rays actually meet, can be shown on a screen, inverted; virtual: formed where rays appear to meet, cannot be shown on a screen, upright."
+],
+[
+"Give three uses of convex lenses.",
+"Magnifying glass; camera; correcting long-sightedness; projectors; microscopes and telescopes (any three)."
+],
+[
+"An object is 30 cm from a convex lens of focal length 10 cm. Find the image distance.",
+"1/f = 1/u + 1/v; 1/v = 1/10 − 1/30 = 2/30; v = 15 cm (real image on the other side)."
+]
+],
+"long": [
+[
+[
+"Explain total internal reflection and how optical fibres carry light.",
+"When light goes from a denser to a rarer medium at an angle greater than the critical angle, all of it is reflected back into the denser medium; an optical fibre has a glass core surrounded by cladding of lower refractive index; light entering one end strikes the core–cladding boundary at angles greater than the critical angle and is reflected again and again along the fibre, even round bends."
+],
+[
+"Give two uses of optical fibres.",
+"Telephone and internet communication; endoscopes for seeing inside the body; decorative lights (any two)."
+]
+],
+[
+[
+"Draw a ray diagram for an object placed beyond 2F of a convex lens and state the characteristics of the image.",
+"Ray parallel to the axis refracts through F; ray through the optical centre goes straight; they meet between F and 2F on the other side; image is real, inverted and smaller (diminished), formed between F and 2F; used in cameras."
+],
+[
+"An object 30 cm from a lens gives an image 15 cm away. Find the magnification.",
+"m = v ÷ u = 15 ÷ 30 = 0.5 (image is half the size)."
+]
+],
+[
+[
+"Explain refraction of light through a rectangular glass slab and state Snell's law.",
+"Light entering the slab bends towards the normal (slows down) and bends away from the normal on leaving; the emergent ray is parallel to the incident ray but laterally displaced; Snell's law: sin i ÷ sin r = constant (refractive index)."
+],
+[
+"A ray strikes glass (n = 1.5) at an angle of incidence of 45°. Find the angle of refraction.",
+"sin r = sin 45° ÷ 1.5 = 0.707 ÷ 1.5 = 0.471; r ≈ 28°."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Electrostatics",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+14
+]
+],
+"topics": [
+"Electric charge and methods of charging: friction, conduction, induction",
+"Gold-leaf electroscope",
+"Coulomb's law",
+"Electric field, field lines and electric potential",
+"Capacitors and capacitance; series and parallel",
+"Uses and hazards of static electricity"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Like charges:",
+"opts": [
+"repel each other",
+"attract each other",
+"have no effect",
+"cancel"
+],
+"ans": "A"
+},
+{
+"stem": "The SI unit of charge is the:",
+"opts": [
+"ampere",
+"coulomb",
+"volt",
+"farad"
+],
+"ans": "B"
+},
+{
+"stem": "Rubbing a plastic rod with wool charges it by:",
+"opts": [
+"induction",
+"conduction",
+"friction",
+"earthing"
+],
+"ans": "C"
+},
+{
+"stem": "Coulomb's law states that the force between two charges is:",
+"opts": [
+"F ∝ q<sub>1</sub> + q<sub>2</sub>",
+"F ∝ r<sup>2</sup>",
+"F ∝ q<sub>1</sub>q<sub>2</sub> × r",
+"F ∝ q<sub>1</sub>q<sub>2</sub> ÷ r<sup>2</sup>"
+],
+"ans": "D"
+},
+{
+"stem": "The direction of an electric field is from:",
+"opts": [
+"positive to negative charge",
+"negative to positive charge",
+"north to south",
+"earth to charge"
+],
+"ans": "A"
+},
+{
+"stem": "A device used to detect charge is the:",
+"opts": [
+"ammeter",
+"gold-leaf electroscope",
+"voltmeter",
+"galvanometer"
+],
+"ans": "B"
+},
+{
+"stem": "The unit of capacitance is the:",
+"opts": [
+"coulomb",
+"volt",
+"farad",
+"ohm"
+],
+"ans": "C"
+},
+{
+"stem": "The charge on an electron is:",
+"opts": [
+"1 C",
+"9 × 10<sup>9</sup> C",
+"6.02 × 10<sup>23</sup> C",
+"1.6 × 10<sup>−19</sup> C"
+],
+"ans": "D"
+},
+{
+"stem": "If the distance between two charges is doubled, the force becomes:",
+"opts": [
+"one-quarter",
+"half",
+"double",
+"four times"
+],
+"ans": "A"
+},
+{
+"stem": "A lightning conductor is usually made of:",
+"opts": [
+"plastic",
+"copper",
+"wood",
+"glass"
+],
+"ans": "B"
+},
+{
+"stem": "The unit of electric potential is the:",
+"opts": [
+"ampere",
+"farad",
+"volt",
+"coulomb"
+],
+"ans": "C"
+},
+{
+"stem": "A capacitor is used to:",
+"opts": [
+"measure current",
+"produce light",
+"increase resistance",
+"store charge and energy"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Name three methods of charging a body.",
+"Friction (rubbing), conduction (contact with a charged body) and induction (bringing a charged body near without touching, then earthing)."
+],
+[
+"State Coulomb's law.",
+"The force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them: F = kq<sub>1</sub>q<sub>2</sub> ÷ r<sup>2</sup>."
+],
+[
+"What is an electric field? Define electric field intensity.",
+"The region around a charge where another charge feels a force; intensity = force per unit positive charge (E = F/q), unit N C<sup>−1</sup>."
+],
+[
+"Give three uses of electrostatics.",
+"Photocopiers and laser printers; electrostatic spray painting; electrostatic precipitators to remove smoke particles from chimneys; inkjet printers (any three)."
+],
+[
+"What is capacitance? Write its formula.",
+"The ability of a capacitor to store charge; C = Q ÷ V; unit farad (F)."
+],
+[
+"Find the force between charges of 2 μC and 3 μC placed 0.3 m apart (k = 9 × 10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup>).",
+"F = 9 × 10<sup>9</sup> × 2 × 10<sup>−6</sup> × 3 × 10<sup>−6</sup> ÷ 0.09 = 0.6 N."
+]
+],
+"long": [
+[
+[
+"Describe the construction of a gold-leaf electroscope and explain how it detects charge.",
+"A metal rod with a metal cap on top and two thin gold leaves at the bottom, inside a glass case, insulated from the case; when a charged body touches or is brought near the cap, charge spreads to the leaves; both leaves get the same charge and repel, so they diverge; the greater the charge, the wider the divergence."
+],
+[
+"Write the steps for charging an electroscope by induction.",
+"Bring a charged rod near the cap; touch the cap with a finger (earth it); remove the finger, then remove the rod; the electroscope is left with the opposite charge to the rod."
+]
+],
+[
+[
+"State Coulomb's law. Two equal charges 1 m apart repel with a force of 0.9 N. Find each charge.",
+"F = kq<sup>2</sup> ÷ r<sup>2</sup>; 0.9 = 9 × 10<sup>9</sup> × q<sup>2</sup> ÷ 1; q<sup>2</sup> = 10<sup>−10</sup>; q = 10<sup>−5</sup> C (10 μC) each."
+],
+[
+"Give three properties of electric field lines.",
+"They start on positive charges and end on negative charges; they never cross each other; they are closer together where the field is stronger."
+]
+],
+[
+[
+"Derive formulas for the equivalent capacitance of capacitors in series and in parallel.",
+"Parallel: same voltage V across each; total charge Q = Q<sub>1</sub> + Q<sub>2</sub> + … = (C<sub>1</sub> + C<sub>2</sub> + …)V, so C = C<sub>1</sub> + C<sub>2</sub> + …; series: same charge Q on each; V = V<sub>1</sub> + V<sub>2</sub> + … = Q(1/C<sub>1</sub> + 1/C<sub>2</sub> + …), so 1/C = 1/C<sub>1</sub> + 1/C<sub>2</sub> + …."
+],
+[
+"Find the equivalent capacitance of 2 μF and 3 μF capacitors in (i) parallel (ii) series.",
+"(i) 2 + 3 = 5 μF; (ii) 1/C = 1/2 + 1/3 = 5/6, C = 1.2 μF."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Current Electricity",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+15
+]
+],
+"topics": [
+"Electric current, potential difference and e.m.f.",
+"Ohm's law and resistance; factors affecting resistance",
+"Series and parallel combinations of resistors",
+"Ammeter and voltmeter",
+"Electrical energy, power and the kilowatt-hour",
+"Domestic electricity and safety: fuse, circuit breaker, earth wire"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The SI unit of electric current is the:",
+"opts": [
+"ampere",
+"volt",
+"ohm",
+"coulomb"
+],
+"ans": "A"
+},
+{
+"stem": "Ohm's law is written as:",
+"opts": [
+"P = VI",
+"V = IR",
+"Q = It",
+"W = VIt"
+],
+"ans": "B"
+},
+{
+"stem": "The unit of resistance is the:",
+"opts": [
+"volt",
+"ampere",
+"ohm",
+"watt"
+],
+"ans": "C"
+},
+{
+"stem": "Current is measured with an:",
+"opts": [
+"voltmeter connected in parallel",
+"ohmmeter",
+"electroscope",
+"ammeter connected in series"
+],
+"ans": "D"
+},
+{
+"stem": "A voltmeter is connected:",
+"opts": [
+"in parallel with the component",
+"in series",
+"anywhere",
+"only to the battery"
+],
+"ans": "A"
+},
+{
+"stem": "The equivalent resistance of 4 Ω and 6 Ω in series is:",
+"opts": [
+"2.4 Ω",
+"10 Ω",
+"24 Ω",
+"2 Ω"
+],
+"ans": "B"
+},
+{
+"stem": "The equivalent resistance of 4 Ω and 6 Ω in parallel is:",
+"opts": [
+"10 Ω",
+"24 Ω",
+"2.4 Ω",
+"5 Ω"
+],
+"ans": "C"
+},
+{
+"stem": "Electrical power is given by:",
+"opts": [
+"P = V ÷ I",
+"P = I ÷ V",
+"P = R ÷ V",
+"P = VI"
+],
+"ans": "D"
+},
+{
+"stem": "The commercial unit of electrical energy is the:",
+"opts": [
+"kilowatt-hour",
+"joule",
+"watt",
+"volt"
+],
+"ans": "A"
+},
+{
+"stem": "A fuse wire is made of a material with:",
+"opts": [
+"a high melting point",
+"a low melting point",
+"zero resistance",
+"magnetic properties"
+],
+"ans": "B"
+},
+{
+"stem": "The resistance of a wire increases when its:",
+"opts": [
+"length decreases",
+"area increases",
+"length increases",
+"temperature falls"
+],
+"ans": "C"
+},
+{
+"stem": "The earth wire in a plug:",
+"opts": [
+"carries normal current",
+"increases voltage",
+"measures current",
+"carries leakage current safely to the ground"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define electric current. Find the current when 10 C of charge flows in 2 s.",
+"The rate of flow of charge (I = Q/t); I = 10 ÷ 2 = 5 A."
+],
+[
+"State Ohm's law and give one of its limitations.",
+"The current through a conductor is directly proportional to the potential difference across it, at constant temperature (V = IR); it does not apply if the temperature changes, or to devices like diodes and filament lamps."
+],
+[
+"Give two differences between series and parallel circuits.",
+"Series: same current through each component, voltages add, one fault breaks the whole circuit; parallel: same voltage across each, currents add, each branch works independently."
+],
+[
+"Why are household appliances connected in parallel?",
+"Each gets the full mains voltage, each can be switched on or off separately, and if one fails the others still work."
+],
+[
+"A 100 W bulb is used for 10 hours a day for 30 days. Find the energy used and the cost at Rs 40 per kWh.",
+"Energy = 0.1 kW × 300 h = 30 kWh; cost = 30 × 40 = Rs 1200."
+],
+[
+"What is the function of a fuse?",
+"It melts and breaks the circuit when too much current flows, protecting wiring and appliances from overheating and fire."
+]
+],
+"long": [
+[
+[
+"Describe an experiment to verify Ohm's law, with a circuit diagram.",
+"Connect a battery, rheostat, ammeter (in series) and the resistor, with a voltmeter across the resistor; change the rheostat to get different currents; record V and I each time; plot V against I: a straight line through the origin shows V ∝ I; the slope gives the resistance."
+],
+[
+"A potential difference of 6 V drives a current of 0.5 A through a resistor. Find its resistance.",
+"R = V ÷ I = 6 ÷ 0.5 = 12 Ω."
+]
+],
+[
+[
+"Derive the formulas for the equivalent resistance of resistors in series and in parallel.",
+"Series: same current I; V = V<sub>1</sub> + V<sub>2</sub> + V<sub>3</sub> = I(R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub>), so R = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub>; parallel: same voltage V; I = I<sub>1</sub> + I<sub>2</sub> + I<sub>3</sub> = V(1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub>), so 1/R = 1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub>."
+],
+[
+"Find the equivalent resistance of three 6 Ω resistors in parallel.",
+"1/R = 1/6 + 1/6 + 1/6 = 3/6; R = 2 Ω."
+]
+],
+[
+[
+"Describe the dangers of electricity and explain how a fuse, a circuit breaker and an earth wire protect us.",
+"Dangers: electric shock, fires from overheating, damaged insulation, wet hands, overloaded sockets; fuse: thin wire melts when current is too large; circuit breaker: switch that trips automatically on excess current and can be reset; earth wire: connects metal cases to earth so leakage current flows to the ground and blows the fuse instead of passing through a person."
+],
+[
+"Find the power of a heater that draws 5 A from a 220 V supply.",
+"P = VI = 220 × 5 = 1100 W."
+]
+]
+]
 }
 ]
