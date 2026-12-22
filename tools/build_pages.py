@@ -73,7 +73,7 @@ HEAD = """<!DOCTYPE html><html lang="en"><head>
 <div class="hero"><div class="wrap"><div class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">All pages</a> › {crumb}</div><h1>{h1}</h1><p>{intro}</p></div></div>"""
 FOOT = """</main><footer><div class="wrap">© Learn &amp; Grow Academy · Worksheets to Exam Prep · <a href="../index.html">Home</a> · <a href="index.html">All pages</a> · <a href="mailto:learnandgrow.pk26@gmail.com">learnandgrow.pk26@gmail.com</a></div></footer></body></html>"""
 
-GRADES = [("Early Years", ["Early Years", "Nursery / KG"], "Play-based worksheets for nursery and kindergarten: counting, shapes, phonics, rhyming words, animals and more."),
+GRADES = [("Early Years", ["Baby 3–6 months", "Baby 6–12 months", "Early Years", "Nursery / KG"], "Play-based worksheets for nursery and kindergarten: counting, shapes, phonics, rhyming words, animals and more."),
           ("Grade 1–2", ["Grade 1–2", "Grade 1"], "Worksheets for Grades 1 and 2 in English, Urdu, Maths, Science, Social Studies and Health."),
           ("Grade 3–5", ["Grade 3–5"], "Worksheets for Grades 3, 4 and 5 in Maths, Urdu, English and Science, with answer keys."),
           ("Grade 6–8", ["Grade 6–8"], "Worksheets for Grades 6, 7 and 8."),
@@ -481,8 +481,8 @@ def build_work():
 
 def build_home(resources, prev):
     """Homeschool landing page: printable worksheets for young children."""
-    kids = [r for r in resources if r["grade"] in ("Early Years", "Nursery / KG", "Grade 1", "Grade 1–2")]
-    order = {"Nursery / KG": 0, "Early Years": 1, "Grade 1": 2, "Grade 1–2": 3}
+    kids = [r for r in resources if r["grade"] in ("Baby 3–6 months", "Baby 6–12 months", "Early Years", "Nursery / KG", "Grade 1", "Grade 1–2")]
+    order = {"Baby 3–6 months": -2, "Baby 6–12 months": -1, "Nursery / KG": 0, "Early Years": 1, "Grade 1": 2, "Grade 1–2": 3}
     kids.sort(key=lambda r: (order[r["grade"]], r["subject"], r["title"]))
     body = '<section><div class="wrap"><div class="panel"><h2 style="margin-top:0">How to use these worksheets at home</h2><ul>'
     body += "".join(f"<li>{E(t)}</li>" for t in [
@@ -491,20 +491,20 @@ def build_home(resources, prev):
         "Most worksheets have a 'For parents' note and an answer page with ideas to practise with everyday things at home.",
         "Mix subjects across the week: letters and sounds, numbers, shapes and patterns, and science about the world around us."])
     body += '</ul></div></div></section>'
-    for label, gs in [("Nursery and KG (ages 3 to 5)", ("Nursery / KG", "Early Years")), ("Grade 1 and 2 (ages 5 to 7)", ("Grade 1", "Grade 1–2"))]:
+    for label, gs in [("Babies (3 to 12 months)", ("Baby 3–6 months", "Baby 6–12 months")), ("Nursery and KG (ages 3 to 5)", ("Nursery / KG", "Early Years")), ("Grade 1 and 2 (ages 5 to 7)", ("Grade 1", "Grade 1–2"))]:
         items = [r for r in kids if r["grade"] in gs]
         if items:
             body += f'<section><div class="wrap"><h2>{E(label)}</h2><div class="grid">' + "".join(res_card(r, prev) for r in items) + "</div></div></section>"
     faqs = [("Are these homeschool worksheets free?", "Yes. Every worksheet is free to download and print at home, with no sign-up."),
-            ("What age are they for?", "Nursery and KG worksheets suit children aged about 3 to 5. Grade 1 and 2 worksheets suit children aged about 5 to 7."),
+            ("What age are they for?", "The baby cards are for 3 to 12 months. Nursery and KG worksheets suit children aged about 3 to 5. Grade 1 and 2 worksheets suit children aged about 5 to 7."),
             ("Do the worksheets have answers?", "Yes. The new home-learning worksheets end with an answer page and simple tips for parents.")]
     body += '<section><div class="wrap"><h2>Questions from parents</h2><div class="panel">' + "".join(
         f"<h3 style='font-size:16px;margin:12px 0 4px'>{E(q)}</h3><p style='margin:0 0 6px'>{E(a)}</p>" for q, a in faqs) + "</div></div></section>"
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
     return write("pages/homeschool-worksheets-for-kids.html", "Free Homeschool Worksheets for Kids: Nursery, KG and Grade 1 Printables | Learn & Grow Academy",
-                 "Free printable homeschool worksheets for young children: letters and phonics, counting 1 to 10, shapes, patterns, opposites, adding and the five senses. Parent notes and answers included.",
+                 "Free printable homeschool worksheets for babies and young children: high-contrast baby cards, letters and phonics, counting 1 to 10, shapes, patterns, opposites, adding and the five senses. Parent notes and answers included.",
                  "Homeschool worksheets", "Free Homeschool Worksheets for Kids",
-                 "Printable worksheets for Nursery, KG and Grade 1 children learning at home, with simple notes for parents.", body, [faq_ld])
+                 "Printable cards and worksheets for babies, Nursery, KG and Grade 1 children learning at home, with simple notes for parents.", body, [faq_ld])
 
 
 def main():
