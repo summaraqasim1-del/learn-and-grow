@@ -80,6 +80,9 @@ GRADES = [("Early Years", ["Baby 3–6 months", "Baby 6–12 months", "Early Yea
           ("Grade 9–12", ["Grade 9–12"], "Resources for Grades 9 to 12, including IGCSE and O Level exam preparation.")]
 
 
+AGES = ["Babies 3–6 months", "Babies 6–12 months", "Ages 3–4 (Nursery)", "Ages 4–5 (KG)"]
+
+
 def res_card(r, prev):
     img = prev.get(r.get("file", ""))
     cover = f'<img src="../{E(img)}" alt="First page of {E(r["title"])}" loading="lazy">' if img else "<span>LEARN &amp; GROW</span>"
@@ -87,7 +90,7 @@ def res_card(r, prev):
     href = f if f.startswith("http") else "../" + f
     btn = f'<a class="btn" href="{E(href)}" target="_blank" rel="noopener">Open →</a>' if f else ""
     return (f'<article class="card"><div class="cover">{cover}</div><div class="body"><div class="tags"><span class="tag t">{E(r["subject"])}</span>'
-            f'<span class="tag">{E(r["grade"])}</span></div><h3>{E(r["title"])}</h3><p>{E(r["desc"])}</p><div class="btns">{btn}</div></div></article>')
+            f'<span class="tag">{E(r.get("age") or r["grade"])}</span></div><h3>{E(r["title"])}</h3><p>{E(r["desc"])}</p><div class="btns">{btn}</div></div></article>')
 
 
 def paper_card(p):
@@ -491,8 +494,8 @@ def build_home(resources, prev):
         "Most worksheets have a 'For parents' note and an answer page with ideas to practise with everyday things at home.",
         "Mix subjects across the week: letters and sounds, numbers, shapes and patterns, and science about the world around us."])
     body += '</ul></div></div></section>'
-    for label, gs in [("Babies (3 to 12 months)", ("Baby 3–6 months", "Baby 6–12 months")), ("Nursery and KG (ages 3 to 5)", ("Nursery / KG", "Early Years")), ("Grade 1 and 2 (ages 5 to 7)", ("Grade 1", "Grade 1–2"))]:
-        items = [r for r in kids if r["grade"] in gs]
+    for label, gs in [(a, None) for a in AGES] + [("Grade 1 and 2 (ages 5 to 7)", ("Grade 1", "Grade 1–2"))]:
+        items = [r for r in kids if (r.get("age") == label if gs is None else r["grade"] in gs)]
         if items:
             body += f'<section><div class="wrap"><h2>{E(label)}</h2><div class="grid">' + "".join(res_card(r, prev) for r in items) + "</div></div></section>"
     faqs = [("Are these homeschool worksheets free?", "Yes. Every worksheet is free to download and print at home, with no sign-up."),
@@ -519,6 +522,12 @@ def main():
             continue
         subs = sorted({r["subject"] for r in items})
         body = '<section><div class="wrap">'
+        if g == "Early Years":
+            for age in AGES:
+                grp = [r for r in items if r.get("age") == age]
+                if grp:
+                    body += f'<h2>{E(age)}</h2><div class="grid">' + "".join(res_card(r, prev) for r in sorted(grp, key=lambda r: (r["subject"], r["title"]))) + "</div>"
+            subs = []
         for sub in subs:
             body += f'<h2>{E(g)} {E(sub)} Worksheets</h2><div class="grid">' + "".join(res_card(r, prev) for r in items if r["subject"] == sub) + "</div>"
         if g == "Grade 9–12":
