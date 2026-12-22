@@ -415,6 +415,68 @@ def build_guide(papers):
                  "New here? Follow these steps to prepare for your Class 9 board exams with free chapter tests, quizzes, guess papers and full model papers.", body, [faq_ld])
 
 
+def build_work():
+    """'Work with me' page for publishers, schools and edtech companies."""
+    css = ("<style>.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.svc .panel h3{margin:0 0 8px;font-size:18px}"
+           ".svc ul{margin:8px 0 0;padding-left:18px;font-size:14px}.svc li{margin:3px 0}"
+           ".bk{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.bk .panel{display:flex;gap:16px;align-items:flex-start}"
+           ".bk img{width:120px;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.15);flex:none}.bk h3{margin:0 0 6px;font-size:17px}.bk p{margin:0 0 6px;font-size:14px}"
+           ".who{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:14px}.who div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}"
+           ".contact-box{background:var(--navy);color:#fff;border-radius:14px;padding:26px}.contact-box h2{color:#fff;margin-top:0}.contact-box a.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;padding:12px 20px;border-radius:8px;margin-top:6px}"
+           ".contact-box p{color:#e3e8f2}.me{display:flex;gap:18px;align-items:center}.me img{width:110px;height:110px;border-radius:50%;object-fit:cover;flex:none}"
+           "@media(max-width:900px){.svc,.bk,.who{grid-template-columns:1fr}.me{flex-direction:column;align-items:flex-start}}</style>")
+    mail = "mailto:learnandgrow.pk26@gmail.com?subject=Freelance%20enquiry%20from%20Learn%20%26%20Grow%20website"
+    services = [
+        ("Science editing and proofreading", "Careful subject and copy editing of Biology and Chemistry books, workbooks and digital content.",
+         ["Checking scientific accuracy, terminology and diagrams", "Syllabus alignment for Cambridge, Edexcel and Pakistani boards",
+          "Consistency, clarity and level-appropriate language", "Proof stages, answer keys and glossaries"]),
+        ("Curriculum design", "Schemes of work and learning materials that follow the syllabus and build skills step by step.",
+         ["Schemes of work and lesson sequences", "Worksheets and activities from Early Years to Grade 12",
+          "Science content for school textbooks", "Differentiated practice and revision material"]),
+        ("Exam papers and mark schemes", "Original papers written in the exact pattern of each board, with clear marking points.",
+         ["Chapter tests, mock and model papers", "MCQ banks and online quiz questions",
+          "Mark schemes and answer keys", "Cambridge IGCSE / O Level, FBISE, Punjab and Sindh boards"])]
+    body = css + '<section><div class="wrap"><div class="panel me"><img src="../summara-qasim.jpg" alt="Summara Qasim" width="110" height="110"><div>'
+    body += ("<h2 style='margin:0 0 6px'>Summara Qasim</h2><p style='margin:0'>Biology and Chemistry teacher, science editor and curriculum designer with more than 10 years' experience "
+             "in schools and educational publishing. M.Sc. Zoology (University of Karachi) and Cambridge-trained (Cambridge O Level Biology 5090 Extension course, 2022). "
+             "I work as an editor, proofreader and curriculum designer at <a href='https://peakpublishing.co.uk/' target='_blank' rel='noopener'>Peak Publishing</a>, "
+             "and I am available for freelance projects.</p></div></div></div></section>")
+    body += '<section><div class="wrap"><h2>Services</h2><div class="svc">' + "".join(
+        f'<div class="panel"><h3>{E(t)}</h3><p style="margin:0;font-size:14.5px">{E(d)}</p><ul>' + "".join(f"<li>{E(x)}</li>" for x in xs) + "</ul></div>"
+        for t, d, xs in services) + "</div></div></section>"
+    books = [("book-biology-for-cambridge-o-level.jpg", "Biology for Cambridge O Level, Third Edition", "By Phil Bradfield · Peak Publishing, 2024",
+              "Editor and proofreader, named in the book", "https://peakpublishing.co.uk/product/biology-for-cambridge-o-level/"),
+             ("book-chemistry-for-cambridge-o-level.jpg", "Chemistry for Cambridge O Level, Third Edition", "By Derek McMonagle · Peak Publishing, 2024",
+              "Editor and proofreader, named in the book", "https://peakpublishing.co.uk/product/chemistry-for-cambridge-o-level/")]
+    body += '<section><div class="wrap"><h2>Published books</h2><div class="bk">' + "".join(
+        f'<div class="panel"><img src="../{img}" alt="Cover of {E(t)}" loading="lazy"><div><h3>{E(t)}</h3><p>{E(by)}</p><p><b>My role:</b> {E(role)}</p>'
+        f'<a class="text-link" href="{url}" target="_blank" rel="noopener">View book →</a></div></div>' for img, t, by, role, url in books) + "</div>"
+    body += ('<div class="panel" style="margin-top:16px"><ul style="margin:0;padding-left:18px">'
+             "<li><b>Foundation Primary Social Studies, Grades 1–3</b> · Peak Publishing, 2024 · Editor, named in the series</li>"
+             "<li><b>Science textbooks for Grades 5–7</b> · Wrote original science content for school textbooks at Wisdom House Education System and Fajr Academy</li>"
+             "</ul></div></div></section>")
+    body += ('<section><div class="wrap"><h2>Samples of my work</h2><p>Everything on this website is written and checked by me, and it is free to view. A few examples:</p><div class="who">'
+             '<div><b>Board-pattern model papers</b><br><a href="sindh-board-class-9-model-papers-2027.html">Sindh Board Class 9 model papers →</a></div>'
+             '<div><b>Chapter tests with answer keys</b><br><a href="class-9-study-guide.html">Class 9 study guide and all chapter tests →</a></div>'
+             '<div><b>Cambridge-style practice papers</b><br><a href="../index.html#exam-prep">IGCSE and O Level papers →</a></div>'
+             "</div></div></section>")
+    body += ('<section><div class="wrap"><h2>Who I work with</h2><div class="who"><div><b>Publishers</b><br>Editing, proofreading and writing for science textbooks, workbooks and teacher guides.</div>'
+             '<div><b>Schools</b><br>Exam papers, mark schemes, schemes of work and worksheets for your classes.</div>'
+             '<div><b>Edtech companies</b><br>Question banks, quizzes and checked science content for learning apps and websites.</div></div></div></section>')
+    body += ('<section><div class="wrap"><div class="contact-box"><h2>Let\'s work together</h2>'
+             '<p>Tell me about your project: the subject, level, board or syllabus, amount of work and your deadline.</p>'
+             f'<a class="btn" href="{mail}">Email learnandgrow.pk26@gmail.com</a></div></div></section>')
+    person = {"@context": "https://schema.org", "@type": "Person", "name": "Summara Qasim", "url": SITE + "pages/work-with-me.html",
+              "image": SITE + "summara-qasim.jpg", "email": "mailto:learnandgrow.pk26@gmail.com",
+              "jobTitle": "Science editor, proofreader and curriculum designer", "worksFor": {"@type": "Organization", "name": "Peak Publishing"},
+              "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Karachi"},
+              "knowsAbout": ["Biology", "Chemistry", "Science editing", "Proofreading", "Curriculum design", "Exam paper writing", "Mark schemes", "Cambridge O Level", "IGCSE"]}
+    return write("pages/work-with-me.html", "Work With Me: Science Editor, Proofreader and Exam Paper Writer | Summara Qasim",
+                 "Hire Summara Qasim for science editing and proofreading, curriculum design, and exam paper and mark scheme writing. Biology and Chemistry, Cambridge and Pakistani boards.",
+                 "Work with me", "Work With Me",
+                 "Science editing and proofreading, curriculum design, and exam papers with mark schemes for publishers, schools and edtech companies.", body, [person])
+
+
 def main():
     resources, papers, prev = load()
     os.makedirs(os.path.join(ROOT, "pages"), exist_ok=True)
@@ -516,7 +578,8 @@ def main():
     today = datetime.date.today().isoformat()
     print('quiz pages updated:', seo_quizzes(papers))
     guide = build_guide(papers)
-    urls = [("", "1.0")] + [("pages/index.html", "0.8"), (guide, "0.9")] + [(p, "0.8") for p, _, _ in made] + \
+    work = build_work()
+    urls = [("", "1.0")] + [("pages/index.html", "0.8"), (guide, "0.9"), (work, "0.7")] + [(p, "0.8") for p, _, _ in made] + \
            [("quiz/" + os.path.basename(q), "0.6") for q in quizzes]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
