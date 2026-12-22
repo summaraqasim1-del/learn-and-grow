@@ -465,9 +465,11 @@ def build_work():
              '<div><b>Edtech companies</b><br>Question banks, quizzes and checked science content for learning apps and websites.</div></div></div></section>')
     body += ('<section><div class="wrap"><div class="contact-box"><h2>Let\'s work together</h2>'
              '<p>Tell me about your project: the subject, level, board or syllabus, amount of work and your deadline.</p>'
-             f'<a class="btn" href="{mail}">Email learnandgrow.pk26@gmail.com</a></div></div></section>')
+             f'<a class="btn" href="{mail}">Email learnandgrow.pk26@gmail.com</a>'
+             '<p style="margin:16px 0 0">Or contact me directly:<br>Email: <a style="color:#fff;text-decoration:underline" href="mailto:summaraqasim1@gmail.com?subject=Freelance%20enquiry">summaraqasim1@gmail.com</a>'
+             '<br>Phone: <a style="color:#fff;text-decoration:underline" href="tel:+923062301821">+92 306 2301821</a></p></div></div></section>')
     person = {"@context": "https://schema.org", "@type": "Person", "name": "Summara Qasim", "url": SITE + "pages/work-with-me.html",
-              "image": SITE + "summara-qasim.jpg", "email": "mailto:learnandgrow.pk26@gmail.com",
+              "image": SITE + "summara-qasim.jpg", "email": "mailto:summaraqasim1@gmail.com", "telephone": "+923062301821",
               "jobTitle": "Science editor, proofreader and curriculum designer", "worksFor": {"@type": "Organization", "name": "Peak Publishing"},
               "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Karachi"},
               "knowsAbout": ["Biology", "Chemistry", "Science editing", "Proofreading", "Curriculum design", "Exam paper writing", "Mark schemes", "Cambridge O Level", "IGCSE"]}
