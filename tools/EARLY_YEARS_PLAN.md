@@ -29,7 +29,7 @@ Cambridge EY3 is ages 5–6.
 - **Child's voice:** add a "What do you think?" or "Draw your idea" task so the child shares choices.
 - **Kid-friendly style:** colourful, pictorial, Ollie the Owl mascot, big pictures, colour-a-star reward,
   "For parents" note and answer/tips page (see /home/claude/exam/kids.py).
-- **Gap to fill next:** "Me and our community" (feelings, friends, family, taking turns) has no worksheets yet.
+- **Gap to fill next:** "Me and our community" has only the peekaboo cards; add feelings, friends, family and turn-taking sheets.
 
 Sources: https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-ecec-nutshell ·
 https://help.cambridgeinternational.org/hc/en-gb/articles/15391923464593-What-is-in-the-Cambridge-Early-Years-curriculum
