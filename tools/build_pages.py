@@ -259,6 +259,27 @@ def qa_links(b, s):
     return out + "</div>"
 
 
+def qa_home_block():
+    """Homepage group linking every chapter-wise MCQ and short-question page, grouped by class and subject."""
+    path = os.path.join(ROOT, "tools", "qa_data.json")
+    if not os.path.exists(path):
+        return ""
+    cs = json.load(open(path, encoding="utf-8"))
+    out = ('<div class="explore-group"><h3>Chapter-wise MCQs and Short Questions with Answers</h3>'
+           '<p style="margin:0 0 10px;font-size:14px">Free online practice for every chapter of Class 9 (Matric Part 1) and Class 10, '
+           'FBISE, Punjab and Sindh boards. Each chapter has an MCQs page and a short questions page with answers.</p>')
+    for g in (9, 10):
+        for s in ["Biology", "Chemistry", "Physics", "Mathematics", "Computer Science"]:
+            grp = [c for c in cs if c.get("grade", 9) == g and c["subject"] == s]
+            if not grp:
+                continue
+            grp.sort(key=lambda c: min(n for _, n in c["boards"]))
+            out += (f'<details class="qa-home"><summary>{g}th Class {E(s)}: {len(grp)} chapters</summary><div class="explore-links">' + "".join(
+                f'<a href="{mp}">{E(c["title"])} MCQs</a><a href="{sp}">{E(c["title"])} short questions</a>'
+                for c in grp for mp, sp in [qa_paths(c)]) + "</div></details>")
+    return out + "</div>"
+
+
 def build_qa(papers):
     path = os.path.join(ROOT, "tools", "qa_data.json")
     if not os.path.exists(path):
@@ -627,7 +648,7 @@ def main():
              '<a class="text-link" href="pages/index.html">All pages →</a></div>' + "".join(
         f'<div class="explore-group"><h3>{grp}</h3><div class="explore-links">' + "".join(
             f'<a href="{p}">{E(l)}</a>' for p, l in groups.get(grp, [])) + "</div></div>" for grp in ["Grade levels", "Subjects", "Exam preparation"]) +
-        '</div></section><!-- PAGES:END -->')
+        qa_home_block() + '</div></section><!-- PAGES:END -->')
     if "<!-- PAGES:START -->" in src:
         src = re.sub(r"<!-- PAGES:START -->.*?<!-- PAGES:END -->", lambda m: block, src, flags=re.S)
     else:
