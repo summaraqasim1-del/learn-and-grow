@@ -28,6 +28,14 @@
   }
   /* The picture behind the games */
   .scene { position: fixed; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; background: linear-gradient(#7fcdf5, #c9eefb 62%, #eefaf0); }
+  /* Each game has its own scene: farm, paint garden, toy room, classroom, street */
+  .scene.count, .scene.colour, .scene.shape, .scene.letter, .scene.urdu { background-position: center bottom; background-size: cover; }
+  .scene.count  { background-image: url("assets/kids/scene-count.svg"); }
+  .scene.colour { background-image: url("assets/kids/scene-colour.svg"); }
+  .scene.shape  { background-image: url("assets/kids/scene-shape.svg"); }
+  .scene.letter { background-image: url("assets/kids/scene-letter.svg"); }
+  .scene.urdu   { background-image: url("assets/kids/scene-urdu.svg"); }
+  .scene:not(.home) .land, .scene.urdu .c1, .scene.shape svg, .scene.letter svg { display: none; }
   .scene svg { position: absolute; }
   .land { left: 0; bottom: 0; width: 100%; height: 50%; }
   .sunny { width: clamp(150px, 24vw, 260px); right: 12%; top: -34px; }
@@ -106,7 +114,7 @@
 </head>
 <body>
 <!-- The picture behind the games: sun, clouds, rainbow, hills, school and flowers -->
-<div class="scene" aria-hidden="true">
+<div class="scene home" id="scene" aria-hidden="true">
   <svg class="sunny" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#fff3b0" opacity=".45"/><circle cx="100" cy="100" r="72" fill="#ffe680" opacity=".7"/><circle cx="100" cy="100" r="50" fill="#ffd23f"/></svg>
   <svg class="cloud c1" viewBox="0 -14 200 108"><path d="M40 90a30 30 0 0 1-2-60 44 44 0 0 1 82-12 34 34 0 0 1 44 30 22 22 0 0 1-2 42Z" fill="#fff"/></svg><svg class="cloud c2" viewBox="0 -14 200 108"><path d="M40 90a30 30 0 0 1-2-60 44 44 0 0 1 82-12 34 34 0 0 1 44 30 22 22 0 0 1-2 42Z" fill="#fff"/></svg><svg class="cloud c3" viewBox="0 -14 200 108"><path d="M40 90a30 30 0 0 1-2-60 44 44 0 0 1 82-12 34 34 0 0 1 44 30 22 22 0 0 1-2 42Z" fill="#fff"/></svg>
   <svg class="land" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice">
@@ -221,7 +229,7 @@ const img = file => `<img src="assets/kids/${file}" alt="">`;
 const starSvg = cls => `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${SHAPES.star}</svg>`;
 $("menuBalloon").innerHTML = balloon(COLOURS.red);
 $("menuStar").innerHTML = shapeSvg("star", COLOURS.yellow);
-[...ANIMALS.map(a => a[0]), ...WORDS.map(w => w[2]), ...URDU.map(u => u[3]), "trophy.svg"].forEach(f => { new Image().src = "assets/kids/" + f; });   // load early
+[...ANIMALS.map(a => a[0]), ...WORDS.map(w => w[2]), ...URDU.map(u => u[3]), "trophy.svg", ...["count", "colour", "shape", "letter", "urdu"].map(n => `scene-${n}.svg`)].forEach(f => { new Image().src = "assets/kids/" + f; });   // load early
 
 /* ---------- SOUND ---------- */
 const SOUND_ON = $("soundBtn").innerHTML, SOUND_OFF = `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9Z" fill="#ffd23f"/><path d="m17 9.500 5 5M22 9.500l-5 5"/></svg>`;
@@ -314,6 +322,7 @@ let game, score, current, lastAnswer, locked, timer;
 function show(screen) {
   document.querySelectorAll(".bit").forEach(b => b.remove());
   ["home", "play", "done"].forEach(id => $(id).hidden = id !== screen);
+  $("scene").className = "scene " + (screen === "home" ? "home" : game);
   $("homeBtn").hidden = screen === "home";
   $("stars").hidden = screen === "home";
 }
