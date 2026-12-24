@@ -42,28 +42,34 @@
 
   button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action: manipulation; }
   button:focus-visible { outline: 5px solid var(--ink); outline-offset: 4px; }
-  .round { width: 60px; height: 60px; border-radius: 50%; background: var(--card); font-size: 1.7rem; }
+  .round { width: 60px; height: 60px; border-radius: 50%; background: var(--card); padding: 13px; }
+  svg, img { display: block; }
 
   /* Home screen */
   .menu { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .menu button { border-radius: 28px; padding: 22px 10px; font-size: clamp(1.15rem, 4.5vw, 1.7rem); box-shadow: 0 7px 0 rgba(29,43,92,.22); }
-  .menu span { display: block; font-size: clamp(3rem, 13vw, 5rem); line-height: 1.25; }
+  .menu button { border-radius: 28px; padding: 12px 12px 14px; font-size: clamp(1.15rem, 4.5vw, 1.7rem); box-shadow: 0 7px 0 rgba(29,43,92,.22); }
+  .menu .pic { display: grid; place-items: center; background: var(--card); border-radius: 20px; height: clamp(96px, 27vw, 150px); margin-bottom: 10px; padding: 10px; }
+  .menu .pic img, .menu .pic svg { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
   .menu button:active, .choice:active { transform: translateY(5px); box-shadow: 0 2px 0 rgba(29,43,92,.22); }
 
   .back { display: inline-block; margin-top: 26px; padding: 10px 18px; border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 1rem; }
 
   /* Game screen */
-  .stars { font-size: clamp(1.2rem, 5.5vw, 1.8rem); letter-spacing: 2px; }
-  .stars .off { opacity: .28; filter: grayscale(1); }
-  .ask { display: inline-flex; align-items: center; gap: 12px; background: var(--sun); border-radius: 999px; padding: 12px 24px; margin-bottom: 18px; }
+  .stars { display: flex; gap: 4px; }
+  .stars svg { width: clamp(28px, 8vw, 38px); fill: #ffc800; stroke: var(--ink); stroke-width: 6; stroke-linejoin: round; }
+  .stars svg.off { fill: #fff; opacity: .55; }
+  .ask { display: inline-flex; align-items: center; gap: 12px; max-width: 100%; background: var(--sun); border-radius: 999px; padding: 12px 24px; margin-bottom: 18px; }
   .picture { background: var(--card); border-radius: 28px; padding: 18px; margin: 0 auto 20px; max-width: 560px; min-height: 130px;
              display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; font-size: clamp(2.6rem, 11vw, 4rem); line-height: 1.15; }
+  .ask svg { width: 34px; flex: none; }
+  .picture img { width: clamp(84px, 25vw, 128px); height: clamp(84px, 25vw, 118px); object-fit: contain; }
   .picture .big { font-size: clamp(5rem, 22vw, 7.5rem); line-height: 1; }
-  .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 640px; margin: 0 auto; }
-  .choice { background: var(--card); border-radius: 26px; min-height: 128px; padding: 10px; font-size: clamp(3.2rem, 14vw, 5rem); line-height: 1.1;
+  .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 700px; margin: 0 auto; }
+  .choice { background: var(--card); border-radius: 26px; height: clamp(128px, 36vw, 200px); padding: 10px; font-size: clamp(3.2rem, 14vw, 5rem); line-height: 1.1;
             box-shadow: 0 7px 0 rgba(29,43,92,.22); display: grid; place-items: center; }
-  .choice svg { width: 82%; max-width: 120px; height: auto; display: block; }
-  .choice.right { background: var(--sun); animation: hop .5s ease 2; }
+  .choice svg { width: 86%; height: 100%; min-height: 0; }
+  .choice img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+  .choice.right { box-shadow: 0 0 0 8px var(--sun); animation: hop .5s ease 2; }
   .choice.wrong { opacity: .4; animation: wobble .4s; }
   @keyframes hop { 50% { transform: translateY(-16px); } }
   @keyframes wobble { 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
@@ -71,25 +77,24 @@
   /* Urdu game: runs right to left, in Nastaliq */
   .ur { font-family: "Kids Urdu", "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; font-weight: 700; }
   .menu .wide { grid-column: 1 / -1; }
-  .menu .ur span { font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.9; }
+  .menu .ur .abc { display: block; font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.9; }
   .menu .ur { line-height: 1.9; padding: 4px 10px 14px; }
   #play.ur h2 { line-height: 2; font-size: clamp(1.3rem, 5vw, 2rem); }
   #play.ur .ask { padding: 4px 24px; }
   #play.ur .choice, #play.ur .big { line-height: 1.9; }
   #play.ur .choice { font-size: clamp(2.8rem, 12vw, 4.2rem); overflow: hidden; }
-  #play.ur .picture { padding: 0 18px 22px; gap: 0 28px; }
+  #play.ur .picture { padding: 0 18px 22px; gap: 0 24px; min-height: 158px; }
   #play.ur .big { font-size: clamp(3.8rem, 17vw, 6rem); }
   .word { font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 2; }
-  #play.ur .emo { font-family: ui-rounded, "Trebuchet MS", sans-serif; line-height: 1.1; }
-  #done.ur .trophy { font-family: "Trebuchet MS", sans-serif; }
   #done.ur h1 { line-height: 2; margin-bottom: 0; }
   .note { background: var(--card); border-radius: 16px; padding: 10px 16px; margin: 20px auto 0; max-width: 560px; font: 400 1rem/1.4 "Trebuchet MS", Verdana, sans-serif; }
 
   /* Finished screen */
-  .trophy { font-size: clamp(6rem, 28vw, 9rem); line-height: 1.2; }
-  .again { background: var(--sun); border-radius: 999px; padding: 18px 34px; font-size: 1.5rem; margin-top: 24px; box-shadow: 0 7px 0 rgba(29,43,92,.22); }
+  .trophy img { width: clamp(170px, 48vw, 250px); margin: 0 auto 10px; }
+  .again { display: inline-flex; align-items: center; gap: 12px; background: var(--sun); border-radius: 999px; padding: 18px 34px; font-size: 1.5rem; margin-top: 24px; box-shadow: 0 7px 0 rgba(29,43,92,.22); }
 
-  .bit { position: fixed; top: -40px; font-size: 2rem; z-index: 5; pointer-events: none; animation: fall 1.8s ease-in forwards; }
+  .again svg { width: 32px; }
+  .bit { position: fixed; top: -50px; width: 36px; z-index: 5; pointer-events: none; animation: fall 1.8s ease-in forwards; }
   @keyframes fall { to { transform: translateY(110vh) rotate(300deg); } }
   @media (prefers-reduced-motion: reduce) { .choice.right, .choice.wrong { animation: none; } .bit { display: none; } }
 </style>
@@ -98,9 +103,9 @@
 <div class="hills"></div>
 
 <header>
-  <button class="round" id="homeBtn" aria-label="Home" hidden>🏠</button>
+  <button class="round" id="homeBtn" aria-label="Home" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3Z" fill="#ffd23f"/></svg></button>
   <div class="stars" id="stars"></div>
-  <button class="round" id="soundBtn" aria-label="Turn sound off">🔊</button>
+  <button class="round" id="soundBtn" aria-label="Turn sound off"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9Z" fill="#ffd23f"/><path d="M16.500 9q2 3 0 6M19.500 6.500q4 5.500 0 11"/></svg></button>
 </header>
 
 <main>
@@ -108,18 +113,18 @@
   <section id="home">
     <h1>Let's play!</h1>
     <div class="menu">
-      <button data-game="count"  style="background:#ffd23f"><span>🐥</span>Counting</button>
-      <button data-game="colour" style="background:#ff9eb5"><span>🎈</span>Colours</button>
-      <button data-game="shape"  style="background:#c9b3ff"><span>⭐</span>Shapes</button>
-      <button data-game="letter" style="background:#ffb066"><span>🍎</span>Letters</button>
-      <button data-game="urdu" class="ur wide" lang="ur" dir="rtl" style="background:#8fe3c0"><span>ا ب پ</span>اردو حروف</button>
+      <button data-game="count"  style="background:#ffd23f"><span class="pic"><img src="assets/kids/cat.webp" alt=""></span>Counting</button>
+      <button data-game="colour" style="background:#ff9eb5"><span class="pic" id="menuBalloon"></span>Colours</button>
+      <button data-game="shape"  style="background:#c9b3ff"><span class="pic" id="menuStar"></span>Shapes</button>
+      <button data-game="letter" style="background:#ffb066"><span class="pic"><img src="assets/kids/apple.svg" alt=""></span>Letters</button>
+      <button data-game="urdu" class="ur wide" lang="ur" dir="rtl" style="background:#8fe3c0"><span class="abc">ا ب پ</span>اردو حروف</button>
     </div>
     <a class="back" href="index.html">← Learn &amp; Grow Academy</a>
   </section>
 
   <!-- SCREEN 2: the question -->
   <section id="play" hidden>
-    <button class="ask" id="askBtn" aria-label="Hear the question again"><span aria-hidden="true">👂</span><h2 id="question"></h2></button>
+    <button class="ask" id="askBtn" aria-label="Hear the question again"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9Z" fill="#ffd23f"/><path d="M16.500 9q2 3 0 6M19.500 6.500q4 5.500 0 11"/></svg><h2 id="question"></h2></button>
     <div class="picture" id="picture"></div>
     <div class="choices" id="choices"></div>
     <p class="note" id="voiceNote" dir="ltr" hidden>For grown-ups: this device has no Urdu voice, so please read the question aloud.</p>
@@ -127,9 +132,9 @@
 
   <!-- SCREEN 3: finished -->
   <section id="done" hidden>
-    <div class="trophy">🏆</div>
+    <div class="trophy"><img src="assets/kids/trophy.svg" alt=""></div>
     <h1 id="doneText">Well done!</h1>
-    <button class="again" id="againBtn">🔁 Play again</button>
+    <button class="again" id="againBtn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v5h-5"/></svg><span id="againText">Play again</span></button>
   </section>
 </main>
 
@@ -138,7 +143,7 @@
 const QUESTIONS_PER_GAME = 5;
 const HIGHEST_NUMBER = 5;          // change to 10 for KG 2
 
-const ANIMALS = [["🐥","chicks"],["🐟","fish"],["🦋","butterflies"],["🐱","cats"],["🐰","rabbits"],["🐢","turtles"]];
+const ANIMALS = [["duck.webp","ducks"],["fish.webp","fish"],["butterfly.webp","butterflies"],["cat.webp","cats"],["rabbit.webp","rabbits"],["bird.webp","birds"]];
 
 const COLOURS = { red:"#e5383b", blue:"#2b6fe0", yellow:"#ffc800", green:"#2f9e44", orange:"#ff8412", purple:"#8a3ffc", pink:"#ff7ab8" };
 
@@ -151,24 +156,32 @@ const SHAPES = {
   heart:    '<path d="M50 90C15 62 6 46 6 32 6 8 38 2 50 26 62 2 94 8 94 32 94 46 85 62 50 90Z"/>'
 };
 
-const WORDS = [["A","Apple","🍎"],["B","Ball","⚽"],["C","Cat","🐱"],["D","Duck","🦆"],["E","Egg","🥚"],["F","Fish","🐟"],
-  ["G","Grapes","🍇"],["H","House","🏠"],["K","Key","🔑"],["L","Lion","🦁"],["M","Moon","🌙"],["R","Rabbit","🐰"],
-  ["S","Sun","☀️"],["T","Tree","🌳"],["U","Umbrella","☂️"]];
+// All pictures are in the folder assets/kids
+const WORDS = [["A","Apple","apple.svg"], ["B","Bird","bird.webp"], ["C","Cat","cat.webp"], ["D","Dog","dog.webp"],
+  ["E","Egg","egg.svg"], ["F","Fish","fish.webp"], ["G","Goat","goat.webp"], ["H","Hat","hat.webp"],
+  ["K","Kite","kite.webp"], ["L","Lion","lion.webp"], ["M","Moon","moon.svg"], ["P","Pen","pen.webp"],
+  ["R","Rabbit","rabbit.webp"], ["S","Sun","sun.webp"], ["T","Tree","tree.webp"], ["U","Umbrella","umbrella.svg"]];
 
 /* Urdu letters: [letter, its name, word, picture, name and word in Hindi script].
    The Hindi script is only for phones that have a Hindi voice but no Urdu voice:
    the spoken words sound the same. It is never shown on the screen. */
-const URDU_LETTERS_USED = 8;       // 4 = ا ب پ ت only (like Urdu Worksheets 1 and 2), 17 = all
+const URDU_LETTERS_USED = 8;       // 4 = ا ب پ ت only (like Urdu Worksheets 1 and 2), 15 = all
 const URDU = [
-  ["ا","الف","انگور","🍇","अलिफ़","अंगूर"], ["ب","بے","بکری","🐐","बे","बकरी"],
-  ["پ","پے","پتنگ","🪁","पे","पतंग"],       ["ت","تے","تتلی","🦋","ते","तितली"],
-  ["ٹ","ٹے","ٹماٹر","🍅","टे","टमाटर"],      ["ج","جیم","جوتا","👟","जीम","जूता"],
-  ["چ","چے","چاند","🌙","चे","चाँद"],        ["خ","خے","خرگوش","🐰","ख़े","ख़रगोश"],
-  ["د","دال","دروازہ","🚪","दाल","दरवाज़ा"],  ["ڈ","ڈال","ڈھول","🥁","डाल","ढोल"],
-  ["س","سین","سیب","🍎","सीन","सेब"],        ["ش","شین","شیر","🦁","शीन","शेर"],
-  ["ک","کاف","کیلا","🍌","काफ़","केला"],      ["گ","گاف","گاجر","🥕","गाफ़","गाजर"],
-  ["م","میم","مچھلی","🐟","मीम","मछली"],     ["ن","نون","ناک","👃","नून","नाक"],
-  ["ہ","ہے","ہاتھی","🐘","हे","हाथी"]
+  ["ا","الف","انار","pomegranate.webp","अलिफ़","अनार"],
+  ["ب","بے","بکری","goat.webp","बे","बकरी"],
+  ["پ","پے","پتنگ","kite.webp","पे","पतंग"],
+  ["ت","تے","تتلی","butterfly.webp","ते","तितली"],
+  ["ٹ","ٹے","ٹماٹر","tomato.svg","टे","टमाटर"],
+  ["ج","جیم","جوتا","shoe.svg","जीम","जूता"],
+  ["چ","چے","چاند","moon.svg","चे","चाँद"],
+  ["خ","خے","خرگوش","rabbit.webp","ख़े","ख़रगोश"],
+  ["د","دال","دروازہ","door.svg","दाल","दरवाज़ा"],
+  ["ڈ","ڈال","ڈھول","drum.svg","डाल","ढोल"],
+  ["س","سین","سورج","sun.webp","सीन","सूरज"],
+  ["ش","شین","شیر","lion.webp","शीन","शेर"],
+  ["ک","کاف","کتا","dog.webp","काफ़","कुत्ता"],
+  ["گ","گاف","گائے","cow.webp","गाफ़","गाय"],
+  ["م","میم","مچھلی","fish.webp","मीम","मछली"]
 ];
 
 const PRAISE = ["Well done!","Great job!","You did it!","Super!"];
@@ -184,7 +197,14 @@ function shuffle(list) {
 const balloon = c => `<svg viewBox="0 0 100 130" aria-hidden="true"><path d="M50 100Q42 114 52 128" fill="none" stroke="#1d2b5c" stroke-width="3"/><path d="M43 103 50 92 57 103Z" fill="${c}"/><ellipse cx="50" cy="50" rx="38" ry="46" fill="${c}"/><ellipse cx="36" cy="32" rx="7" ry="12" fill="#fff" opacity=".45"/></svg>`;
 const shapeSvg = (s, c) => `<svg viewBox="0 0 100 100" fill="${c}" aria-hidden="true">${SHAPES[s]}</svg>`;
 
+const img = file => `<img src="assets/kids/${file}" alt="">`;
+const starSvg = cls => `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${SHAPES.star}</svg>`;
+$("menuBalloon").innerHTML = balloon(COLOURS.red);
+$("menuStar").innerHTML = shapeSvg("star", COLOURS.yellow);
+[...ANIMALS.map(a => a[0]), ...WORDS.map(w => w[2]), ...URDU.map(u => u[3]), "trophy.svg"].forEach(f => { new Image().src = "assets/kids/" + f; });   // load early
+
 /* ---------- SOUND ---------- */
+const SOUND_ON = $("soundBtn").innerHTML, SOUND_OFF = `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9Z" fill="#ffd23f"/><path d="m17 9.500 5 5M22 9.500l-5 5"/></svg>`;
 let soundOn = true, audio;
 const findVoice = code => ("speechSynthesis" in window) && speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(code));
 // text is English words, or { ur, hi } for the Urdu game
@@ -227,9 +247,9 @@ const GAMES = {
   count() {
     const nums = shuffle(Array.from({ length: HIGHEST_NUMBER }, (_, i) => i + 1));
     const n = nums.find(x => x !== lastAnswer);
-    const [emoji, name] = pick(ANIMALS);
+    const [pic, name] = pick(ANIMALS);
     const others = nums.filter(x => x !== n).slice(0, 2);
-    return { ask: `How many ${name}?`, picture: `<span>${emoji}</span>`.repeat(n), answer: n,
+    return { ask: `How many ${name}?`, picture: img(pic).repeat(n), answer: n,
              choices: [n, ...others].sort((a, b) => a - b).map(x => [x, x, `${x}`]) };
   },
   colour() {
@@ -246,24 +266,24 @@ const GAMES = {
   letter() {
     const words = shuffle(WORDS), w = words.find(x => x[0] !== lastAnswer);
     return { ask: `What starts with ${w[0]}?`, picture: `<span class="big">${w[0]}${w[0].toLowerCase()}</span>`, answer: w[0],
-             choices: shuffle([w, ...words.filter(x => x !== w).slice(0, 2)]).map(x => [x[0], x[2], x[1]]) };
+             choices: shuffle([w, ...words.filter(x => x !== w).slice(0, 2)]).map(x => [x[0], img(x[2]), x[1]]) };
   },
   urdu() {
     const list = shuffle(URDU.slice(0, URDU_LETTERS_USED)), t = list.find(x => x[0] !== lastAnswer);
-    const [letter, name, word, emoji, hName, hWord] = t;
+    const [letter, name, word, pic, hName, hWord] = t;
     const three = shuffle([t, ...list.filter(x => x !== t).slice(0, 2)]);
     const showLetter = score % 2 === 0;      // take turns: letter → picture, then picture → letter
     return {
       ask: showLetter ? `${letter} سے کیا شروع ہوتا ہے؟` : "پہلا حرف کون سا ہے؟",
       speak: showLetter ? { ur: `${name} سے کیا شروع ہوتا ہے؟`, hi: `${hName} से क्या शुरू होता है?` }
                         : { ur: `${word}۔ پہلا حرف کون سا ہے؟`, hi: `${hWord}। पहला हर्फ़ कौन सा है?` },
-      picture: `<span class="big${showLetter ? "" : " emo"}">${showLetter ? letter : emoji}</span>`,
-      solved: `<span class="big">${letter}</span><span class="big emo">${emoji}</span><span class="word">${word}</span>`,
+      picture: showLetter ? `<span class="big">${letter}</span>` : img(pic),
+      solved: `<span class="big">${letter}</span>${img(pic)}<span class="word">${word}</span>`,
       right: { ur: `${name} سے ${word}۔ شاباش!`, hi: `${hName} से ${hWord}। शाबाश!` },
       wrong: Object.fromEntries(three.map(x => [x[0], { ur: `یہ ${showLetter ? x[2] : x[1]} ہے۔ پھر کوشش کریں!`,
                                                        hi: `ये ${showLetter ? x[5] : x[4]} है। फिर कोशिश करें!` }])),
       answer: letter,
-      choices: three.map(x => [x[0], showLetter ? `<span class="emo">${x[3]}</span>` : x[0], showLetter ? x[2] : x[1]])
+      choices: three.map(x => [x[0], showLetter ? img(x[3]) : x[0], showLetter ? x[2] : x[1]])
     };
   }
 };
@@ -272,18 +292,19 @@ const GAMES = {
 let game, score, current, lastAnswer, locked, timer;
 
 function show(screen) {
+  document.querySelectorAll(".bit").forEach(b => b.remove());
   ["home", "play", "done"].forEach(id => $(id).hidden = id !== screen);
   $("homeBtn").hidden = screen === "home";
   $("stars").hidden = screen === "home";
 }
 function drawStars() {
-  $("stars").innerHTML = Array.from({ length: QUESTIONS_PER_GAME }, (_, i) => `<span class="${i < score ? "" : "off"}">⭐</span>`).join("");
+  $("stars").innerHTML = Array.from({ length: QUESTIONS_PER_GAME }, (_, i) => starSvg(i < score ? "on" : "off")).join("");
 }
 function start(name) { clearTimeout(timer); game = name; score = 0; lastAnswer = null;
   const urdu = name === "urdu";
   ["play", "done"].forEach(id => { $(id).classList.toggle("ur", urdu); $(id).lang = urdu ? "ur" : "en"; $(id).dir = urdu ? "rtl" : "ltr"; });
   $("doneText").textContent = urdu ? "شاباش!" : "Well done!";
-  $("againBtn").textContent = urdu ? "🔁 پھر کھیلیں" : "🔁 Play again";
+  $("againText").textContent = urdu ? "پھر کھیلیں" : "Play again";
   checkVoice(); show("play"); nextQuestion();
 }
 
@@ -321,7 +342,7 @@ function finish() {
   show("done"); say(game === "urdu" ? { ur: "شاباش! آپ نے سارے ستارے جیت لیے!", hi: "शाबाश! आपने सारे सितारे जीत लिए!" } : "Well done! You got all the stars!"); chime();
   for (let i = 0; i < 24; i++) {
     const e = document.createElement("div");
-    e.className = "bit"; e.textContent = pick(["⭐", "🎈", "🌸", "🎉"]);
+    e.className = "bit"; e.innerHTML = pick([shapeSvg("star", "#ffc800"), balloon("#e5383b"), balloon("#2b6fe0"), shapeSvg("heart", "#ff7ab8")]);
     e.style.left = Math.random() * 95 + "vw"; e.style.animationDelay = Math.random() + "s";
     document.body.append(e); setTimeout(() => e.remove(), 3000);
   }
@@ -333,7 +354,7 @@ $("againBtn").onclick = () => start(game);
 $("askBtn").onclick = () => { if (!locked) say(current.speak || current.ask); };
 $("soundBtn").onclick = () => {
   soundOn = !soundOn;
-  $("soundBtn").textContent = soundOn ? "🔊" : "🔇";
+  $("soundBtn").innerHTML = soundOn ? SOUND_ON : SOUND_OFF;
   $("soundBtn").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
   if (!soundOn && "speechSynthesis" in window) speechSynthesis.cancel();
 };
