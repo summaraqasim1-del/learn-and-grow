@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Games for Nursery and KG | Learn &amp; Grow Academy</title>
+<meta name="description" content="Free counting, colours, shapes and letters games for Nursery and KG children. Spoken questions, no login and no ads.">
+<style>
+  /* ---------- COLOURS: change these to match your website ---------- */
+  :root {
+    --sky: #9ddcf7;
+    --hill: #4fb05a;
+    --hill-dark: #3b9448;
+    --ink: #1d2b5c;
+    --sun: #ffd23f;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  [hidden] { display: none !important; }
+  body {
+    min-height: 100vh; min-height: 100dvh;
+    background: var(--sky);
+    color: var(--ink);
+    font-family: ui-rounded, "Arial Rounded MT Bold", "Trebuchet MS", Verdana, sans-serif;
+    font-weight: 700;
+    display: flex; flex-direction: column;
+    overflow-x: hidden;
+    position: relative;
+  }
+  /* The two green hills at the bottom */
+  .hills { position: fixed; inset: auto 0 0 0; height: 24vh; overflow: hidden; z-index: 0; }
+  .hills::before, .hills::after { content: ""; position: absolute; border-radius: 50%; }
+  .hills::before { width: 90vw; height: 50vh; left: -20vw; top: 5vh; background: var(--hill-dark); }
+  .hills::after { width: 110vw; height: 50vh; right: -25vw; top: 9vh; background: var(--hill); }
+
+  header, main { position: relative; z-index: 1; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; min-height: 84px; }
+  main { flex: 1; width: 100%; max-width: 820px; margin: 0 auto; padding: 0 16px 32px; text-align: center; }
+  h1 { font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.1; margin-bottom: 24px; text-wrap: balance; }
+  h2 { font-size: clamp(1.5rem, 5.5vw, 2.4rem); line-height: 1.2; }
+
+  button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action: manipulation; }
+  button:focus-visible { outline: 5px solid var(--ink); outline-offset: 4px; }
+  .round { width: 60px; height: 60px; border-radius: 50%; background: var(--card); font-size: 1.7rem; }
+
+  /* Home screen */
+  .menu { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .menu button { border-radius: 28px; padding: 22px 10px; font-size: clamp(1.15rem, 4.5vw, 1.7rem); box-shadow: 0 7px 0 rgba(29,43,92,.22); }
+  .menu span { display: block; font-size: clamp(3rem, 13vw, 5rem); line-height: 1.25; }
+  .menu button:active, .choice:active { transform: translateY(5px); box-shadow: 0 2px 0 rgba(29,43,92,.22); }
+
+  .back { display: inline-block; margin-top: 26px; padding: 10px 18px; border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: 1rem; }
+
+  /* Game screen */
+  .stars { font-size: clamp(1.2rem, 5.5vw, 1.8rem); letter-spacing: 2px; }
+  .stars .off { opacity: .28; filter: grayscale(1); }
+  .ask { display: inline-flex; align-items: center; gap: 12px; background: var(--sun); border-radius: 999px; padding: 12px 24px; margin-bottom: 18px; }
+  .picture { background: var(--card); border-radius: 28px; padding: 18px; margin: 0 auto 20px; max-width: 560px; min-height: 130px;
+             display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; font-size: clamp(2.6rem, 11vw, 4rem); line-height: 1.15; }
+  .picture .big { font-size: clamp(5rem, 22vw, 7.5rem); line-height: 1; }
+  .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 640px; margin: 0 auto; }
+  .choice { background: var(--card); border-radius: 26px; min-height: 128px; padding: 10px; font-size: clamp(3.2rem, 14vw, 5rem); line-height: 1.1;
+            box-shadow: 0 7px 0 rgba(29,43,92,.22); display: grid; place-items: center; }
+  .choice svg { width: 82%; max-width: 120px; height: auto; display: block; }
+  .choice.right { background: var(--sun); animation: hop .5s ease 2; }
+  .choice.wrong { opacity: .4; animation: wobble .4s; }
+  @keyframes hop { 50% { transform: translateY(-16px); } }
+  @keyframes wobble { 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+
+  /* Finished screen */
+  .trophy { font-size: clamp(6rem, 28vw, 9rem); line-height: 1.2; }
+  .again { background: var(--sun); border-radius: 999px; padding: 18px 34px; font-size: 1.5rem; margin-top: 24px; box-shadow: 0 7px 0 rgba(29,43,92,.22); }
+
+  .bit { position: fixed; top: -40px; font-size: 2rem; z-index: 5; pointer-events: none; animation: fall 1.8s ease-in forwards; }
+  @keyframes fall { to { transform: translateY(110vh) rotate(300deg); } }
+  @media (prefers-reduced-motion: reduce) { .choice.right, .choice.wrong { animation: none; } .bit { display: none; } }
+</style>
+</head>
+<body>
+<div class="hills"></div>
+
+<header>
+  <button class="round" id="homeBtn" aria-label="Home" hidden>🏠</button>
+  <div class="stars" id="stars"></div>
+  <button class="round" id="soundBtn" aria-label="Turn sound off">🔊</button>
+</header>
+
+<main>
+  <!-- SCREEN 1: choose a game -->
+  <section id="home">
+    <h1>Let's play!</h1>
+    <div class="menu">
+      <button data-game="count"  style="background:#ffd23f"><span>🐥</span>Counting</button>
+      <button data-game="colour" style="background:#ff9eb5"><span>🎈</span>Colours</button>
+      <button data-game="shape"  style="background:#c9b3ff"><span>⭐</span>Shapes</button>
+      <button data-game="letter" style="background:#ffb066"><span>🍎</span>Letters</button>
+    </div>
+    <a class="back" href="index.html">← Learn &amp; Grow Academy</a>
+  </section>
+
+  <!-- SCREEN 2: the question -->
+  <section id="play" hidden>
+    <button class="ask" id="askBtn" aria-label="Hear the question again"><span aria-hidden="true">👂</span><h2 id="question"></h2></button>
+    <div class="picture" id="picture"></div>
+    <div class="choices" id="choices"></div>
+  </section>
+
+  <!-- SCREEN 3: finished -->
+  <section id="done" hidden>
+    <div class="trophy">🏆</div>
+    <h1>Well done!</h1>
+    <button class="again" id="againBtn">🔁 Play again</button>
+  </section>
+</main>
+
+<script>
+/* ---------- THINGS YOU CAN EASILY CHANGE ---------- */
+const QUESTIONS_PER_GAME = 5;
+const HIGHEST_NUMBER = 5;          // change to 10 for KG 2
+
+const ANIMALS = [["🐥","chicks"],["🐟","fish"],["🦋","butterflies"],["🐱","cats"],["🐰","rabbits"],["🐢","turtles"]];
+
+const COLOURS = { red:"#e5383b", blue:"#2b6fe0", yellow:"#ffc800", green:"#2f9e44", orange:"#ff8412", purple:"#8a3ffc", pink:"#ff7ab8" };
+
+const SHAPES = {
+  circle:   '<circle cx="50" cy="50" r="42"/>',
+  square:   '<rect x="12" y="12" width="76" height="76" rx="4"/>',
+  triangle: '<path d="M50 10 92 86H8Z"/>',
+  rectangle:'<rect x="4" y="27" width="92" height="46" rx="4"/>',
+  star:     '<path d="M50 5 63 37 97 39 71 61 80 94 50 76 20 94 29 61 3 39 37 37Z"/>',
+  heart:    '<path d="M50 90C15 62 6 46 6 32 6 8 38 2 50 26 62 2 94 8 94 32 94 46 85 62 50 90Z"/>'
+};
+
+const WORDS = [["A","Apple","🍎"],["B","Ball","⚽"],["C","Cat","🐱"],["D","Duck","🦆"],["E","Egg","🥚"],["F","Fish","🐟"],
+  ["G","Grapes","🍇"],["H","House","🏠"],["K","Key","🔑"],["L","Lion","🦁"],["M","Moon","🌙"],["R","Rabbit","🐰"],
+  ["S","Sun","☀️"],["T","Tree","🌳"],["U","Umbrella","☂️"]];
+
+const PRAISE = ["Well done!","Great job!","You did it!","Super!"];
+
+/* ---------- SMALL HELPERS ---------- */
+const $ = id => document.getElementById(id);
+const pick = list => list[Math.floor(Math.random() * list.length)];
+function shuffle(list) {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+const balloon = c => `<svg viewBox="0 0 100 130" aria-hidden="true"><path d="M50 100Q42 114 52 128" fill="none" stroke="#1d2b5c" stroke-width="3"/><path d="M43 103 50 92 57 103Z" fill="${c}"/><ellipse cx="50" cy="50" rx="38" ry="46" fill="${c}"/><ellipse cx="36" cy="32" rx="7" ry="12" fill="#fff" opacity=".45"/></svg>`;
+const shapeSvg = (s, c) => `<svg viewBox="0 0 100 100" fill="${c}" aria-hidden="true">${SHAPES[s]}</svg>`;
+
+/* ---------- SOUND ---------- */
+let soundOn = true, audio;
+function say(text) {
+  if (!soundOn || !("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const s = new SpeechSynthesisUtterance(text);
+  s.lang = "en-GB"; s.rate = 0.85; s.pitch = 1.15;
+  speechSynthesis.speak(s);
+}
+function chime() {
+  if (!soundOn) return;
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    [523, 659, 784].forEach((f, i) => {
+      const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + i * 0.11;
+      o.frequency.value = f; g.gain.setValueAtTime(0.13, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.3);
+      o.connect(g).connect(audio.destination); o.start(t); o.stop(t + 0.3);
+    });
+  } catch (e) {}
+}
+
+/* ---------- THE FOUR GAMES ----------
+   Each one returns: ask (the question), picture (optional),
+   answer (the correct key) and choices ([key, what to show, what to say]) */
+const GAMES = {
+  count() {
+    const nums = shuffle(Array.from({ length: HIGHEST_NUMBER }, (_, i) => i + 1));
+    const n = nums.find(x => x !== lastAnswer);
+    const [emoji, name] = pick(ANIMALS);
+    const others = nums.filter(x => x !== n).slice(0, 2);
+    return { ask: `How many ${name}?`, picture: `<span>${emoji}</span>`.repeat(n), answer: n,
+             choices: [n, ...others].sort((a, b) => a - b).map(x => [x, x, `${x}`]) };
+  },
+  colour() {
+    const keys = shuffle(Object.keys(COLOURS)), c = keys.find(k => k !== lastAnswer);
+    return { ask: `Find the ${c} balloon`, answer: c,
+             choices: shuffle([c, ...keys.filter(k => k !== c).slice(0, 2)]).map(k => [k, balloon(COLOURS[k]), k]) };
+  },
+  shape() {
+    const keys = shuffle(Object.keys(SHAPES)), s = keys.find(k => k !== lastAnswer);
+    const colour = pick(["#e5383b", "#2b6fe0", "#2f9e44", "#8a3ffc"]);
+    return { ask: `Find the ${s}`, answer: s,
+             choices: shuffle([s, ...keys.filter(k => k !== s).slice(0, 2)]).map(k => [k, shapeSvg(k, colour), k]) };
+  },
+  letter() {
+    const words = shuffle(WORDS), w = words.find(x => x[0] !== lastAnswer);
+    return { ask: `What starts with ${w[0]}?`, picture: `<span class="big">${w[0]}${w[0].toLowerCase()}</span>`, answer: w[0],
+             choices: shuffle([w, ...words.filter(x => x !== w).slice(0, 2)]).map(x => [x[0], x[2], x[1]]) };
+  }
+};
+
+/* ---------- RUNNING THE GAME ---------- */
+let game, score, current, lastAnswer, locked, timer;
+
+function show(screen) {
+  ["home", "play", "done"].forEach(id => $(id).hidden = id !== screen);
+  $("homeBtn").hidden = screen === "home";
+  $("stars").hidden = screen === "home";
+}
+function drawStars() {
+  $("stars").innerHTML = Array.from({ length: QUESTIONS_PER_GAME }, (_, i) => `<span class="${i < score ? "" : "off"}">⭐</span>`).join("");
+}
+function start(name) { clearTimeout(timer); game = name; score = 0; lastAnswer = null; show("play"); nextQuestion(); }
+
+function nextQuestion() {
+  locked = false;
+  current = GAMES[game]();
+  lastAnswer = current.answer;
+  drawStars();
+  $("question").textContent = current.ask;
+  $("picture").hidden = !current.picture;
+  $("picture").innerHTML = current.picture || "";
+  $("choices").innerHTML = "";
+  current.choices.forEach(([key, html, spoken]) => {
+    const b = document.createElement("button");
+    b.className = "choice"; b.innerHTML = html; b.setAttribute("aria-label", spoken);
+    b.onclick = () => check(b, key, spoken);
+    $("choices").append(b);
+  });
+  say(current.ask);
+}
+function check(button, key, spoken) {
+  if (locked || button.disabled) return;
+  if (key !== current.answer) {           // wrong: name it kindly, then let them try again
+    button.classList.add("wrong"); button.disabled = true;
+    say(`That's ${spoken}. Try again!`);
+    return;
+  }
+  locked = true; score++;                 // right: celebrate
+  button.classList.add("right"); drawStars(); chime();
+  say(`${spoken}! ${pick(PRAISE)}`);
+  timer = setTimeout(score < QUESTIONS_PER_GAME ? nextQuestion : finish, 2300);
+}
+function finish() {
+  show("done"); say("Well done! You got all the stars!"); chime();
+  for (let i = 0; i < 24; i++) {
+    const e = document.createElement("div");
+    e.className = "bit"; e.textContent = pick(["⭐", "🎈", "🌸", "🎉"]);
+    e.style.left = Math.random() * 95 + "vw"; e.style.animationDelay = Math.random() + "s";
+    document.body.append(e); setTimeout(() => e.remove(), 3000);
+  }
+}
+
+document.querySelectorAll("[data-game]").forEach(b => b.onclick = () => start(b.dataset.game));
+$("homeBtn").onclick = () => { clearTimeout(timer); if ("speechSynthesis" in window) speechSynthesis.cancel(); show("home"); };
+$("againBtn").onclick = () => start(game);
+$("askBtn").onclick = () => { if (!locked) say(current.ask); };
+$("soundBtn").onclick = () => {
+  soundOn = !soundOn;
+  $("soundBtn").textContent = soundOn ? "🔊" : "🔇";
+  $("soundBtn").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
+  if (!soundOn && "speechSynthesis" in window) speechSynthesis.cancel();
+};
+show("home");
+</script>
+</body>
+</html>
