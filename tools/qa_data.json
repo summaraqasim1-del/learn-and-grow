@@ -23090,5 +23090,1397 @@
 ]
 ]
 ]
+},
+{
+"subject": "Biology",
+"title": "Man and His Environment",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+16
+]
+],
+"topics": [
+"Ecosystem: biotic and abiotic components",
+"Food chains, food webs and trophic levels",
+"Energy flow and ecological pyramids",
+"Biogeochemical cycles: carbon and nitrogen",
+"Interactions: predation, competition, symbiosis",
+"Pollution, deforestation and conservation"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "All the living and non-living things in an area interacting together form an:",
+"opts": [
+"ecosystem",
+"population",
+"community",
+"species"
+],
+"ans": "A"
+},
+{
+"stem": "Organisms that make their own food by photosynthesis are:",
+"opts": [
+"consumers",
+"producers",
+"decomposers",
+"parasites"
+],
+"ans": "B"
+},
+{
+"stem": "Bacteria and fungi that break down dead organisms are:",
+"opts": [
+"producers",
+"herbivores",
+"decomposers",
+"predators"
+],
+"ans": "C"
+},
+{
+"stem": "In a food chain, energy passed to the next trophic level is about:",
+"opts": [
+"90%",
+"50%",
+"100%",
+"10%"
+],
+"ans": "D"
+},
+{
+"stem": "A herbivore is a:",
+"opts": [
+"primary consumer",
+"producer",
+"secondary consumer",
+"decomposer"
+],
+"ans": "A"
+},
+{
+"stem": "Bacteria in the root nodules of legumes:",
+"opts": [
+"release carbon dioxide",
+"fix atmospheric nitrogen",
+"cause disease",
+"make starch"
+],
+"ans": "B"
+},
+{
+"stem": "A relationship in which both organisms benefit is:",
+"opts": [
+"parasitism",
+"predation",
+"mutualism",
+"competition"
+],
+"ans": "C"
+},
+{
+"stem": "Carbon returns to the atmosphere by:",
+"opts": [
+"photosynthesis",
+"nitrogen fixation",
+"absorption by roots",
+"respiration and combustion"
+],
+"ans": "D"
+},
+{
+"stem": "Cutting down forests on a large scale is called:",
+"opts": [
+"deforestation",
+"afforestation",
+"conservation",
+"reforestation"
+],
+"ans": "A"
+},
+{
+"stem": "The pyramid that can never be inverted is the pyramid of:",
+"opts": [
+"numbers",
+"energy",
+"biomass",
+"population"
+],
+"ans": "B"
+},
+{
+"stem": "A gas mainly responsible for global warming is:",
+"opts": [
+"oxygen",
+"nitrogen",
+"carbon dioxide",
+"argon"
+],
+"ans": "C"
+},
+{
+"stem": "A group of organisms of one species living in an area is a:",
+"opts": [
+"community",
+"ecosystem",
+"biosphere",
+"population"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between biotic and abiotic components of an ecosystem, with two examples each.",
+"Biotic: living parts – producers, consumers, decomposers (plants, animals, bacteria); abiotic: non-living factors – light, temperature, water, soil, air."
+],
+[
+"Differentiate between a food chain and a food web.",
+"Food chain: a single straight sequence showing who eats whom (grass → rabbit → fox); food web: many interconnected food chains in an ecosystem, more stable."
+],
+[
+"Why does only about 10% of energy pass from one trophic level to the next?",
+"Most energy is used in respiration and lost as heat; some is lost in undigested food, faeces and parts not eaten (bones, roots)."
+],
+[
+"What is symbiosis? Give one example of mutualism and one of parasitism.",
+"A close relationship between two different species; mutualism: lichen (alga + fungus) or nitrogen-fixing bacteria in legumes; parasitism: tapeworm or lice on humans, Cuscuta on plants."
+],
+[
+"Give three effects of deforestation.",
+"Loss of habitats and biodiversity; soil erosion and floods; less rainfall; more carbon dioxide and global warming; desertification (any three)."
+],
+[
+"Give three ways to conserve the environment.",
+"Plant trees (afforestation); reduce, reuse and recycle; save water and energy; protect wildlife in national parks; control pollution from vehicles and factories (any three)."
+]
+],
+"long": [
+[
+[
+"Describe the carbon cycle with the help of a diagram.",
+"Plants take in CO<sub>2</sub> for photosynthesis and make organic compounds; carbon passes to animals through feeding; respiration of plants, animals and decomposers returns CO<sub>2</sub>; burning fossil fuels and wood adds CO<sub>2</sub>; dead remains may form fossil fuels; oceans dissolve and release CO<sub>2</sub>."
+],
+[
+"How are humans upsetting the carbon cycle?",
+"Burning fossil fuels and deforestation add more CO<sub>2</sub> than plants can absorb, increasing the greenhouse effect and global warming."
+]
+],
+[
+[
+"Explain energy flow in an ecosystem using a food chain and an energy pyramid.",
+"Energy enters as sunlight captured by producers; passes to herbivores, then carnivores; about 10% passes on at each step, the rest lost as heat in respiration; energy pyramid is broad at producers and narrows upward; energy flow is one-way, not cyclic."
+],
+[
+"Draw a food chain with four trophic levels.",
+"Grass → grasshopper → frog → snake (or similar), with arrows showing the direction of energy flow."
+]
+],
+[
+[
+"Describe the nitrogen cycle.",
+"Nitrogen-fixing bacteria (in soil and root nodules) and lightning convert N<sub>2</sub> to nitrates/ammonium; plants absorb nitrates to make proteins; animals eat plants; decomposers turn dead remains and wastes into ammonium (ammonification); nitrifying bacteria convert ammonium to nitrites and nitrates; denitrifying bacteria return N<sub>2</sub> to air."
+],
+[
+"Why are leguminous plants good for soil fertility?",
+"Their root nodules contain nitrogen-fixing bacteria (<i>Rhizobium</i>) that add nitrogen compounds to the soil."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Biotechnology",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+17
+]
+],
+"topics": [
+"Biotechnology and its scope",
+"Fermentation: yoghurt, bread and biogas",
+"Genetic engineering: restriction enzymes, plasmids, vectors",
+"Production of insulin by bacteria",
+"Single cell protein",
+"Applications in medicine and agriculture; ethics"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The use of living organisms to make useful products is:",
+"opts": [
+"biotechnology",
+"ecology",
+"taxonomy",
+"physiology"
+],
+"ans": "A"
+},
+{
+"stem": "Yeast is used in bread-making because it produces:",
+"opts": [
+"lactic acid",
+"carbon dioxide",
+"nitrogen",
+"oxygen"
+],
+"ans": "B"
+},
+{
+"stem": "Yoghurt is made from milk by the action of:",
+"opts": [
+"yeast",
+"viruses",
+"Lactobacillus bacteria",
+"moulds"
+],
+"ans": "C"
+},
+{
+"stem": "Enzymes that cut DNA at specific sites are:",
+"opts": [
+"ligases",
+"amylases",
+"lipases",
+"restriction enzymes"
+],
+"ans": "D"
+},
+{
+"stem": "Small circular DNA molecules found in bacteria are:",
+"opts": [
+"plasmids",
+"chromosomes",
+"ribosomes",
+"genes only"
+],
+"ans": "A"
+},
+{
+"stem": "The enzyme that joins pieces of DNA together is:",
+"opts": [
+"restriction enzyme",
+"DNA ligase",
+"pepsin",
+"amylase"
+],
+"ans": "B"
+},
+{
+"stem": "Human insulin is now produced using genetically modified:",
+"opts": [
+"yeast only",
+"viruses",
+"bacteria (<i>E. coli</i>)",
+"plants"
+],
+"ans": "C"
+},
+{
+"stem": "Anaerobic fermentation of animal dung and plant waste produces:",
+"opts": [
+"petrol",
+"oxygen",
+"coal",
+"biogas (mainly methane)"
+],
+"ans": "D"
+},
+{
+"stem": "Protein obtained from microorganisms grown in large amounts is:",
+"opts": [
+"single cell protein",
+"enzyme protein",
+"plasma protein",
+"gluten"
+],
+"ans": "A"
+},
+{
+"stem": "A vector in genetic engineering is used to:",
+"opts": [
+"kill bacteria",
+"carry a gene into a host cell",
+"cut DNA",
+"make proteins directly"
+],
+"ans": "B"
+},
+{
+"stem": "Crops given new genes, such as Bt cotton, are:",
+"opts": [
+"hybrids",
+"mutants",
+"genetically modified (GM)",
+"clones"
+],
+"ans": "C"
+},
+{
+"stem": "Large vessels used to grow microorganisms in industry are:",
+"opts": [
+"incubators",
+"test tubes",
+"beakers",
+"fermenters (bioreactors)"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define biotechnology and give three of its uses.",
+"The use of living organisms or their parts to make useful products; uses: making bread, yoghurt and cheese, antibiotics, insulin, vaccines, biogas, GM crops (any three)."
+],
+[
+"What is fermentation? Give two products made by fermentation.",
+"Breakdown of sugars by microorganisms (yeast, bacteria) without oxygen; products: bread, yoghurt, cheese, vinegar, biogas, ethanol (any two)."
+],
+[
+"What is genetic engineering?",
+"Changing the genetic material of an organism by removing, adding or transferring genes, e.g. inserting the human insulin gene into bacteria."
+],
+[
+"What are restriction enzymes and DNA ligase used for?",
+"Restriction enzymes cut DNA at specific base sequences leaving 'sticky ends'; DNA ligase joins the cut pieces of DNA together."
+],
+[
+"Give two advantages of single cell protein.",
+"Microorganisms grow very fast; can be grown on waste materials; high protein content; needs little land (any two)."
+],
+[
+"Give two benefits and one concern of genetically modified crops.",
+"Benefits: pest resistance, higher yield, better nutrition, drought tolerance; concerns: effect on wild species, gene transfer to weeds, safety and ethical issues."
+]
+],
+"long": [
+[
+[
+"Describe the steps used to produce human insulin by genetic engineering.",
+"Human insulin gene is cut out using restriction enzymes; a bacterial plasmid is cut with the same enzyme; the insulin gene is joined into the plasmid by DNA ligase (recombinant DNA); plasmid is put into bacteria (<i>E. coli</i>); bacteria multiply in fermenters and make insulin; insulin is extracted and purified."
+],
+[
+"Why is insulin made this way better than insulin from animals?",
+"It is identical to human insulin, causes fewer allergic reactions, and can be made in large amounts cheaply."
+]
+],
+[
+[
+"Describe how biogas is produced and give its uses.",
+"Animal dung, plant waste and sewage are put into a digester with water; anaerobic bacteria break down the waste; biogas (mostly methane with CO<sub>2</sub>) collects at the top and is piped out; used for cooking, lighting and running engines; leftover slurry is used as fertiliser."
+],
+[
+"Give two advantages of biogas plants for villages.",
+"Cheap, renewable fuel; reduces cutting of trees; gives good fertiliser; disposes of waste hygienically (any two)."
+]
+],
+[
+[
+"Explain the role of microorganisms in making yoghurt and bread.",
+"Yoghurt: milk is heated, cooled and <i>Lactobacillus</i> bacteria added; they ferment lactose into lactic acid, which thickens the milk and gives sour taste; bread: yeast ferments sugar in dough to carbon dioxide and alcohol; CO<sub>2</sub> makes dough rise; alcohol evaporates on baking."
+],
+[
+"What is a fermenter?",
+"A large sterile vessel in which microorganisms are grown under controlled temperature, pH, oxygen and nutrients to make products such as antibiotics and enzymes."
+]
+]
+]
+},
+{
+"subject": "Biology",
+"title": "Pharmacology",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+18
+]
+],
+"topics": [
+"Drugs and medicines: sources and types",
+"Analgesics, antibiotics, vaccines and sedatives",
+"Antibiotic resistance",
+"Addictive drugs: narcotics, hallucinogens and their effects",
+"Smoking and its harm",
+"Prevention of drug abuse"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The branch of biology that studies drugs and their effects is:",
+"opts": [
+"pharmacology",
+"pathology",
+"physiology",
+"parasitology"
+],
+"ans": "A"
+},
+{
+"stem": "Penicillin was discovered by:",
+"opts": [
+"Louis Pasteur",
+"Alexander Fleming",
+"Edward Jenner",
+"Robert Koch"
+],
+"ans": "B"
+},
+{
+"stem": "Antibiotics are used to treat infections caused by:",
+"opts": [
+"viruses",
+"all germs",
+"bacteria",
+"worms only"
+],
+"ans": "C"
+},
+{
+"stem": "The first vaccine (against smallpox) was developed by:",
+"opts": [
+"Fleming",
+"Koch",
+"Darwin",
+"Edward Jenner"
+],
+"ans": "D"
+},
+{
+"stem": "A drug that relieves pain is an:",
+"opts": [
+"analgesic",
+"antibiotic",
+"antiseptic",
+"antacid"
+],
+"ans": "A"
+},
+{
+"stem": "Vaccines work by:",
+"opts": [
+"killing bacteria directly",
+"stimulating the body to make antibodies",
+"relieving pain",
+"lowering fever only"
+],
+"ans": "B"
+},
+{
+"stem": "Heroin and morphine are obtained from:",
+"opts": [
+"tobacco",
+"cannabis",
+"the opium poppy",
+"coca leaves"
+],
+"ans": "C"
+},
+{
+"stem": "The addictive substance in tobacco is:",
+"opts": [
+"caffeine",
+"morphine",
+"cocaine",
+"nicotine"
+],
+"ans": "D"
+},
+{
+"stem": "Drugs that cause a person to see or hear things that are not there are:",
+"opts": [
+"hallucinogens",
+"analgesics",
+"antibiotics",
+"vaccines"
+],
+"ans": "A"
+},
+{
+"stem": "Taking antibiotics when they are not needed can lead to:",
+"opts": [
+"stronger immunity",
+"antibiotic-resistant bacteria",
+"faster growth",
+"better digestion"
+],
+"ans": "B"
+},
+{
+"stem": "The tar in cigarette smoke can cause:",
+"opts": [
+"rickets",
+"goitre",
+"lung cancer",
+"scurvy"
+],
+"ans": "C"
+},
+{
+"stem": "Sedatives:",
+"opts": [
+"kill bacteria",
+"increase alertness",
+"cure viral infections",
+"calm the nervous system and cause sleep"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between a medicinal drug and an addictive drug.",
+"Medicinal drug: used to prevent, treat or cure disease under medical advice; addictive drug: changes mood or behaviour and causes dependence, harmful when misused."
+],
+[
+"What are antibiotics? Why do they not work against viruses?",
+"Chemicals (often made by microorganisms) that kill or stop the growth of bacteria; viruses have no cell wall or cell processes that antibiotics target, and they live inside host cells."
+],
+[
+"How does antibiotic resistance develop? Give two ways to prevent it.",
+"Some bacteria survive antibiotics due to mutation and multiply; overuse or incomplete courses select resistant strains; prevention: complete the full course, use only when prescribed, don't use for viral infections."
+],
+[
+"What is a vaccine? Name two diseases prevented by vaccination.",
+"A preparation of weakened, killed or parts of germs that stimulates the immune system to make antibodies and memory cells; polio, measles, tuberculosis, tetanus, hepatitis B (any two)."
+],
+[
+"Give three harmful effects of smoking.",
+"Lung cancer; bronchitis and emphysema; heart disease and high blood pressure; addiction to nicotine; harm to others by passive smoking (any three)."
+],
+[
+"Give three signs of drug addiction.",
+"Loss of interest in studies and work; mood swings, anxiety or aggression; craving and withdrawal symptoms; stealing or lying for money; poor health (any three)."
+]
+],
+"long": [
+[
+[
+"Describe the main groups of medicinal drugs with one example each.",
+"Analgesics (painkillers) – aspirin, paracetamol; antibiotics – penicillin, streptomycin; vaccines – polio vaccine, BCG; sedatives/tranquillisers – diazepam; antiseptics – Dettol on wounds."
+],
+[
+"Why should medicines be taken only on a doctor's advice?",
+"Wrong dose or drug can be harmful, cause side effects or resistance, and hide the real disease."
+]
+],
+[
+[
+"Describe the effects of narcotics and hallucinogens on the body.",
+"Narcotics (opium, morphine, heroin) depress the nervous system, relieve pain and cause drowsiness; cause strong addiction, withdrawal pain, damage to liver and brain, risk of overdose; hallucinogens (LSD, cannabis) distort perception and cause hallucinations, anxiety, loss of judgement and mental illness."
+],
+[
+"Suggest two ways to prevent drug abuse among young people.",
+"Education and awareness in schools; strong family support and guidance; healthy activities like sports; strict laws against drug selling; counselling and rehabilitation centres (any two)."
+]
+],
+[
+[
+"Describe how Fleming discovered penicillin and explain how antibiotics help us.",
+"In 1928 Fleming noticed a mould (<i>Penicillium</i>) on a plate of <i>Staphylococcus</i> bacteria; the bacteria around the mould were killed; he concluded the mould released a substance (penicillin) that kills bacteria; later purified and mass-produced; antibiotics treat bacterial infections such as pneumonia and TB and save millions of lives."
+],
+[
+"What is a broad-spectrum antibiotic?",
+"An antibiotic that acts against many different types of bacteria, e.g. tetracycline."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Environmental Chemistry II: Water",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+15
+]
+],
+"topics": [
+"Properties of water as a solvent",
+"Soft and hard water; temporary and permanent hardness",
+"Methods of removing hardness",
+"Water pollution: industrial, domestic and agricultural",
+"Waterborne diseases",
+"Water treatment and purification"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Water is called the universal solvent because it:",
+"opts": [
+"dissolves a great many substances",
+"dissolves everything",
+"never dissolves salts",
+"is a gas at room temperature"
+],
+"ans": "A"
+},
+{
+"stem": "Hardness of water is caused by dissolved salts of:",
+"opts": [
+"sodium and potassium",
+"calcium and magnesium",
+"iron and copper",
+"aluminium only"
+],
+"ans": "B"
+},
+{
+"stem": "Temporary hardness is due to:",
+"opts": [
+"calcium sulphate",
+"magnesium chloride",
+"calcium and magnesium hydrogencarbonates",
+"sodium chloride"
+],
+"ans": "C"
+},
+{
+"stem": "Permanent hardness can be removed by adding:",
+"opts": [
+"chlorine",
+"alum",
+"vinegar",
+"washing soda (Na<sub>2</sub>CO<sub>3</sub>)"
+],
+"ans": "D"
+},
+{
+"stem": "Boiling removes temporary hardness by precipitating:",
+"opts": [
+"CaCO<sub>3</sub>",
+"CaSO<sub>4</sub>",
+"NaCl",
+"MgCl<sub>2</sub>"
+],
+"ans": "A"
+},
+{
+"stem": "Clark's method removes temporary hardness by adding:",
+"opts": [
+"sodium hydroxide",
+"slaked lime Ca(OH)<sub>2</sub>",
+"hydrochloric acid",
+"sugar"
+],
+"ans": "B"
+},
+{
+"stem": "Hard water forms scum with:",
+"opts": [
+"detergents",
+"salt",
+"soap",
+"sugar"
+],
+"ans": "C"
+},
+{
+"stem": "A disease spread by contaminated water is:",
+"opts": [
+"asthma",
+"diabetes",
+"malaria",
+"typhoid"
+],
+"ans": "D"
+},
+{
+"stem": "Chlorine is added to drinking water to:",
+"opts": [
+"kill germs",
+"remove hardness",
+"add taste",
+"remove colour only"
+],
+"ans": "A"
+},
+{
+"stem": "Alum is used in water treatment to:",
+"opts": [
+"kill bacteria",
+"make suspended particles settle (coagulation)",
+"soften water",
+"add fluoride"
+],
+"ans": "B"
+},
+{
+"stem": "Excess nitrates and phosphates in lakes cause:",
+"opts": [
+"acid rain",
+"ozone depletion",
+"eutrophication",
+"hardness"
+],
+"ans": "C"
+},
+{
+"stem": "Water has a high boiling point for its size because of:",
+"opts": [
+"ionic bonds",
+"metallic bonds",
+"covalent bonds only",
+"hydrogen bonding"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Why is water called a universal solvent?",
+"Water molecules are polar and form hydrogen bonds, so they attract and surround ions and many polar molecules, dissolving more substances than any other common liquid."
+],
+[
+"Differentiate between soft water and hard water.",
+"Soft water lathers easily with soap; hard water contains dissolved Ca<sup>2+</sup> and Mg<sup>2+</sup> salts and forms scum with soap instead of lather."
+],
+[
+"Write the equation for removing temporary hardness by boiling.",
+"Ca(HCO<sub>3</sub>)<sub>2</sub> → CaCO<sub>3</sub> + H<sub>2</sub>O + CO<sub>2</sub> (insoluble CaCO<sub>3</sub> precipitates)."
+],
+[
+"How is permanent hardness removed by washing soda? Write the equation.",
+"Sodium carbonate precipitates calcium as calcium carbonate: CaSO<sub>4</sub> + Na<sub>2</sub>CO<sub>3</sub> → CaCO<sub>3</sub> + Na<sub>2</sub>SO<sub>4</sub>."
+],
+[
+"Name three waterborne diseases.",
+"Cholera, typhoid, dysentery, hepatitis A, diarrhoea (any three)."
+],
+[
+"Give two disadvantages of hard water.",
+"Wastes soap; forms scale (fur) in kettles and boilers, reducing efficiency and blocking pipes; spoils clothes (any two)."
+]
+],
+"long": [
+[
+[
+"Describe the main sources of water pollution and their effects.",
+"Industrial effluents (heavy metals like lead, mercury, arsenic; acids) poison aquatic life and humans; domestic sewage spreads diseases and lowers dissolved oxygen; agricultural run-off (fertilisers, pesticides) causes eutrophication and poisoning; oil spills kill birds and fish; plastics harm animals."
+],
+[
+"What is eutrophication?",
+"Over-enrichment of water with nutrients that causes algal bloom; when algae die, bacteria use up oxygen and fish die."
+]
+],
+[
+[
+"Describe the steps of treating water for a city supply.",
+"Screening removes large objects; sedimentation with alum (coagulation) settles suspended particles; filtration through sand and gravel beds removes fine particles; chlorination (or UV/ozone) kills germs; stored in clean tanks and supplied through pipes."
+],
+[
+"How can water be made safe to drink at home?",
+"Boil it for several minutes, or use water filters or purification tablets, and store it in clean covered containers."
+]
+],
+[
+[
+"Explain temporary and permanent hardness and how each is removed.",
+"Temporary: caused by Ca and Mg hydrogencarbonates; removed by boiling or Clark's method (adding slaked lime) which precipitates CaCO<sub>3</sub>; permanent: caused by Ca and Mg sulphates and chlorides; not removed by boiling; removed by washing soda or ion-exchange (permutit/zeolite)."
+],
+[
+"Write the equation of Clark's method.",
+"Ca(HCO<sub>3</sub>)<sub>2</sub> + Ca(OH)<sub>2</sub> → 2CaCO<sub>3</sub> + 2H<sub>2</sub>O."
+]
+]
+]
+},
+{
+"subject": "Chemistry",
+"title": "Chemical Industries",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+16
+]
+],
+"topics": [
+"Raw materials and chemical industries in Pakistan",
+"Solvay process for sodium carbonate",
+"Manufacture of urea fertiliser",
+"Petroleum: fractional distillation and products",
+"Natural gas and its uses",
+"Cement and other industries"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The Solvay process is used to make:",
+"opts": [
+"sodium carbonate",
+"sodium chloride",
+"urea",
+"sulphuric acid"
+],
+"ans": "A"
+},
+{
+"stem": "The raw materials for the Solvay process are:",
+"opts": [
+"coal and iron ore",
+"brine, limestone and ammonia",
+"air and water only",
+"sand and clay"
+],
+"ans": "B"
+},
+{
+"stem": "Urea is mainly used as a:",
+"opts": [
+"fuel",
+"cleaning agent",
+"nitrogen fertiliser",
+"building material"
+],
+"ans": "C"
+},
+{
+"stem": "Urea is made from ammonia and:",
+"opts": [
+"oxygen",
+"nitrogen",
+"hydrogen",
+"carbon dioxide"
+],
+"ans": "D"
+},
+{
+"stem": "Petroleum is separated into its fractions by:",
+"opts": [
+"fractional distillation",
+"filtration",
+"crystallisation",
+"electrolysis"
+],
+"ans": "A"
+},
+{
+"stem": "The main component of natural gas is:",
+"opts": [
+"ethane",
+"methane",
+"propane",
+"butane"
+],
+"ans": "B"
+},
+{
+"stem": "The fraction of petroleum used as fuel for cars is:",
+"opts": [
+"bitumen",
+"kerosene",
+"petrol (gasoline)",
+"lubricating oil"
+],
+"ans": "C"
+},
+{
+"stem": "Bitumen, used for road surfaces, is collected:",
+"opts": [
+"at the top of the column",
+"as a gas",
+"in the middle",
+"at the bottom of the column"
+],
+"ans": "D"
+},
+{
+"stem": "The formula of urea is:",
+"opts": [
+"NH<sub>2</sub>CONH<sub>2</sub>",
+"NH<sub>4</sub>NO<sub>3</sub>",
+"(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>",
+"NH<sub>3</sub>"
+],
+"ans": "A"
+},
+{
+"stem": "Cement is made by heating limestone with:",
+"opts": [
+"salt",
+"clay",
+"sugar",
+"iron"
+],
+"ans": "B"
+},
+{
+"stem": "The by-product of the Solvay process is:",
+"opts": [
+"carbon dioxide",
+"ammonia",
+"calcium chloride",
+"sodium bicarbonate"
+],
+"ans": "C"
+},
+{
+"stem": "Washing soda is:",
+"opts": [
+"NaHCO<sub>3</sub>",
+"NaOH",
+"NaCl",
+"Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Name the raw materials of the Solvay process.",
+"Brine (concentrated NaCl solution), limestone (CaCO<sub>3</sub>), ammonia; and coke or fuel for heating."
+],
+[
+"Write the main reactions taking place in the carbonating tower of the Solvay process.",
+"NH<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → NH<sub>4</sub>HCO<sub>3</sub>; NH<sub>4</sub>HCO<sub>3</sub> + NaCl → NaHCO<sub>3</sub>↓ + NH<sub>4</sub>Cl."
+],
+[
+"How is sodium carbonate obtained from sodium hydrogencarbonate?",
+"By heating (calcination): 2NaHCO<sub>3</sub> → Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O + CO<sub>2</sub>."
+],
+[
+"Write the two steps of urea manufacture.",
+"2NH<sub>3</sub> + CO<sub>2</sub> → NH<sub>2</sub>COONH<sub>4</sub> (ammonium carbamate); NH<sub>2</sub>COONH<sub>4</sub> → NH<sub>2</sub>CONH<sub>2</sub> + H<sub>2</sub>O."
+],
+[
+"Name four fractions of petroleum and give one use of each.",
+"Petroleum gas – cooking fuel; petrol – car fuel; kerosene – jet fuel and lamps; diesel – trucks and generators; lubricating oil – machines; bitumen – roads (any four)."
+],
+[
+"Give three uses of natural gas.",
+"Fuel for homes and industry; making fertilisers (as a source of hydrogen for ammonia); generating electricity; CNG for vehicles (any three)."
+]
+],
+"long": [
+[
+[
+"Describe the Solvay process for the manufacture of sodium carbonate.",
+"Brine is saturated with ammonia in the ammonia absorber; ammoniated brine passes down the carbonating tower against rising CO<sub>2</sub>, forming NaHCO<sub>3</sub> which precipitates; it is filtered and heated to give Na<sub>2</sub>CO<sub>3</sub>; CO<sub>2</sub> comes from heating limestone (CaCO<sub>3</sub> → CaO + CO<sub>2</sub>); NH<sub>3</sub> is recovered by heating NH<sub>4</sub>Cl with slaked lime."
+],
+[
+"Give two uses of sodium carbonate.",
+"Making glass; soap and detergents; paper; softening hard water; as washing soda (any two)."
+]
+],
+[
+[
+"Explain the fractional distillation of petroleum.",
+"Crude oil is heated to about 400 °C and the vapour enters a tall fractionating column; the column is hot at the bottom and cooler at the top; fractions condense at different heights according to their boiling points; light gases and petrol leave at the top, kerosene and diesel in the middle, lubricating oil and bitumen at the bottom."
+],
+[
+"Why are hydrocarbons with small molecules collected at the top?",
+"They have low boiling points, so they stay as vapour and rise higher before condensing."
+]
+],
+[
+[
+"Describe the manufacture of urea and give its importance in Pakistan.",
+"Ammonia (from natural gas, air and water via the Haber process) reacts with CO<sub>2</sub> at high pressure and about 180–200 °C to form ammonium carbamate; it dehydrates to urea; urea is crystallised or prilled; Pakistan is an agricultural country, urea supplies nitrogen to crops and increases yield."
+],
+[
+"Give one advantage of urea over other nitrogen fertilisers.",
+"It has the highest nitrogen content (about 46%), is cheap to make and easy to store and transport."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Electromagnetism",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+16
+]
+],
+"topics": [
+"Magnetic effect of current; Oersted's experiment",
+"Magnetic field around a straight wire and a solenoid; right-hand grip rule",
+"Force on a current-carrying conductor; Fleming's left-hand rule",
+"DC motor",
+"Electromagnetic induction; Faraday's and Lenz's laws",
+"AC generator and transformers"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The magnetic effect of an electric current was discovered by:",
+"opts": [
+"Oersted",
+"Faraday",
+"Newton",
+"Ohm"
+],
+"ans": "A"
+},
+{
+"stem": "The direction of the magnetic field around a straight wire is given by the:",
+"opts": [
+"Fleming's left-hand rule",
+"right-hand grip rule",
+"Lenz's law",
+"Ohm's law"
+],
+"ans": "B"
+},
+{
+"stem": "A coil of wire carrying current that behaves like a bar magnet is a:",
+"opts": [
+"resistor",
+"capacitor",
+"solenoid",
+"transformer"
+],
+"ans": "C"
+},
+{
+"stem": "The direction of force on a current-carrying conductor in a magnetic field is given by:",
+"opts": [
+"Ohm's law",
+"right-hand grip rule",
+"Faraday's law",
+"Fleming's left-hand rule"
+],
+"ans": "D"
+},
+{
+"stem": "A DC motor converts:",
+"opts": [
+"electrical energy into mechanical energy",
+"mechanical energy into electrical energy",
+"heat into electricity",
+"light into electricity"
+],
+"ans": "A"
+},
+{
+"stem": "The part of a DC motor that reverses current every half turn is the:",
+"opts": [
+"brush",
+"commutator",
+"armature",
+"magnet"
+],
+"ans": "B"
+},
+{
+"stem": "Producing an e.m.f. by changing the magnetic field through a coil is:",
+"opts": [
+"magnetisation",
+"electrolysis",
+"electromagnetic induction",
+"induction heating only"
+],
+"ans": "C"
+},
+{
+"stem": "The direction of the induced current always opposes the change producing it. This is:",
+"opts": [
+"Faraday's law",
+"Ohm's law",
+"Coulomb's law",
+"Lenz's law"
+],
+"ans": "D"
+},
+{
+"stem": "A transformer works only with:",
+"opts": [
+"alternating current",
+"direct current",
+"both AC and DC equally",
+"static charge"
+],
+"ans": "A"
+},
+{
+"stem": "A step-up transformer has:",
+"opts": [
+"fewer turns in the secondary",
+"more turns in the secondary",
+"equal turns",
+"no secondary coil"
+],
+"ans": "B"
+},
+{
+"stem": "For a transformer, V<sub>s</sub>/V<sub>p</sub> is equal to:",
+"opts": [
+"N<sub>p</sub>/N<sub>s</sub>",
+"I<sub>s</sub>/I<sub>p</sub>",
+"N<sub>s</sub>/N<sub>p</sub>",
+"1 always"
+],
+"ans": "C"
+},
+{
+"stem": "An AC generator converts:",
+"opts": [
+"electrical to mechanical energy",
+"chemical to electrical energy",
+"heat to mechanical energy",
+"mechanical to electrical energy"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"State the right-hand grip rule.",
+"Grip the wire with the right hand with the thumb pointing in the direction of current; the curled fingers show the direction of the magnetic field lines."
+],
+[
+"State Fleming's left-hand rule.",
+"Stretch the thumb, first finger and second finger of the left hand at right angles: first finger = field, second finger = current, thumb = direction of force (motion)."
+],
+[
+"Give two ways to increase the speed of a DC motor.",
+"Increase the current; use more turns on the coil; use a stronger magnet (any two)."
+],
+[
+"State Faraday's law of electromagnetic induction.",
+"The induced e.m.f. in a circuit is directly proportional to the rate of change of magnetic flux linking the circuit."
+],
+[
+"A transformer has 200 turns in the primary and 4000 in the secondary. If the input is 220 V, find the output voltage.",
+"V<sub>s</sub> = V<sub>p</sub> × N<sub>s</sub>/N<sub>p</sub> = 220 × 4000/200 = 4400 V (step-up)."
+],
+[
+"Why is electricity transmitted at very high voltage?",
+"At high voltage the current is low, so less energy is lost as heat (I<sup>2</sup>R) in transmission cables."
+]
+],
+"long": [
+[
+[
+"Describe the construction and working of a DC motor.",
+"A rectangular coil (armature) is placed between poles of a magnet; current enters through brushes and a split-ring commutator; forces on opposite sides of the coil act in opposite directions (Fleming's left-hand rule), forming a couple that turns the coil; the commutator reverses the current every half turn so the coil keeps rotating in the same direction."
+],
+[
+"Give two uses of electric motors.",
+"Fans, washing machines, water pumps, electric cars, drills (any two)."
+]
+],
+[
+[
+"Describe the structure and working of a transformer.",
+"Two coils (primary and secondary) wound on a laminated soft iron core; alternating current in the primary produces a changing magnetic flux in the core; the changing flux links the secondary and induces an alternating e.m.f.; V<sub>s</sub>/V<sub>p</sub> = N<sub>s</sub>/N<sub>p</sub>; step-up has more secondary turns, step-down fewer."
+],
+[
+"A step-down transformer changes 220 V to 11 V. If the primary has 1000 turns, how many turns does the secondary have?",
+"N<sub>s</sub> = N<sub>p</sub> × V<sub>s</sub>/V<sub>p</sub> = 1000 × 11/220 = 50 turns."
+]
+],
+[
+[
+"Describe an experiment to show electromagnetic induction.",
+"Connect a coil to a galvanometer; push a bar magnet into the coil – the needle deflects; hold it still – no deflection; pull it out – needle deflects the other way; faster motion gives bigger deflection; shows a changing magnetic field induces an e.m.f. and current."
+],
+[
+"State Lenz's law.",
+"The direction of the induced current is such that it opposes the change in magnetic flux that produces it."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Introductory Electronics",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+17
+]
+],
+"topics": [
+"Thermionic emission and the cathode ray tube",
+"Analogue and digital electronics",
+"Logic gates: AND, OR, NOT, NAND, NOR",
+"Truth tables",
+"Uses of logic gates"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The emission of electrons from a hot metal surface is:",
+"opts": [
+"thermionic emission",
+"photoelectric effect",
+"radioactivity",
+"conduction"
+],
+"ans": "A"
+},
+{
+"stem": "Cathode rays are streams of:",
+"opts": [
+"protons",
+"electrons",
+"neutrons",
+"alpha particles"
+],
+"ans": "B"
+},
+{
+"stem": "Cathode rays are deflected by:",
+"opts": [
+"electric fields only",
+"magnetic fields only",
+"both electric and magnetic fields",
+"neither field"
+],
+"ans": "C"
+},
+{
+"stem": "A quantity that varies continuously is:",
+"opts": [
+"digital",
+"binary",
+"discrete",
+"analogue"
+],
+"ans": "D"
+},
+{
+"stem": "Digital electronics uses the two states:",
+"opts": [
+"0 and 1",
+"1 and 2",
+"+ and ×",
+"high and very high only"
+],
+"ans": "A"
+},
+{
+"stem": "The output of an AND gate is 1 only when:",
+"opts": [
+"any input is 1",
+"all inputs are 1",
+"all inputs are 0",
+"inputs are different"
+],
+"ans": "B"
+},
+{
+"stem": "The output of an OR gate is 0 only when:",
+"opts": [
+"all inputs are 1",
+"one input is 1",
+"all inputs are 0",
+"inputs are different"
+],
+"ans": "C"
+},
+{
+"stem": "A NOT gate:",
+"opts": [
+"has two inputs",
+"adds inputs",
+"gives 1 when input is 1",
+"inverts its input"
+],
+"ans": "D"
+},
+{
+"stem": "A NAND gate is equivalent to an:",
+"opts": [
+"AND gate followed by a NOT gate",
+"OR gate followed by a NOT gate",
+"AND gate followed by an OR gate",
+"OR gate only"
+],
+"ans": "A"
+},
+{
+"stem": "The output of a NOR gate is 1 only when:",
+"opts": [
+"all inputs are 1",
+"all inputs are 0",
+"one input is 1",
+"inputs are different"
+],
+"ans": "B"
+},
+{
+"stem": "The Boolean expression for an OR gate is:",
+"opts": [
+"X = A·B",
+"X = Ā",
+"X = A + B",
+"X = A − B"
+],
+"ans": "C"
+},
+{
+"stem": "A table showing all input combinations and outputs of a gate is a:",
+"opts": [
+"data sheet",
+"circuit table",
+"timetable",
+"truth table"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is thermionic emission? Give one use.",
+"Emission of electrons from the surface of a metal when it is heated; used in the cathode ray tube (CRT) and old television tubes."
+],
+[
+"Give three properties of cathode rays.",
+"Travel in straight lines; negatively charged; deflected by electric and magnetic fields; cause fluorescence; can heat objects (any three)."
+],
+[
+"Differentiate between analogue and digital quantities.",
+"Analogue: varies continuously and can take any value (temperature, sound); digital: has only discrete values, usually 0 and 1."
+],
+[
+"Draw the symbol and truth table of a NOT gate.",
+"Triangle with a small circle at the output; truth table: A = 0 → X = 1; A = 1 → X = 0."
+],
+[
+"Write the truth table of a two-input AND gate.",
+"00 → 0; 01 → 0; 10 → 0; 11 → 1."
+],
+[
+"Why are NAND and NOR gates called universal gates?",
+"Any other logic gate (AND, OR, NOT) can be made using only NAND gates or only NOR gates."
+]
+],
+"long": [
+[
+[
+"Describe the construction and working of a cathode ray tube.",
+"Electron gun: heated cathode emits electrons by thermionic emission; anodes accelerate and focus the beam; deflecting plates (X and Y) move the beam horizontally and vertically by electric fields; the beam strikes a fluorescent screen and makes a bright spot; the tube is evacuated so electrons are not stopped by air."
+],
+[
+"Give two uses of a CRT.",
+"Cathode ray oscilloscope (CRO); older televisions and computer monitors."
+]
+],
+[
+[
+"Explain the AND, OR and NOT gates with symbols and truth tables.",
+"AND: X = A·B; output 1 only when both inputs 1; OR: X = A + B; output 1 when any input 1; NOT: X = Ā; output is the opposite of the input; correct symbols drawn with full truth tables."
+],
+[
+"Write the truth table of a two-input NOR gate.",
+"00 → 1; 01 → 0; 10 → 0; 11 → 0."
+]
+],
+[
+[
+"A security alarm should ring if a door is opened (A = 1) OR a window is opened (B = 1), but only when the system is switched on (S = 1). Which gates are needed? Explain.",
+"An OR gate combines A and B (door or window); its output goes with S into an AND gate; the alarm sounds only when (A OR B) = 1 AND S = 1; expression X = (A + B)·S; truth table for the 8 combinations shows output 1 only when S = 1 and A or B is 1."
+],
+[
+"Give two uses of logic gates in daily life.",
+"Burglar alarms; street lights that switch on at night; computers and calculators; washing machine controls (any two)."
+]
+]
+]
 }
 ]
