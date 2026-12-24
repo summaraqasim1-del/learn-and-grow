@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Games for Nursery and KG | Learn &amp; Grow Academy</title>
-<meta name="description" content="Free counting, colours, shapes and letters games for Nursery and KG children. Spoken questions, no login and no ads.">
+<meta name="description" content="Free counting, colours, shapes, English letters and Urdu letters games for Nursery and KG children. Spoken questions, no login and no ads.">
 <style>
+  @font-face { font-family: "Kids Urdu"; src: url("assets/kids-urdu.woff2") format("woff2"); font-display: swap; }
   /* ---------- COLOURS: change these to match your website ---------- */
   :root {
     --sky: #9ddcf7;
@@ -67,6 +68,23 @@
   @keyframes hop { 50% { transform: translateY(-16px); } }
   @keyframes wobble { 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
 
+  /* Urdu game: runs right to left, in Nastaliq */
+  .ur { font-family: "Kids Urdu", "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; font-weight: 700; }
+  .menu .wide { grid-column: 1 / -1; }
+  .menu .ur span { font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 1.9; }
+  .menu .ur { line-height: 1.9; padding: 4px 10px 14px; }
+  #play.ur h2 { line-height: 2; font-size: clamp(1.3rem, 5vw, 2rem); }
+  #play.ur .ask { padding: 4px 24px; }
+  #play.ur .choice, #play.ur .big { line-height: 1.9; }
+  #play.ur .choice { font-size: clamp(2.8rem, 12vw, 4.2rem); overflow: hidden; }
+  #play.ur .picture { padding: 0 18px 22px; gap: 0 28px; }
+  #play.ur .big { font-size: clamp(3.8rem, 17vw, 6rem); }
+  .word { font-size: clamp(2.2rem, 9vw, 3.4rem); line-height: 2; }
+  #play.ur .emo { font-family: ui-rounded, "Trebuchet MS", sans-serif; line-height: 1.1; }
+  #done.ur .trophy { font-family: "Trebuchet MS", sans-serif; }
+  #done.ur h1 { line-height: 2; margin-bottom: 0; }
+  .note { background: var(--card); border-radius: 16px; padding: 10px 16px; margin: 20px auto 0; max-width: 560px; font: 400 1rem/1.4 "Trebuchet MS", Verdana, sans-serif; }
+
   /* Finished screen */
   .trophy { font-size: clamp(6rem, 28vw, 9rem); line-height: 1.2; }
   .again { background: var(--sun); border-radius: 999px; padding: 18px 34px; font-size: 1.5rem; margin-top: 24px; box-shadow: 0 7px 0 rgba(29,43,92,.22); }
@@ -94,6 +112,7 @@
       <button data-game="colour" style="background:#ff9eb5"><span>🎈</span>Colours</button>
       <button data-game="shape"  style="background:#c9b3ff"><span>⭐</span>Shapes</button>
       <button data-game="letter" style="background:#ffb066"><span>🍎</span>Letters</button>
+      <button data-game="urdu" class="ur wide" lang="ur" dir="rtl" style="background:#8fe3c0"><span>ا ب پ</span>اردو حروف</button>
     </div>
     <a class="back" href="index.html">← Learn &amp; Grow Academy</a>
   </section>
@@ -103,12 +122,13 @@
     <button class="ask" id="askBtn" aria-label="Hear the question again"><span aria-hidden="true">👂</span><h2 id="question"></h2></button>
     <div class="picture" id="picture"></div>
     <div class="choices" id="choices"></div>
+    <p class="note" id="voiceNote" dir="ltr" hidden>For grown-ups: this device has no Urdu voice, so please read the question aloud.</p>
   </section>
 
   <!-- SCREEN 3: finished -->
   <section id="done" hidden>
     <div class="trophy">🏆</div>
-    <h1>Well done!</h1>
+    <h1 id="doneText">Well done!</h1>
     <button class="again" id="againBtn">🔁 Play again</button>
   </section>
 </main>
@@ -135,6 +155,22 @@ const WORDS = [["A","Apple","🍎"],["B","Ball","⚽"],["C","Cat","🐱"],["D","
   ["G","Grapes","🍇"],["H","House","🏠"],["K","Key","🔑"],["L","Lion","🦁"],["M","Moon","🌙"],["R","Rabbit","🐰"],
   ["S","Sun","☀️"],["T","Tree","🌳"],["U","Umbrella","☂️"]];
 
+/* Urdu letters: [letter, its name, word, picture, name and word in Hindi script].
+   The Hindi script is only for phones that have a Hindi voice but no Urdu voice:
+   the spoken words sound the same. It is never shown on the screen. */
+const URDU_LETTERS_USED = 8;       // 4 = ا ب پ ت only (like Urdu Worksheets 1 and 2), 17 = all
+const URDU = [
+  ["ا","الف","انگور","🍇","अलिफ़","अंगूर"], ["ب","بے","بکری","🐐","बे","बकरी"],
+  ["پ","پے","پتنگ","🪁","पे","पतंग"],       ["ت","تے","تتلی","🦋","ते","तितली"],
+  ["ٹ","ٹے","ٹماٹر","🍅","टे","टमाटर"],      ["ج","جیم","جوتا","👟","जीम","जूता"],
+  ["چ","چے","چاند","🌙","चे","चाँद"],        ["خ","خے","خرگوش","🐰","ख़े","ख़रगोश"],
+  ["د","دال","دروازہ","🚪","दाल","दरवाज़ा"],  ["ڈ","ڈال","ڈھول","🥁","डाल","ढोल"],
+  ["س","سین","سیب","🍎","सीन","सेब"],        ["ش","شین","شیر","🦁","शीन","शेर"],
+  ["ک","کاف","کیلا","🍌","काफ़","केला"],      ["گ","گاف","گاجر","🥕","गाफ़","गाजर"],
+  ["م","میم","مچھلی","🐟","मीम","मछली"],     ["ن","نون","ناک","👃","नून","नाक"],
+  ["ہ","ہے","ہاتھی","🐘","हे","हाथी"]
+];
+
 const PRAISE = ["Well done!","Great job!","You did it!","Super!"];
 
 /* ---------- SMALL HELPERS ---------- */
@@ -150,12 +186,27 @@ const shapeSvg = (s, c) => `<svg viewBox="0 0 100 100" fill="${c}" aria-hidden="
 
 /* ---------- SOUND ---------- */
 let soundOn = true, audio;
+const findVoice = code => ("speechSynthesis" in window) && speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(code));
+// text is English words, or { ur, hi } for the Urdu game
 function say(text) {
   if (!soundOn || !("speechSynthesis" in window)) return;
   speechSynthesis.cancel();
+  let lang = "en-GB", voice = null;
+  if (typeof text === "object") {
+    const urdu = findVoice("ur"), hindi = findVoice("hi");
+    if (!urdu && !hindi && speechSynthesis.getVoices().length) return;   // no suitable voice: stay quiet
+    voice = urdu || hindi || null;
+    lang = voice ? voice.lang.replace("_", "-") : "ur-PK";
+    text = !urdu && hindi ? text.hi : text.ur;
+  }
   const s = new SpeechSynthesisUtterance(text);
-  s.lang = "en-GB"; s.rate = 0.85; s.pitch = 1.15;
+  if (voice) s.voice = voice;
+  s.lang = lang; s.rate = 0.85; s.pitch = 1.15;
   speechSynthesis.speak(s);
+}
+function checkVoice() {      // tell parents if the Urdu questions cannot be spoken
+  const missing = !("speechSynthesis" in window) || (speechSynthesis.getVoices().length > 0 && !findVoice("ur") && !findVoice("hi"));
+  $("voiceNote").hidden = !(game === "urdu" && missing);
 }
 function chime() {
   if (!soundOn) return;
@@ -169,7 +220,7 @@ function chime() {
   } catch (e) {}
 }
 
-/* ---------- THE FOUR GAMES ----------
+/* ---------- THE GAMES ----------
    Each one returns: ask (the question), picture (optional),
    answer (the correct key) and choices ([key, what to show, what to say]) */
 const GAMES = {
@@ -196,6 +247,24 @@ const GAMES = {
     const words = shuffle(WORDS), w = words.find(x => x[0] !== lastAnswer);
     return { ask: `What starts with ${w[0]}?`, picture: `<span class="big">${w[0]}${w[0].toLowerCase()}</span>`, answer: w[0],
              choices: shuffle([w, ...words.filter(x => x !== w).slice(0, 2)]).map(x => [x[0], x[2], x[1]]) };
+  },
+  urdu() {
+    const list = shuffle(URDU.slice(0, URDU_LETTERS_USED)), t = list.find(x => x[0] !== lastAnswer);
+    const [letter, name, word, emoji, hName, hWord] = t;
+    const three = shuffle([t, ...list.filter(x => x !== t).slice(0, 2)]);
+    const showLetter = score % 2 === 0;      // take turns: letter → picture, then picture → letter
+    return {
+      ask: showLetter ? `${letter} سے کیا شروع ہوتا ہے؟` : "پہلا حرف کون سا ہے؟",
+      speak: showLetter ? { ur: `${name} سے کیا شروع ہوتا ہے؟`, hi: `${hName} से क्या शुरू होता है?` }
+                        : { ur: `${word}۔ پہلا حرف کون سا ہے؟`, hi: `${hWord}। पहला हर्फ़ कौन सा है?` },
+      picture: `<span class="big${showLetter ? "" : " emo"}">${showLetter ? letter : emoji}</span>`,
+      solved: `<span class="big">${letter}</span><span class="big emo">${emoji}</span><span class="word">${word}</span>`,
+      right: { ur: `${name} سے ${word}۔ شاباش!`, hi: `${hName} से ${hWord}। शाबाश!` },
+      wrong: Object.fromEntries(three.map(x => [x[0], { ur: `یہ ${showLetter ? x[2] : x[1]} ہے۔ پھر کوشش کریں!`,
+                                                       hi: `ये ${showLetter ? x[5] : x[4]} है। फिर कोशिश करें!` }])),
+      answer: letter,
+      choices: three.map(x => [x[0], showLetter ? `<span class="emo">${x[3]}</span>` : x[0], showLetter ? x[2] : x[1]])
+    };
   }
 };
 
@@ -210,7 +279,13 @@ function show(screen) {
 function drawStars() {
   $("stars").innerHTML = Array.from({ length: QUESTIONS_PER_GAME }, (_, i) => `<span class="${i < score ? "" : "off"}">⭐</span>`).join("");
 }
-function start(name) { clearTimeout(timer); game = name; score = 0; lastAnswer = null; show("play"); nextQuestion(); }
+function start(name) { clearTimeout(timer); game = name; score = 0; lastAnswer = null;
+  const urdu = name === "urdu";
+  ["play", "done"].forEach(id => { $(id).classList.toggle("ur", urdu); $(id).lang = urdu ? "ur" : "en"; $(id).dir = urdu ? "rtl" : "ltr"; });
+  $("doneText").textContent = urdu ? "شاباش!" : "Well done!";
+  $("againBtn").textContent = urdu ? "🔁 پھر کھیلیں" : "🔁 Play again";
+  checkVoice(); show("play"); nextQuestion();
+}
 
 function nextQuestion() {
   locked = false;
@@ -227,22 +302,23 @@ function nextQuestion() {
     b.onclick = () => check(b, key, spoken);
     $("choices").append(b);
   });
-  say(current.ask);
+  say(current.speak || current.ask);
 }
 function check(button, key, spoken) {
   if (locked || button.disabled) return;
   if (key !== current.answer) {           // wrong: name it kindly, then let them try again
     button.classList.add("wrong"); button.disabled = true;
-    say(`That's ${spoken}. Try again!`);
+    say(current.wrong ? current.wrong[key] : `That's ${spoken}. Try again!`);
     return;
   }
   locked = true; score++;                 // right: celebrate
   button.classList.add("right"); drawStars(); chime();
-  say(`${spoken}! ${pick(PRAISE)}`);
-  timer = setTimeout(score < QUESTIONS_PER_GAME ? nextQuestion : finish, 2300);
+  if (current.solved) $("picture").innerHTML = current.solved;
+  say(current.right || `${spoken}! ${pick(PRAISE)}`);
+  timer = setTimeout(score < QUESTIONS_PER_GAME ? nextQuestion : finish, current.solved ? 3200 : 2300);
 }
 function finish() {
-  show("done"); say("Well done! You got all the stars!"); chime();
+  show("done"); say(game === "urdu" ? { ur: "شاباش! آپ نے سارے ستارے جیت لیے!", hi: "शाबाश! आपने सारे सितारे जीत लिए!" } : "Well done! You got all the stars!"); chime();
   for (let i = 0; i < 24; i++) {
     const e = document.createElement("div");
     e.className = "bit"; e.textContent = pick(["⭐", "🎈", "🌸", "🎉"]);
@@ -254,13 +330,14 @@ function finish() {
 document.querySelectorAll("[data-game]").forEach(b => b.onclick = () => start(b.dataset.game));
 $("homeBtn").onclick = () => { clearTimeout(timer); if ("speechSynthesis" in window) speechSynthesis.cancel(); show("home"); };
 $("againBtn").onclick = () => start(game);
-$("askBtn").onclick = () => { if (!locked) say(current.ask); };
+$("askBtn").onclick = () => { if (!locked) say(current.speak || current.ask); };
 $("soundBtn").onclick = () => {
   soundOn = !soundOn;
   $("soundBtn").textContent = soundOn ? "🔊" : "🔇";
   $("soundBtn").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
   if (!soundOn && "speechSynthesis" in window) speechSynthesis.cancel();
 };
+if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = checkVoice;
 show("home");
 </script>
 </body>
