@@ -42,3 +42,12 @@ Babies 6–12 months (reaching, texture, cause and effect, first words, object p
 - Peekaboo lift-the-flap cards · First words picture cards (mama, ball, cup, dog) · Touch-and-feel texture board ·
   Where is it? hiding game cards · Animal sounds cards · Daily routine cards (bath, eat, sleep) · Clap and wave action cards
 Tag each with Finland area + Cambridge area; include parent guide and safety note.
+
+## Pinterest (account: pinterest.com/learnandgrowpk, renamed 28 Dec 2026)
+- Summara's rule (28 Dec): post every pin WITHOUT a designed background, especially kids' worksheets.
+  Use the plain worksheet page itself (PDF page rendered at ~130 dpi; baby card sets use page 2).
+- Only Early Years worksheets go on Pinterest from now on. Leave the 3 Matric pins as they are.
+- Boards: Baby Printables (0–12 months) · Preschool Worksheets (Ages 3–4) · Kindergarten Worksheets (Ages 4–5) ·
+  Free Printable Worksheets for Early Years (older mixed board).
+- Every pin links to pages/early-years-worksheets.html. About 5 pins a day.
+- Queue and texts: /home/claude/pins_ey/seq.json (plain images in /home/claude/pins_plain/).
