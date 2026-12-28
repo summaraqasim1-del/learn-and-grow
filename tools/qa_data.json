@@ -24482,5 +24482,602 @@
 ]
 ]
 ]
+},
+{
+"subject": "Physics",
+"title": "Information and Communication Technology",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+18
+]
+],
+"topics": [
+"Information and communication technology (ICT)",
+"Transmission of information: electrical signals, radio waves, light signals",
+"Telephone, fax, cell phone and photophone",
+"Fibre optics and total internal reflection",
+"Computer: hardware, software and storage devices",
+"Internet, email and uses of ICT"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The scientific way of collecting, storing, processing and sending information is:",
+"opts": [
+"information and communication technology",
+"electronics only",
+"mechanics",
+"thermodynamics"
+],
+"ans": "A"
+},
+{
+"stem": "In a telephone, sound is converted into electrical signals by the:",
+"opts": [
+"earpiece",
+"mouthpiece (microphone)",
+"dial",
+"bell"
+],
+"ans": "B"
+},
+{
+"stem": "Radio waves travel at the speed of:",
+"opts": [
+"sound",
+"a car",
+"light",
+"electrons in a wire"
+],
+"ans": "C"
+},
+{
+"stem": "Optical fibres work on the principle of:",
+"opts": [
+"refraction only",
+"diffraction",
+"interference",
+"total internal reflection"
+],
+"ans": "D"
+},
+{
+"stem": "A fax machine sends:",
+"opts": [
+"copies of documents through telephone lines",
+"only sound",
+"only video",
+"electricity"
+],
+"ans": "A"
+},
+{
+"stem": "The physical parts of a computer are called:",
+"opts": [
+"software",
+"hardware",
+"programs",
+"data"
+],
+"ans": "B"
+},
+{
+"stem": "A set of instructions that tells a computer what to do is:",
+"opts": [
+"hardware",
+"a monitor",
+"software",
+"a cable"
+],
+"ans": "C"
+},
+{
+"stem": "Which of these is an optical storage device?",
+"opts": [
+"floppy disk",
+"RAM",
+"hard disk",
+"CD/DVD"
+],
+"ans": "D"
+},
+{
+"stem": "1 byte is equal to:",
+"opts": [
+"8 bits",
+"4 bits",
+"16 bits",
+"1024 bits"
+],
+"ans": "A"
+},
+{
+"stem": "A worldwide network of computers is the:",
+"opts": [
+"intranet",
+"internet",
+"LAN only",
+"telephone"
+],
+"ans": "B"
+},
+{
+"stem": "Sending a message from one computer to another through the internet is:",
+"opts": [
+"fax",
+"telegram",
+"email",
+"photophone"
+],
+"ans": "C"
+},
+{
+"stem": "Communication satellites are used to send:",
+"opts": [
+"sound waves only",
+"electric current",
+"ultrasound",
+"radio and microwave signals around the Earth"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What is ICT? Name three of its components.",
+"Information and communication technology: the scientific use of computers and telecommunication to collect, store, process and send information; components: computers, telephones, cell phones, fax, radio, TV, satellites, internet (any three)."
+],
+[
+"Describe briefly how a telephone works.",
+"The mouthpiece (microphone) changes sound into varying electrical signals; these travel through wires or as radio waves to the receiver; the earpiece (loudspeaker) changes the signals back into sound."
+],
+[
+"Give three advantages of optical fibres.",
+"Carry far more information; very little signal loss over long distances; no electrical interference; light and thin; secure from tapping (any three)."
+],
+[
+"Differentiate between hardware and software.",
+"Hardware: physical parts of a computer (keyboard, monitor, CPU, printer); software: programs and instructions that run on the hardware (operating system, word processor)."
+],
+[
+"Name four storage devices of a computer.",
+"Hard disk, USB flash drive, CD/DVD, memory card, RAM, ROM (any four)."
+],
+[
+"Give three uses of the internet.",
+"Email and messaging; searching for information and online learning; e-commerce and online banking; video calls; news and entertainment (any three)."
+]
+],
+"long": [
+[
+[
+"Explain how light travels through an optical fibre.",
+"An optical fibre has a glass core of high refractive index surrounded by cladding of lower refractive index; light enters at one end and strikes the core–cladding boundary at an angle greater than the critical angle; it is totally internally reflected again and again along the fibre, even round bends; information is sent as light pulses and changed back to electrical signals at the other end."
+],
+[
+"Give two uses of optical fibres.",
+"Telephone, internet and cable TV links; endoscopes for looking inside the body; decorative lights (any two)."
+]
+],
+[
+[
+"Describe how radio waves are used to transmit information.",
+"Sound is changed into electrical signals by a microphone; the signal is combined with a high-frequency carrier wave (modulation, AM or FM); the transmitter aerial sends out radio waves; a receiver aerial picks them up; the receiver separates the signal from the carrier and a loudspeaker changes it back to sound."
+],
+[
+"Why are satellites needed for long-distance communication?",
+"Microwaves travel in straight lines and cannot follow the curve of the Earth; satellites receive signals and relay them to distant places."
+]
+],
+[
+[
+"Describe the main parts of a computer and their functions.",
+"Input devices (keyboard, mouse, scanner) enter data; CPU processes data and controls the computer; memory (RAM, ROM) stores data and instructions; storage devices (hard disk, USB, CD) keep data permanently; output devices (monitor, printer, speakers) show results."
+],
+[
+"Give two harmful effects of excessive use of ICT.",
+"Eye strain and poor posture; less physical activity; addiction to games or social media; cybercrime and loss of privacy (any two)."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Atomic Structure",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+19
+]
+],
+"topics": [
+"Early ideas of the atom",
+"Discovery of the electron: cathode rays",
+"Thomson's plum pudding model",
+"Rutherford's alpha-scattering experiment and nuclear model",
+"Bohr's model and energy levels",
+"Protons, neutrons and electrons; atomic number and mass number"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The electron was discovered by:",
+"opts": [
+"J. J. Thomson",
+"Rutherford",
+"Chadwick",
+"Bohr"
+],
+"ans": "A"
+},
+{
+"stem": "Thomson's model of the atom is called the:",
+"opts": [
+"nuclear model",
+"plum pudding model",
+"planetary model",
+"quantum model"
+],
+"ans": "B"
+},
+{
+"stem": "In Rutherford's experiment, alpha particles were fired at a thin foil of:",
+"opts": [
+"copper",
+"aluminium",
+"gold",
+"iron"
+],
+"ans": "C"
+},
+{
+"stem": "Most alpha particles passed straight through the foil, showing that the atom is:",
+"opts": [
+"solid throughout",
+"negatively charged",
+"positively charged throughout",
+"mostly empty space"
+],
+"ans": "D"
+},
+{
+"stem": "The positive charge and most of the mass of an atom is in the:",
+"opts": [
+"nucleus",
+"electron shells",
+"outer orbit",
+"empty space"
+],
+"ans": "A"
+},
+{
+"stem": "The neutron was discovered by:",
+"opts": [
+"Thomson",
+"James Chadwick",
+"Rutherford",
+"Dalton"
+],
+"ans": "B"
+},
+{
+"stem": "According to Bohr, electrons revolve in fixed:",
+"opts": [
+"nuclei",
+"molecules",
+"orbits (energy levels)",
+"rays"
+],
+"ans": "C"
+},
+{
+"stem": "When an electron jumps from a higher to a lower energy level, it:",
+"opts": [
+"absorbs energy",
+"becomes a proton",
+"stops moving",
+"emits energy as light"
+],
+"ans": "D"
+},
+{
+"stem": "The number of protons in an atom is its:",
+"opts": [
+"atomic number",
+"mass number",
+"neutron number",
+"valency"
+],
+"ans": "A"
+},
+{
+"stem": "An atom of <sup>23</sup><sub>11</sub>Na has how many neutrons?",
+"opts": [
+"11",
+"12",
+"23",
+"34"
+],
+"ans": "B"
+},
+{
+"stem": "The charge on a neutron is:",
+"opts": [
+"positive",
+"negative",
+"zero",
+"double positive"
+],
+"ans": "C"
+},
+{
+"stem": "Atoms are electrically neutral because they have equal numbers of:",
+"opts": [
+"protons and neutrons",
+"neutrons and electrons",
+"nuclei and shells",
+"protons and electrons"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Describe Thomson's plum pudding model of the atom.",
+"The atom is a sphere of positive charge with negatively charged electrons embedded in it like plums in a pudding; the total positive and negative charges are equal, so the atom is neutral."
+],
+[
+"Give two observations of Rutherford's alpha-scattering experiment.",
+"Most alpha particles passed straight through the gold foil; a few were deflected through large angles; a very few (about 1 in 8000) bounced back."
+],
+[
+"State two conclusions of Rutherford's experiment.",
+"Most of the atom is empty space; the positive charge and almost all the mass are concentrated in a tiny central nucleus."
+],
+[
+"State two postulates of Bohr's model.",
+"Electrons revolve around the nucleus in fixed circular orbits (energy levels) without losing energy; an electron emits or absorbs energy only when it jumps from one orbit to another."
+],
+[
+"Find the number of protons, neutrons and electrons in <sup>35</sup><sub>17</sub>Cl.",
+"Protons = 17; electrons = 17; neutrons = 35 − 17 = 18."
+],
+[
+"Compare the charge and mass of the proton, neutron and electron.",
+"Proton: +1, mass about 1 u; neutron: 0, mass about 1 u; electron: −1, mass about 1/1840 of a proton."
+]
+],
+"long": [
+[
+[
+"Describe Rutherford's alpha-particle scattering experiment and its results.",
+"A narrow beam of alpha particles from a radioactive source was aimed at a very thin gold foil in a vacuum; a zinc sulphide screen around the foil showed flashes where particles hit; most passed straight through, some were deflected, very few bounced back; conclusion: a tiny, dense, positive nucleus with electrons around it and mostly empty space."
+],
+[
+"Why did Rutherford's model need improvement?",
+"By classical physics a revolving electron should radiate energy and spiral into the nucleus, so the atom would not be stable; it also could not explain line spectra."
+]
+],
+[
+[
+"Explain Bohr's model of the hydrogen atom and how it explains the emission of light.",
+"The electron moves in fixed orbits of definite energy around the nucleus; it does not radiate while in an orbit; when given energy it jumps to a higher orbit (excited state); when it falls back to a lower orbit it emits a photon of energy equal to the difference between the levels, E = hf, giving lines of definite frequency in the spectrum."
+],
+[
+"What is the ground state of an atom?",
+"The lowest energy state, in which the electrons occupy the lowest available energy levels."
+]
+],
+[
+[
+"Describe the structure of an atom in terms of protons, neutrons and electrons, using atomic number and mass number.",
+"The nucleus contains protons (+) and neutrons (no charge), together called nucleons; electrons (−) move around the nucleus in shells; atomic number Z = number of protons (= electrons in a neutral atom); mass number A = protons + neutrons; neutrons N = A − Z; symbol written as <sup>A</sup><sub>Z</sub>X."
+],
+[
+"How many neutrons are in <sup>27</sup><sub>13</sub>Al?",
+"N = A − Z = 27 − 13 = 14."
+]
+]
+]
+},
+{
+"subject": "Physics",
+"title": "Nuclear Structure",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+20
+]
+],
+"topics": [
+"Nucleus, nucleons and isotopes",
+"Natural radioactivity: alpha, beta and gamma radiation",
+"Radioactive decay and half-life",
+"Nuclear fission and fusion; nuclear energy",
+"Uses of radioisotopes",
+"Hazards of radiation and safety"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "Atoms of the same element with different numbers of neutrons are:",
+"opts": [
+"isotopes",
+"isobars",
+"ions",
+"allotropes"
+],
+"ans": "A"
+},
+{
+"stem": "Radioactivity was discovered by:",
+"opts": [
+"Rutherford",
+"Henri Becquerel",
+"Chadwick",
+"Newton"
+],
+"ans": "B"
+},
+{
+"stem": "An alpha particle is a:",
+"opts": [
+"fast electron",
+"neutron",
+"helium nucleus",
+"photon"
+],
+"ans": "C"
+},
+{
+"stem": "The radiation that can be stopped by a sheet of paper is:",
+"opts": [
+"gamma",
+"beta",
+"X-rays",
+"alpha"
+],
+"ans": "D"
+},
+{
+"stem": "Gamma rays are:",
+"opts": [
+"electromagnetic waves",
+"positively charged particles",
+"electrons",
+"neutrons"
+],
+"ans": "A"
+},
+{
+"stem": "In beta decay, the atomic number of the nucleus:",
+"opts": [
+"decreases by 2",
+"increases by 1",
+"stays the same",
+"decreases by 4"
+],
+"ans": "B"
+},
+{
+"stem": "The time in which half the radioactive nuclei decay is the:",
+"opts": [
+"life",
+"decay constant",
+"half-life",
+"period"
+],
+"ans": "C"
+},
+{
+"stem": "The splitting of a heavy nucleus into two lighter nuclei is:",
+"opts": [
+"fusion",
+"ionisation",
+"radioactivity",
+"fission"
+],
+"ans": "D"
+},
+{
+"stem": "The Sun produces energy by nuclear:",
+"opts": [
+"fusion",
+"fission",
+"combustion",
+"radiation only"
+],
+"ans": "A"
+},
+{
+"stem": "A radioisotope used to treat cancer is:",
+"opts": [
+"carbon-12",
+"cobalt-60",
+"sodium-23",
+"oxygen-16"
+],
+"ans": "B"
+},
+{
+"stem": "Carbon-14 is used to find the:",
+"opts": [
+"thickness of paper",
+"speed of light",
+"age of ancient remains",
+"mass of the Sun"
+],
+"ans": "C"
+},
+{
+"stem": "The most penetrating radiation is:",
+"opts": [
+"alpha",
+"beta",
+"cathode rays",
+"gamma"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"What are isotopes? Give an example.",
+"Atoms of the same element with the same atomic number but different mass numbers (different numbers of neutrons); e.g. hydrogen: protium <sup>1</sup>H, deuterium <sup>2</sup>H, tritium <sup>3</sup>H; or carbon-12 and carbon-14."
+],
+[
+"Compare alpha, beta and gamma radiation in charge and penetrating power.",
+"Alpha: +2, stopped by paper; beta: −1, stopped by a few mm of aluminium; gamma: no charge, reduced only by thick lead or concrete."
+],
+[
+"Define half-life. A sample of 80 g has a half-life of 2 days. How much remains after 6 days?",
+"Time for half the radioactive nuclei in a sample to decay; 6 days = 3 half-lives: 80 → 40 → 20 → 10 g."
+],
+[
+"Differentiate between nuclear fission and nuclear fusion.",
+"Fission: a heavy nucleus (uranium-235) splits into lighter nuclei, releasing energy and neutrons; fusion: light nuclei (hydrogen isotopes) join to form a heavier nucleus at very high temperature, releasing even more energy."
+],
+[
+"Give three uses of radioisotopes.",
+"Treating cancer (cobalt-60); medical tracers (iodine-131 for thyroid); carbon dating; sterilising instruments and food; checking thickness in industry; smoke detectors (any three)."
+],
+[
+"Give three safety precautions when handling radioactive materials.",
+"Use tongs, never touch with hands; store in lead-lined containers; keep a safe distance and limit exposure time; wear protective clothing and film badges (any three)."
+]
+],
+"long": [
+[
+[
+"Describe the three types of radiation emitted by radioactive substances and their properties.",
+"Alpha: helium nuclei (2p + 2n), charge +2, most ionising, range a few cm in air, stopped by paper; beta: fast electrons, charge −1, moderately ionising, stopped by aluminium; gamma: high-energy electromagnetic waves, no charge, least ionising, very penetrating, reduced by thick lead; alpha and beta are deflected in electric and magnetic fields in opposite directions, gamma is not deflected."
+],
+[
+"Write the change in atomic and mass number in alpha decay.",
+"Atomic number decreases by 2 and mass number decreases by 4: <sup>A</sup><sub>Z</sub>X → <sup>A−4</sup><sub>Z−2</sub>Y + <sup>4</sup><sub>2</sub>He."
+]
+],
+[
+[
+"Explain nuclear fission and how a chain reaction is used in a nuclear power station.",
+"A slow neutron strikes a uranium-235 nucleus, which splits into two smaller nuclei, releasing energy and 2–3 neutrons; these neutrons split more uranium nuclei – a chain reaction; in a reactor, control rods absorb extra neutrons to keep it steady, a moderator slows the neutrons; the heat makes steam that turns turbines to generate electricity."
+],
+[
+"Give one advantage and one disadvantage of nuclear power.",
+"Advantage: large energy from small fuel, no CO<sub>2</sub>; disadvantage: dangerous radioactive waste and risk of accidents."
+]
+],
+[
+[
+"Describe the harmful effects of radiation and how we protect ourselves from it.",
+"Radiation ionises cells, damaging tissues and DNA; causes burns, radiation sickness, cancer and genetic mutations; protection: shielding with lead or concrete, keeping distance, limiting time of exposure, using tongs and lead containers, wearing film badges to monitor dose."
+],
+[
+"Why is gamma radiation used to sterilise medical instruments?",
+"It is very penetrating and kills bacteria even through sealed packaging, without heating the instruments."
+]
+]
+]
 }
 ]
