@@ -25079,5 +25079,800 @@
 ]
 ]
 ]
+},
+{
+"subject": "Mathematics",
+"title": "Linear Inequalities in Two Variables",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+5
+]
+],
+"topics": [
+"Linear inequalities in two variables",
+"Graphing the boundary line (solid or dashed)",
+"Half-planes and test points",
+"Systems of linear inequalities; feasible region",
+"Corner points of a feasible region",
+"Simple linear programming problems"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The boundary line of <i>x</i> + <i>y</i> &lt; 4 is drawn as a:",
+"opts": [
+"dashed line",
+"solid line",
+"curve",
+"circle"
+],
+"ans": "A"
+},
+{
+"stem": "The boundary line of 2<i>x</i> − <i>y</i> ≥ 3 is drawn as a:",
+"opts": [
+"dashed line",
+"solid line",
+"parabola",
+"vertical line only"
+],
+"ans": "B"
+},
+{
+"stem": "Which point satisfies <i>x</i> + <i>y</i> &gt; 5?",
+"opts": [
+"(1, 2)",
+"(2, 3)",
+"(4, 3)",
+"(0, 0)"
+],
+"ans": "C"
+},
+{
+"stem": "The point (0, 0) satisfies:",
+"opts": [
+"<i>x</i> + <i>y</i> &gt; 2",
+"<i>x</i> − <i>y</i> &gt; 1",
+"2<i>x</i> + <i>y</i> ≥ 4",
+"<i>x</i> + 2<i>y</i> &lt; 6"
+],
+"ans": "D"
+},
+{
+"stem": "The graph of <i>x</i> ≥ 0 is the half-plane:",
+"opts": [
+"on and to the right of the <i>y</i>-axis",
+"to the left of the <i>y</i>-axis",
+"below the <i>x</i>-axis",
+"above the line y = x"
+],
+"ans": "A"
+},
+{
+"stem": "The graph of <i>y</i> ≤ 0 is the half-plane:",
+"opts": [
+"above the <i>x</i>-axis",
+"on and below the <i>x</i>-axis",
+"left of the <i>y</i>-axis",
+"right of the <i>y</i>-axis"
+],
+"ans": "B"
+},
+{
+"stem": "The region that satisfies all the inequalities of a system is the:",
+"opts": [
+"boundary",
+"half-line",
+"feasible region",
+"empty set"
+],
+"ans": "C"
+},
+{
+"stem": "The boundary line of 3<i>x</i> + 2<i>y</i> ≤ 12 cuts the <i>x</i>-axis at:",
+"opts": [
+"(0, 6)",
+"(6, 0)",
+"(0, 4)",
+"(4, 0)"
+],
+"ans": "D"
+},
+{
+"stem": "The boundary line of 3<i>x</i> + 2<i>y</i> ≤ 12 cuts the <i>y</i>-axis at:",
+"opts": [
+"(0, 6)",
+"(0, 4)",
+"(6, 0)",
+"(4, 0)"
+],
+"ans": "A"
+},
+{
+"stem": "In linear programming, the maximum or minimum value occurs at a:",
+"opts": [
+"point outside the region",
+"corner point of the feasible region",
+"midpoint of a side",
+"point on the axis only"
+],
+"ans": "B"
+},
+{
+"stem": "Which point lies in the region <i>x</i> ≥ 0, <i>y</i> ≥ 0, <i>x</i> + <i>y</i> ≤ 3?",
+"opts": [
+"(4, 0)",
+"(2, 2)",
+"(1, 1)",
+"(−1, 1)"
+],
+"ans": "C"
+},
+{
+"stem": "The conditions <i>x</i> ≥ 0 and <i>y</i> ≥ 0 are called:",
+"opts": [
+"objective functions",
+"boundary lines",
+"corner points",
+"non-negative constraints"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Graph the inequality <i>x</i> + 2<i>y</i> ≤ 6.",
+"Draw the solid line <i>x</i> + 2<i>y</i> = 6 through (6, 0) and (0, 3); test (0, 0): 0 ≤ 6 is true, so shade the half-plane containing the origin."
+],
+[
+"Graph the inequality 2<i>x</i> − <i>y</i> &gt; 4.",
+"Draw the dashed line 2<i>x</i> − <i>y</i> = 4 through (2, 0) and (0, −4); test (0, 0): 0 &gt; 4 is false, so shade the side not containing the origin."
+],
+[
+"Check whether (2, 1) and (3, 4) satisfy 3<i>x</i> − <i>y</i> ≥ 5.",
+"(2, 1): 6 − 1 = 5 ≥ 5 ✓; (3, 4): 9 − 4 = 5 ≥ 5 ✓; both satisfy it."
+],
+[
+"What is a feasible region?",
+"The set of all points that satisfy every inequality (constraint) of a system at the same time; it is shown as the common shaded region on the graph."
+],
+[
+"Find the corner points of the region <i>x</i> ≥ 0, <i>y</i> ≥ 0, <i>x</i> + <i>y</i> ≤ 4.",
+"(0, 0), (4, 0) and (0, 4)."
+],
+[
+"Find the maximum of <i>f</i> = 2<i>x</i> + 3<i>y</i> at the corner points (0, 0), (4, 0), (0, 4).",
+"<i>f</i>(0, 0) = 0; <i>f</i>(4, 0) = 8; <i>f</i>(0, 4) = 12; maximum = 12 at (0, 4)."
+]
+],
+"long": [
+[
+[
+"Graph the system <i>x</i> + <i>y</i> ≤ 5, <i>x</i> − <i>y</i> ≤ 1, <i>x</i> ≥ 0, <i>y</i> ≥ 0 and shade the feasible region.",
+"Solid lines <i>x</i> + <i>y</i> = 5 (through (5, 0), (0, 5)) and <i>x</i> − <i>y</i> = 1 (through (1, 0), (0, −1)); both tests at (0, 0) are true, so shade towards the origin; with the axes, the feasible region is the quadrilateral with corners (0, 0), (1, 0), (3, 2), (0, 5)."
+],
+[
+"Find the corner point where the two lines meet.",
+"Solving <i>x</i> + <i>y</i> = 5 and <i>x</i> − <i>y</i> = 1: 2<i>x</i> = 6, <i>x</i> = 3, <i>y</i> = 2; point (3, 2)."
+]
+],
+[
+[
+"Find the maximum and minimum values of <i>f</i> = 3<i>x</i> + 2<i>y</i> subject to <i>x</i> + <i>y</i> ≤ 5, <i>x</i> − <i>y</i> ≤ 1, <i>x</i> ≥ 0, <i>y</i> ≥ 0.",
+"Corner points: (0, 0) → 0; (1, 0) → 3; (3, 2) → 13; (0, 5) → 10; maximum = 13 at (3, 2); minimum = 0 at (0, 0)."
+],
+[
+"Why is the optimum value checked only at corner points?",
+"For a linear objective function over a convex feasible region, the largest and smallest values always occur at the vertices (corner points)."
+]
+],
+[
+[
+"Graph 2<i>x</i> + 3<i>y</i> ≥ 6 and <i>y</i> &lt; 4 together and describe the solution region.",
+"Solid line 2<i>x</i> + 3<i>y</i> = 6 through (3, 0) and (0, 2); (0, 0) gives 0 ≥ 6 false, so shade away from the origin; dashed line <i>y</i> = 4; shade below it; the solution is the region above or on 2<i>x</i> + 3<i>y</i> = 6 and strictly below <i>y</i> = 4."
+],
+[
+"Is (1, 1) in this region?",
+"2 + 3 = 5 ≥ 6 is false, so (1, 1) is not in the region."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Quadratic Equations",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+6
+]
+],
+"topics": [
+"Standard form <i>ax</i><sup>2</sup> + <i>bx</i> + <i>c</i> = 0",
+"Solution by factorisation",
+"Completing the square",
+"Quadratic formula",
+"Discriminant and nature of roots",
+"Sum and product of roots; forming equations; word problems"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The standard form of a quadratic equation is:",
+"opts": [
+"<i>a</i><i>x</i><sup>2</sup> + <i>b</i><i>x</i> + <i>c</i> = 0, <i>a</i> ≠ 0",
+"<i>a</i><i>x</i> + <i>b</i> = 0",
+"<i>a</i><i>x</i><sup>3</sup> + <i>b</i> = 0",
+"<i>x</i><sup>2</sup> = 0 only"
+],
+"ans": "A"
+},
+{
+"stem": "The roots of <i>x</i><sup>2</sup> − 9 = 0 are:",
+"opts": [
+"3, 3",
+"±3",
+"±9",
+"0, 9"
+],
+"ans": "B"
+},
+{
+"stem": "The roots of <i>x</i><sup>2</sup> − 5<i>x</i> + 6 = 0 are:",
+"opts": [
+"−2, −3",
+"1, 6",
+"2, 3",
+"−1, 6"
+],
+"ans": "C"
+},
+{
+"stem": "The discriminant of <i>ax</i><sup>2</sup> + <i>bx</i> + <i>c</i> = 0 is:",
+"opts": [
+"<i>b</i><sup>2</sup> + 4<i>ac</i>",
+"<i>a</i><sup>2</sup> − 4<i>bc</i>",
+"√(<i>b</i><sup>2</sup> − 4<i>ac</i>)",
+"<i>b</i><sup>2</sup> − 4<i>ac</i>"
+],
+"ans": "D"
+},
+{
+"stem": "If the discriminant is negative, the roots are:",
+"opts": [
+"complex (imaginary)",
+"real and equal",
+"real and unequal",
+"rational"
+],
+"ans": "A"
+},
+{
+"stem": "If the discriminant is zero, the roots are:",
+"opts": [
+"imaginary",
+"real and equal",
+"real and unequal",
+"irrational"
+],
+"ans": "B"
+},
+{
+"stem": "The sum of the roots of 2<i>x</i><sup>2</sup> − 6<i>x</i> + 5 = 0 is:",
+"opts": [
+"−3",
+"5/2",
+"3",
+"−5/2"
+],
+"ans": "C"
+},
+{
+"stem": "The product of the roots of 2<i>x</i><sup>2</sup> − 6<i>x</i> + 5 = 0 is:",
+"opts": [
+"3",
+"−3",
+"−5/2",
+"5/2"
+],
+"ans": "D"
+},
+{
+"stem": "The discriminant of <i>x</i><sup>2</sup> + 4<i>x</i> + 4 = 0 is:",
+"opts": [
+"0",
+"8",
+"16",
+"32"
+],
+"ans": "A"
+},
+{
+"stem": "The quadratic equation whose roots are 2 and 5 is:",
+"opts": [
+"<i>x</i><sup>2</sup> + 7<i>x</i> + 10 = 0",
+"<i>x</i><sup>2</sup> − 7<i>x</i> + 10 = 0",
+"<i>x</i><sup>2</sup> − 3<i>x</i> − 10 = 0",
+"<i>x</i><sup>2</sup> + 3<i>x</i> − 10 = 0"
+],
+"ans": "B"
+},
+{
+"stem": "To complete the square for <i>x</i><sup>2</sup> + 6<i>x</i>, we add:",
+"opts": [
+"6",
+"3",
+"9",
+"36"
+],
+"ans": "C"
+},
+{
+"stem": "The roots of <i>x</i><sup>2</sup> + 1 = 0 are:",
+"opts": [
+"±1",
+"1, 0",
+"no roots at all",
+"±<i>i</i>"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Solve by factorisation: <i>x</i><sup>2</sup> − 7<i>x</i> + 12 = 0.",
+"(<i>x</i> − 3)(<i>x</i> − 4) = 0, so <i>x</i> = 3 or <i>x</i> = 4."
+],
+[
+"Solve by completing the square: <i>x</i><sup>2</sup> + 4<i>x</i> − 5 = 0.",
+"<i>x</i><sup>2</sup> + 4<i>x</i> + 4 = 9; (<i>x</i> + 2)<sup>2</sup> = 9; <i>x</i> + 2 = ±3; <i>x</i> = 1 or <i>x</i> = −5."
+],
+[
+"Solve using the quadratic formula: 2<i>x</i><sup>2</sup> − 3<i>x</i> − 2 = 0.",
+"<i>x</i> = [3 ± √(9 + 16)]/4 = (3 ± 5)/4; <i>x</i> = 2 or <i>x</i> = −1/2."
+],
+[
+"Find the nature of the roots of 3<i>x</i><sup>2</sup> − 2<i>x</i> + 1 = 0.",
+"Disc = 4 − 12 = −8 &lt; 0, so the roots are complex (imaginary) and unequal."
+],
+[
+"Find the sum and product of the roots of 3<i>x</i><sup>2</sup> + 5<i>x</i> − 2 = 0.",
+"Sum = −<i>b</i>/<i>a</i> = −5/3; product = <i>c</i>/<i>a</i> = −2/3."
+],
+[
+"Form the quadratic equation whose roots are −3 and 4.",
+"<i>x</i><sup>2</sup> − (sum)<i>x</i> + product = 0: <i>x</i><sup>2</sup> − <i>x</i> − 12 = 0."
+]
+],
+"long": [
+[
+[
+"The product of two consecutive positive integers is 132. Find the integers.",
+"Let them be <i>x</i> and <i>x</i> + 1; <i>x</i>(<i>x</i> + 1) = 132; <i>x</i><sup>2</sup> + <i>x</i> − 132 = 0; (<i>x</i> + 12)(<i>x</i> − 11) = 0; <i>x</i> = 11 (positive); integers are 11 and 12."
+],
+[
+"Check your answer.",
+"11 × 12 = 132 ✓, and they are consecutive positive integers."
+]
+],
+[
+[
+"For what value of <i>k</i> does <i>x</i><sup>2</sup> + <i>k</i><i>x</i> + 9 = 0 have equal roots? Find the roots.",
+"Equal roots when disc = 0: <i>k</i><sup>2</sup> − 36 = 0, <i>k</i> = ±6; for <i>k</i> = 6: (<i>x</i> + 3)<sup>2</sup> = 0, root −3 (twice); for <i>k</i> = −6: (<i>x</i> − 3)<sup>2</sup> = 0, root 3 (twice)."
+],
+[
+"State the three cases of the nature of roots.",
+"Disc &gt; 0: real and unequal; disc = 0: real and equal; disc &lt; 0: complex and unequal."
+]
+],
+[
+[
+"Derive the quadratic formula by completing the square.",
+"<i>a</i><i>x</i><sup>2</sup> + <i>b</i><i>x</i> + <i>c</i> = 0; divide by <i>a</i>: <i>x</i><sup>2</sup> + (<i>b</i>/<i>a</i>)<i>x</i> = −<i>c</i>/<i>a</i>; add (<i>b</i>/2<i>a</i>)<sup>2</sup>: (<i>x</i> + <i>b</i>/2<i>a</i>)<sup>2</sup> = (<i>b</i><sup>2</sup> − 4<i>ac</i>)/4<i>a</i><sup>2</sup>; take square root: <i>x</i> + <i>b</i>/2<i>a</i> = ±√(<i>b</i><sup>2</sup> − 4<i>ac</i>)/2<i>a</i>; <i>x</i> = [−<i>b</i> ± √(<i>b</i><sup>2</sup> − 4<i>ac</i>)]/2<i>a</i>."
+],
+[
+"Use it to solve <i>x</i><sup>2</sup> − 2<i>x</i> − 1 = 0.",
+"<i>x</i> = [2 ± √(4 + 4)]/2 = 1 ± √2."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Co-ordinate Geometry",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+7
+]
+],
+"topics": [
+"Distance between two points",
+"Mid-point of a line segment",
+"Slope (gradient) of a line",
+"Equation of a line: slope-intercept and point-slope forms",
+"Two-point and intercept forms",
+"Collinear points; parallel and perpendicular lines"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The distance between (0, 0) and (3, 4) is:",
+"opts": [
+"5",
+"7",
+"25",
+"1"
+],
+"ans": "A"
+},
+{
+"stem": "The mid-point of (2, 4) and (6, 8) is:",
+"opts": [
+"(8, 12)",
+"(4, 6)",
+"(2, 2)",
+"(3, 5)"
+],
+"ans": "B"
+},
+{
+"stem": "The slope of the line through (1, 2) and (3, 6) is:",
+"opts": [
+"1/2",
+"4",
+"2",
+"−2"
+],
+"ans": "C"
+},
+{
+"stem": "The slope of <i>y</i> = 3<i>x</i> − 5 is:",
+"opts": [
+"−5",
+"5",
+"1/3",
+"3"
+],
+"ans": "D"
+},
+{
+"stem": "The <i>y</i>-intercept of <i>y</i> = 3<i>x</i> − 5 is:",
+"opts": [
+"−5",
+"3",
+"5",
+"0"
+],
+"ans": "A"
+},
+{
+"stem": "Two lines are parallel if their slopes are:",
+"opts": [
+"negative reciprocals",
+"equal",
+"both zero only",
+"different"
+],
+"ans": "B"
+},
+{
+"stem": "Two lines are perpendicular if the product of their slopes is:",
+"opts": [
+"0",
+"1",
+"−1",
+"2"
+],
+"ans": "C"
+},
+{
+"stem": "The slope of a horizontal line is:",
+"opts": [
+"1",
+"undefined",
+"−1",
+"0"
+],
+"ans": "D"
+},
+{
+"stem": "The slope of a vertical line is:",
+"opts": [
+"undefined",
+"0",
+"1",
+"−1"
+],
+"ans": "A"
+},
+{
+"stem": "The equation of the <i>x</i>-axis is:",
+"opts": [
+"<i>x</i> = 0",
+"<i>y</i> = 0",
+"<i>y</i> = <i>x</i>",
+"<i>x</i> + <i>y</i> = 0"
+],
+"ans": "B"
+},
+{
+"stem": "The line <i>x</i>/2 + <i>y</i>/3 = 1 cuts the <i>x</i>-axis at:",
+"opts": [
+"(0, 3)",
+"(3, 0)",
+"(2, 0)",
+"(0, 2)"
+],
+"ans": "C"
+},
+{
+"stem": "Points that lie on the same straight line are called:",
+"opts": [
+"concyclic",
+"parallel",
+"coincident",
+"collinear"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Find the distance between A(−2, 3) and B(4, −5).",
+"AB = √[(4 + 2)<sup>2</sup> + (−5 − 3)<sup>2</sup>] = √(36 + 64) = √100 = 10."
+],
+[
+"Find the mid-point of the segment joining (−3, 5) and (7, −1).",
+"M = ((−3 + 7)/2, (5 − 1)/2) = (2, 2)."
+],
+[
+"Find the slope of the line through (−1, 4) and (3, −4).",
+"<i>m</i> = (−4 − 4)/(3 + 1) = −8/4 = −2."
+],
+[
+"Find the equation of the line with slope 2 passing through (1, −3).",
+"<i>y</i> + 3 = 2(<i>x</i> − 1); <i>y</i> = 2<i>x</i> − 5."
+],
+[
+"Find the equation of the line through (2, 1) and (4, 5).",
+"<i>m</i> = (5 − 1)/(4 − 2) = 2; <i>y</i> − 1 = 2(<i>x</i> − 2); <i>y</i> = 2<i>x</i> − 3."
+],
+[
+"Show that A(1, 2), B(2, 4) and C(4, 8) are collinear.",
+"Slope AB = (4 − 2)/(2 − 1) = 2; slope BC = (8 − 4)/(4 − 2) = 2; equal slopes with common point B, so the points are collinear."
+]
+],
+"long": [
+[
+[
+"Show that the points A(0, 0), B(4, 0), C(4, 3) form a right-angled triangle. Find its area.",
+"AB = 4, BC = 3, AC = √(16 + 9) = 5; AB<sup>2</sup> + BC<sup>2</sup> = 16 + 9 = 25 = AC<sup>2</sup>, so by the converse of Pythagoras the angle at B is 90°; area = ½ × 4 × 3 = 6 square units."
+],
+[
+"Find the mid-point of the hypotenuse AC.",
+"(2, 1.5)."
+]
+],
+[
+[
+"Show that the lines 2<i>x</i> − <i>y</i> + 3 = 0 and <i>x</i> + 2<i>y</i> − 4 = 0 are perpendicular, and find their point of intersection.",
+"Slopes: <i>y</i> = 2<i>x</i> + 3 gives <i>m</i><sub>1</sub> = 2; <i>y</i> = −½<i>x</i> + 2 gives <i>m</i><sub>2</sub> = −½; <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = −1, so perpendicular; solving: <i>y</i> = 2<i>x</i> + 3 into <i>x</i> + 2(2<i>x</i> + 3) = 4 → 5<i>x</i> = −2, <i>x</i> = −2/5, <i>y</i> = 11/5; point (−2/5, 11/5)."
+],
+[
+"Write the equation of the line through (0, 0) parallel to 2<i>x</i> − <i>y</i> + 3 = 0.",
+"Slope 2: <i>y</i> = 2<i>x</i>."
+]
+],
+[
+[
+"Find the equation of the line with <i>x</i>-intercept 3 and <i>y</i>-intercept −2, and write it in general form.",
+"Intercept form: <i>x</i>/3 + <i>y</i>/(−2) = 1; multiply by 6: 2<i>x</i> − 3<i>y</i> = 6; general form 2<i>x</i> − 3<i>y</i> − 6 = 0; slope = 2/3."
+],
+[
+"Does the point (6, 2) lie on this line?",
+"2(6) − 3(2) − 6 = 12 − 6 − 6 = 0, so yes."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Angle between Lines",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+8
+]
+],
+"topics": [
+"Inclination and slope: <i>m</i> = tan θ",
+"Angle between two lines: tan θ = (<i>m</i><sub>2</sub> − <i>m</i><sub>1</sub>)/(1 + <i>m</i><sub>1</sub><i>m</i><sub>2</sub>)",
+"Conditions for parallel and perpendicular lines",
+"Lines through a point parallel or perpendicular to a given line",
+"Angles of a triangle from its vertices"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "If a line makes an angle of 45° with the positive <i>x</i>-axis, its slope is:",
+"opts": [
+"1",
+"0",
+"−1",
+"√3"
+],
+"ans": "A"
+},
+{
+"stem": "A line with slope √3 makes an angle of:",
+"opts": [
+"30°",
+"60°",
+"45°",
+"90°"
+],
+"ans": "B"
+},
+{
+"stem": "The inclination of a line with slope 0 is:",
+"opts": [
+"90°",
+"45°",
+"0°",
+"180°"
+],
+"ans": "C"
+},
+{
+"stem": "The angle θ between lines with slopes <i>m</i><sub>1</sub> and <i>m</i><sub>2</sub> is given by tan θ =",
+"opts": [
+"<i>m</i><sub>1</sub> + <i>m</i><sub>2</sub>",
+"<i>m</i><sub>1</sub><i>m</i><sub>2</sub>",
+"(<i>m</i><sub>1</sub> + <i>m</i><sub>2</sub>)/(1 − <i>m</i><sub>1</sub><i>m</i><sub>2</sub>)",
+"(<i>m</i><sub>2</sub> − <i>m</i><sub>1</sub>)/(1 + <i>m</i><sub>1</sub><i>m</i><sub>2</sub>)"
+],
+"ans": "D"
+},
+{
+"stem": "If 1 + <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = 0, the lines are:",
+"opts": [
+"perpendicular",
+"parallel",
+"coincident",
+"at 45°"
+],
+"ans": "A"
+},
+{
+"stem": "If <i>m</i><sub>1</sub> = <i>m</i><sub>2</sub>, the angle between the lines is:",
+"opts": [
+"90°",
+"0°",
+"45°",
+"60°"
+],
+"ans": "B"
+},
+{
+"stem": "The slope of a line perpendicular to <i>y</i> = 4<i>x</i> + 1 is:",
+"opts": [
+"4",
+"−4",
+"−1/4",
+"1/4"
+],
+"ans": "C"
+},
+{
+"stem": "The slope of a line parallel to 3<i>x</i> + <i>y</i> = 7 is:",
+"opts": [
+"3",
+"1/3",
+"−1/3",
+"−3"
+],
+"ans": "D"
+},
+{
+"stem": "A line with slope −1 makes an angle with the positive <i>x</i>-axis of:",
+"opts": [
+"135°",
+"45°",
+"−45°",
+"90°"
+],
+"ans": "A"
+},
+{
+"stem": "The angle between the lines with slopes 1 and −1 is:",
+"opts": [
+"45°",
+"90°",
+"0°",
+"60°"
+],
+"ans": "B"
+},
+{
+"stem": "tan 30° is equal to:",
+"opts": [
+"√3",
+"1",
+"1/√3",
+"0"
+],
+"ans": "C"
+},
+{
+"stem": "The angle between <i>y</i> = 2 and <i>x</i> = 3 is:",
+"opts": [
+"0°",
+"45°",
+"60°",
+"90°"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Find the inclination of the line through (1, 1) and (4, 4).",
+"Slope = 3/3 = 1 = tan θ, so θ = 45°."
+],
+[
+"Find the acute angle between the lines with slopes 1/2 and 3.",
+"tan θ = |(3 − ½)/(1 + 3/2)| = |(5/2)/(5/2)| = 1, so θ = 45°."
+],
+[
+"Show that the lines 3<i>x</i> + 4<i>y</i> = 7 and 4<i>x</i> − 3<i>y</i> = 5 are perpendicular.",
+"Slopes −3/4 and 4/3; product = −1, so they are perpendicular."
+],
+[
+"Find the equation of the line through (2, −1) perpendicular to <i>y</i> = 2<i>x</i> + 5.",
+"Slope = −½; <i>y</i> + 1 = −½(<i>x</i> − 2); 2<i>y</i> + 2 = −<i>x</i> + 2; <i>x</i> + 2<i>y</i> = 0."
+],
+[
+"Find the equation of the line through (0, 3) parallel to 2<i>x</i> − <i>y</i> + 1 = 0.",
+"Slope 2; <i>y</i> = 2<i>x</i> + 3."
+],
+[
+"Find the acute angle between lines with slopes √3 and 1/√3.",
+"Inclinations 60° and 30°, so the angle between them is 30°."
+]
+],
+"long": [
+[
+[
+"Find the angles of the triangle with vertices A(0, 0), B(4, 0), C(0, 4).",
+"Slope AB = 0, slope AC undefined (vertical), slope BC = (4 − 0)/(0 − 4) = −1; angle A = 90° (AB horizontal, AC vertical); BC makes 135° with the <i>x</i>-axis, so angle B = 45°; angle C = 180° − 90° − 45° = 45°."
+],
+[
+"What type of triangle is ABC?",
+"A right-angled isosceles triangle (AB = AC = 4)."
+]
+],
+[
+[
+"Find the acute angle between the lines 2<i>x</i> − <i>y</i> + 1 = 0 and <i>x</i> − 3<i>y</i> + 2 = 0.",
+"Slopes <i>m</i><sub>1</sub> = 2, <i>m</i><sub>2</sub> = 1/3; tan θ = |(1/3 − 2)/(1 + 2/3)| = |(−5/3)/(5/3)| = 1; θ = 45°."
+],
+[
+"Write the condition for two lines to be (a) parallel (b) perpendicular.",
+"(a) <i>m</i><sub>1</sub> = <i>m</i><sub>2</sub>; (b) <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = −1."
+]
+],
+[
+[
+"Derive the formula for the angle between two lines in terms of their slopes.",
+"Let lines make angles α<sub>1</sub>, α<sub>2</sub> with the <i>x</i>-axis, <i>m</i><sub>1</sub> = tan α<sub>1</sub>, <i>m</i><sub>2</sub> = tan α<sub>2</sub>; the angle between them θ = α<sub>2</sub> − α<sub>1</sub>; tan θ = tan(α<sub>2</sub> − α<sub>1</sub>) = (tan α<sub>2</sub> − tan α<sub>1</sub>)/(1 + tan α<sub>1</sub> tan α<sub>2</sub>) = (<i>m</i><sub>2</sub> − <i>m</i><sub>1</sub>)/(1 + <i>m</i><sub>1</sub><i>m</i><sub>2</sub>)."
+],
+[
+"Use the formula to show perpendicular lines have <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = −1.",
+"For θ = 90°, tan θ is undefined, so the denominator 1 + <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = 0, giving <i>m</i><sub>1</sub><i>m</i><sub>2</sub> = −1."
+]
+]
+]
 }
 ]
