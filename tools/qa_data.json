@@ -25874,5 +25874,801 @@
 ]
 ]
 ]
+},
+{
+"subject": "Mathematics",
+"title": "Vectors in Plane",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+9
+]
+],
+"topics": [
+"Scalars and vectors; representation by directed line segments",
+"Magnitude and unit vectors",
+"Position vectors and components (<b><i>i</i></b>, <b><i>j</i></b>)",
+"Addition and subtraction of vectors; triangle and parallelogram laws",
+"Multiplication of a vector by a scalar; parallel vectors",
+"Simple geometric applications"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "A quantity with both magnitude and direction is a:",
+"opts": [
+"vector",
+"scalar",
+"constant",
+"ratio"
+],
+"ans": "A"
+},
+{
+"stem": "Which of these is a scalar?",
+"opts": [
+"velocity",
+"mass",
+"force",
+"displacement"
+],
+"ans": "B"
+},
+{
+"stem": "The magnitude of the vector 3<b><i>i</i></b> + 4<b><i>j</i></b> is:",
+"opts": [
+"7",
+"12",
+"5",
+"25"
+],
+"ans": "C"
+},
+{
+"stem": "A vector of magnitude 1 is a:",
+"opts": [
+"null vector",
+"position vector",
+"negative vector",
+"unit vector"
+],
+"ans": "D"
+},
+{
+"stem": "(2<b><i>i</i></b> + 3<b><i>j</i></b>) + (4<b><i>i</i></b> − <b><i>j</i></b>) is equal to:",
+"opts": [
+"6<b><i>i</i></b> + 2<b><i>j</i></b>",
+"6<b><i>i</i></b> + 4<b><i>j</i></b>",
+"2<b><i>i</i></b> + 2<b><i>j</i></b>",
+"8<b><i>i</i></b> − 3<b><i>j</i></b>"
+],
+"ans": "A"
+},
+{
+"stem": "3(2<b><i>i</i></b> − <b><i>j</i></b>) is equal to:",
+"opts": [
+"5<b><i>i</i></b> + 2<b><i>j</i></b>",
+"6<b><i>i</i></b> − 3<b><i>j</i></b>",
+"6<b><i>i</i></b> − <b><i>j</i></b>",
+"2<b><i>i</i></b> − 3<b><i>j</i></b>"
+],
+"ans": "B"
+},
+{
+"stem": "The position vector of the point (−2, 5) is:",
+"opts": [
+"5<b><i>i</i></b> − 2<b><i>j</i></b>",
+"−2<b><i>i</i></b> − 5<b><i>j</i></b>",
+"−2<b><i>i</i></b> + 5<b><i>j</i></b>",
+"2<b><i>i</i></b> + 5<b><i>j</i></b>"
+],
+"ans": "C"
+},
+{
+"stem": "A vector with zero magnitude is the:",
+"opts": [
+"unit vector",
+"position vector",
+"equal vector",
+"null (zero) vector"
+],
+"ans": "D"
+},
+{
+"stem": "The unit vector in the direction of 3<b><i>i</i></b> + 4<b><i>j</i></b> is:",
+"opts": [
+"(3<b><i>i</i></b> + 4<b><i>j</i></b>)/5",
+"3<b><i>i</i></b> + 4<b><i>j</i></b>",
+"(3<b><i>i</i></b> + 4<b><i>j</i></b>)/7",
+"(4<b><i>i</i></b> + 3<b><i>j</i></b>)/5"
+],
+"ans": "A"
+},
+{
+"stem": "If A(1, 2) and B(4, 6), then the vector AB is:",
+"opts": [
+"5<b><i>i</i></b> + 8<b><i>j</i></b>",
+"3<b><i>i</i></b> + 4<b><i>j</i></b>",
+"−3<b><i>i</i></b> − 4<b><i>j</i></b>",
+"4<b><i>i</i></b> + 6<b><i>j</i></b>"
+],
+"ans": "B"
+},
+{
+"stem": "Two vectors are equal if they have the same:",
+"opts": [
+"magnitude only",
+"direction only",
+"magnitude and direction",
+"starting point"
+],
+"ans": "C"
+},
+{
+"stem": "The vectors 2<b><i>i</i></b> + 4<b><i>j</i></b> and <b><i>i</i></b> + 2<b><i>j</i></b> are:",
+"opts": [
+"perpendicular",
+"equal",
+"opposite",
+"parallel"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Differentiate between scalars and vectors with two examples each.",
+"Scalar: magnitude only (mass, time, speed, temperature); vector: magnitude and direction (velocity, force, displacement, acceleration)."
+],
+[
+"Find the magnitude of <b>v</b> = −5<b><i>i</i></b> + 12<b><i>j</i></b>.",
+"|<b>v</b>| = √(25 + 144) = √169 = 13."
+],
+[
+"If <b>a</b> = 2<b><i>i</i></b> − 3<b><i>j</i></b> and <b>b</b> = −<b><i>i</i></b> + 4<b><i>j</i></b>, find <b>a</b> + <b>b</b> and <b>a</b> − <b>b</b>.",
+"<b>a</b> + <b>b</b> = <b><i>i</i></b> + <b><i>j</i></b>; <b>a</b> − <b>b</b> = 3<b><i>i</i></b> − 7<b><i>j</i></b>."
+],
+[
+"Find the unit vector in the direction of 6<b><i>i</i></b> − 8<b><i>j</i></b>.",
+"Magnitude = √(36 + 64) = 10; unit vector = (6<b><i>i</i></b> − 8<b><i>j</i></b>)/10 = 0.6<b><i>i</i></b> − 0.8<b><i>j</i></b>."
+],
+[
+"A(2, −1) and B(5, 3). Find the vector AB and its magnitude.",
+"AB = (5 − 2)<b><i>i</i></b> + (3 + 1)<b><i>j</i></b> = 3<b><i>i</i></b> + 4<b><i>j</i></b>; |AB| = 5."
+],
+[
+"Find 2<b>a</b> − 3<b>b</b> if <b>a</b> = <b><i>i</i></b> + 2<b><i>j</i></b> and <b>b</b> = 2<b><i>i</i></b> − <b><i>j</i></b>.",
+"2<b>a</b> = 2<b><i>i</i></b> + 4<b><i>j</i></b>; 3<b>b</b> = 6<b><i>i</i></b> − 3<b><i>j</i></b>; 2<b>a</b> − 3<b>b</b> = −4<b><i>i</i></b> + 7<b><i>j</i></b>."
+]
+],
+"long": [
+[
+[
+"State the triangle law and the parallelogram law of vector addition, with diagrams.",
+"Triangle law: if two vectors are represented by two sides of a triangle taken in order (head to tail), their sum is represented by the third side taken in the opposite order: AB + BC = AC; parallelogram law: if two vectors from the same point form adjacent sides of a parallelogram, their sum is the diagonal from that point: OA + OB = OC."
+],
+[
+"Find the sum of 3<b><i>i</i></b> + <b><i>j</i></b> and −<b><i>i</i></b> + 2<b><i>j</i></b> and its magnitude.",
+"2<b><i>i</i></b> + 3<b><i>j</i></b>; magnitude √13."
+]
+],
+[
+[
+"Show using vectors that the line joining the mid-points of two sides of a triangle is parallel to the third side and half of it.",
+"Let D, E be the mid-points of AB and AC; AD = ½AB, AE = ½AC; DE = AE − AD = ½(AC − AB) = ½BC; so DE is parallel to BC and |DE| = ½|BC|."
+],
+[
+"What does it mean for two vectors to be parallel?",
+"One is a scalar multiple of the other: <b>u</b> = <i>k</i><b>v</b> for some real number <i>k</i>."
+]
+],
+[
+[
+"The position vectors of A, B and C are 2<b><i>i</i></b> + <b><i>j</i></b>, 4<b><i>i</i></b> + 5<b><i>j</i></b> and 6<b><i>i</i></b> + 9<b><i>j</i></b>. Show that A, B and C are collinear.",
+"AB = 2<b><i>i</i></b> + 4<b><i>j</i></b>; BC = 2<b><i>i</i></b> + 4<b><i>j</i></b>; AB = BC, so AB is parallel to BC with common point B; hence A, B and C lie on one straight line."
+],
+[
+"Find the mid-point of AC as a position vector.",
+"(2 + 6)/2 <b><i>i</i></b> + (1 + 9)/2 <b><i>j</i></b> = 4<b><i>i</i></b> + 5<b><i>j</i></b>, which is B."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Application of Trigonometry",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+10
+]
+],
+"topics": [
+"Trigonometric ratios of 0°, 30°, 45°, 60°, 90°",
+"Solving right-angled triangles",
+"Angles of elevation and depression",
+"Heights and distances problems",
+"Law of sines and law of cosines (introduction)",
+"Area of a triangle: ½<i>ab</i> sin <i>C</i>"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "sin 30° is equal to:",
+"opts": [
+"1/2",
+"√3/2",
+"1",
+"1/√2"
+],
+"ans": "A"
+},
+{
+"stem": "cos 60° is equal to:",
+"opts": [
+"√3/2",
+"1/2",
+"0",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "tan 45° is equal to:",
+"opts": [
+"0",
+"√3",
+"1",
+"1/√3"
+],
+"ans": "C"
+},
+{
+"stem": "sin 90° is equal to:",
+"opts": [
+"0",
+"1/2",
+"√3/2",
+"1"
+],
+"ans": "D"
+},
+{
+"stem": "The angle between the line of sight to an object above and the horizontal is the angle of:",
+"opts": [
+"elevation",
+"depression",
+"rotation",
+"inclination of a plane"
+],
+"ans": "A"
+},
+{
+"stem": "The angle of elevation of a tower from a point equals the angle of depression of that point from the tower top because they are:",
+"opts": [
+"supplementary",
+"alternate angles",
+"complementary",
+"vertical angles"
+],
+"ans": "B"
+},
+{
+"stem": "In a right-angled triangle, tan θ =",
+"opts": [
+"hypotenuse/opposite",
+"adjacent/hypotenuse",
+"opposite/adjacent",
+"adjacent/opposite"
+],
+"ans": "C"
+},
+{
+"stem": "A ladder 10 m long makes 60° with the ground. The height it reaches on the wall is:",
+"opts": [
+"5 m",
+"10 m",
+"10√3 m",
+"5√3 m"
+],
+"ans": "D"
+},
+{
+"stem": "The area of a triangle with sides <i>a</i>, <i>b</i> and included angle <i>C</i> is:",
+"opts": [
+"½<i>ab</i> sin <i>C</i>",
+"<i>ab</i> sin <i>C</i>",
+"½<i>ab</i> cos <i>C</i>",
+"<i>ab</i> cos <i>C</i>"
+],
+"ans": "A"
+},
+{
+"stem": "The law of sines states that <i>a</i>/sin <i>A</i> =",
+"opts": [
+"<i>b</i>/cos <i>B</i>",
+"<i>b</i>/sin <i>B</i>",
+"sin <i>B</i>/<i>b</i>",
+"<i>c</i> cos <i>C</i>"
+],
+"ans": "B"
+},
+{
+"stem": "The shadow of a pole is equal to its height when the Sun's elevation is:",
+"opts": [
+"30°",
+"60°",
+"45°",
+"90°"
+],
+"ans": "C"
+},
+{
+"stem": "The law of cosines: <i>c</i><sup>2</sup> =",
+"opts": [
+"<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup>",
+"<i>a</i><sup>2</sup> − <i>b</i><sup>2</sup> + 2<i>ab</i>",
+"<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> + 2<i>ab</i> cos <i>C</i>",
+"<i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> − 2<i>ab</i> cos <i>C</i>"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define angle of elevation and angle of depression.",
+"Angle of elevation: angle between the horizontal and the line of sight to an object above the observer; angle of depression: angle between the horizontal and the line of sight to an object below the observer."
+],
+[
+"From a point 20 m from the foot of a tree, the angle of elevation of its top is 45°. Find the height of the tree.",
+"tan 45° = h/20; h = 20 m."
+],
+[
+"A kite string is 50 m long and makes 30° with the ground. How high is the kite?",
+"h = 50 sin 30° = 25 m."
+],
+[
+"Find the area of a triangle with sides 8 cm and 6 cm and included angle 30°.",
+"Area = ½ × 8 × 6 × sin 30° = 12 cm<sup>2</sup>."
+],
+[
+"In a right-angled triangle, the hypotenuse is 12 cm and one angle is 60°. Find the side opposite 60°.",
+"Opposite = 12 sin 60° = 6√3 ≈ 10.39 cm."
+],
+[
+"From the top of a cliff 40 m high, the angle of depression of a boat is 30°. How far is the boat from the foot of the cliff?",
+"tan 30° = 40/d; d = 40√3 ≈ 69.3 m."
+]
+],
+"long": [
+[
+[
+"From a point on the ground, the angle of elevation of the top of a building is 60°. From a point 20 m further away it is 30°. Find the height of the building.",
+"Let height h, first distance x: tan 60° = h/x, so h = √3x; tan 30° = h/(x + 20), so h = (x + 20)/√3; √3x = (x + 20)/√3 → 3x = x + 20 → x = 10 m; h = 10√3 ≈ 17.3 m."
+],
+[
+"How far is the first point from the building?",
+"10 m."
+]
+],
+[
+[
+"In triangle ABC, <i>a</i> = 7 cm, <i>b</i> = 5 cm and <i>C</i> = 60°. Find <i>c</i> using the law of cosines and the area of the triangle.",
+"<i>c</i><sup>2</sup> = 49 + 25 − 2(7)(5)(½) = 74 − 35 = 39; <i>c</i> = √39 ≈ 6.24 cm; area = ½ × 7 × 5 × sin 60° = (35√3)/4 ≈ 15.16 cm<sup>2</sup>."
+],
+[
+"State the law of sines.",
+"<i>a</i>/sin <i>A</i> = <i>b</i>/sin <i>B</i> = <i>c</i>/sin <i>C</i>."
+]
+],
+[
+[
+"A man 1.5 m tall stands 30 m from a tower. The angle of elevation of the top of the tower from his eyes is 45°. Find the height of the tower.",
+"Height above eye level = 30 tan 45° = 30 m; total height = 30 + 1.5 = 31.5 m."
+],
+[
+"Write the values of sin, cos and tan of 45°.",
+"sin 45° = cos 45° = 1/√2; tan 45° = 1."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Chords and Arcs",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+11
+]
+],
+"topics": [
+"Circle, radius, diameter, chord, arc and sector",
+"Equal chords and their distances from the centre",
+"Perpendicular from the centre bisects a chord",
+"Equal chords subtend equal angles at the centre",
+"Equal arcs and equal chords",
+"Problems on chords"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The longest chord of a circle is the:",
+"opts": [
+"diameter",
+"radius",
+"arc",
+"tangent"
+],
+"ans": "A"
+},
+{
+"stem": "A perpendicular from the centre of a circle to a chord:",
+"opts": [
+"is always equal to the radius",
+"bisects the chord",
+"is parallel to the chord",
+"trisects the chord"
+],
+"ans": "B"
+},
+{
+"stem": "Equal chords of a circle are:",
+"opts": [
+"at different distances from the centre",
+"parallel always",
+"equidistant from the centre",
+"diameters"
+],
+"ans": "C"
+},
+{
+"stem": "A part of the circumference of a circle is an:",
+"opts": [
+"chord",
+"sector",
+"segment",
+"arc"
+],
+"ans": "D"
+},
+{
+"stem": "Equal chords subtend at the centre:",
+"opts": [
+"equal angles",
+"unequal angles",
+"right angles",
+"no angle"
+],
+"ans": "A"
+},
+{
+"stem": "If a chord is 8 cm and its distance from the centre is 3 cm, the radius is:",
+"opts": [
+"4 cm",
+"5 cm",
+"6 cm",
+"7 cm"
+],
+"ans": "B"
+},
+{
+"stem": "The region bounded by two radii and an arc is a:",
+"opts": [
+"segment",
+"chord",
+"sector",
+"diameter"
+],
+"ans": "C"
+},
+{
+"stem": "A chord nearer to the centre is:",
+"opts": [
+"shorter",
+"equal to the radius",
+"always a diameter",
+"longer"
+],
+"ans": "D"
+},
+{
+"stem": "The region between a chord and its arc is a:",
+"opts": [
+"segment",
+"sector",
+"radius",
+"tangent"
+],
+"ans": "A"
+},
+{
+"stem": "In a circle of radius 13 cm, a chord at distance 5 cm from the centre has length:",
+"opts": [
+"12 cm",
+"24 cm",
+"18 cm",
+"26 cm"
+],
+"ans": "B"
+},
+{
+"stem": "The line joining the centre to the mid-point of a chord is:",
+"opts": [
+"parallel to the chord",
+"equal to the chord",
+"perpendicular to the chord",
+"a tangent"
+],
+"ans": "C"
+},
+{
+"stem": "Equal arcs of a circle have:",
+"opts": [
+"unequal chords",
+"no chords",
+"parallel chords",
+"equal chords"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Prove that the perpendicular from the centre of a circle to a chord bisects the chord.",
+"Let OM ⊥ AB; in right triangles OMA and OMB, OA = OB (radii), OM common, ∠OMA = ∠OMB = 90°; so ΔOMA ≅ ΔOMB (RHS); hence AM = MB."
+],
+[
+"A chord of length 10 cm is 12 cm from the centre. Find the radius.",
+"Half chord = 5; r = √(5<sup>2</sup> + 12<sup>2</sup>) = 13 cm."
+],
+[
+"Find the length of a chord 6 cm from the centre of a circle of radius 10 cm.",
+"Half chord = √(100 − 36) = 8; chord = 16 cm."
+],
+[
+"Differentiate between a sector and a segment.",
+"Sector: region bounded by two radii and the arc between them; segment: region bounded by a chord and the arc it cuts off."
+],
+[
+"Two chords AB and CD of a circle are equal. If AB is 4 cm from the centre, how far is CD from the centre? Why?",
+"4 cm, because equal chords of a circle are equidistant from the centre."
+],
+[
+"Two equal chords subtend angles at the centre. If one angle is 70°, what is the other?",
+"70°, because equal chords subtend equal angles at the centre."
+]
+],
+"long": [
+[
+[
+"Prove that equal chords of a circle are equidistant from the centre.",
+"Let AB = CD with OM ⊥ AB and ON ⊥ CD; perpendiculars bisect chords, so AM = ½AB = ½CD = CN; OA = OC (radii); right triangles OMA and ONC are congruent (RHS); hence OM = ON."
+],
+[
+"State the converse of this theorem.",
+"Chords that are equidistant from the centre of a circle are equal."
+]
+],
+[
+[
+"Two parallel chords of a circle of radius 10 cm have lengths 12 cm and 16 cm. Find the distance between them if they are on (a) the same side (b) opposite sides of the centre.",
+"Distance of 12 cm chord = √(100 − 36) = 8 cm; of 16 cm chord = √(100 − 64) = 6 cm; (a) same side: 8 − 6 = 2 cm; (b) opposite sides: 8 + 6 = 14 cm."
+],
+[
+"Which chord is nearer the centre?",
+"The 16 cm chord (6 cm from the centre), because longer chords are nearer the centre."
+]
+],
+[
+[
+"Prove that equal chords subtend equal angles at the centre.",
+"Let AB = CD; in ΔOAB and ΔOCD, OA = OC and OB = OD (radii), AB = CD (given); so ΔOAB ≅ ΔOCD (SSS); hence ∠AOB = ∠COD."
+],
+[
+"If ∠AOB = 90° in a circle of radius 6 cm, find AB.",
+"AB = √(36 + 36) = 6√2 ≈ 8.49 cm."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Tangent and Angles",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+12
+]
+],
+"topics": [
+"Tangent to a circle and point of contact",
+"Tangent is perpendicular to the radius at the point of contact",
+"Two tangents from an external point are equal",
+"Angle in a semicircle",
+"Angles in the same segment; angle at the centre is twice the angle at the circumference",
+"Cyclic quadrilaterals"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "A line that touches a circle at exactly one point is a:",
+"opts": [
+"tangent",
+"secant",
+"chord",
+"diameter"
+],
+"ans": "A"
+},
+{
+"stem": "The angle between a tangent and the radius at the point of contact is:",
+"opts": [
+"45°",
+"90°",
+"60°",
+"180°"
+],
+"ans": "B"
+},
+{
+"stem": "From an external point, how many tangents can be drawn to a circle?",
+"opts": [
+"1",
+"3",
+"2",
+"infinitely many"
+],
+"ans": "C"
+},
+{
+"stem": "Two tangents drawn from an external point to a circle are:",
+"opts": [
+"perpendicular",
+"parallel",
+"unequal",
+"equal in length"
+],
+"ans": "D"
+},
+{
+"stem": "The angle in a semicircle is:",
+"opts": [
+"90°",
+"60°",
+"180°",
+"45°"
+],
+"ans": "A"
+},
+{
+"stem": "The angle at the centre is ______ the angle at the circumference on the same arc.",
+"opts": [
+"equal to",
+"twice",
+"half",
+"three times"
+],
+"ans": "B"
+},
+{
+"stem": "Angles in the same segment of a circle are:",
+"opts": [
+"supplementary",
+"complementary",
+"equal",
+"always 90°"
+],
+"ans": "C"
+},
+{
+"stem": "Opposite angles of a cyclic quadrilateral are:",
+"opts": [
+"equal",
+"complementary",
+"always 90°",
+"supplementary"
+],
+"ans": "D"
+},
+{
+"stem": "A line that cuts a circle at two points is a:",
+"opts": [
+"secant",
+"tangent",
+"radius",
+"arc"
+],
+"ans": "A"
+},
+{
+"stem": "If the angle at the centre is 120°, the angle at the circumference on the same arc is:",
+"opts": [
+"120°",
+"60°",
+"240°",
+"30°"
+],
+"ans": "B"
+},
+{
+"stem": "A tangent from a point 13 cm from the centre of a circle of radius 5 cm has length:",
+"opts": [
+"8 cm",
+"18 cm",
+"12 cm",
+"10 cm"
+],
+"ans": "C"
+},
+{
+"stem": "In a cyclic quadrilateral, if one angle is 70°, the opposite angle is:",
+"opts": [
+"70°",
+"20°",
+"90°",
+"110°"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define a tangent and a secant.",
+"Tangent: a line that touches the circle at exactly one point; secant: a line that cuts the circle at two points."
+],
+[
+"Find the length of a tangent drawn from a point 10 cm from the centre of a circle of radius 6 cm.",
+"Tangent ⊥ radius: length = √(100 − 36) = 8 cm."
+],
+[
+"Prove that the angle in a semicircle is a right angle.",
+"Angle at the centre on a diameter is 180°; angle at the circumference is half of it: 90°."
+],
+[
+"In a cyclic quadrilateral ABCD, ∠A = 85° and ∠B = 70°. Find ∠C and ∠D.",
+"∠C = 180° − 85° = 95°; ∠D = 180° − 70° = 110°."
+],
+[
+"Two tangents PA and PB are drawn from P to a circle. If PA = 7 cm, find PB. Give the reason.",
+"PB = 7 cm, because tangents from an external point are equal."
+],
+[
+"If ∠ACB = 35° where C is on the circumference, find the angle ∠AOB at the centre.",
+"∠AOB = 2 × 35° = 70°."
+]
+],
+"long": [
+[
+[
+"Prove that two tangents drawn to a circle from an external point are equal in length.",
+"Let PA and PB be tangents from P, O the centre; OA ⊥ PA and OB ⊥ PB (tangent ⊥ radius); in right triangles OAP and OBP, OA = OB (radii) and OP is common; so ΔOAP ≅ ΔOBP (RHS); hence PA = PB."
+],
+[
+"Show also that OP bisects ∠APB.",
+"From the congruence, ∠APO = ∠BPO, so OP bisects ∠APB."
+]
+],
+[
+[
+"Prove that the angle subtended by an arc at the centre is double the angle subtended at any point on the remaining circumference.",
+"Join C to O and extend to D; OA = OC, so ∠OAC = ∠OCA and exterior ∠AOD = 2∠OCA; similarly ∠BOD = 2∠OCB; adding: ∠AOB = 2(∠OCA + ∠OCB) = 2∠ACB."
+],
+[
+"Use this to explain why angles in the same segment are equal.",
+"Each angle in the same segment is half of the same angle at the centre, so they are equal."
+]
+],
+[
+[
+"Prove that the opposite angles of a cyclic quadrilateral are supplementary.",
+"Join O to B and D; angle at centre on arc BCD = 2∠A; angle at centre on arc BAD = 2∠C; together these make 360°; so 2∠A + 2∠C = 360°, ∠A + ∠C = 180°; similarly ∠B + ∠D = 180°."
+],
+[
+"In a cyclic quadrilateral, ∠A = (2<i>x</i>)° and ∠C = (<i>x</i> + 30)°. Find <i>x</i>.",
+"2<i>x</i> + <i>x</i> + 30 = 180; 3<i>x</i> = 150; <i>x</i> = 50."
+]
+]
+]
 }
 ]
