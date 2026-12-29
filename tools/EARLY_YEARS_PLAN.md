@@ -46,8 +46,11 @@ Tag each with Finland area + Cambridge area; include parent guide and safety not
 ## Pinterest (account: pinterest.com/learnandgrowpk, renamed 28 Dec 2026)
 - Summara's rule (28 Dec): post every pin WITHOUT a designed background, especially kids' worksheets.
   Use the plain worksheet page itself (PDF page rendered at ~130 dpi; baby card sets use page 2).
-- Only Early Years worksheets go on Pinterest from now on. Leave the 3 Matric pins as they are.
+- Summara's rule (29 Dec): EVERY worksheet posted on the website must also have a Pinterest pin (Early Years, baby, toddler
+  and Grade 1–8 worksheets). Board exam papers are not included. Leave the 3 Matric pins as they are.
+  Whenever a new worksheet is published, add it to the pin queue the same day.
 - Boards: Baby Printables (0–12 months) · Preschool Worksheets (Ages 3–4) · Kindergarten Worksheets (Ages 4–5) ·
-  Free Printable Worksheets for Early Years (older mixed board).
-- Every pin links to pages/early-years-worksheets.html. About 5 pins a day.
+  Free Printable Worksheets for Early Years (older mixed board) · Toddler Activities (1–3 years) ·
+  Grade 1–2 / Grade 3–5 / Grade 6–8 / Grade 9–12 Worksheets (create when first used).
+- Early Years pins link to pages/early-years-worksheets.html; grade pins link to pages/grade-X-Y-worksheets.html. About 5 pins a day.
 - Queue and texts: /home/claude/pins_ey/seq.json (plain images in /home/claude/pins_plain/).
