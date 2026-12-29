@@ -26670,5 +26670,801 @@
 ]
 ]
 ]
+},
+{
+"subject": "Mathematics",
+"title": "Practical Geometry of Circles",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+13
+]
+],
+"topics": [
+"Locating the centre of a given circle",
+"Drawing a circle through three non-collinear points",
+"Circumscribed circle of a triangle",
+"Inscribed circle of a triangle",
+"Escribed circles",
+"Circumscribing and inscribing regular polygons (square, hexagon)"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The centre of a circle can be found as the point where the ______ of two chords meet.",
+"opts": [
+"perpendicular bisectors",
+"angle bisectors",
+"medians",
+"altitudes"
+],
+"ans": "A"
+},
+{
+"stem": "Through how many non-collinear points can exactly one circle be drawn?",
+"opts": [
+"2",
+"3",
+"4",
+"any number"
+],
+"ans": "B"
+},
+{
+"stem": "The centre of the circumscribed circle of a triangle is the point where the ______ meet.",
+"opts": [
+"angle bisectors",
+"medians",
+"perpendicular bisectors of the sides",
+"altitudes only"
+],
+"ans": "C"
+},
+{
+"stem": "The centre of the inscribed circle of a triangle is the point where the ______ meet.",
+"opts": [
+"perpendicular bisectors",
+"medians",
+"altitudes",
+"angle bisectors"
+],
+"ans": "D"
+},
+{
+"stem": "A circle that touches all three sides of a triangle from inside is the:",
+"opts": [
+"incircle",
+"circumcircle",
+"escribed circle",
+"great circle"
+],
+"ans": "A"
+},
+{
+"stem": "A circle passing through all three vertices of a triangle is the:",
+"opts": [
+"incircle",
+"circumcircle",
+"escribed circle",
+"semicircle"
+],
+"ans": "B"
+},
+{
+"stem": "A circle touching one side of a triangle and the other two sides produced is an:",
+"opts": [
+"incircle",
+"circumcircle",
+"escribed circle",
+"arc"
+],
+"ans": "C"
+},
+{
+"stem": "How many escribed circles does a triangle have?",
+"opts": [
+"1",
+"2",
+"4",
+"3"
+],
+"ans": "D"
+},
+{
+"stem": "For a right-angled triangle, the circumcentre lies at the:",
+"opts": [
+"mid-point of the hypotenuse",
+"right-angled vertex",
+"centroid",
+"incentre"
+],
+"ans": "A"
+},
+{
+"stem": "In a regular hexagon inscribed in a circle, each side equals the:",
+"opts": [
+"diameter",
+"radius",
+"circumference",
+"half radius"
+],
+"ans": "B"
+},
+{
+"stem": "The point of intersection of the angle bisectors of a triangle is called the:",
+"opts": [
+"circumcentre",
+"centroid",
+"incentre",
+"orthocentre"
+],
+"ans": "C"
+},
+{
+"stem": "To inscribe a square in a circle, we draw:",
+"opts": [
+"one chord",
+"two parallel chords",
+"one radius",
+"two perpendicular diameters"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Describe how to find the centre of a given circle.",
+"Draw any two non-parallel chords AB and CD; draw the perpendicular bisector of each; they meet at the centre O."
+],
+[
+"Describe how to draw a circle through three non-collinear points A, B and C.",
+"Join AB and BC; draw their perpendicular bisectors; they meet at O; with centre O and radius OA, draw the circle, which passes through A, B and C."
+],
+[
+"Differentiate between an incircle and a circumcircle of a triangle.",
+"Incircle: lies inside the triangle and touches all three sides; centre at the intersection of angle bisectors. Circumcircle: passes through all three vertices; centre at the intersection of perpendicular bisectors of the sides."
+],
+[
+"Where does the circumcentre lie for (a) an acute triangle (b) a right triangle (c) an obtuse triangle?",
+"(a) inside the triangle (b) at the mid-point of the hypotenuse (c) outside the triangle."
+],
+[
+"Describe how to inscribe a regular hexagon in a circle of radius 3 cm.",
+"Draw a circle of radius 3 cm; starting from any point on it, mark off arcs of radius 3 cm round the circumference six times; join the six points in order."
+],
+[
+"Why can a circle not be drawn through three collinear points?",
+"The perpendicular bisectors of the segments joining collinear points are parallel, so they never meet and there is no centre."
+]
+],
+"long": [
+[
+[
+"Construct a triangle ABC with AB = 5 cm, BC = 6 cm and CA = 4 cm and draw its circumscribed circle. Write the steps.",
+"Draw BC = 6 cm; with centre B radius 5 cm and centre C radius 4 cm draw arcs meeting at A; join AB and AC; draw the perpendicular bisectors of AB and BC meeting at O; with centre O and radius OA draw the circle passing through A, B and C."
+],
+[
+"Measure and state the radius of the circumcircle approximately.",
+"About 3.0 cm (accept 2.9–3.1 cm from an accurate drawing)."
+]
+],
+[
+[
+"Construct a triangle with sides 6 cm, 5 cm and 5 cm and draw its inscribed circle. Write the steps.",
+"Draw the triangle; bisect any two angles; the bisectors meet at I (incentre); draw a perpendicular from I to one side meeting it at M; with centre I and radius IM draw the circle touching all three sides."
+],
+[
+"Why is the perpendicular from the incentre used as the radius?",
+"The incentre is equidistant from all three sides, and that distance (the perpendicular) is the radius of the incircle."
+]
+],
+[
+[
+"Draw a circle of radius 3.5 cm and inscribe a square in it. Write the steps.",
+"Draw the circle with centre O radius 3.5 cm; draw a diameter AC; draw another diameter BD perpendicular to AC; join A, B, C and D in order to form the square."
+],
+[
+"Find the length of the side of this square.",
+"Side = radius × √2 = 3.5√2 ≈ 4.95 cm."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Tangent to the Circle",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+14
+]
+],
+"topics": [
+"Drawing a tangent at a point on a circle",
+"Drawing tangents from an external point",
+"Direct (external) common tangents to two circles",
+"Transverse (internal) common tangents",
+"Tangent to an arc",
+"Lengths of tangents"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "A tangent at a point P on a circle is drawn perpendicular to:",
+"opts": [
+"the radius OP",
+"a chord through P",
+"the diameter not through P",
+"any secant"
+],
+"ans": "A"
+},
+{
+"stem": "From a point outside a circle, the number of tangents that can be drawn is:",
+"opts": [
+"1",
+"2",
+"3",
+"0"
+],
+"ans": "B"
+},
+{
+"stem": "From a point inside a circle, the number of tangents that can be drawn is:",
+"opts": [
+"1",
+"2",
+"0",
+"infinitely many"
+],
+"ans": "C"
+},
+{
+"stem": "Common tangents that do not cross the line joining the centres are:",
+"opts": [
+"transverse tangents",
+"secants",
+"chords",
+"direct common tangents"
+],
+"ans": "D"
+},
+{
+"stem": "Common tangents that cross the line joining the centres are:",
+"opts": [
+"transverse common tangents",
+"direct common tangents",
+"radii",
+"diameters"
+],
+"ans": "A"
+},
+{
+"stem": "Two circles that lie completely outside each other have how many common tangents?",
+"opts": [
+"2",
+"4",
+"3",
+"1"
+],
+"ans": "B"
+},
+{
+"stem": "Two circles that touch externally have how many common tangents?",
+"opts": [
+"1",
+"2",
+"3",
+"4"
+],
+"ans": "C"
+},
+{
+"stem": "Two circles that touch internally have how many common tangents?",
+"opts": [
+"3",
+"2",
+"0",
+"1"
+],
+"ans": "D"
+},
+{
+"stem": "To draw tangents from an external point P to a circle with centre O, we first bisect:",
+"opts": [
+"OP",
+"the radius",
+"the diameter",
+"a chord"
+],
+"ans": "A"
+},
+{
+"stem": "The tangent from a point 5 cm from the centre of a circle of radius 3 cm has length:",
+"opts": [
+"2 cm",
+"4 cm",
+"8 cm",
+"√34 cm"
+],
+"ans": "B"
+},
+{
+"stem": "A circle lying completely inside another (not touching) has how many common tangents?",
+"opts": [
+"1",
+"2",
+"0",
+"4"
+],
+"ans": "C"
+},
+{
+"stem": "The angle in a semicircle is used to draw tangents from an external point because it is:",
+"opts": [
+"45°",
+"60°",
+"180°",
+"90°"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Describe how to draw a tangent to a circle at a given point P on it.",
+"Join the centre O to P; at P construct a line perpendicular to OP; this line is the tangent at P."
+],
+[
+"Describe how to draw two tangents from an external point P to a circle with centre O.",
+"Join OP and bisect it at M; with centre M and radius MO draw a circle cutting the given circle at A and B; join PA and PB, which are the required tangents."
+],
+[
+"Why is the angle OAP a right angle in the construction above?",
+"A lies on the circle with diameter OP, so ∠OAP is an angle in a semicircle and equals 90°; hence PA ⊥ OA and PA is a tangent."
+],
+[
+"Differentiate between direct and transverse common tangents.",
+"Direct common tangents do not cross the line joining the centres (both circles on the same side); transverse common tangents cross the line joining the centres (circles on opposite sides)."
+],
+[
+"State the number of common tangents for circles that (a) are separate (b) touch externally (c) intersect.",
+"(a) 4 (b) 3 (c) 2."
+],
+[
+"Find the length of the tangent from a point 13 cm from the centre of a circle of radius 5 cm.",
+"√(169 − 25) = √144 = 12 cm."
+]
+],
+"long": [
+[
+[
+"Draw a circle of radius 2.5 cm. Take a point P 6 cm from the centre and draw two tangents from P. Measure their lengths.",
+"Draw circle centre O radius 2.5 cm; mark P with OP = 6 cm; bisect OP at M; with centre M radius 3 cm draw an arc cutting the circle at A and B; join PA and PB; each tangent ≈ 5.45 cm."
+],
+[
+"Verify the length by calculation.",
+"√(6<sup>2</sup> − 2.5<sup>2</sup>) = √(36 − 6.25) = √29.75 ≈ 5.45 cm."
+]
+],
+[
+[
+"Draw two circles of radii 3 cm and 2 cm with centres 7 cm apart. Draw their direct common tangents. Write the steps.",
+"Draw O<sub>1</sub>O<sub>2</sub> = 7 cm and the circles; with centre O<sub>1</sub> draw a circle of radius 3 − 2 = 1 cm; draw tangents from O<sub>2</sub> to this small circle (bisect O<sub>1</sub>O<sub>2</sub>, semicircle method) touching at T; produce O<sub>1</sub>T to meet the large circle at A; draw O<sub>2</sub>B parallel to O<sub>1</sub>A; join AB; repeat for the second tangent."
+],
+[
+"How many common tangents do these two circles have in total?",
+"4, because the circles are separate (distance between centres 7 cm > 3 + 2 = 5 cm)."
+]
+],
+[
+[
+"Draw two circles of radii 2.5 cm and 1.5 cm with centres 6 cm apart, and draw their transverse common tangents. Write the steps.",
+"Draw O<sub>1</sub>O<sub>2</sub> = 6 cm and the two circles; with centre O<sub>1</sub> draw a circle of radius 2.5 + 1.5 = 4 cm; draw tangents from O<sub>2</sub> to it touching at T; O<sub>1</sub>T meets the first circle at A; draw O<sub>2</sub>B parallel to AO<sub>1</sub> but in the opposite direction; join AB; repeat for the second tangent."
+],
+[
+"Why is the auxiliary circle radius r<sub>1</sub> + r<sub>2</sub> for transverse tangents?",
+"Because the tangent crosses between the circles, the two radii point in opposite directions and their lengths add."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Cumulative Frequency and Dispersion",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+15
+]
+],
+"topics": [
+"Grouped data and frequency distributions",
+"Cumulative frequency tables and ogives",
+"Median and quartiles from an ogive",
+"Measures of dispersion: range",
+"Variance and standard deviation",
+"Interpreting spread of data"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The running total of frequencies is the:",
+"opts": [
+"cumulative frequency",
+"relative frequency",
+"mean",
+"class mark"
+],
+"ans": "A"
+},
+{
+"stem": "A cumulative frequency curve is called an:",
+"opts": [
+"histogram",
+"ogive",
+"pie chart",
+"bar chart"
+],
+"ans": "B"
+},
+{
+"stem": "The median from an ogive is read at cumulative frequency:",
+"opts": [
+"N/4",
+"3N/4",
+"N/2",
+"N"
+],
+"ans": "C"
+},
+{
+"stem": "The difference between the largest and smallest values is the:",
+"opts": [
+"mean",
+"variance",
+"median",
+"range"
+],
+"ans": "D"
+},
+{
+"stem": "The range of 4, 9, 2, 15, 7 is:",
+"opts": [
+"13",
+"11",
+"15",
+"9"
+],
+"ans": "A"
+},
+{
+"stem": "The standard deviation is the square root of the:",
+"opts": [
+"mean",
+"variance",
+"range",
+"median"
+],
+"ans": "B"
+},
+{
+"stem": "The mid-point of the class 10–20 is:",
+"opts": [
+"10",
+"20",
+"15",
+"30"
+],
+"ans": "C"
+},
+{
+"stem": "The lower quartile Q<sub>1</sub> is read at cumulative frequency:",
+"opts": [
+"N/2",
+"3N/4",
+"N",
+"N/4"
+],
+"ans": "D"
+},
+{
+"stem": "The interquartile range is:",
+"opts": [
+"Q<sub>3</sub> − Q<sub>1</sub>",
+"Q<sub>1</sub> + Q<sub>3</sub>",
+"max − min",
+"Q<sub>2</sub> − Q<sub>1</sub> only"
+],
+"ans": "A"
+},
+{
+"stem": "If every value in a data set is the same, the standard deviation is:",
+"opts": [
+"1",
+"0",
+"equal to the value",
+"undefined"
+],
+"ans": "B"
+},
+{
+"stem": "The variance of 2, 4, 6 (mean 4) is:",
+"opts": [
+"4",
+"2",
+"8/3",
+"8"
+],
+"ans": "C"
+},
+{
+"stem": "Measures of dispersion tell us about the:",
+"opts": [
+"middle value",
+"most common value",
+"total",
+"spread of the data"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Make a cumulative frequency table: classes 0–10, 10–20, 20–30, 30–40 with frequencies 4, 7, 6, 3.",
+"Upper boundaries 10, 20, 30, 40 with cumulative frequencies 4, 11, 17, 20."
+],
+[
+"What is an ogive? How is it drawn?",
+"A cumulative frequency curve; plot cumulative frequency against the upper class boundary of each class and join the points with a smooth curve starting from the lower boundary of the first class at zero."
+],
+[
+"Find the range of 23, 45, 12, 38, 50, 19.",
+"50 − 12 = 38."
+],
+[
+"Find the mean and variance of 3, 5, 7, 9.",
+"Mean = 24/4 = 6; deviations −3, −1, 1, 3; squares 9, 1, 1, 9; variance = 20/4 = 5."
+],
+[
+"Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.",
+"Mean = 40/8 = 5; squared deviations 9, 1, 1, 1, 0, 0, 4, 16 = 32; variance = 32/8 = 4; SD = 2."
+],
+[
+"Why is standard deviation a better measure of spread than range?",
+"Range uses only the two extreme values and is affected by outliers; standard deviation uses every value in the data."
+]
+],
+"long": [
+[
+[
+"The marks of 40 students are: 0–10: 3, 10–20: 7, 20–30: 12, 30–40: 10, 40–50: 8. Make a cumulative frequency table and describe how to draw the ogive and find the median.",
+"Cumulative frequencies at 10, 20, 30, 40, 50: 3, 10, 22, 32, 40; plot (10, 3), (20, 10), (30, 22), (40, 32), (50, 40) starting from (0, 0); join with a smooth curve; median at N/2 = 20: draw across from 20 to the curve and down; median ≈ 28 marks."
+],
+[
+"Find the quartile positions for this data.",
+"Q<sub>1</sub> at N/4 = 10 (about 20 marks); Q<sub>3</sub> at 3N/4 = 30 (about 38 marks)."
+]
+],
+[
+[
+"Find the mean, variance and standard deviation of: 10, 12, 14, 16, 18.",
+"Mean = 70/5 = 14; deviations −4, −2, 0, 2, 4; squares 16, 4, 0, 4, 16 = 40; variance = 40/5 = 8; SD = √8 ≈ 2.83."
+],
+[
+"If 5 is added to each value, what happens to the mean and SD?",
+"Mean increases by 5 to 19; SD stays the same (2.83), because the spread does not change."
+]
+],
+[
+[
+"For the grouped data 0–4: 2, 4–8: 5, 8–12: 8, 12–16: 5, find the mean and standard deviation using class mid-points.",
+"Mid-points 2, 6, 10, 14; Σf = 20; Σfx = 4 + 30 + 80 + 70 = 184; mean = 9.2; Σfx<sup>2</sup> = 8 + 180 + 800 + 980 = 1968; variance = 1968/20 − 9.2<sup>2</sup> = 98.4 − 84.64 = 13.76; SD ≈ 3.71."
+],
+[
+"What does a small standard deviation tell you?",
+"The values are close to the mean (the data are consistent / not widely spread)."
+]
+]
+]
+},
+{
+"subject": "Mathematics",
+"title": "Probability",
+"boards": [
+[
+"Sindh Boards Class 10 (BSEK)",
+16
+]
+],
+"topics": [
+"Experiments, outcomes and sample space",
+"Events: sure, impossible, equally likely",
+"Probability of an event P(E) = n(E)/n(S)",
+"Complementary events: P(not E) = 1 − P(E)",
+"Coins, dice and cards",
+"Simple word problems"
+],
+"grade": 10,
+"mcq": [
+{
+"stem": "The probability of a sure event is:",
+"opts": [
+"1",
+"0",
+"1/2",
+"−1"
+],
+"ans": "A"
+},
+{
+"stem": "The probability of an impossible event is:",
+"opts": [
+"1",
+"0",
+"1/2",
+"−1"
+],
+"ans": "B"
+},
+{
+"stem": "When a coin is tossed, the sample space is:",
+"opts": [
+"{1, 2}",
+"{H}",
+"{H, T}",
+"{H, H, T}"
+],
+"ans": "C"
+},
+{
+"stem": "The probability of getting an even number on a die is:",
+"opts": [
+"1/6",
+"1/3",
+"2/3",
+"1/2"
+],
+"ans": "D"
+},
+{
+"stem": "The probability of getting a number greater than 4 on a die is:",
+"opts": [
+"1/3",
+"1/2",
+"2/3",
+"1/6"
+],
+"ans": "A"
+},
+{
+"stem": "If P(E) = 0.3, then P(not E) is:",
+"opts": [
+"0.3",
+"0.7",
+"1.3",
+"0"
+],
+"ans": "B"
+},
+{
+"stem": "Two coins are tossed. The number of outcomes in the sample space is:",
+"opts": [
+"2",
+"3",
+"4",
+"8"
+],
+"ans": "C"
+},
+{
+"stem": "The probability of getting 2 heads when 2 coins are tossed is:",
+"opts": [
+"1/2",
+"3/4",
+"1/3",
+"1/4"
+],
+"ans": "D"
+},
+{
+"stem": "Probability of any event always lies between:",
+"opts": [
+"0 and 1",
+"−1 and 1",
+"0 and 10",
+"1 and 100"
+],
+"ans": "A"
+},
+{
+"stem": "A bag has 3 red and 5 blue balls. The probability of drawing a red ball is:",
+"opts": [
+"5/8",
+"3/8",
+"3/5",
+"1/8"
+],
+"ans": "B"
+},
+{
+"stem": "When two dice are thrown, the number of outcomes is:",
+"opts": [
+"12",
+"18",
+"36",
+"6"
+],
+"ans": "C"
+},
+{
+"stem": "The probability of getting a sum of 7 with two dice is:",
+"opts": [
+"1/12",
+"7/36",
+"1/36",
+"1/6"
+],
+"ans": "D"
+}
+],
+"short": [
+[
+"Define sample space and event, with an example.",
+"Sample space: set of all possible outcomes of an experiment (die: {1, 2, 3, 4, 5, 6}); event: a subset of the sample space (getting an even number: {2, 4, 6})."
+],
+[
+"A die is thrown. Find the probability of getting (a) a prime number (b) a multiple of 3.",
+"(a) {2, 3, 5}: 3/6 = 1/2 (b) {3, 6}: 2/6 = 1/3."
+],
+[
+"Two coins are tossed. Find the probability of getting at least one head.",
+"S = {HH, HT, TH, TT}; at least one head = 3 outcomes; P = 3/4."
+],
+[
+"A bag contains 4 red, 6 green and 5 yellow balls. Find the probability that a ball drawn is not green.",
+"Total 15; not green = 9; P = 9/15 = 3/5."
+],
+[
+"If the probability of rain tomorrow is 0.35, what is the probability that it will not rain?",
+"1 − 0.35 = 0.65."
+],
+[
+"A card is drawn from a well-shuffled pack of 52 cards. Find the probability of drawing an ace.",
+"4/52 = 1/13."
+]
+],
+"long": [
+[
+[
+"Two dice are thrown together. Write the sample space and find the probability that the sum is (a) 8 (b) more than 10 (c) a doubles (same number on both).",
+"36 outcomes (1,1) to (6,6); (a) sum 8: (2,6),(3,5),(4,4),(5,3),(6,2) → 5/36; (b) sum 11 or 12: (5,6),(6,5),(6,6) → 3/36 = 1/12; (c) doubles: 6 outcomes → 6/36 = 1/6."
+],
+[
+"Find the probability that the sum is not 8.",
+"1 − 5/36 = 31/36."
+]
+],
+[
+[
+"A box contains cards numbered 1 to 20. One card is drawn at random. Find the probability that the number is (a) even (b) a multiple of 5 (c) a prime number (d) a perfect square.",
+"(a) 10/20 = 1/2 (b) {5, 10, 15, 20}: 4/20 = 1/5 (c) {2, 3, 5, 7, 11, 13, 17, 19}: 8/20 = 2/5 (d) {1, 4, 9, 16}: 4/20 = 1/5."
+],
+[
+"What is the probability that the number is 25?",
+"0, because 25 is not in the box (impossible event)."
+]
+],
+[
+[
+"Three coins are tossed. List the sample space and find the probability of getting (a) exactly two heads (b) at least two heads (c) no head.",
+"S = {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}, 8 outcomes; (a) HHT, HTH, THH: 3/8 (b) add HHH: 4/8 = 1/2 (c) TTT: 1/8."
+],
+[
+"State the rule for complementary events and use it to find P(at least one head).",
+"P(not E) = 1 − P(E); P(at least one head) = 1 − P(no head) = 1 − 1/8 = 7/8."
+]
+]
+]
 }
 ]
