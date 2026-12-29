@@ -73,14 +73,14 @@ HEAD = """<!DOCTYPE html><html lang="en"><head>
 <div class="hero"><div class="wrap"><div class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">All pages</a> › {crumb}</div><h1>{h1}</h1><p>{intro}</p></div></div>"""
 FOOT = """</main><footer><div class="wrap">© Learn &amp; Grow Academy · Worksheets to Exam Prep · <a href="../index.html">Home</a> · <a href="index.html">All pages</a> · <a href="mailto:learnandgrow.pk26@gmail.com">learnandgrow.pk26@gmail.com</a></div></footer></body></html>"""
 
-GRADES = [("Early Years", ["Baby 3–6 months", "Baby 6–12 months", "Early Years", "Nursery / KG"], "Play-based worksheets for nursery and kindergarten: counting, shapes, phonics, rhyming words, animals and more."),
+GRADES = [("Early Years", ["Baby 3–6 months", "Baby 6–12 months", "Toddler 1–2 years", "Toddler 2–3 years", "Early Years", "Nursery / KG"], "Play-based worksheets for nursery and kindergarten: counting, shapes, phonics, rhyming words, animals and more."),
           ("Grade 1–2", ["Grade 1–2", "Grade 1"], "Worksheets for Grades 1 and 2 in English, Urdu, Maths, Science, Social Studies and Health."),
           ("Grade 3–5", ["Grade 3–5"], "Worksheets for Grades 3, 4 and 5 in Maths, Urdu, English and Science, with answer keys."),
           ("Grade 6–8", ["Grade 6–8"], "Worksheets for Grades 6, 7 and 8."),
           ("Grade 9–12", ["Grade 9–12"], "Resources for Grades 9 to 12, including IGCSE and O Level exam preparation.")]
 
 
-AGES = ["Babies 3–6 months", "Babies 6–12 months", "Ages 3–4 (Nursery)", "Ages 4–5 (KG)"]
+AGES = ["Babies 3–6 months", "Babies 6–12 months", "Toddlers 1–2 years", "Toddlers 2–3 years", "Ages 3–4 (Nursery)", "Ages 4–5 (KG)"]
 
 
 
@@ -525,8 +525,8 @@ def build_work():
 
 def build_home(resources, prev):
     """Homeschool landing page: printable worksheets for young children."""
-    kids = [r for r in resources if r["grade"] in ("Baby 3–6 months", "Baby 6–12 months", "Early Years", "Nursery / KG", "Grade 1", "Grade 1–2")]
-    order = {"Baby 3–6 months": -2, "Baby 6–12 months": -1, "Nursery / KG": 0, "Early Years": 1, "Grade 1": 2, "Grade 1–2": 3}
+    kids = [r for r in resources if r["grade"] in ("Baby 3–6 months", "Baby 6–12 months", "Toddler 1–2 years", "Toddler 2–3 years", "Early Years", "Nursery / KG", "Grade 1", "Grade 1–2")]
+    order = {"Baby 3–6 months": -4, "Baby 6–12 months": -3, "Toddler 1–2 years": -2, "Toddler 2–3 years": -1, "Nursery / KG": 0, "Early Years": 1, "Grade 1": 2, "Grade 1–2": 3}
     kids.sort(key=lambda r: (order[r["grade"]], r["subject"], r["title"]))
     body = '<section><div class="wrap"><div class="panel"><h2 style="margin-top:0">How to use these worksheets at home</h2><ul>'
     body += "".join(f"<li>{E(t)}</li>" for t in [
