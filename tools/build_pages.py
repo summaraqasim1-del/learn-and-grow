@@ -662,7 +662,8 @@ def main():
     work = build_work()
     home = build_home(resources, prev)
     urls = [("", "1.0")] + [("pages/index.html", "0.8"), (guide, "0.9"), (work, "0.7"), (home, "0.9")] + [(p, "0.8") for p, _, _ in made] + \
-           [("quiz/" + os.path.basename(q), "0.6") for q in quizzes]
+           [("quiz/" + os.path.basename(q), "0.6") for q in quizzes] + \
+           [("kids-games.html", "0.8")] + [("games/" + g, "0.8") for g in sorted(os.listdir(os.path.join(ROOT, "games"))) if g.endswith(".html")]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(xml)
