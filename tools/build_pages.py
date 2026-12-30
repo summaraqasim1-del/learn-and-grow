@@ -106,8 +106,10 @@ def res_card(r, prev):
     cover = f'<img src="../{E(img)}" alt="First page of {E(r["title"])}" loading="lazy">' if img else "<span>LEARN &amp; GROW</span>"
     f = r.get("file", "")
     href = f if f.startswith("http") else "../" + f
-    btn = f'<a class="btn" href="{E(href)}" target="_blank" rel="noopener">Open →</a>' if f else ""
-    return (f'<article class="card"><div class="cover">{cover}</div><div class="body"><div class="tags"><span class="tag t">{E(r["subject"])}</span>'
+    label = "Download free →" if f and not f.startswith("http") else "Open →"
+    btn = f'<a class="btn" href="{E(href)}" target="_blank" rel="noopener">{label}</a>' if f else ""
+    aid = re.sub(r"[^a-z0-9]+", "-", r["title"].lower()).strip("-")
+    return (f'<article class="card" id="{aid}" style="scroll-margin-top:20px"><div class="cover">{cover}</div><div class="body"><div class="tags"><span class="tag t">{E(r["subject"])}</span>'
             f'<span class="tag">{E(r.get("age") or r["grade"])}</span>'
             + (f'<span class="tag" style="background:#e7f5ff;color:#1864ab">Finland: {E(r["area"])}</span><span class="tag" style="background:#fff4e6;color:#d9480f">Cambridge: {E(r["cam"])}</span>' if r.get("area") else "")
             + f'</div><h3>{E(r["title"])}</h3><p>{E(r["desc"])}</p><div class="btns">{btn}</div></div></article>')
