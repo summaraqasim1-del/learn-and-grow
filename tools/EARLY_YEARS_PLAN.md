@@ -54,3 +54,8 @@ Tag each with Finland area + Cambridge area; include parent guide and safety not
   Grade 1–2 / Grade 3–5 / Grade 6–8 / Grade 9–12 Worksheets (create when first used).
 - Early Years pins link to pages/early-years-worksheets.html; grade pins link to pages/grade-X-Y-worksheets.html. About 5 pins a day.
 - Queue and texts: /home/claude/pins_ey/seq.json (plain images in /home/claude/pins_plain/).
+
+## Work log (Summara's rule, 30 Dec 2026)
+- Claude keeps the work log itself: https://claude.ai/artifact/HMRCqMcbeDrrkEYdQRfMWz (Claude Sheet "Learn & Grow Academy — Work Log",
+  slug 846c029d-f9cd-4389-a149-7feb61dad7eb, node 9b628a50-8a8c, sheet "Work Log", columns Date | Area | Work done | Details | Status).
+- Add a row (newest at the top) for every piece of work: website uploads, Pinterest pins, Google indexing, jobs, resume.
